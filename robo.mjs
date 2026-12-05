@@ -1,0 +1,306 @@
+// Robô de notícias da Reforma Tributária – Hábeis Soluções
+// Lê fontes oficiais, filtra por assunto e grava noticias.json.
+// Sem IA e sem dependências: roda com Node 20+ (fetch nativo).
+// Regra: guarda só título, data, fonte, link e um resumo curto próprio. Nunca copia o texto das matérias.
+
+import { readFile, writeFile } from 'node:fs/promises';
+
+const UA = 'Mozilla/5.0 (compatible; radar-reforma/1.0; +https://www.habeis.net/reforma-tributaria)';
+const ARQ = new URL('./noticias.json', import.meta.url);
+const ARQ_RESUMOS = new URL('./resumos.json', import.meta.url);
+const MAX_ITENS = 300;
+const DIAS_MAX = 540; // guarda até ~18 meses
+const DIAS_NOVOS = 120; // itens novos só entram se forem dos últimos 120 dias
+
+// ---------- assuntos ----------
+// "forte": basta aparecer para a notícia entrar. "tag": só marca o assunto.
+const ASSUNTOS = [
+  { id: 'CBS e IBS', forte: /\b(CBS|IBS)\b|imposto seletivo|comit[eê] gestor do ibs|\bCGIBS\b|\bIVA dual\b/i },
+  { id: 'Reforma', forte: /reforma tribut[aá]ria|tributa[cç][aã]o (sobre o )?consumo/i },
+  { id: 'Nanoempreendedor', forte: /nanoempreend/i },
+  { id: 'MEI', forte: /\bMEI\b|microempreendedor/i },
+  { id: 'Simples Nacional', forte: /simples nacional|simples h[ií]brido/i },
+  { id: 'Nota fiscal', forte: /nota fiscal|notas fiscais|\bNF-?e\b|\bNFC-?e\b|\bNFS-?e\b|documentos? fisca(l|is)|nota t[eé]cnica|\bDANFE\b|\bDF-?e\b/i },
+  { id: 'Cashback', forte: /cashback/i },
+  { id: 'Split payment', forte: /split payment|pagamento dividido|recolhimento na liquida/i },
+  { id: 'Pessoa física', tag: /pessoa f[ií]sica|aluguel|alugu[eé]is|loca[cç][aã]o de im[oó]ve|im[oó]ve(l|is)/i },
+];
+// Notícias sobre MEI/Simples/nota fiscal que não falam de tributo costumam ser ruído (ex.: crédito, eventos).
+// Para elas exigimos também uma palavra de contexto tributário.
+const CONTEXTO = /tribut|imposto|\bCBS\b|\bIBS\b|reforma|receita federal|nota|fiscal|limite|faturamento|DAS\b|al[ií]quota|contribuinte/i;
+
+function assuntosDe(texto) {
+  const lista = [];
+  let forte = false;
+  for (const a of ASSUNTOS) {
+    if (a.forte && a.forte.test(texto)) { lista.push(a.id); forte = true; }
+    else if (a.tag && a.tag.test(texto)) lista.push(a.id);
+  }
+  const central = lista.some(x => x === 'CBS e IBS' || x === 'Reforma' || x === 'Nanoempreendedor' || x === 'Split payment' || x === 'Cashback');
+  if (!forte) return null;
+  if (!central && !CONTEXTO.test(texto)) return null;
+  // "Reforma" é genérico: só aparece se for o único
+  const semGeral = lista.filter(x => x !== 'Reforma');
+  return semGeral.length ? semGeral : ['Reforma'];
+}
+
+// ---------- utilidades ----------
+const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ccedil: 'ç', Ccedil: 'Ç', atilde: 'ã', otilde: 'õ', aacute: 'á', eacute: 'é', iacute: 'í', oacute: 'ó', uacute: 'ú', acirc: 'â', ecirc: 'ê', ocirc: 'ô', agrave: 'à', Aacute: 'Á', Eacute: 'É', Iacute: 'Í', Oacute: 'Ó', Uacute: 'Ú', Atilde: 'Ã', Otilde: 'Õ', Acirc: 'Â', Ecirc: 'Ê', Ocirc: 'Ô', ordm: 'º', ordf: 'ª', ndash: '–', mdash: '—', ldquo: '“', rdquo: '”', lsquo: '‘', rsquo: '’', hellip: '…' };
+function limpa(s) {
+  return String(s || '')
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&([a-z]+);/gi, (m, n) => ENT[n] ?? m)
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+function tag(xml, nome) {
+  const m = xml.match(new RegExp('<' + nome + '(?:\\s[^>]*)?>([\\s\\S]*?)</' + nome + '>', 'i'));
+  return m ? m[1] : '';
+}
+function dataISO(s) {
+  s = limpa(s);
+  if (!s) return '';
+  let m = s.match(/^(\d{2})\/(\d{2})\/(\d{4})/);
+  if (m) return `${m[3]}-${m[2]}-${m[1]}`;
+  const d = new Date(s);
+  if (isNaN(d)) return '';
+  // data no fuso de Brasília
+  return new Date(d.getTime() - 3 * 3600e3).toISOString().slice(0, 10);
+}
+function normLink(u) {
+  try { const x = new URL(u); x.hash = ''; for (const k of [...x.searchParams.keys()]) if (/^utm_/i.test(k)) x.searchParams.delete(k); return (x.host.replace(/^www\d*\./, '') + x.pathname.replace(/\/+$/, '') + x.search).toLowerCase(); } catch { return String(u).toLowerCase(); }
+}
+function normTitulo(t) {
+  return t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim();
+}
+// mesma notícia publicada por dois órgãos: data próxima (até 2 dias) e títulos muito parecidos
+function palavras(t) { return new Set(normTitulo(t).split(' ').filter(w => w.length > 3)); }
+function parecida(i, lista) {
+  const a = palavras(i.titulo);
+  const t0 = Date.parse(i.data);
+  return lista.some(j => {
+    if (Math.abs(Date.parse(j.data) - t0) > 2 * 864e5) return false;
+    const b = palavras(j.titulo);
+    let c = 0; for (const w of a) if (b.has(w)) c++;
+    return c / Math.min(a.size || 1, b.size || 1) >= 0.6;
+  });
+}
+async function baixa(url, extra = {}) {
+  const r = await fetch(url, { headers: { 'User-Agent': UA, ...extra }, signal: AbortSignal.timeout(30000) });
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  return r.text();
+}
+
+// ---------- leitores ----------
+async function rss(fonte, url) {
+  const xml = await baixa(url);
+  const blocos = xml.match(/<item[\s>][\s\S]*?<\/item>/gi) || [];
+  return blocos.map(b => ({
+    titulo: limpa(tag(b, 'title')),
+    link: limpa(tag(b, 'link')) || (b.match(/rdf:about="([^"]+)"/) || [])[1] || '',
+    data: dataISO(tag(b, 'pubDate') || tag(b, 'dc:date') || tag(b, 'date')),
+    texto: limpa(tag(b, 'description')).slice(0, 600),
+    fonte,
+  }));
+}
+
+async function cgibs() {
+  const url = 'https://www.cgibs.gov.br/_service/conteudo/pagedlistfilho?id=104&templatename=pagina.listanoticias.cards&currentPage=1&pageSize=20';
+  const j = JSON.parse(await baixa(url, { 'X-Requested-With': 'XMLHttpRequest', Referer: 'https://www.cgibs.gov.br/noticias' }));
+  const html = j.body || '';
+  const itens = html.split('artigo__listapaginas__item__corpo').slice(1);
+  return itens.map(h => {
+    const a = h.match(/<a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/);
+    const dt = h.match(/datetime="([^"]+)"/);
+    const desc = h.match(/__descricao">([\s\S]*?)<\/p>/);
+    return {
+      titulo: a ? limpa(a[2]) : '',
+      link: a ? new URL(a[1], 'https://www.cgibs.gov.br/').href : '',
+      data: dt ? dt[1].slice(0, 10) : '',
+      texto: desc ? limpa(desc[1]).slice(0, 600) : '',
+      fonte: 'Comitê Gestor do IBS',
+      todos: true, // tudo do CGIBS é sobre a reforma
+    };
+  });
+}
+
+async function notasTecnicas() {
+  // Lista oficial de documentos da NF-e/NFC-e (ambiente SVRS, que hospeda as Notas Técnicas nacionais)
+  const pagina = 'https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos';
+  const r = await fetch(pagina, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) });
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  const buf = Buffer.from(await r.arrayBuffer());
+  let html = buf.toString('utf8');
+  if (html.includes('�')) html = buf.toString('latin1');
+  const itens = html.split('conteudo-lista__item clearfix').slice(1);
+  return itens.map(h => {
+    const dt = h.match(/datetime="\s*([^"]+)"/);
+    const t = h.match(/__titulo">\s*<a[^>]*>([\s\S]*?)<\/a>/);
+    return {
+      titulo: t ? limpa(t[1]) : '',
+      link: pagina,
+      data: dt ? dataISO(dt[1]) : '',
+      texto: '',
+      fonte: 'Portal da NF-e (SVRS)',
+      nt: true,
+    };
+  }).filter(i => /nota t[eé]cnica/i.test(i.titulo));
+}
+
+async function nfse() {
+  // Portal Nacional da NFS-e (gov.br): lista de notícias em HTML (codificação latin-1)
+  const pagina = 'https://www.gov.br/nfse/pt-br/noticias';
+  const r = await fetch(pagina, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) });
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  const buf = Buffer.from(await r.arrayBuffer());
+  let html = buf.toString('utf8');
+  if (html.includes('�')) html = buf.toString('latin1');
+  return html.split('<h2 class="titulo">').slice(1).map(h => {
+    const a = h.match(/<a href="([^"]+)">([\s\S]*?)<\/a>/);
+    const d = h.match(/class="data">\s*([0-9/]+)/);
+    return { titulo: a ? limpa(a[2]) : '', link: a ? a[1] : '', data: d ? dataISO(d[1]) : '', texto: '', fonte: 'Portal da NFS-e', nfse: true };
+  });
+}
+
+function mesesRecentes() {
+  const M = ['janeiro', 'fevereiro', 'marco', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+  const d = new Date(Date.now() - 3 * 3600e3);
+  const a = [d.getUTCFullYear() + '/' + M[d.getUTCMonth()]];
+  const p = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() - 1, 1));
+  a.push(p.getUTCFullYear() + '/' + M[p.getUTCMonth()]);
+  return a;
+}
+
+async function receita() {
+  const base = 'https://www.gov.br/receitafederal/pt-br/assuntos/noticias/';
+  const urls = [base + 'ultimas-noticias/RSS', ...mesesRecentes().map(m => base + m + '/RSS')];
+  const r = await Promise.allSettled(urls.map(u => rss('Receita Federal', u)));
+  const ok = r.filter(x => x.status === 'fulfilled').flatMap(x => x.value);
+  if (!ok.length) throw new Error(r.map(x => x.reason?.message).join('; '));
+  return ok;
+}
+
+async function githubReceita() {
+  const h = { Accept: 'application/vnd.github+json' };
+  if (process.env.GITHUB_TOKEN) h.Authorization = 'Bearer ' + process.env.GITHUB_TOKEN;
+  const repos = JSON.parse(await baixa('https://api.github.com/orgs/ReceitaFederal/repos?sort=created&direction=desc&per_page=30', h));
+  const saida = [];
+  for (const r of repos) {
+    if (r.fork || r.private) continue;
+    const nome = r.name;
+    const desc = r.description || '';
+    if (!/rtc|cbs|ibs|reforma|nfs-?e|dfe|danfse|calculadora/i.test(nome + ' ' + desc)) continue;
+    saida.push({
+      titulo: `Receita Federal publica no GitHub: ${nome}`,
+      link: r.html_url,
+      data: dataISO(r.created_at),
+      texto: '',
+      fonte: 'Receita Federal no GitHub',
+      gh: true,
+    });
+    try {
+      const rels = JSON.parse(await baixa(`https://api.github.com/repos/ReceitaFederal/${nome}/releases?per_page=3`, h));
+      for (const v of rels) {
+        if (v.draft) continue;
+        saida.push({
+          titulo: `Nova versão ${v.tag_name || v.name} de ${nome} (Receita Federal)`,
+          link: v.html_url,
+          data: dataISO(v.published_at || v.created_at),
+          texto: '',
+          fonte: 'Receita Federal no GitHub',
+          gh: true,
+        });
+      }
+    } catch { /* repositório sem releases */ }
+  }
+  return saida;
+}
+
+const FONTES = [
+  ['Receita Federal', receita],
+  ['Agência Gov', () => rss('Agência Gov', 'https://agenciagov.ebc.com.br/noticias/RSS')],
+  ['Agência Senado', () => rss('Agência Senado', 'https://www12.senado.leg.br/noticias/rss')],
+  ['Agência Câmara', () => rss('Agência Câmara', 'https://www.camara.leg.br/noticias/rss/dinamico/ECONOMIA')],
+  ['Agência Câmara (últimas)', () => rss('Agência Câmara', 'https://www.camara.leg.br/noticias/rss/ultimas-noticias')],
+  ['Comitê Gestor do IBS', cgibs],
+  ['Portal da NF-e', notasTecnicas],
+  ['Portal da NFS-e', nfse],
+  ['Receita no GitHub', githubReceita],
+];
+
+// ---------- resumo próprio (sem copiar texto) ----------
+function resumoPadrao(i) {
+  const a = i.assuntos.filter(x => x !== 'Reforma');
+  const sobre = a.length ? a.join(', ').replace(/, ([^,]*)$/, ' e $1') : 'a Reforma Tributária';
+  if (i.fonte === 'Portal da NF-e (SVRS)') return 'Nova Nota Técnica publicada para a NF-e/NFC-e. Interessa a quem emite nota: confira com o fornecedor do sistema e com o contador.';
+  if (i.fonte === 'Receita Federal no GitHub') return 'Atualização técnica da Receita Federal. Interessa a quem desenvolve ou mantém sistemas de emissão de nota.';
+  return `Notícia oficial (${i.fonte}) sobre ${sobre}. Abra a fonte para ler a íntegra.`;
+}
+
+// ---------- principal ----------
+async function main() {
+  const hoje = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
+  const limiteNovo = new Date(Date.now() - DIAS_NOVOS * 864e5).toISOString().slice(0, 10);
+  const limiteVelho = new Date(Date.now() - DIAS_MAX * 864e5).toISOString().slice(0, 10);
+
+  let antigo = { itens: [] };
+  try { antigo = JSON.parse(await readFile(ARQ, 'utf8')); } catch {}
+  let resumos = {};
+  try { resumos = JSON.parse(await readFile(ARQ_RESUMOS, 'utf8')); } catch {}
+
+  const status = {};
+  const novos = [];
+  const res = await Promise.allSettled(FONTES.map(([, f]) => f()));
+  res.forEach((r, k) => {
+    const nome = FONTES[k][0];
+    if (r.status === 'rejected') { status[nome] = 'erro: ' + (r.reason?.message || r.reason); return; }
+    let ok = 0;
+    for (const i of r.value) {
+      if (!i.titulo || !i.link || !i.data) continue;
+      if (i.data < limiteNovo || i.data > hoje) continue;
+      const assuntos = i.nt ? ['Nota fiscal'] : i.nfse ? (assuntosDe(i.titulo) || ['Nota fiscal']) : i.gh ? ['Nota fiscal', 'CBS e IBS'] : assuntosDe(i.titulo + ' ' + i.texto) || (i.todos ? ['CBS e IBS'] : null);
+      if (!assuntos) continue;
+      novos.push({ titulo: i.titulo.slice(0, 220), data: i.data, fonte: i.fonte, link: i.link, assuntos });
+      ok++;
+    }
+    status[nome] = 'ok: ' + ok + ' de ' + r.value.length;
+  });
+
+  // junta com o histórico e tira duplicatas (mesmo link ou mesmo título)
+  const porChave = new Map();
+  const titulos = new Set();
+  const todos = [...novos, ...(antigo.itens || [])].sort((a, b) => b.data.localeCompare(a.data));
+  for (const i of todos) {
+    const nt = i.fonte === 'Portal da NF-e (SVRS)' && (i.titulo.match(/(\d{4})[.\s]?(\d{3})/) || []).slice(1).join('.');
+    const kl = i.fonte === 'Portal da NF-e (SVRS)' ? 'nt:' + (nt || normTitulo(i.titulo)) : normLink(i.link);
+    const kt = normTitulo(i.titulo);
+    if (porChave.has(kl) || titulos.has(kt)) continue;
+    if (parecida(i, [...porChave.values()])) continue;
+    porChave.set(kl, i);
+    titulos.add(kt);
+  }
+  let itens = [...porChave.values()].filter(i => i.data >= limiteVelho);
+  itens.sort((a, b) => b.data.localeCompare(a.data) || a.titulo.localeCompare(b.titulo));
+  itens = itens.slice(0, MAX_ITENS).map(i => {
+    const base = { titulo: i.titulo, data: i.data, fonte: i.fonte, link: i.link, assuntos: i.assuntos };
+    base.resumo = resumos[i.link] || resumoPadrao(base);
+    base.destaque = !!resumos[i.link];
+    return base;
+  });
+
+  const saida = {
+    atualizado: new Date().toISOString(),
+    aviso: 'Lista automática de notícias de fontes oficiais. Só títulos e links; o conteúdo pertence a cada fonte.',
+    assuntos: ASSUNTOS.map(a => a.id).filter(x => x !== 'Reforma'),
+    fontes: status,
+    total: itens.length,
+    itens,
+  };
+  await writeFile(ARQ, JSON.stringify(saida, null, 1) + '\n');
+  console.log(JSON.stringify({ total: itens.length, novos: novos.length, fontes: status }, null, 1));
+}
+
+main().catch(e => { console.error(e); process.exit(1); });

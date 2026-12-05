@@ -1,0 +1,35 @@
+name: Robô diário de notícias da Reforma
+
+on:
+  schedule:
+    - cron: '17 9 * * *'   # todo dia às 06h17 (horário de Brasília)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: robo-diario
+  cancel-in-progress: false
+
+jobs:
+  noticias:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Buscar notícias nas fontes oficiais
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node robo.mjs
+      - name: Publicar noticias.json
+        run: |
+          git config user.name "robo-radar"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add noticias.json
+          if git diff --cached --quiet; then echo "Sem mudanças"; exit 0; fi
+          git commit -m "Notícias atualizadas em $(TZ=America/Sao_Paulo date +%Y-%m-%d)"
+          git push
