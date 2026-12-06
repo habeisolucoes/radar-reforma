@@ -1,0 +1,896 @@
+{
+ "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12": {
+  "resumo": "A declaração usada por bancos, planos de saúde e loterias para calcular IBS e CBS começou a receber os envios mensais. A primeira entrega, referente a novembro, vence em 15/12/2026.",
+  "explicacao": [
+   "A Receita Federal e o Comitê Gestor do IBS abriram o ambiente oficial da DeRE (Declaração de Regimes Específicos) para os eventos mensais, como balancete e fechamento do mês.",
+   "A DeRE não é para todo mundo: ela vale para setores com regras próprias na Reforma Tributária, como serviços financeiros, planos de saúde e apostas/loterias. É por ela que esses setores informam os dados para o cálculo do IBS, da CBS e, quando for o caso, do Imposto Seletivo."
+  ],
+  "muda": [
+   "Quem está nesses regimes específicos já precisa transmitir os dados de novembro/2026.",
+   "Os eventos do dia a dia (transacionais) passam a ser exigidos a partir de 1º/01/2027.",
+   "Os sistemas precisam usar as versões de leiaute indicadas para produção."
+  ],
+  "paraQuem": [
+   "Bancos e instituições financeiras",
+   "Planos de saúde",
+   "Loterias e apostas",
+   "Contadores e desenvolvedores de sistemas desses setores"
+  ],
+  "quando": "Entrega de novembro/2026 até 15/12/2026; novos eventos a partir de janeiro/2027 (entrega até 15/02/2027).",
+  "fazer": [
+   "Se sua empresa não é financeira, de plano de saúde ou de loteria, esta mudança não afeta você diretamente.",
+   "Se for, confirme com o contador e com o fornecedor do sistema se o envio de novembro está pronto."
+  ]
+ },
+ "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria": {
+  "resumo": "A Receita afrouxou parte das regras técnicas da NF-e e da NFC-e no começo da Reforma, para evitar que notas sejam rejeitadas por detalhes enquanto os sistemas se adaptam.",
+  "explicacao": [
+   "A nota técnica 2025.002, que traz os campos de IBS e CBS para a nota fiscal, ganhou novas versões. A maior parte das mudanças é de flexibilização: algumas validações foram simplificadas ou retiradas e foram criadas tolerâncias para pequenas diferenças de cálculo.",
+   "Também há exceções para devoluções, notas de crédito e de débito e notas ligadas a vendas feitas antes da CBS e do IBS começarem. As validações mais rígidas ficaram para etapas posteriores."
+  ],
+  "muda": [
+   "Menos risco de nota rejeitada por diferença de centavos ou por regras novas no começo de 2027.",
+   "Os campos novos da Reforma podem ser usados sem travar a emissão.",
+   "O sistema emissor de notas precisa estar na versão mais recente das notas técnicas."
+  ],
+  "paraQuem": [
+   "Comércio e indústria que emitem NF-e ou NFC-e",
+   "Simples Nacional",
+   "Contadores"
+  ],
+  "quando": "Vale para a fase inicial da Reforma, a partir de 2027; as regras mais rígidas virão depois, em datas ainda a divulgar.",
+  "fazer": [
+   "Pergunte ao fornecedor do seu sistema se ele já está na versão nova das notas técnicas.",
+   "Tire dúvidas sobre o preenchimento de IBS e CBS com o seu contador."
+  ]
+ },
+ "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-376-mil-pedidos-de-pequenos-negocios-pelo-simples-nacional-foram-aceitos/": {
+  "resumo": "A Receita aceitou 376 mil pedidos de entrada no Simples Nacional para 2027. Quem fez alguma opção sobre como pagar IBS e CBS ainda pode desistir até 20/12/2026.",
+  "explicacao": [
+   "Das 657 mil empresas que pediram para entrar no Simples Nacional, cerca de 6 em cada 10 foram aceitas e passam a valer a partir de 1º/01/2027, junto com a Reforma Tributária. Mais de 1 milhão de pedidos de opção pelo regime regular de IBS e CBS também foram aceitos.",
+   "A diferença está na forma de pagar os novos tributos: no Simples, IBS e CBS vêm na mesma guia (DAS); no regime regular, são calculados e pagos à parte. A escolha vale por seis meses, e em março de 2027 será possível escolher de novo para o segundo semestre."
+  ],
+  "muda": [
+   "Quem foi aceito começa 2027 no Simples Nacional.",
+   "O cancelamento da opção pode ser feito até 20/12/2026 e não pode ser desfeito depois.",
+   "Quem já está no Simples continua automaticamente, se não foi excluído."
+  ],
+  "paraQuem": [
+   "Microempresas e empresas de pequeno porte",
+   "Simples Nacional",
+   "Contadores"
+  ],
+  "quando": "Cancelamento até 20/12/2026; nova escolha a partir de 1º/03/2027 para o segundo semestre.",
+  "fazer": [
+   "Confira com o contador se a opção da sua empresa foi aceita e se ela é a melhor para 2027.",
+   "O Sebrae tem um simulador gratuito para comparar os cenários."
+  ]
+ },
+ "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae": {
+  "resumo": "O Senado vai analisar a alíquota da CBS, o novo imposto federal que substitui PIS e Cofins a partir de 2027. O TCU calculou 11,3%.",
+  "explicacao": [
+   "A CBS (Contribuição sobre Bens e Serviços) começa a ser cobrada em 2027 no lugar do PIS e da Cofins. A alíquota de referência foi calculada pelo Tribunal de Contas da União em 11,3% e precisa passar pelo Senado.",
+   "O assunto entrou na pauta da Comissão de Assuntos Econômicos (CAE). Se o Senado não decidir até 15/12/2026, vale o percentual calculado pelo TCU."
+  ],
+  "muda": [
+   "É a alíquota que vai aparecer nas notas fiscais e nos preços a partir de 2027.",
+   "Ainda pode haver ajuste até a decisão do Senado."
+  ],
+  "paraQuem": [
+   "Empresas do regime regular",
+   "Comércio, serviços e indústria",
+   "Contadores"
+  ],
+  "quando": "Parecer na CAE em 09/12/2026; decisão do Senado até 15/12/2026.",
+  "fazer": [
+   "Acompanhe a decisão antes de revisar a tabela de preços para 2027.",
+   "Converse com o contador sobre o impacto da CBS nos seus custos e preços."
+  ]
+ },
+ "https://www.gov.br/nfse/pt-br/noticias/releases-1-2-e-3-da-nota-tecnica-009-entram-em-producao-em-07-de-dezembro": {
+  "resumo": "A nota fiscal de serviço nacional (NFS-e) ganha novas regras em 07/12/2026, já com ajustes para IBS e CBS. Os sistemas devem estar adaptados até 01/01/2027.",
+  "explicacao": [
+   "O comitê que cuida da NFS-e Nacional vai colocar em produção um pacote de mudanças da Nota Técnica 009: novos casos de emissão, ajustes para IBS e CBS, regras de validação melhores e novidades no emissor do governo.",
+   "Por um tempo, o formato antigo e o novo vão funcionar juntos, para dar prazo de adaptação. A data em que o formato antigo deixa de funcionar ainda será anunciada."
+  ],
+  "muda": [
+   "O emissor nacional, a consulta pública e o DANFSe (a versão impressa) mudam sozinhos para quem usa o site do governo.",
+   "Quem emite por sistema próprio precisa atualizar para o novo leiaute.",
+   "Recomendação oficial: estar adaptado até 01/01/2027."
+  ],
+  "paraQuem": [
+   "Prestadores de serviço",
+   "Prefeituras",
+   "Contadores",
+   "Empresas de sistemas"
+  ],
+  "quando": "Novas regras em produção em 07/12/2026; adaptação recomendada até 01/01/2027.",
+  "fazer": [
+   "Se você emite nota de serviço por um sistema, confirme com o fornecedor a data de atualização.",
+   "Se usa o emissor do governo, as mudanças aparecem sozinhas."
+  ]
+ },
+ "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i": {
+  "resumo": "Cooperativas têm até 15/12/2026 para escolher o regime específico de IBS e CBS para 2027. O prazo foi estendido por decisão judicial.",
+  "explicacao": [
+   "A Reforma criou um regime específico de IBS e CBS para as cooperativas. Para usá-lo em 2027, a cooperativa precisa fazer a opção e enviar a lista de associados com a data de entrada de cada um.",
+   "O prazo, que era 30 de novembro, passou para 15 de dezembro. Mesmo que o sistema da Receita ainda mostre a data antiga, vale a nova. Mais de 5 mil cooperativas já fizeram a opção."
+  ],
+  "muda": [
+   "Cooperativas que não fizerem a opção até 15/12 ficam fora do regime específico em 2027.",
+   "A opção é feita no Portal de Serviços da Receita Federal."
+  ],
+  "paraQuem": [
+   "Cooperativas",
+   "Produtores rurais cooperados",
+   "Contadores de cooperativas"
+  ],
+  "quando": "Até 15/12/2026, com efeito em todo o ano de 2027.",
+  "fazer": [
+   "Se você participa de uma cooperativa, confirme com ela se a opção já foi feita.",
+   "Dúvidas sobre o regime: fale com o contador da cooperativa."
+  ]
+ },
+ "20261204-nota-tecnica-2025002-v160": {
+  "resumo": "Saiu a versão 1.60 da nota técnica da NF-e para a Reforma Tributária (RTC). É um documento técnico para quem faz os sistemas emissores.",
+  "explicacao": [
+   "A Nota Técnica 2025.002 define como os campos de IBS, CBS e Imposto Seletivo entram na NF-e e na NFC-e. Ela recebe novas versões conforme as regras são ajustadas.",
+   "A versão 1.60 foi publicada no portal nacional da NF-e. Na prática, quem precisa agir são as empresas que desenvolvem os sistemas de emissão de notas."
+  ],
+  "muda": [
+   "Os sistemas emissores precisam seguir a versão mais nova.",
+   "Para o empresário, a mudança chega pela atualização do sistema."
+  ],
+  "paraQuem": [
+   "Empresas que emitem NF-e e NFC-e",
+   "Desenvolvedores de sistemas",
+   "Contadores"
+  ],
+  "quando": "Publicada em 04/12/2026; vale para a emissão com IBS e CBS a partir de 2027.",
+  "fazer": [
+   "Confirme com o fornecedor do seu sistema se ele acompanha as versões das notas técnicas."
+  ]
+ },
+ "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/luiz-marinho-apresenta-mudancas-na-jornada-de-trabalho-a-representantes-do-empresariado-frances": {
+  "resumo": "Com o fim da escala 6x1, a jornada semanal cai de 44 para 42 horas a partir de 16/12/2026 e para 40 horas no fim de 2027, segundo o Ministério do Trabalho.",
+  "explicacao": [
+   "O ministro do Trabalho apresentou a empresários as mudanças previstas com o fim da escala 6x1. O novo modelo reduz a jornada semanal em etapas: 42 horas a partir de 16 de dezembro e 40 horas no fim de 2027.",
+   "A organização das folgas pode respeitar as particularidades de cada setor, com negociação em acordos e convenções coletivas. Atividades especiais, como transporte rodoviário e trabalhadores embarcados, podem ter ajustes próprios."
+  ],
+  "muda": [
+   "Empresas com funcionários precisam rever escalas e horários.",
+   "Acordos e convenções coletivas ganham peso na organização das folgas.",
+   "Pode ser preciso ajustar a folha de pagamento e o controle de ponto."
+  ],
+  "paraQuem": [
+   "Empregadores",
+   "Comércio e serviços que trabalham em escala",
+   "Departamento pessoal e contadores"
+  ],
+  "quando": "42 horas semanais a partir de 16/12/2026; 40 horas no fim de 2027.",
+  "fazer": [
+   "Revise as escalas com o contador ou o departamento pessoal antes de 16/12.",
+   "Veja se o sindicato da sua categoria tem convenção com regras próprias."
+  ]
+ },
+ "https://agenciasebrae.com.br/economia-e-politica/congresso-aprova-pl-dos-mercados-digitais-marco-trara-mais-transparencia-e-equilibrio-para-pequenos-negocios/": {
+  "resumo": "A Câmara aprovou o marco dos mercados digitais, que cria regras para grandes plataformas e garantias para pequenas empresas que vendem em apps e marketplaces.",
+  "explicacao": [
+   "O projeto de lei 4.675/2025 cria regras de concorrência para as grandes empresas de tecnologia, como marketplaces, redes sociais e aplicativos de entrega, que viraram a principal vitrine de muitos pequenos negócios.",
+   "Pelo texto aprovado, as plataformas terão de explicar por que um produto aparece mais ou menos nas buscas, avisar com antecedência mudanças de taxas e comissões e deixar o lojista usar os dados das próprias vendas."
+  ],
+  "muda": [
+   "Mais clareza sobre ranqueamento, taxas e comissões nas plataformas.",
+   "O lojista pode acessar os dados das próprias vendas e clientes.",
+   "Fica garantido vender em mais de um aplicativo ou site sem punição."
+  ],
+  "paraQuem": [
+   "Lojas que vendem em marketplaces",
+   "Restaurantes em apps de entrega",
+   "Pequenos negócios digitais"
+  ],
+  "quando": "Texto-base aprovado na Câmara em 03/12/2026; as regras dependem da conclusão da votação e da sanção.",
+  "fazer": [
+   "Acompanhe a regulamentação antes de mudar contratos com as plataformas.",
+   "Guarde os dados das suas vendas fora da plataforma também."
+  ]
+ },
+ "https://www.camara.leg.br/noticias/1325744-comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte": {
+  "resumo": "Uma proposta na Câmara quer permitir que estados e municípios deem créditos do IBS a empresas que patrocinam projetos culturais e esportivos. Ainda é o primeiro passo.",
+  "explicacao": [
+   "Hoje há incentivos à cultura e ao esporte ligados ao ICMS e ao ISS. Como esses impostos serão substituídos pelo IBS, a PEC 13/26 busca manter esse tipo de incentivo no novo sistema.",
+   "A Comissão de Constituição e Justiça aprovou só a admissibilidade, ou seja, que a proposta pode seguir. Ainda faltam a comissão especial e duas votações no Plenário, além do Senado."
+  ],
+  "muda": [
+   "Por enquanto, nada muda: é uma proposta em tramitação.",
+   "Se aprovada, empresas patrocinadoras poderão receber créditos do IBS em programas estaduais e municipais."
+  ],
+  "paraQuem": [
+   "Empresas que patrocinam cultura e esporte",
+   "Produtores culturais e entidades esportivas"
+  ],
+  "quando": "Sem data: a proposta ainda está no início da tramitação.",
+  "fazer": [
+   "Se você usa leis de incentivo hoje, acompanhe a proposta com seu contador."
+  ]
+ },
+ "https://www.cgibs.gov.br/plano-nacional-de-conformidade-tributaria-tem-como-principal-meta-trazer-seguranca-aos-contribuintes-diz-presidente-do-cgibs": {
+  "resumo": "O presidente do Comitê Gestor do IBS reforçou que o programa de conformidade de 2027 existe para dar segurança a quem quer cumprir as regras da Reforma.",
+  "explicacao": [
+   "O Programa Nacional de Conformidade Tributária vale para todos que pagam IBS e CBS, sem precisar pedir adesão. A ideia é orientar antes de punir nos primeiros meses do novo sistema.",
+   "Quem agir de boa-fé diante de uma dúvida real sobre as regras, responder aos avisos do Fisco no prazo e corrigir o que for apontado fica protegido de multas em obrigações acessórias."
+  ],
+  "muda": [
+   "Em 2027, erros cometidos de boa-fé em pontos ainda sem regra clara não geram multa nas obrigações acessórias.",
+   "Avisos do Fisco servem para regularizar, não são início de fiscalização."
+  ],
+  "paraQuem": [
+   "Todas as empresas que vão pagar IBS e CBS",
+   "Contadores"
+  ],
+  "quando": "Durante 2027, o primeiro ano de cobrança de IBS e CBS.",
+  "fazer": [
+   "Responda no prazo a qualquer aviso da Receita ou do Comitê Gestor.",
+   "Guarde com o contador o motivo das escolhas feitas em pontos duvidosos."
+  ]
+ },
+ "https://www.cgibs.gov.br/cgibs-e-receita-federal-publicam-a-versao-1-4-0-da-documentacao-tecnica-da-dere": {
+  "resumo": "Saiu a versão 1.4.0 do manual técnico da DeRE, a declaração de IBS e CBS de bancos, seguradoras e planos de saúde. Vários códigos mudaram e o plano de contas precisa ser revisado.",
+  "explicacao": [
+   "A documentação técnica da Declaração de Regimes Específicos foi atualizada, com novos eventos, como um para ajustar créditos de IBS e CBS de notas de compra, e 176 regras de validação.",
+   "O ponto de atenção é a tabela de códigos de tributação: 41 códigos novos, 75 alterados e 12 que mantiveram o número mas mudaram de sentido. Uma conta ligada a um número reaproveitado não dá erro no envio, mas passa a ser calculada pela regra nova."
+  ],
+  "muda": [
+   "É preciso revisar os códigos do plano de contas antes de enviar os dados de novembro/2026.",
+   "O novo leiaute do evento D-1106 só passa a valer a partir de janeiro/2027."
+  ],
+  "paraQuem": [
+   "Bancos e instituições financeiras",
+   "Seguradoras e planos de saúde",
+   "Contadores e desenvolvedores desses setores"
+  ],
+  "quando": "Primeira entrega até 15/12/2026; novo leiaute a partir do período de janeiro/2027.",
+  "fazer": [
+   "Se sua empresa não é desses setores, não há nada a fazer.",
+   "Se for, peça ao contador para revisar o plano de contas antes do envio."
+  ]
+ },
+ "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria": {
+  "resumo": "O governo ajustou o regulamento da CBS e do IBS: agora há regras para corrigir nota fiscal emitida com erro, além de regras mais claras sobre brindes, doações e pagamentos antecipados.",
+  "explicacao": [
+   "O Ministério da Fazenda e o Comitê Gestor do IBS publicaram mudanças no regulamento dos novos tributos (Decreto 13.194 e Resolução CGIBS 23, de 02/12/2026). O objetivo é diminuir dúvidas e brigas na Justiça.",
+   "A principal novidade é uma regra própria para substituir notas fiscais emitidas com erro, preservando o crédito de quem comprou. Também ficou mais claro quando a nota é obrigatória, quando pode ser dispensada e o que conta como falta de emissão."
+  ],
+  "muda": [
+   "Existe um caminho oficial para corrigir nota com erro sem perder o crédito do cliente.",
+   "Brindes, doações e valores recebidos adiantado têm tratamento mais claro na CBS.",
+   "As regras de emissão e dispensa de nota ficaram mais detalhadas."
+  ],
+  "paraQuem": [
+   "Empresas do regime regular",
+   "Comércio, indústria e serviços",
+   "Contadores"
+  ],
+  "quando": "Publicado em 02/12/2026, para a aplicação da CBS e do IBS a partir de 2027.",
+  "fazer": [
+   "Combine com o contador como a empresa vai tratar notas corrigidas e brindes em 2027."
+  ]
+ },
+ "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria": {
+  "resumo": "Em 2027, quem errar de boa-fé por causa de uma dúvida real sobre IBS e CBS não leva multa nas obrigações acessórias. A participação no programa é automática.",
+  "explicacao": [
+   "A Receita e o Comitê Gestor do IBS regulamentaram o Programa Nacional de Conformidade Tributária para 2027, o primeiro ano de cobrança dos novos tributos. Todas as empresas já participam, sem pedido; só sai quem declarar que não quer.",
+   "A proteção vale quando a dúvida é relevante, não havia regra nem orientação oficial, a interpretação tem fundamento técnico e não houve intenção de esconder nada. Se a regra oficial vier depois, o que foi feito antes continua valendo."
+  ],
+  "muda": [
+   "Avisos enviados pelo Fisco não são fiscalização: dá para se corrigir sem multa.",
+   "Para continuar no programa é preciso responder aos avisos e corrigir os erros no prazo.",
+   "Dúvidas podem ser registradas formalmente, inclusive por entidades do setor e pelo CFC."
+  ],
+  "paraQuem": [
+   "Todas as empresas que vão pagar IBS e CBS",
+   "Contadores"
+  ],
+  "quando": "Vale para 2027; publicado em 02/12/2026.",
+  "fazer": [
+   "Fique atento às mensagens da Receita e responda dentro do prazo.",
+   "Registre com o contador as decisões tomadas em pontos ainda sem regra."
+  ]
+ },
+ "20261202-nota-tecnica-2026005-v101-rtc-simples": {
+  "resumo": "Nova nota técnica explica como as empresas do Simples Nacional devem preencher IBS e CBS na NF-e e na NFC-e a partir de 2027.",
+  "explicacao": [
+   "A Nota Técnica 2026.005 traz as regras de preenchimento da nota fiscal eletrônica para quem está no Simples Nacional, já com os campos da Reforma Tributária.",
+   "É um documento para quem faz os sistemas de emissão. Para o empresário, a mudança chega com a atualização do sistema de notas."
+  ],
+  "muda": [
+   "As notas de empresas do Simples terão informações de IBS e CBS no formato definido pela nota técnica.",
+   "Sistemas desatualizados podem ter notas rejeitadas."
+  ],
+  "paraQuem": [
+   "Simples Nacional",
+   "Comércio e indústria que emitem NF-e e NFC-e",
+   "Desenvolvedores de sistemas"
+  ],
+  "quando": "Versão 1.01 publicada em 02/12/2026, para a emissão a partir de 2027.",
+  "fazer": [
+   "Pergunte ao fornecedor do sistema se a versão para o Simples Nacional já está prevista."
+  ]
+ },
+ "20261202-nota-tecnica-2026006-v102-rtc-vinculacao": {
+  "resumo": "Nota técnica define como ligar a nota fiscal ao pagamento (Pix, cartão, boleto), base para o pagamento dividido de impostos previsto na Reforma.",
+  "explicacao": [
+   "A Nota Técnica 2026.006 cria a forma de vincular a NF-e e a NFC-e ao pagamento recebido. Essa ligação é o que permite, no futuro, separar automaticamente o imposto no momento do pagamento (o chamado split payment).",
+   "É uma regra técnica para os sistemas emissores e meios de pagamento; o empresário sente a mudança pela atualização do sistema."
+  ],
+  "muda": [
+   "Nota e pagamento passam a conversar entre si.",
+   "Sistemas de caixa e de pagamento precisam se adaptar."
+  ],
+  "paraQuem": [
+   "Comércio que recebe por Pix, cartão e boleto",
+   "Desenvolvedores de sistemas e meios de pagamento"
+  ],
+  "quando": "Versão 1.02 publicada em 02/12/2026; a exigência acompanha o cronograma da Reforma.",
+  "fazer": [
+   "Confirme com o fornecedor do sistema e com o banco ou maquininha como será a integração."
+  ]
+ },
+ "20261202-nota-tecnica-2026008-v102-valor": {
+  "resumo": "Nota técnica cria o campo de valor líquido na NF-e e na NFC-e, ajustando como o total da nota aparece com os novos tributos.",
+  "explicacao": [
+   "A Nota Técnica 2026.008 trata do valor líquido da nota fiscal, ou seja, como os valores ficam depois de descontos e tributos no novo modelo com IBS e CBS.",
+   "É uma regra técnica para os sistemas emissores de nota."
+  ],
+  "muda": [
+   "Os sistemas de nota precisam calcular e informar o novo campo.",
+   "Para o empresário, chega pela atualização do sistema."
+  ],
+  "paraQuem": [
+   "Empresas que emitem NF-e e NFC-e",
+   "Desenvolvedores de sistemas"
+  ],
+  "quando": "Versão 1.02 publicada em 02/12/2026.",
+  "fazer": [
+   "Mantenha o sistema emissor sempre atualizado."
+  ]
+ },
+ "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf": {
+  "resumo": "Pessoas físicas que vão pagar IBS e CBS, como produtores rurais, já podem se inscrever no CNPJ da pessoa física. Isso não transforma ninguém em empresa.",
+  "explicacao": [
+   "A Receita liberou o cadastro de Pessoas Físicas com Atividade Econômica (PFAE) no CNPJ e levou para todo o país a inscrição do Produtor Rural Pessoa Física, que antes só existia em São Paulo e Alagoas.",
+   "O número de CNPJ serve só para fins de cadastro e de tributo na Reforma. A pessoa continua sendo pessoa física: não vira empresário nem empresa."
+  ],
+  "muda": [
+   "Produtores rurais pessoa física de todos os estados podem se inscrever.",
+   "Outras pessoas físicas que serão contribuintes de IBS e CBS também.",
+   "A baixa desse cadastro só estará disponível em março de 2027."
+  ],
+  "paraQuem": [
+   "Produtor rural pessoa física",
+   "Pessoas físicas com atividade econômica",
+   "Contadores"
+  ],
+  "quando": "Disponível desde 01/12/2026; baixa prevista para março de 2027.",
+  "fazer": [
+   "Antes de se inscrever, confirme com o contador se você precisa desse cadastro."
+  ]
+ },
+ "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregador-domestico-precisa-atualizar-o-contrato-de-todos-os-empregados-no-esocial": {
+  "resumo": "Quem tem empregado doméstico precisa atualizar o contrato no eSocial até 15/01/2027 por causa do fim da escala 6x1, mesmo que a rotina não mude.",
+  "explicacao": [
+   "A partir de 16/12/2026, o empregado doméstico também tem direito a duas folgas por semana e jornada máxima de 42 horas, sem redução de salário. Em um ano, o limite cai para 40 horas.",
+   "O eSocial mudou a forma de registrar a jornada. Por isso, o contrato de todos os empregados precisa ser revisado e confirmado, mesmo de quem já folga dois dias."
+  ],
+  "muda": [
+   "Duas folgas semanais, de preferência uma no domingo.",
+   "Horas acima de 42 por semana viram hora extra, com no mínimo 50% a mais.",
+   "O salário não pode ser reduzido."
+  ],
+  "paraQuem": [
+   "Empregadores domésticos"
+  ],
+  "quando": "Regras valem a partir de 16/12/2026; atualização no eSocial até 15/01/2027.",
+  "fazer": [
+   "No eSocial, vá em Empregados, Gestão de Empregados, Dados Contratuais e informe dias, folgas e horários.",
+   "Confira se o total semanal não passa de 42 horas."
+  ]
+ },
+ "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro": {
+  "resumo": "Todas as empresas com funcionários precisam atualizar a jornada de cada empregado no eSocial até 15/01/2027, por causa do fim da escala 6x1.",
+  "explicacao": [
+   "A emenda que acabou com a escala 6x1 começa a valer em 16/12/2026: dois dias de descanso por semana, jornada máxima de 42 horas e nenhuma redução de salário. Daqui a um ano o limite cai para 40 horas.",
+   "O eSocial ganhou novos códigos de jornada. A maioria dos códigos antigos deixa de ser aceita, então todo contrato ativo precisa ser atualizado, mesmo de quem já trabalhava dentro dos novos limites."
+  ],
+  "muda": [
+   "As novas regras valem desde 16/12/2026; o prazo de janeiro é só para informar no eSocial.",
+   "Admissões a partir de 16/12 já usam os novos códigos.",
+   "Escalas e horários precisam ser reorganizados para caber em 42 horas."
+  ],
+  "paraQuem": [
+   "Todas as empresas com empregados",
+   "Departamento pessoal e contadores"
+  ],
+  "quando": "Regras a partir de 16/12/2026; envio ao eSocial até 15/01/2027.",
+  "fazer": [
+   "Peça ao contador ou ao departamento pessoal para revisar todos os contratos.",
+   "Verifique se o sistema de folha já tem os novos códigos de jornada."
+  ]
+ },
+ "https://github.com/ReceitaFederal/calculadora-rtc-regime-regular/releases/tag/1.7.3": {
+  "resumo": "A Receita publicou a versão 1.7.3 da calculadora oficial de IBS e CBS para o regime regular, usada pelos sistemas para calcular os novos tributos.",
+  "explicacao": [
+   "A Receita Federal mantém no GitHub uma calculadora oficial e gratuita dos tributos da Reforma. Os fornecedores de sistemas usam essa calculadora como referência para conferir os cálculos de IBS e CBS.",
+   "A versão 1.7.3 é uma atualização técnica, sem mudança de regra para o empresário."
+  ],
+  "muda": [
+   "Sistemas que usam a calculadora oficial devem acompanhar a versão nova.",
+   "Nada muda na rotina do empresário."
+  ],
+  "paraQuem": [
+   "Desenvolvedores de sistemas",
+   "Contadores"
+  ],
+  "quando": "Publicada em 26/11/2026.",
+  "fazer": [
+   "Nada a fazer, a não ser manter o sistema atualizado."
+  ]
+ },
+ "https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-disponibilizado-no-ambiente-de-testes-o-release-2-das-evolucoes-da-nota-tecnica-009": {
+  "resumo": "A segunda leva de mudanças da nota de serviço nacional (NFS-e) para a Reforma entrou em teste, com novos campos de IBS e CBS e regras para comércio exterior e eventos.",
+  "explicacao": [
+   "O Release 2 da Nota Técnica 009 foi liberado no ambiente de testes da NFS-e Nacional. Ele inclui o campo que mostra a versão da calculadora de tributos usada, novas validações de endereço do cliente e mais informações para serviços de comércio exterior e eventos.",
+   "Também ficou disponível em teste a nota emitida pelo tomador nos casos de importação de serviços."
+  ],
+  "muda": [
+   "Prefeituras, empresas e desenvolvedores podem testar antes da entrada em produção.",
+   "As mudanças entram em produção em 07/12/2026."
+  ],
+  "paraQuem": [
+   "Prestadores de serviço",
+   "Prefeituras",
+   "Desenvolvedores de sistemas"
+  ],
+  "quando": "Em teste desde 25/11/2026; produção em 07/12/2026.",
+  "fazer": [
+   "Se você emite NFS-e por sistema, confirme com o fornecedor se ele já testou a nova versão."
+  ]
+ },
+ "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/mte-debate-impactos-da-inteligencia-artificial-e-da-reducao-da-jornada-na-saude-dos-trabalhadores": {
+  "resumo": "O Ministério do Trabalho debateu os efeitos da inteligência artificial e da redução da jornada na saúde dos trabalhadores. Foi um debate, sem regra nova.",
+  "explicacao": [
+   "Em evento da Semana Nacional de Negociação Coletiva, especialistas defenderam que acordos coletivos tragam garantias sobre o uso de inteligência artificial e de plataformas digitais no trabalho.",
+   "Também foram apresentados dados sobre os efeitos de jornadas longas na saúde e argumentos a favor da escala 5x2, que passa a valer com o fim da escala 6x1."
+  ],
+  "muda": [
+   "Nada muda de imediato: não houve norma nova.",
+   "Mostra que a negociação coletiva deve ganhar peso na adaptação ao fim da escala 6x1."
+  ],
+  "paraQuem": [
+   "Empregadores",
+   "Sindicatos e departamento pessoal"
+  ],
+  "quando": "Evento em 24/11/2026.",
+  "fazer": [
+   "Acompanhe a convenção coletiva da sua categoria, que pode trazer regras sobre escalas."
+  ]
+ },
+ "https://www.cgibs.gov.br/rfb-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais-da-contabilidade-sobre-destaques-da-cbs-ibs": {
+  "resumo": "Receita, Comitê Gestor do IBS e Conselho Federal de Contabilidade vão orientar mais de 25 mil contadores sobre como destacar CBS e IBS nas notas fiscais.",
+  "explicacao": [
+   "A partir de 2027, as notas fiscais eletrônicas passam a trazer os valores de CBS e IBS. Para preparar quem orienta as empresas, os órgãos organizaram uma ação de capacitação com os profissionais da contabilidade.",
+   "A orientação trata do preenchimento desses campos nos documentos fiscais eletrônicos (NF-e, NFC-e, NFS-e e outros)."
+  ],
+  "muda": [
+   "Contadores terão orientação oficial sobre o preenchimento de IBS e CBS.",
+   "Para o empresário, é um bom momento para tirar dúvidas com o contador."
+  ],
+  "paraQuem": [
+   "Contadores",
+   "Empresas que emitem nota fiscal"
+  ],
+  "quando": "Ação anunciada em novembro de 2026, antes do início da cobrança em 2027.",
+  "fazer": [
+   "Pergunte ao seu contador como as suas notas devem sair com IBS e CBS em 2027."
+  ]
+ },
+ "https://github.com/ReceitaFederal/calculadora-rtc-simples-nacional/releases/tag/1.0.2": {
+  "resumo": "A Receita publicou a versão 1.0.2 da calculadora oficial de IBS e CBS para empresas do Simples Nacional, usada como referência pelos sistemas.",
+  "explicacao": [
+   "A calculadora oficial e gratuita da Receita para o Simples Nacional ajuda os fornecedores de sistemas a conferir os cálculos dos novos tributos.",
+   "A versão 1.0.2 é uma atualização técnica; não muda regra para o empresário."
+  ],
+  "muda": [
+   "Sistemas que usam a calculadora devem atualizar.",
+   "Nada muda na rotina do empresário."
+  ],
+  "paraQuem": [
+   "Simples Nacional",
+   "Desenvolvedores de sistemas",
+   "Contadores"
+  ],
+  "quando": "Publicada em 19/11/2026.",
+  "fazer": [
+   "Nada a fazer, a não ser manter o sistema atualizado."
+  ]
+ },
+ "https://www.cgibs.gov.br/rfb-e-cgibs-alinham-proximos-passos-da-implementacao-da-reforma-tributaria-e-reforcam-compromisso-com-a-conformidade-fiscal": {
+  "resumo": "Receita e Comitê Gestor do IBS se reuniram para alinhar os próximos passos da Reforma e trabalhar juntos na gestão dos novos tributos.",
+  "explicacao": [
+   "A CBS é federal (Receita) e o IBS é de estados e municípios (Comitê Gestor). Os dois órgãos precisam atuar de forma coordenada, com sistemas e regras comuns, no chamado IVA dual.",
+   "A reunião tratou da governança dessa atuação conjunta e reforçou o foco em orientar o contribuinte antes de punir."
+  ],
+  "muda": [
+   "Nada muda de imediato: é uma reunião de alinhamento.",
+   "Indica que as regras de IBS e CBS devem continuar saindo juntas."
+  ],
+  "paraQuem": [
+   "Empresas que vão pagar IBS e CBS",
+   "Contadores"
+  ],
+  "quando": "Reunião em 18/11/2026.",
+  "fazer": [
+   "Nada a fazer agora."
+  ]
+ },
+ "https://www.gov.br/nfse/pt-br/noticias/comite-gestor-da-nfs-e-realiza-nova-etapa-de-homologacao-de-funcionalidades-para-a-reforma-tributaria-em-belo-horizonte-mg": {
+  "resumo": "Governo e prefeituras testaram em Belo Horizonte novas funções da nota de serviço nacional para a Reforma, como notas de aluguel, condomínio e cessão de espaço.",
+  "explicacao": [
+   "Com a Reforma, operações que antes não tinham nota de serviço, como aluguel de imóveis e de bens móveis, cessão de espaço e taxas de condomínio, passam a ser registradas na NFS-e.",
+   "Técnicos do Serpro, da Receita e de várias prefeituras testaram essas novas funções no emissor nacional e no DANFSe (a versão impressa da nota)."
+  ],
+  "muda": [
+   "O emissor nacional vai permitir notas para aluguel, condomínio e outras operações novas.",
+   "Nada muda ainda para o empresário: foram testes."
+  ],
+  "paraQuem": [
+   "Locadores de imóveis e de bens móveis",
+   "Condomínios",
+   "Prefeituras"
+  ],
+  "quando": "Testes de 16 a 19/11/2026.",
+  "fazer": [
+   "Se você aluga imóveis ou equipamentos, pergunte ao contador como ficará a emissão de nota em 2027."
+  ]
+ },
+ "https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-ato-conjunto-rfb-cgibs-no-7-2026-atualiza-o-cronograma-de-obrigatoriedade-de-emissao-da-nfs-e-para-ibs-e-cbs": {
+  "resumo": "O prazo para emitir nota de serviço com IBS e CBS em alguns casos novos foi adiado: agora começa entre 1º/01/2027 e 1º/03/2027, conforme o tipo de operação.",
+  "explicacao": [
+   "Um ato conjunto da Receita e do Comitê Gestor do IBS mudou o calendário. Prazos que eram de 1º de dezembro de 2026 foram escalonados.",
+   "A partir de 1º/01/2027 entram aluguéis e locações, taxas de condomínio, bens imateriais e outros serviços sem regra específica. A partir de 1º/03/2027 entram serviços de plataformas digitais, hospedagem de dados, licenciamento de software, streaming e transporte coletivo municipal, entre outros."
+  ],
+  "muda": [
+   "Mais tempo para se preparar em algumas atividades.",
+   "Aluguéis e condomínios passam a precisar de nota de serviço com IBS e CBS em 2027."
+  ],
+  "paraQuem": [
+   "Prestadores de serviço",
+   "Locadores e condomínios",
+   "Empresas de software e plataformas digitais",
+   "Contadores"
+  ],
+  "quando": "Obrigatoriedade entre 1º/01/2027 e 1º/03/2027, conforme a operação.",
+  "fazer": [
+   "Confira com o contador em qual data a sua atividade entra.",
+   "Veja se o seu sistema já emite NFS-e no padrão nacional."
+  ]
+ },
+ "https://www.cgibs.gov.br/cgibs-aprova-ajustes-ao-regulamento-do-ibs-e-prorroga-a-dere-em-reuniao-em-joinville": {
+  "resumo": "O Comitê Gestor do IBS aprovou ajustes no regulamento do IBS e adiou prazos da DeRE, a declaração de setores com regime específico.",
+  "explicacao": [
+   "Em reunião ordinária, o conselho do Comitê Gestor aprovou mudanças no regulamento do IBS, o imposto de estados e municípios que começa em 2027.",
+   "Também prorrogou prazos da Declaração de Regimes Específicos (DeRE), usada por bancos, planos de saúde e loterias. Os ajustes foram depois detalhados em resoluções e atos publicados no início de dezembro."
+  ],
+  "muda": [
+   "Regras do IBS foram ajustadas antes do início da cobrança.",
+   "Setores com regime específico ganharam mais prazo na DeRE."
+  ],
+  "paraQuem": [
+   "Empresas que vão pagar IBS",
+   "Bancos, planos de saúde e loterias",
+   "Contadores"
+  ],
+  "quando": "Aprovado em novembro de 2026.",
+  "fazer": [
+   "Peça ao contador para conferir se as mudanças afetam a sua atividade."
+  ]
+ },
+ "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-disponibiliza-calculadora-para-apoiar-contribuintes-na-analise-de-opcoes-de-transacao-tributaria": {
+  "resumo": "A Receita lançou uma calculadora gratuita que compara as opções de negociação de dívidas com a Receita e a PGFN, com desconto, entrada e parcelas.",
+  "explicacao": [
+   "A Calculadora da Transação Tributária ajuda pessoas físicas, MEIs, pequenas empresas e demais empresas a ver quais modalidades de acordo podem servir para quitar dívidas federais.",
+   "Você informa o tipo de contribuinte, as dívidas e a capacidade de pagamento (CAPAG, consultada no portal Regularize), e a ferramenta mostra um quadro com entrada, desconto estimado, número e valor das parcelas e prazo de adesão."
+  ],
+  "muda": [
+   "Fica mais fácil comparar as negociações abertas antes de aderir.",
+   "A simulação é só orientativa: as condições reais são as do edital."
+  ],
+  "paraQuem": [
+   "Empresas com dívidas federais",
+   "MEI e pequenas empresas",
+   "Pessoas físicas",
+   "Contadores"
+  ],
+  "quando": "Disponível desde 09/11/2026, comparando os editais 9 e 10 da Receita e o edital 6 da PGFN.",
+  "fazer": [
+   "Simule antes de aderir e confira os prazos de cada edital.",
+   "Decida a negociação junto com o contador."
+  ]
+ },
+ "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-esclarece-regras-sobre-perdao-de-dividas-tributarias-para-meis": {
+  "resumo": "As dívidas da contribuição mensal do MEI vencidas até 13/10/2026 serão perdoadas automaticamente a partir de 1º/01/2027. Para manter o perdão, é preciso pagar em dia daqui para frente.",
+  "explicacao": [
+   "Uma lei complementar e uma portaria da PGFN com a Receita perdoaram as dívidas federais da contribuição do MEI vencidas até 13 de outubro de 2026, mesmo que estejam parceladas ou em dívida ativa. Não é preciso fazer pedido.",
+   "O perdão não vale para ICMS e ISS, que continuam sendo cobrados mesmo estando na mesma guia (DAS MEI). E valores já pagos não serão devolvidos."
+  ],
+  "muda": [
+   "Cerca de 3,6 milhões de MEIs terão dívidas federais canceladas automaticamente.",
+   "Se o MEI deixar de pagar as próximas guias, o perdão é cancelado e a dívida volta.",
+   "Quem discute a dívida na Justiça precisa desistir da ação."
+  ],
+  "paraQuem": [
+   "MEI"
+  ],
+  "quando": "Cancelamento automático a partir de 1º/01/2027.",
+  "fazer": [
+   "Mantenha o DAS MEI em dia para não perder o benefício.",
+   "Confira se há dívidas de ICMS ou ISS, que não foram perdoadas."
+  ]
+ },
+ "https://www.gov.br/nfse/pt-br/noticias/nova-funcionalidade-possibilita-representacao-e-alternancia-de-perfis-na-nfs-e": {
+  "resumo": "No emissor nacional de nota de serviço, contadores e procuradores agora podem emitir em nome de clientes sem sair e entrar de novo no sistema.",
+  "explicacao": [
+   "Desde 1º/11/2026, quem representa outra pessoa ou empresa (por procuração eletrônica da Receita ou pelo vínculo no CNPJ) pode alternar entre os perfis dentro do emissor nacional da NFS-e.",
+   "Também dá para trocar entre filiais com a mesma raiz de CNPJ. Os sistemas que se integram por API podem usar essas autorizações, validadas pelo certificado digital."
+  ],
+  "muda": [
+   "Contadores ganham agilidade para emitir notas pelos clientes.",
+   "Empresas com filiais alternam entre elas sem novo login."
+  ],
+  "paraQuem": [
+   "Contadores e procuradores",
+   "Empresas com filiais",
+   "Prestadores de serviço"
+  ],
+  "quando": "Disponível desde 01/11/2026.",
+  "fazer": [
+   "Se o contador emite notas por você, cadastre a procuração eletrônica na Receita."
+  ]
+ },
+ "20261030-nota-tecnica-2026007": {
+  "resumo": "Saiu a versão 1.11 da Nota Técnica 2026.007 da NF-e. É um documento técnico para quem desenvolve os sistemas de nota fiscal.",
+  "explicacao": [
+   "As notas técnicas definem o formato e as regras de validação da NF-e e da NFC-e. Cada nova versão corrige ou detalha pontos das anteriores.",
+   "Para o empresário, a mudança chega pela atualização do sistema emissor."
+  ],
+  "muda": [
+   "Sistemas emissores precisam acompanhar a nova versão."
+  ],
+  "paraQuem": [
+   "Desenvolvedores de sistemas",
+   "Empresas que emitem NF-e e NFC-e"
+  ],
+  "quando": "Publicada em 30/10/2026.",
+  "fazer": [
+   "Mantenha o sistema de notas atualizado."
+  ]
+ },
+ "https://www.gov.br/nfse/pt-br/noticias/nfs-e-informa-diretrizes-sobre-a-obrigatoriedade-da-emissao-da-nfs-e-nacional-para-optantes-do-simples-nacional": {
+  "resumo": "Desde 1º/11/2026, empresas do Simples Nacional (ME e EPP) emitem nota de serviço só pelo emissor nacional, mesmo que a prefeitura tenha sistema próprio.",
+  "explicacao": [
+   "Para serviços com data de competência a partir de 1º de novembro de 2026, microempresas e empresas de pequeno porte do Simples devem usar o Emissor Nacional da NFS-e (site ou integração por API).",
+   "Notas de competências anteriores (por exemplo, serviços de outubro) continuam sendo emitidas no sistema da prefeitura, quando ela tiver um."
+  ],
+  "muda": [
+   "O sistema da prefeitura passa a bloquear notas novas de empresas do Simples.",
+   "Notas retroativas, de antes de novembro, seguem no sistema municipal."
+  ],
+  "paraQuem": [
+   "Simples Nacional (ME e EPP) que prestam serviço",
+   "Prefeituras",
+   "Contadores"
+  ],
+  "quando": "Desde 01/11/2026.",
+  "fazer": [
+   "Confirme se o seu sistema emite pelo padrão nacional da NFS-e.",
+   "Se usa o site do governo, emita por lá a partir de novembro."
+  ]
+ },
+ "https://www.gov.br/nfse/pt-br/noticias/nfs-e-nacional-confira-oas-rientacoes-sobre-leiaute-em-producao-regras-de-preenchimento-de-ibs-cbs-e-status-da-nota-tecnica-009": {
+  "resumo": "Na nota de serviço nacional, deixar o grupo de IBS e CBS em branco não causa rejeição por enquanto. Mas, se preencher, tem de preencher tudo.",
+  "explicacao": [
+   "O comitê da NFS-e explicou como está o formato em produção e as regras para os novos tributos. Para facilitar a transição, o campo de IBS e CBS ficou aberto: a nota não é rejeitada só porque ele não foi informado.",
+   "Por outro lado, quem decidir informar IBS e CBS precisa preencher todos os códigos e classificações exigidos, inclusive os dados completos do cliente quando a operação pedir."
+  ],
+  "muda": [
+   "Período de tolerância para quem ainda não informa IBS e CBS.",
+   "Preenchimento parcial pode gerar rejeição."
+  ],
+  "paraQuem": [
+   "Prestadores de serviço",
+   "Prefeituras com emissor próprio",
+   "Desenvolvedores de sistemas"
+  ],
+  "quando": "Orientação de 29/10/2026, válida na fase de transição.",
+  "fazer": [
+   "Combine com o contador quando a sua empresa passa a informar IBS e CBS nas notas de serviço."
+  ]
+ },
+ "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-uniao-assinam-contrato-de-operacao-de-credito-para-financiar-a-implantacao-do-orgao": {
+  "resumo": "A União vai financiar a montagem do Comitê Gestor do IBS, o órgão que vai administrar o novo imposto de estados e municípios. Foram liberados R$ 950 milhões para 2025 e 2026.",
+  "explicacao": [
+   "A Constituição e a lei da Reforma preveem que a União pague, por meio de um empréstimo, as despesas de instalação do Comitê Gestor do IBS entre 2025 e 2028.",
+   "O contrato assinado libera as parcelas de 2025 e 2026, que serão usadas em estrutura, tecnologia e pessoal."
+  ],
+  "muda": [
+   "Nada muda diretamente para as empresas.",
+   "É um passo para o Comitê Gestor operar os sistemas do IBS."
+  ],
+  "paraQuem": [
+   "Interesse geral"
+  ],
+  "quando": "Contrato assinado em 27/10/2026.",
+  "fazer": [
+   "Nada a fazer."
+  ]
+ },
+ "https://github.com/ReceitaFederal/calculadora-rtc-gerador-danfse/releases/tag/1.0.0": {
+  "resumo": "A Receita publicou uma ferramenta gratuita que gera o DANFSe, a versão impressa da nota de serviço, já no modelo da Reforma. É uma versão de testes.",
+  "explicacao": [
+   "O DANFSe é o documento auxiliar, a versão em PDF ou papel da nota fiscal de serviço eletrônica. A Receita publicou no GitHub um gerador oficial, de código aberto, para os desenvolvedores usarem.",
+   "A versão 1.0.0 está marcada como pré-lançamento, ou seja, ainda em teste."
+  ],
+  "muda": [
+   "Sistemas podem usar a ferramenta oficial para gerar o DANFSe.",
+   "Nada muda na rotina do empresário."
+  ],
+  "paraQuem": [
+   "Desenvolvedores de sistemas"
+  ],
+  "quando": "Publicada em 27/10/2026.",
+  "fazer": [
+   "Nada a fazer."
+  ]
+ },
+ "20261026-nota-tecnica-2023002": {
+  "resumo": "Saiu a versão 1.02 da Nota Técnica 2023.002 da NF-e. É uma atualização técnica para quem desenvolve sistemas de nota fiscal.",
+  "explicacao": [
+   "As notas técnicas definem o formato e as regras de validação da NF-e e da NFC-e. Esta versão ajusta uma nota técnica já existente.",
+   "Para o empresário, a mudança chega pela atualização do sistema emissor."
+  ],
+  "muda": [
+   "Sistemas emissores precisam acompanhar a nova versão."
+  ],
+  "paraQuem": [
+   "Desenvolvedores de sistemas",
+   "Empresas que emitem NF-e e NFC-e"
+  ],
+  "quando": "Publicada em 26/10/2026.",
+  "fazer": [
+   "Mantenha o sistema de notas atualizado."
+  ]
+ },
+ "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-lanca-edital-para-negociar-dividas-de-fgts-e-contribuicoes-sociais-de-ate-r-45-mi": {
+  "resumo": "Empregadores com dívida de FGTS em dívida ativa podem negociar até 29/01/2027, com descontos de até 70% para MEI, pequenas empresas e outros, e parcelas de rescisão em até 12 vezes.",
+  "explicacao": [
+   "A PGFN abriu o edital PGDAU nº 12/2026 para negociar dívidas de FGTS e de contribuições sociais inscritas em dívida ativa, de até R$ 45 milhões. A adesão é feita no portal Regularize.",
+   "A novidade é que a parte do FGTS devida aos trabalhadores por rescisão pode ser parcelada em até 12 meses, sem desconto. Para MEI, empresas de pequeno porte, Santas Casas, cooperativas e entidades, o desconto chega a 70% e o prazo a 133 meses; para os demais, até 65% e 108 meses."
+  ],
+  "muda": [
+   "Parcelas mínimas de R$ 100 (R$ 25 para MEI).",
+   "É preciso individualizar os valores nas contas dos trabalhadores em até 30 dias após o primeiro pagamento, ou o acordo cai.",
+   "Deixar de pagar três parcelas também cancela a negociação."
+  ],
+  "paraQuem": [
+   "Empregadores com dívida de FGTS",
+   "MEI e empresas de pequeno porte",
+   "Cooperativas e entidades"
+  ],
+  "quando": "Adesão até 29/01/2027.",
+  "fazer": [
+   "Consulte as dívidas no portal Regularize e simule antes de aderir.",
+   "Decida a negociação com o contador."
+  ]
+ },
+ "https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-disponibilizadas-no-ambiente-de-testes-o-release-1-das-evolucoes-da-nota-tecnica-009": {
+  "resumo": "A primeira leva de mudanças da nota de serviço nacional para a Reforma entrou em teste em outubro, com novos casos de emissão e campos de IBS e CBS reorganizados.",
+  "explicacao": [
+   "O Release 1 da Nota Técnica 009 foi liberado no ambiente de testes da NFS-e Nacional. Ele reposiciona os campos de classificação tributária, inclui novos casos de emissão (como locação e cessão de bens) e junta campos de dedução da base de cálculo.",
+   "Prefeituras e empresas foram chamadas a testar antes da entrada em produção."
+  ],
+  "muda": [
+   "Nada muda na emissão real enquanto as mudanças estão em teste.",
+   "A entrada em produção, prevista inicialmente para 01/12/2026, acabou marcada para 07/12/2026."
+  ],
+  "paraQuem": [
+   "Prestadores de serviço",
+   "Prefeituras",
+   "Desenvolvedores de sistemas"
+  ],
+  "quando": "Em teste desde 20/10/2026.",
+  "fazer": [
+   "Se você emite NFS-e por sistema, confirme com o fornecedor se ele está testando a nova versão."
+  ]
+ },
+ "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/perdao-de-dividas-tributarias-para-meis": {
+  "resumo": "Lei do Prospera MEI perdoa as dívidas federais do MEI vencidas até 13/10/2026, aumenta o limite de faturamento para R$ 110 mil em 2027 e permite contratar até dois funcionários.",
+  "explicacao": [
+   "A Lei Complementar 238/2026 criou o Prospera MEI. O perdão das dívidas federais da contribuição mensal do MEI é automático, sem pedido, e pode beneficiar cerca de 3,6 milhões de microempreendedores.",
+   "A lei também muda o teto de faturamento do MEI de R$ 81 mil para R$ 110 mil em 2027 e R$ 140 mil em 2028, permite até dois empregados e aumenta para R$ 100 mil o limite das licitações exclusivas para pequenos negócios."
+  ],
+  "muda": [
+   "Dívidas federais do MEI vencidas até 13/10/2026 serão canceladas.",
+   "Para manter o perdão, é preciso pagar em dia os boletos do MEI dos meses seguintes.",
+   "MEI pode faturar mais e contratar até dois funcionários."
+  ],
+  "paraQuem": [
+   "MEI"
+  ],
+  "quando": "Lei de 20/10/2026; teto de R$ 110 mil em 2027 e R$ 140 mil em 2028.",
+  "fazer": [
+   "Mantenha o DAS MEI em dia.",
+   "Se pretende crescer, veja com o contador se o MEI continua sendo o melhor enquadramento."
+  ]
+ },
+ "https://github.com/ReceitaFederal/calculadora-rtc-gerador-danfse": {
+  "resumo": "A Receita publicou no GitHub um programa gratuito que gera o PDF da nota de serviço (DANFSe) a partir do arquivo XML. É para quem desenvolve sistemas.",
+  "explicacao": [
+   "O DANFSe é a versão impressa ou em PDF da nota fiscal de serviço eletrônica. A Receita disponibilizou, em código aberto, um serviço que monta esse PDF a partir do XML da nota.",
+   "A ferramenta é técnica e serve de referência para os fornecedores de sistemas."
+  ],
+  "muda": [
+   "Sistemas podem usar o gerador oficial do DANFSe.",
+   "Nada muda na rotina do empresário."
+  ],
+  "paraQuem": [
+   "Desenvolvedores de sistemas"
+  ],
+  "quando": "Publicado em 13/10/2026.",
+  "fazer": [
+   "Nada a fazer."
+  ]
+ },
+ "https://www.gov.br/nfse/pt-br/noticias/publicado-o-ato-tecnico-conjunto-rfb-cgibs-no-7-aprovando-a-versao-1-01-da-nota-tecnica-009-nfs-e-e-a-nota-tecnica-010-da-nfs-e-via": {
+  "resumo": "Foram aprovadas novas regras da nota de serviço nacional para a Reforma: endereço do cliente precisa bater com o cadastro, regras para comércio exterior, eventos e condomínios.",
+  "explicacao": [
+   "Receita e Comitê Gestor do IBS aprovaram a versão 1.01 da Nota Técnica 009 e a Nota Técnica 010 da NFS-e. Elas ajustam o formato da nota de serviço para o IBS e a CBS.",
+   "Entre os pontos práticos: a nota é rejeitada se o município do cliente divergir do cadastro do CNPJ ou CPF; em eventos, dá para informar o município onde o evento acontece; condomínios ganham um código próprio para taxas condominiais; e o comércio exterior passa a exigir dados de fatura e câmbio."
+  ],
+  "muda": [
+   "Cadastro de clientes com endereço errado pode travar a emissão.",
+   "Condomínios e organizadores de eventos têm regras próprias.",
+   "Exportadores e importadores de serviço precisam informar mais dados."
+  ],
+  "paraQuem": [
+   "Prestadores de serviço",
+   "Condomínios",
+   "Organizadores de eventos",
+   "Desenvolvedores de sistemas"
+  ],
+  "quando": "Aprovadas em 01/10/2026; entrada em produção em 07/12/2026.",
+  "fazer": [
+   "Revise o endereço dos clientes no cadastro do seu sistema.",
+   "Confirme com o fornecedor do sistema a data de atualização."
+  ]
+ },
+ "https://www.gov.br/nfse/pt-br/noticias/comite-gestor-da-nfs-e-se-reune-belo-horizonte-mg-para-homologar-novas-funcionalidades-para-a-reforma-tributaria": {
+  "resumo": "Governo e prefeituras testaram em Belo Horizonte novas funções da nota de serviço nacional, como a liberação do emissor nacional para empresas do Simples.",
+  "explicacao": [
+   "O comitê da NFS-e reuniu técnicos da Receita, do Serpro e de várias prefeituras para testar novidades antes do prazo da Reforma.",
+   "Foram testadas a nota emitida pelo tomador na importação de serviços, regras de retenção do ISS, procurações e alternância de perfis e a liberação do emissor nacional para o Simples Nacional."
+  ],
+  "muda": [
+   "Nada muda de imediato: foram testes.",
+   "As funções testadas entraram em uso nos meses seguintes."
+  ],
+  "paraQuem": [
+   "Prestadores de serviço",
+   "Prefeituras",
+   "Contadores"
+  ],
+  "quando": "Testes de 5 a 9/10/2026.",
+  "fazer": [
+   "Nada a fazer agora."
+  ]
+ }
+}

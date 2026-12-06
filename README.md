@@ -24,3 +24,10 @@ Robô da **Hábeis Soluções** que, 5 vezes por dia (06h17, 09h17, 12h17, 15h17
 - Fontes a mais: Ministério da Fazenda, eSocial, Ministério do Trabalho, PGFN, Ministério da Agricultura e Agência Sebrae.
 - As matérias do `jornal.json` entram como "Explicado pela Hábeis" (com `texto` e `paraQuem`) e substituem a notícia automática do mesmo link. Campos opcionais por item: `data`, `hora`, `editoria`.
 - Um push que muda `jornal.json` ou `resumos.json` roda o robô na hora.
+
+## Explicações em linguagem simples (`explicacoes.json`)
+Cada notícia pode ter uma explicação própria, escrita com auxílio de IA depois de ler a fonte oficial, e mostrada dentro do site (https://www.habeis.net/noticias?n=<id>).
+Formato: `{ "<link da notícia ou id>": { "resumo", "explicacao": [parágrafos], "muda": [itens], "paraQuem": [perfis], "quando", "fazer": [itens] } }`.
+- Use o **link** como chave; quando vários itens têm o mesmo link (portal da NF-e), use o **id** que aparece em `linha-do-tempo.json`.
+- Nunca copie o texto da fonte: explique com palavras próprias, sem recomendação tributária individual ("confirme com seu contador").
+- O robô junta a explicação no item (`exp`) e gera o `id` de cada notícia.

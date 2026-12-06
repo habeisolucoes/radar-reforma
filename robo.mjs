@@ -325,12 +325,23 @@ function resumoPadrao(i) {
 // Junta as notícias automáticas com as matérias explicadas pela Hábeis (jornal.json).
 const ARQ_LINHA = new URL('./linha-do-tempo.json', import.meta.url);
 const ARQ_JORNAL = new URL('./jornal.json', import.meta.url);
+const ARQ_EXPLICA = new URL('./explicacoes.json', import.meta.url);
+// endereço curto e estável de cada notícia no site: /noticias?n=<id>
+function idDe(i) {
+  const sl = normTitulo(i.titulo).split(' ').filter(Boolean).join('-').slice(0, 60).replace(/-[^-]*$/, '');
+  return String(i.data || '').replace(/-/g, '') + '-' + (sl || 'noticia');
+}
 async function linhaDoTempo(novos, status, resumos) {
   const limite = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
   let antigo = { itens: [] };
   try { antigo = JSON.parse(await readFile(ARQ_LINHA, 'utf8')); } catch {}
   let jornal = { edicoes: [] };
   try { jornal = JSON.parse(await readFile(ARQ_JORNAL, 'utf8')); } catch {}
+  // explicações em linguagem simples (escritas com auxílio de IA e conferidas na fonte): { link: {...} }
+  let explica = {};
+  try { explica = JSON.parse(await readFile(ARQ_EXPLICA, 'utf8')); } catch {}
+  const expDe = {};
+  for (const [k, v] of Object.entries(explica)) if (v && typeof v === 'object') expDe[normLink(k)] = v;
 
   // 1) automáticas: novas + histórico (sem as da Hábeis, que são refeitas do jornal.json)
   const auto = [];
@@ -367,15 +378,29 @@ async function linhaDoTempo(novos, status, resumos) {
   }
 
   // resumo próprio opcional (resumos.json) vira destaque
-  const itens = [...habeis, ...auto]
+  let itens = [...habeis, ...auto]
     .map(i => (resumos[i.link] && !i.habeis ? { ...i, texto: resumos[i.link], habeis: true } : i))
     .sort((a, b) => (b.data + (b.hora || '')).localeCompare(a.data + (a.hora || '')) || (b.habeis ? 1 : 0) - (a.habeis ? 1 : 0))
     .slice(0, 500);
+  const linkUnico = {};
+  for (const i of itens) linkUnico[normLink(i.link)] = (linkUnico[normLink(i.link)] || 0) + 1;
+  for (const k in linkUnico) linkUnico[k] = linkUnico[k] === 1;
+  itens = itens
+    .map(i => {
+      const o = { id: idDe(i), ...i };
+      // procura pelo id; pelo link só quando ele é exclusivo (o portal da NF-e usa o mesmo link para várias notas técnicas)
+      const e = explica[o.id] || (linkUnico[normLink(i.link)] ? expDe[normLink(i.link)] : null);
+      if (e) o.exp = { resumo: e.resumo || '', explicacao: e.explicacao || [], muda: e.muda || [], paraQuem: e.paraQuem || [], quando: e.quando || '', fazer: e.fazer || [] };
+      return o;
+    });
+  // ids repetidos (mesmo título no mesmo dia) ganham sufixo
+  const vistos = {};
+  for (const i of itens) { const n = (vistos[i.id] = (vistos[i.id] || 0) + 1); if (n > 1) i.id += '-' + n; }
 
   const ultima = eds[0] || null;
   const saida = {
     atualizado: new Date().toISOString(),
-    aviso: 'Linha do tempo de notícias oficiais que afetam empresários. Títulos e links das fontes; textos "habeis" são resumos próprios da Hábeis Soluções. Informativo: confirme com seu contador.',
+    aviso: 'Linha do tempo de notícias oficiais que afetam empresários. Títulos e links das fontes; textos "habeis" e "exp" são explicações próprias da Hábeis Soluções, escritas com auxílio de IA a partir da fonte oficial. Informativo: confirme com seu contador.',
     editorias: EDITORIAS.map(e => ({ id: e.id, cor: e.cor })),
     destaque: ultima ? { numero: ultima.numero, data: ultima.data, periodo: ultima.periodo, manchete: ultima.manchete, resumo: ultima.resumo } : null,
     prazos: ultima ? (ultima.prazos || []) : [],
