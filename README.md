@@ -13,3 +13,7 @@ Robô da **Hábeis Soluções** que, todo dia às 06h17 (Brasília), lê fontes 
 - `noticias.json`: resultado (histórico de até ~18 meses, no máximo 300 itens).
 - `resumos.json` (opcional): `{ "link da notícia": "resumo próprio" }`. O radar semanal pode gravar aqui resumos escritos à mão ou por IA; o robô usa esse texto e marca a notícia como destaque.
 - `.github/workflows/robo-diario.yml`: agenda diária (também dá para rodar em *Actions › Run workflow*).
+
+## Jornal da Reforma (semanal)
+- `jornal.json`: edições semanais escritas no radar de segunda (resumo próprio "o que mudou e para quem", agenda de prazos). A página mostra a edição mais nova em "O que há de novo · Jornal da Reforma".
+- Para uma nova edição, acrescente um item no começo de `edicoes` com: `numero`, `data` (AAAA-MM-DD), `periodo`, `manchete`, `resumo`, `itens` (`titulo`, `texto`, `paraQuem`, `fonte`, `link`) e `prazos` (`data`, `texto`). Prazos vencidos somem sozinhos da página.

@@ -1,0 +1,64 @@
+{
+ "atualizado": "2026-12-06",
+ "sobre": "Jornal semanal da Reforma Tributária da Hábeis Soluções. Resumo próprio das notícias oficiais da semana: o que mudou e para quem. Informativo; não substitui o contador.",
+ "edicoes": [
+  {
+   "numero": 1,
+   "data": "2026-12-06",
+   "periodo": "30/11 a 06/12/2026",
+   "manchete": "Reta final de 2026: regulamento ajustado, Senado perto de decidir a CBS e notas de serviço com novas regras",
+   "resumo": "A semana trouxe ajustes no regulamento da CBS e do IBS, um programa que reconhece a boa-fé de quem errar na transição e a pauta da alíquota da CBS no Senado. Para quem emite nota, saíram novas versões das Notas Técnicas da NF-e e da NFS-e.",
+   "itens": [
+    {
+     "titulo": "Regulamento da CBS e do IBS é ajustado",
+     "texto": "Ministério da Fazenda e Comitê Gestor do IBS atualizaram o regulamento: há regras para substituir nota emitida com erro, detalhes sobre quando a nota é obrigatória e preparação da apuração assistida. Não cria tributo nem aumenta carga.",
+     "paraQuem": ["Todas as empresas", "Contadores"],
+     "fonte": "Receita Federal",
+     "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria"
+    },
+    {
+     "titulo": "Boa-fé reconhecida na transição de 2027",
+     "texto": "Receita e Comitê Gestor anunciaram um programa de conformidade para 2027 que reconhece a boa-fé do contribuinte durante a adaptação às novas regras.",
+     "paraQuem": ["Regime regular", "Simples híbrido"],
+     "fonte": "Receita Federal",
+     "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+    },
+    {
+     "titulo": "Alíquota da CBS de 2027 entra na pauta do Senado",
+     "texto": "O cálculo da alíquota de referência da CBS está na pauta da Comissão de Assuntos Econômicos. O TCU calculou 11,3%; se o Senado não decidir até meados de dezembro, vale o número do TCU.",
+     "paraQuem": ["Todas as empresas"],
+     "fonte": "Agência Senado",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae"
+    },
+    {
+     "titulo": "Nota de serviço: novas regras entram em produção em 07/12",
+     "texto": "As três primeiras etapas da Nota Técnica 009 da NFS-e Nacional entram em produção. Quem presta serviço deve conferir com o fornecedor do sistema se a emissão já está atualizada.",
+     "paraQuem": ["Prestadores de serviço", "Fornecedores de sistema"],
+     "fonte": "Portal da NFS-e",
+     "link": "https://www.gov.br/nfse/pt-br/noticias/releases-1-2-e-3-da-nota-tecnica-009-entram-em-producao-em-07-de-dezembro"
+    },
+    {
+     "titulo": "Novas versões das Notas Técnicas da NF-e",
+     "texto": "Saíram novas versões das Notas Técnicas da reforma para NF-e e NFC-e, incluindo a do Simples Nacional, a de vinculação de pagamento e a de valor líquido. A Receita também divulgou nota técnica que dá mais flexibilidade para a implementação.",
+     "paraQuem": ["Comércio e indústria", "Simples Nacional"],
+     "fonte": "Portal da NF-e / Receita Federal",
+     "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria"
+    },
+    {
+     "titulo": "Cooperativas ganham prazo até 15/12",
+     "texto": "Receita e Comitê Gestor prorrogaram até 15 de dezembro o prazo para as cooperativas optarem pelo regime específico do IBS e da CBS em 2027.",
+     "paraQuem": ["Cooperativas"],
+     "fonte": "Comitê Gestor do IBS",
+     "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i"
+    }
+   ],
+   "prazos": [
+    { "data": "2026-12-07", "texto": "Novas regras da NFS-e Nacional (Nota Técnica 009) entram em produção" },
+    { "data": "2026-12-09", "texto": "Parecer sobre a alíquota da CBS na Comissão de Assuntos Econômicos do Senado" },
+    { "data": "2026-12-15", "texto": "Senado decide a alíquota da CBS de 2027; fim do prazo de opção das cooperativas" },
+    { "data": "2026-12-20", "texto": "Último dia para desistir do Simples híbrido em 2027" },
+    { "data": "2027-01-01", "texto": "A CBS passa a ser cobrada; PIS e Cofins deixam de existir" }
+   ]
+  }
+ ]
+}
