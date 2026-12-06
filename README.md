@@ -1,6 +1,6 @@
-# Radar da Reforma Tributária – robô de notícias
+# Radar da Reforma Tributária e Jornal Hábeis – robô de notícias
 
-Robô da **Hábeis Soluções** que, todo dia às 06h17 (Brasília), lê fontes oficiais sobre a Reforma Tributária do Consumo e publica a lista em
+Robô da **Hábeis Soluções** que, 5 vezes por dia (06h17, 09h17, 12h17, 15h17 e 18h17, Brasília), lê fontes oficiais sobre a Reforma Tributária do Consumo e publica a lista em
 **https://habeisolucoes.github.io/radar-reforma/noticias.json**, lida pela página https://www.habeis.net/reforma-tributaria.
 
 - Sem IA e sem custo: GitHub Actions + GitHub Pages.
@@ -17,3 +17,10 @@ Robô da **Hábeis Soluções** que, todo dia às 06h17 (Brasília), lê fontes 
 ## Jornal da Reforma (semanal)
 - `jornal.json`: edições semanais escritas no radar de segunda (resumo próprio "o que mudou e para quem", agenda de prazos). A página mostra a edição mais nova em "O que há de novo · Jornal da Reforma".
 - Para uma nova edição, acrescente um item no começo de `edicoes` com: `numero`, `data` (AAAA-MM-DD), `periodo`, `manchete`, `resumo`, `itens` (`titulo`, `texto`, `paraQuem`, `fonte`, `link`) e `prazos` (`data`, `texto`). Prazos vencidos somem sozinhos da página.
+
+## Linha do tempo para empresários (Jornal Hábeis)
+- `linha-do-tempo.json`: tudo o que muda para o empresário, em ordem de publicação, para a página https://www.habeis.net/noticias.
+- Editorias: Reforma Tributária, Nota fiscal, MEI e Simples, Crédito e dívidas, Trabalho e eSocial, Pix e pagamentos, Agro, Certificado digital, Consumidor e dados.
+- Fontes a mais: Ministério da Fazenda, eSocial, Ministério do Trabalho, PGFN, Ministério da Agricultura e Agência Sebrae.
+- As matérias do `jornal.json` entram como "Explicado pela Hábeis" (com `texto` e `paraQuem`) e substituem a notícia automática do mesmo link. Campos opcionais por item: `data`, `hora`, `editoria`.
+- Um push que muda `jornal.json` ou `resumos.json` roda o robô na hora.

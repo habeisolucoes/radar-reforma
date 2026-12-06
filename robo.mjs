@@ -60,6 +60,17 @@ function tag(xml, nome) {
   const m = xml.match(new RegExp('<' + nome + '(?:\\s[^>]*)?>([\\s\\S]*?)</' + nome + '>', 'i'));
   return m ? m[1] : '';
 }
+// hora de publicação no fuso de Brasília (HH:MM), quando a fonte informa
+function horaBR(s) {
+  s = limpa(s);
+  if (!s || /^\d{4}-\d{2}-\d{2}$/.test(s)) return '';
+  let m = s.match(/(\d{1,2})h(\d{2})/);
+  if (m) return m[1].padStart(2, '0') + ':' + m[2];
+  if (/^\d{2}\/\d{2}\/\d{4}$/.test(s)) return '';
+  const d = new Date(s);
+  if (isNaN(d) || !/\d{1,2}:\d{2}/.test(s)) return '';
+  return new Date(d.getTime() - 3 * 3600e3).toISOString().slice(11, 16);
+}
 function dataISO(s) {
   s = limpa(s);
   if (!s) return '';
@@ -98,13 +109,45 @@ async function baixa(url, extra = {}) {
 async function rss(fonte, url) {
   const xml = await baixa(url);
   const blocos = xml.match(/<item[\s>][\s\S]*?<\/item>/gi) || [];
-  return blocos.map(b => ({
-    titulo: limpa(tag(b, 'title')),
-    link: limpa(tag(b, 'link')) || (b.match(/rdf:about="([^"]+)"/) || [])[1] || '',
-    data: dataISO(tag(b, 'pubDate') || tag(b, 'dc:date') || tag(b, 'date')),
-    texto: limpa(tag(b, 'description')).slice(0, 600),
-    fonte,
-  }));
+  return blocos.map(b => {
+    const quando = tag(b, 'pubDate') || tag(b, 'dc:date') || tag(b, 'date');
+    return {
+      titulo: limpa(tag(b, 'title')),
+      link: limpa(tag(b, 'link')) || (b.match(/rdf:about="([^"]+)"/) || [])[1] || '',
+      data: dataISO(quando),
+      hora: horaBR(quando),
+      texto: limpa(tag(b, 'description')).slice(0, 600),
+      fonte,
+    };
+  });
+}
+
+// Lista de notícias de um site gov.br (Plone): links da própria pasta com a data ao lado
+async function govbr(fonte, pagina, extra = {}) {
+  const r = await fetch(pagina, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) });
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  const buf = Buffer.from(await r.arrayBuffer());
+  let html = buf.toString('utf8');
+  if (html.includes('�')) html = buf.toString('latin1');
+  const base = new URL(pagina);
+  const pasta = base.origin + base.pathname.replace(/\/$/, '') + '/';
+  const re = /<a\s[^>]*href="([^"]+)"[^>]*>([\s\S]{15,400}?)<\/a>/g;
+  const saida = [];
+  const vistos = new Set();
+  let m;
+  while ((m = re.exec(html))) {
+    let href;
+    try { href = new URL(m[1], pagina).href; } catch { continue; }
+    if (!href.startsWith(pasta) || vistos.has(href)) continue;
+    const titulo = limpa(m[2]);
+    if (titulo.length < 20) continue;
+    const perto = html.slice(Math.max(0, m.index - 400), m.index + 1200);
+    const d = perto.match(/(\d{2}\/\d{2}\/\d{4})(?:[^<\d]{0,20}(\d{1,2}h\d{2}))?/);
+    if (!d) continue;
+    vistos.add(href);
+    saida.push({ titulo, link: href, data: dataISO(d[1]), hora: d[2] ? horaBR(d[2]) : '', texto: '', fonte, ...extra });
+  }
+  return saida;
 }
 
 async function cgibs() {
@@ -219,17 +262,55 @@ async function githubReceita() {
   return saida;
 }
 
+// Terceiro item: opções para a linha do tempo de empresários.
+//   dedicado: fonte só de assuntos de empresa (não exige palavra de contexto "empresa")
+//   padrao: editoria usada quando o título não indica outra
 const FONTES = [
-  ['Receita Federal', receita],
+  ['Receita Federal', receita, { dedicado: true }],
   ['Agência Gov', () => rss('Agência Gov', 'https://agenciagov.ebc.com.br/noticias/RSS')],
   ['Agência Senado', () => rss('Agência Senado', 'https://www12.senado.leg.br/noticias/rss')],
   ['Agência Câmara', () => rss('Agência Câmara', 'https://www.camara.leg.br/noticias/rss/dinamico/ECONOMIA')],
   ['Agência Câmara (últimas)', () => rss('Agência Câmara', 'https://www.camara.leg.br/noticias/rss/ultimas-noticias')],
-  ['Comitê Gestor do IBS', cgibs],
-  ['Portal da NF-e', notasTecnicas],
-  ['Portal da NFS-e', nfse],
-  ['Receita no GitHub', githubReceita],
+  ['Comitê Gestor do IBS', cgibs, { dedicado: true, padrao: 'Reforma Tributária' }],
+  ['Portal da NF-e', notasTecnicas, { dedicado: true, padrao: 'Nota fiscal' }],
+  ['Portal da NFS-e', nfse, { dedicado: true, padrao: 'Nota fiscal' }],
+  ['Receita no GitHub', githubReceita, { dedicado: true, padrao: 'Nota fiscal' }],
+  // fontes novas (linha do tempo de empresários)
+  ['Ministério da Fazenda', () => govbr('Ministério da Fazenda', 'https://www.gov.br/fazenda/pt-br/assuntos/noticias')],
+  ['eSocial', () => govbr('eSocial', 'https://www.gov.br/esocial/pt-br/noticias'), { dedicado: true, padrao: 'Trabalho e eSocial' }],
+  ['Ministério do Trabalho', () => govbr('Ministério do Trabalho e Emprego', 'https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo')],
+  ['PGFN', () => govbr('PGFN', 'https://www.gov.br/pgfn/pt-br/assuntos/noticias'), { dedicado: true }],
+  ['Ministério da Agricultura', () => govbr('Ministério da Agricultura', 'https://www.gov.br/agricultura/pt-br/assuntos/noticias')],
+  ['Agência Sebrae', () => rss('Agência Sebrae', 'https://agenciasebrae.com.br/feed/'), { dedicado: true, mudanca: true }],
 ];
+
+// ---------- editorias da linha do tempo (tudo que muda a vida do empresário) ----------
+const EDITORIAS = [
+  { id: 'Reforma Tributária', cor: '#A625D6', re: /\b(CBS|IBS)\b|imposto seletivo|comit[eê] gestor do ibs|\bCGIBS\b|reforma tribut[aá]ria|split payment|cashback do|nanoempreend|tributa[cç][aã]o (sobre o )?consumo|\bDeRE\b/i },
+  { id: 'Nota fiscal', cor: '#2563EB', re: /nota fiscal|notas fiscais|\bNF-?e\b|\bNFC-?e\b|\bNFS-?e\b|nota t[eé]cnica|\bCT-?e\b|\bMDF-?e\b|\bSPED\b|\bEFD\b|documentos? fisca(l|is)|\bDANFE\b/i },
+  { id: 'MEI e Simples', cor: '#0E9F6E', re: /\bMEI\b|microempreendedor|simples nacional|microempresa|pequenos neg[oó]cios|pequenas empresas|empresas? de pequeno porte|\bEPP\b/i },
+  { id: 'Crédito e dívidas', cor: '#DC2626', re: /pronampe|cr[eé]dito para (empresas|empreendedores|micro|pequen)|linhas? de cr[eé]dito|renegocia|transa[cç][aã]o tribut|d[ií]vida ativa|d[ií]vidas (com a uni[aã]o|tribut)|parcelamento|desenrola|regulariza[cç][aã]o (de|das) d[ií]vidas|acredita exporta|programa acredita|negocia(r|[cç][aã]o) (de )?d[ií]vidas|edital de (transa|negocia)/i },
+  { id: 'Trabalho e eSocial', cor: '#D97706', re: /esocial|\bFGTS\b|escala 6x1|jornada de trabalho|\bjornada\b|\bCLT\b|empregador|sal[aá]rio m[ií]nimo|\bDCTFWeb\b|folha de pagamento|repouso semanal|carteira de trabalho|trabalho intermitente/i },
+  { id: 'Pix e pagamentos', cor: '#0891B2', re: /\bpix\b|boleto|maquininha|meios de pagamento|cart[aã]o de cr[eé]dito|cart[aã]o de d[eé]bito|\bdrex\b|open finance|tarifas? banc/i },
+  { id: 'Agro', cor: '#65A30D', re: /produtor(es)? rura|plano safra|cr[eé]dito rural|\bLCDPR\b|funrural|seguro rural|agricultura familiar|cooperativas? agro/i },
+  { id: 'Certificado digital', cor: '#7C3AED', re: /certificado digital|certifica[cç][aã]o digital|ICP-Brasil|assinatura (digital|eletr[oô]nica)|e-CNPJ/i },
+  { id: 'Consumidor e dados', cor: '#DB2777', re: /\bLGPD\b|prote[cç][aã]o de dados|\bANPD\b|defesa do consumidor|c[oó]digo de defesa|\bprocon\b|direitos do consumidor/i },
+];
+// precisa falar de empresa/negócio (para fontes gerais, como Senado, Câmara e ministérios)
+const NEGOCIO = /empresa|empres[aá]ri|empreend|com[eé]rcio|comerciante|lojista|varejo|contribuinte|empregador|neg[oó]cio|ind[uú]stria|setor produtivo|produtor|prestador|\bMEI\b|microempre|aut[oô]nomo|cooperativa|\bCNPJ\b|nota fiscal|tribut|imposto|trabalhador/i;
+// para fontes de dicas (Sebrae): só entra o que indica mudança de regra, prazo ou programa
+const MUDANCA = /lei|aprova|prazo|regra|muda|nov[oa]s?|passa a|come[cç]a|decreto|portaria|resolu[cç]|programa|limite|obrigat|san[cç]|vig[eê]ncia|edital/i;
+// ruído comum
+const RUIDO = /apreen|contrabando|opera[cç][aã]o .{0,40}(pol[ií]cia|deflagra)|leil[aã]o|concurso p[uú]blico|\bpris[aã]o\b|homenage|sess[aã]o solene|equidade de g[eê]nero|visita t[eé]cnica|participa (de|do|da)|debate|semin[aá]rio|congresso de|palestra|webin[aá]rio|recebe (o |a )?(conselho|ministro|embaixador)|^ministr[oa] .{0,60} (recebe|visita|participa)/i;
+
+function editoriaDe(texto, op = {}) {
+  if (RUIDO.test(texto)) return null;
+  if (op.mudanca && !MUDANCA.test(texto)) return null;
+  const tags = EDITORIAS.filter(e => e.re.test(texto)).map(e => e.id);
+  if (!tags.length) return op.padrao ? { editoria: op.padrao, tags: [op.padrao] } : null;
+  if (!op.dedicado && !NEGOCIO.test(texto)) return null;
+  return { editoria: tags[0], tags };
+}
 
 // ---------- resumo próprio (sem copiar texto) ----------
 function resumoPadrao(i) {
@@ -238,6 +319,71 @@ function resumoPadrao(i) {
   if (i.fonte === 'Portal da NF-e (SVRS)') return 'Nova Nota Técnica publicada para a NF-e/NFC-e. Interessa a quem emite nota: confira com o fornecedor do sistema e com o contador.';
   if (i.fonte === 'Receita Federal no GitHub') return 'Atualização técnica da Receita Federal. Interessa a quem desenvolve ou mantém sistemas de emissão de nota.';
   return `Notícia oficial (${i.fonte}) sobre ${sobre}. Abra a fonte para ler a íntegra.`;
+}
+
+// ---------- linha do tempo de empresários (linha-do-tempo.json) ----------
+// Junta as notícias automáticas com as matérias explicadas pela Hábeis (jornal.json).
+const ARQ_LINHA = new URL('./linha-do-tempo.json', import.meta.url);
+const ARQ_JORNAL = new URL('./jornal.json', import.meta.url);
+async function linhaDoTempo(novos, status, resumos) {
+  const limite = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
+  let antigo = { itens: [] };
+  try { antigo = JSON.parse(await readFile(ARQ_LINHA, 'utf8')); } catch {}
+  let jornal = { edicoes: [] };
+  try { jornal = JSON.parse(await readFile(ARQ_JORNAL, 'utf8')); } catch {}
+
+  // 1) automáticas: novas + histórico (sem as da Hábeis, que são refeitas do jornal.json)
+  const auto = [];
+  const chaves = new Set();
+  const todos = [...novos, ...(antigo.itens || []).filter(i => !i.habeis)].sort((a, b) => (b.data + (b.hora || '')).localeCompare(a.data + (a.hora || '')));
+  for (const i of todos) {
+    if (i.data < limite) continue;
+    const nt = i.fonte === 'Portal da NF-e (SVRS)' && (i.titulo.match(/(\d{4})[.\s]?(\d{3})/) || []).slice(1).join('.');
+    const kl = nt ? 'nt:' + nt : normLink(i.link);
+    const kt = normTitulo(i.titulo);
+    if (chaves.has(kl) || chaves.has('t:' + kt)) continue;
+    if (parecida(i, auto)) continue;
+    chaves.add(kl); chaves.add('t:' + kt);
+    auto.push({ titulo: i.titulo, data: i.data, hora: i.hora || '', fonte: i.fonte, link: i.link, editoria: i.editoria, tags: i.tags || [i.editoria] });
+  }
+
+  // 2) matérias da Hábeis (jornal.json): substituem a automática do mesmo link e herdam a data/hora dela
+  const habeis = [];
+  const eds = (jornal.edicoes || []).slice().sort((a, b) => String(b.data).localeCompare(String(a.data)));
+  for (const ed of eds) {
+    for (const x of ed.itens || []) {
+      if (!x.titulo || !x.link) continue;
+      const kl = normLink(x.link);
+      const k = auto.findIndex(a => normLink(a.link) === kl);
+      const par = k >= 0 ? auto.splice(k, 1)[0] : null;
+      const ed2 = x.editoria ? { editoria: x.editoria, tags: [x.editoria] } : editoriaDe(x.titulo + ' ' + (x.texto || ''), { dedicado: true, padrao: 'Reforma Tributária' });
+      habeis.push({
+        titulo: x.titulo, data: x.data || (par && par.data) || ed.data, hora: x.hora || (par && par.hora) || '',
+        fonte: x.fonte || (par && par.fonte) || 'fonte oficial', link: x.link,
+        editoria: ed2.editoria, tags: ed2.tags,
+        habeis: true, texto: x.texto || '', paraQuem: x.paraQuem || [], edicao: ed.numero || null,
+      });
+    }
+  }
+
+  // resumo próprio opcional (resumos.json) vira destaque
+  const itens = [...habeis, ...auto]
+    .map(i => (resumos[i.link] && !i.habeis ? { ...i, texto: resumos[i.link], habeis: true } : i))
+    .sort((a, b) => (b.data + (b.hora || '')).localeCompare(a.data + (a.hora || '')) || (b.habeis ? 1 : 0) - (a.habeis ? 1 : 0))
+    .slice(0, 500);
+
+  const ultima = eds[0] || null;
+  const saida = {
+    atualizado: new Date().toISOString(),
+    aviso: 'Linha do tempo de notícias oficiais que afetam empresários. Títulos e links das fontes; textos "habeis" são resumos próprios da Hábeis Soluções. Informativo: confirme com seu contador.',
+    editorias: EDITORIAS.map(e => ({ id: e.id, cor: e.cor })),
+    destaque: ultima ? { numero: ultima.numero, data: ultima.data, periodo: ultima.periodo, manchete: ultima.manchete, resumo: ultima.resumo } : null,
+    prazos: ultima ? (ultima.prazos || []) : [],
+    fontes: status,
+    total: itens.length,
+    itens,
+  };
+  await writeFile(ARQ_LINHA, JSON.stringify(saida, null, 1) + '\n');
 }
 
 // ---------- principal ----------
@@ -253,21 +399,32 @@ async function main() {
 
   const status = {};
   const novos = [];
+  const novosLinha = [];
+  const limiteLinha = new Date(Date.now() - 60 * 864e5).toISOString().slice(0, 10);
   const res = await Promise.allSettled(FONTES.map(([, f]) => f()));
   res.forEach((r, k) => {
     const nome = FONTES[k][0];
+    const op = FONTES[k][2] || {};
     if (r.status === 'rejected') { status[nome] = 'erro: ' + (r.reason?.message || r.reason); return; }
-    let ok = 0;
+    let ok = 0, okL = 0;
     for (const i of r.value) {
       if (!i.titulo || !i.link || !i.data) continue;
-      if (i.data < limiteNovo || i.data > hoje) continue;
+      if (i.data > hoje) continue;
+      // linha do tempo de empresários (todas as editorias)
+      if (i.data >= limiteLinha) {
+        const ed = editoriaDe(i.titulo + ' ' + (i.texto || '').slice(0, 300), op);
+        if (ed) { novosLinha.push({ titulo: i.titulo.slice(0, 220), data: i.data, hora: i.hora || '', fonte: i.fonte, link: i.link, editoria: ed.editoria, tags: ed.tags }); okL++; }
+      }
+      // mural da Reforma (noticias.json, regra antiga)
+      if (i.data < limiteNovo) continue;
       const assuntos = i.nt ? ['Nota fiscal'] : i.nfse ? (assuntosDe(i.titulo) || ['Nota fiscal']) : i.gh ? ['Nota fiscal', 'CBS e IBS'] : assuntosDe(i.titulo + ' ' + i.texto) || (i.todos ? ['CBS e IBS'] : null);
       if (!assuntos) continue;
       novos.push({ titulo: i.titulo.slice(0, 220), data: i.data, fonte: i.fonte, link: i.link, assuntos });
       ok++;
     }
-    status[nome] = 'ok: ' + ok + ' de ' + r.value.length;
+    status[nome] = 'ok: ' + ok + ' (reforma) / ' + okL + ' (linha do tempo) de ' + r.value.length;
   });
+  await linhaDoTempo(novosLinha, status, resumos);
 
   // junta com o histórico e tira duplicatas (mesmo link ou mesmo título)
   const porChave = new Map();

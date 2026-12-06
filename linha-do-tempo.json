@@ -1,0 +1,626 @@
+{
+ "atualizado": "2026-12-06T14:20:00.570Z",
+ "aviso": "Linha do tempo de notícias oficiais que afetam empresários. Títulos e links das fontes; textos \"habeis\" são resumos próprios da Hábeis Soluções. Informativo: confirme com seu contador.",
+ "editorias": [
+  {
+   "id": "Reforma Tributária",
+   "cor": "#A625D6"
+  },
+  {
+   "id": "Nota fiscal",
+   "cor": "#2563EB"
+  },
+  {
+   "id": "MEI e Simples",
+   "cor": "#0E9F6E"
+  },
+  {
+   "id": "Crédito e dívidas",
+   "cor": "#DC2626"
+  },
+  {
+   "id": "Trabalho e eSocial",
+   "cor": "#D97706"
+  },
+  {
+   "id": "Pix e pagamentos",
+   "cor": "#0891B2"
+  },
+  {
+   "id": "Agro",
+   "cor": "#65A30D"
+  },
+  {
+   "id": "Certificado digital",
+   "cor": "#7C3AED"
+  },
+  {
+   "id": "Consumidor e dados",
+   "cor": "#DB2777"
+  }
+ ],
+ "destaque": {
+  "numero": 1,
+  "data": "2026-12-06",
+  "periodo": "30/11 a 06/12/2026",
+  "manchete": "Reta final de 2026: regulamento ajustado, Senado perto de decidir a CBS e notas de serviço com novas regras",
+  "resumo": "A semana trouxe ajustes no regulamento da CBS e do IBS, um programa que reconhece a boa-fé de quem errar na transição e a pauta da alíquota da CBS no Senado. Para quem emite nota, saíram novas versões das Notas Técnicas da NF-e e da NFS-e."
+ },
+ "prazos": [
+  {
+   "data": "2026-12-07",
+   "texto": "Novas regras da NFS-e Nacional (Nota Técnica 009) entram em produção"
+  },
+  {
+   "data": "2026-12-09",
+   "texto": "Parecer sobre a alíquota da CBS na Comissão de Assuntos Econômicos do Senado"
+  },
+  {
+   "data": "2026-12-15",
+   "texto": "Senado decide a alíquota da CBS de 2027; fim do prazo de opção das cooperativas"
+  },
+  {
+   "data": "2026-12-20",
+   "texto": "Último dia para desistir do Simples híbrido em 2027"
+  },
+  {
+   "data": "2027-01-01",
+   "texto": "A CBS passa a ser cobrada; PIS e Cofins deixam de existir"
+  }
+ ],
+ "fontes": {
+  "Receita Federal": "ok: 7 (reforma) / 12 (linha do tempo) de 45",
+  "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
+  "Agência Senado": "ok: 1 (reforma) / 0 (linha do tempo) de 15",
+  "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "Comitê Gestor do IBS": "ok: 20 (reforma) / 10 (linha do tempo) de 20",
+  "Portal da NF-e": "ok: 20 (reforma) / 10 (linha do tempo) de 56",
+  "Portal da NFS-e": "ok: 16 (reforma) / 11 (linha do tempo) de 30",
+  "Receita no GitHub": "ok: 9 (reforma) / 9 (linha do tempo) de 9",
+  "Ministério da Fazenda": "ok: 5 (reforma) / 5 (linha do tempo) de 30",
+  "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
+  "Ministério do Trabalho": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
+  "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
+  "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "Agência Sebrae": "ok: 1 (reforma) / 2 (linha do tempo) de 10"
+ },
+ "total": 44,
+ "itens": [
+  {
+   "titulo": "Ambiente de produção (Beta) da DeRE passa a receber os eventos mensais nesta sexta-feira (04/12)",
+   "data": "2026-12-04",
+   "hora": "18:01",
+   "fonte": "Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Novas versões das Notas Técnicas da NF-e",
+   "data": "2026-12-04",
+   "hora": "17:55",
+   "fonte": "Portal da NF-e / Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal",
+    "MEI e Simples"
+   ],
+   "habeis": true,
+   "texto": "Saíram novas versões das Notas Técnicas da reforma para NF-e e NFC-e, incluindo a do Simples Nacional, a de vinculação de pagamento e a de valor líquido. A Receita também divulgou nota técnica que dá mais flexibilidade para a implementação.",
+   "paraQuem": [
+    "Comércio e indústria",
+    "Simples Nacional"
+   ],
+   "edicao": 1
+  },
+  {
+   "titulo": "Reforma Tributária: 376 mil pedidos de pequenos negócios pelo Simples Nacional foram aceitos",
+   "data": "2026-12-04",
+   "hora": "10:00",
+   "fonte": "Agência Sebrae",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-376-mil-pedidos-de-pequenos-negocios-pelo-simples-nacional-foram-aceitos/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "MEI e Simples"
+   ]
+  },
+  {
+   "titulo": "Alíquota da CBS de 2027 entra na pauta do Senado",
+   "data": "2026-12-04",
+   "hora": "",
+   "fonte": "Agência Senado",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "habeis": true,
+   "texto": "O cálculo da alíquota de referência da CBS está na pauta da Comissão de Assuntos Econômicos. O TCU calculou 11,3%; se o Senado não decidir até meados de dezembro, vale o número do TCU.",
+   "paraQuem": [
+    "Todas as empresas"
+   ],
+   "edicao": 1
+  },
+  {
+   "titulo": "Nota de serviço: novas regras entram em produção em 07/12",
+   "data": "2026-12-04",
+   "hora": "",
+   "fonte": "Portal da NFS-e",
+   "link": "https://www.gov.br/nfse/pt-br/noticias/releases-1-2-e-3-da-nota-tecnica-009-entram-em-producao-em-07-de-dezembro",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ],
+   "habeis": true,
+   "texto": "As três primeiras etapas da Nota Técnica 009 da NFS-e Nacional entram em produção. Quem presta serviço deve conferir com o fornecedor do sistema se a emissão já está atualizada.",
+   "paraQuem": [
+    "Prestadores de serviço",
+    "Fornecedores de sistema"
+   ],
+   "edicao": 1
+  },
+  {
+   "titulo": "Cooperativas ganham prazo até 15/12",
+   "data": "2026-12-04",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "habeis": true,
+   "texto": "Receita e Comitê Gestor prorrogaram até 15 de dezembro o prazo para as cooperativas optarem pelo regime específico do IBS e da CBS em 2027.",
+   "paraQuem": [
+    "Cooperativas"
+   ],
+   "edicao": 1
+  },
+  {
+   "titulo": "Nota Técnica 2025.002 v1.60 - RTC",
+   "data": "2026-12-04",
+   "hora": "",
+   "fonte": "Portal da NF-e (SVRS)",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "Luiz Marinho apresenta mudanças na jornada de trabalho a representantes do empresariado francês",
+   "data": "2026-12-04",
+   "hora": "",
+   "fonte": "Ministério do Trabalho e Emprego",
+   "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/luiz-marinho-apresenta-mudancas-na-jornada-de-trabalho-a-representantes-do-empresariado-frances",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Congresso aprova PL dos Mercados Digitais: marco trará mais transparência e equilíbrio para pequenos negócios",
+   "data": "2026-12-03",
+   "hora": "21:08",
+   "fonte": "Agência Sebrae",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/congresso-aprova-pl-dos-mercados-digitais-marco-trara-mais-transparencia-e-equilibrio-para-pequenos-negocios/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ]
+  },
+  {
+   "titulo": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
+   "data": "2026-12-03",
+   "hora": "17:06",
+   "fonte": "Agência Câmara",
+   "link": "https://www.camara.leg.br/noticias/1325744-comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS",
+   "data": "2026-12-03",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/plano-nacional-de-conformidade-tributaria-tem-como-principal-meta-trazer-seguranca-aos-contribuintes-diz-presidente-do-cgibs",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Comitê Gestor do IBS e Receita Federal publicam a versão 1.4.0 da documentação técnica da DeRE",
+   "data": "2026-12-03",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-publicam-a-versao-1-4-0-da-documentacao-tecnica-da-dere",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Regulamento da CBS e do IBS é ajustado",
+   "data": "2026-12-02",
+   "hora": "17:32",
+   "fonte": "Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "habeis": true,
+   "texto": "Ministério da Fazenda e Comitê Gestor do IBS atualizaram o regulamento: há regras para substituir nota emitida com erro, detalhes sobre quando a nota é obrigatória e preparação da apuração assistida. Não cria tributo nem aumenta carga.",
+   "paraQuem": [
+    "Todas as empresas",
+    "Contadores"
+   ],
+   "edicao": 1
+  },
+  {
+   "titulo": "Boa-fé reconhecida na transição de 2027",
+   "data": "2026-12-02",
+   "hora": "07:41",
+   "fonte": "Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "habeis": true,
+   "texto": "Receita e Comitê Gestor anunciaram um programa de conformidade para 2027 que reconhece a boa-fé do contribuinte durante a adaptação às novas regras.",
+   "paraQuem": [
+    "Regime regular",
+    "Simples híbrido"
+   ],
+   "edicao": 1
+  },
+  {
+   "titulo": "Nota Técnica 2026.005 v1.01 - RTC - Simples Nacional",
+   "data": "2026-12-02",
+   "hora": "",
+   "fonte": "Portal da NF-e (SVRS)",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal",
+    "MEI e Simples"
+   ]
+  },
+  {
+   "titulo": "Nota Técnica 2026.006 v1.02 - RTC - Vinculação Pagamento",
+   "data": "2026-12-02",
+   "hora": "",
+   "fonte": "Portal da NF-e (SVRS)",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "Nota Técnica 2026.008 v1.02 - Valor Líquido",
+   "data": "2026-12-02",
+   "hora": "",
+   "fonte": "Portal da NF-e (SVRS)",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "RFB disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE) e expansão do atendimento ao Produtor Rural (PRPF)",
+   "data": "2026-12-01",
+   "hora": "12:04",
+   "fonte": "Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
+   "editoria": "Agro",
+   "tags": [
+    "Agro"
+   ]
+  },
+  {
+   "titulo": "Fim da escala 6x1: empregador doméstico precisa atualizar o contrato de todos os empregados no eSocial",
+   "data": "2026-11-27",
+   "hora": "",
+   "fonte": "eSocial",
+   "link": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregador-domestico-precisa-atualizar-o-contrato-de-todos-os-empregados-no-esocial",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Fim da escala 6x1: empregadores devem informar as mudanças nas jornadas de trabalho no eSocial até 15 de janeiro",
+   "data": "2026-11-27",
+   "hora": "",
+   "fonte": "eSocial",
+   "link": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Nova versão 1.7.3 de calculadora-rtc-regime-regular (Receita Federal)",
+   "data": "2026-11-26",
+   "hora": "",
+   "fonte": "Receita Federal no GitHub",
+   "link": "https://github.com/ReceitaFederal/calculadora-rtc-regime-regular/releases/tag/1.7.3",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "CGNFS-e informa: disponibilizado no ambiente de testes o Release 2 das evoluções da Nota Técnica 009",
+   "data": "2026-11-25",
+   "hora": "",
+   "fonte": "Portal da NFS-e",
+   "link": "https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-disponibilizado-no-ambiente-de-testes-o-release-2-das-evolucoes-da-nota-tecnica-009",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "MTE debate impactos da inteligência artificial e da redução da jornada na saúde dos trabalhadores",
+   "data": "2026-11-25",
+   "hora": "",
+   "fonte": "Ministério do Trabalho e Emprego",
+   "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/mte-debate-impactos-da-inteligencia-artificial-e-da-reducao-da-jornada-na-saude-dos-trabalhadores",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "RFB, CGIBS e CFC vão orientar mais de 25 mil profissionais da contabilidade sobre destaques da CBS/IBS nos DF-e",
+   "data": "2026-11-19",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/rfb-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais-da-contabilidade-sobre-destaques-da-cbs-ibs",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Nova versão 1.0.2 de calculadora-rtc-simples-nacional (Receita Federal)",
+   "data": "2026-11-19",
+   "hora": "",
+   "fonte": "Receita Federal no GitHub",
+   "link": "https://github.com/ReceitaFederal/calculadora-rtc-simples-nacional/releases/tag/1.0.2",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "RFB e CGIBS alinham próximos passos da Reforma Tributária e reforçam compromisso com a conformidade",
+   "data": "2026-11-18",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/rfb-e-cgibs-alinham-proximos-passos-da-implementacao-da-reforma-tributaria-e-reforcam-compromisso-com-a-conformidade-fiscal",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Comitê Gestor da NFS-e realiza nova etapa de homologação de funcionalidades para a Reforma Tributária em Belo Horizonte/MG",
+   "data": "2026-11-17",
+   "hora": "",
+   "fonte": "Portal da NFS-e",
+   "link": "https://www.gov.br/nfse/pt-br/noticias/comite-gestor-da-nfs-e-realiza-nova-etapa-de-homologacao-de-funcionalidades-para-a-reforma-tributaria-em-belo-horizonte-mg",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "CGNFS-e informa: Ato Conjunto RFB/CGIBS nº 7/2026 atualiza o cronograma de obrigatoriedade de emissão da NFS-e para IBS e CBS.",
+   "data": "2026-11-13",
+   "hora": "",
+   "fonte": "Portal da NFS-e",
+   "link": "https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-ato-conjunto-rfb-cgibs-no-7-2026-atualiza-o-cronograma-de-obrigatoriedade-de-emissao-da-nfs-e-para-ibs-e-cbs",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "CGIBS aprova ajustes ao Regulamento do Imposto Sobre Bens e Serviços e prorroga a DeRE em Reunião Ordinária",
+   "data": "2026-11-12",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/cgibs-aprova-ajustes-ao-regulamento-do-ibs-e-prorroga-a-dere-em-reuniao-em-joinville",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Agro"
+   ]
+  },
+  {
+   "titulo": "Receita Federal disponibiliza calculadora para apoiar contribuintes na análise de opções de transação tributária.",
+   "data": "2026-11-09",
+   "hora": "14:30",
+   "fonte": "Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-disponibiliza-calculadora-para-apoiar-contribuintes-na-analise-de-opcoes-de-transacao-tributaria",
+   "editoria": "Crédito e dívidas",
+   "tags": [
+    "Crédito e dívidas"
+   ]
+  },
+  {
+   "titulo": "PGFN esclarece regras sobre perdão de dívidas tributárias para MEIs",
+   "data": "2026-11-04",
+   "hora": "",
+   "fonte": "PGFN",
+   "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-esclarece-regras-sobre-perdao-de-dividas-tributarias-para-meis",
+   "editoria": "Crédito e dívidas",
+   "tags": [
+    "Crédito e dívidas"
+   ]
+  },
+  {
+   "titulo": "Nova funcionalidade possibilita representação e alternância de perfis na NFS-e",
+   "data": "2026-10-31",
+   "hora": "",
+   "fonte": "Portal da NFS-e",
+   "link": "https://www.gov.br/nfse/pt-br/noticias/nova-funcionalidade-possibilita-representacao-e-alternancia-de-perfis-na-nfs-e",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "Nota Técnica 2026.007 v1.11",
+   "data": "2026-10-30",
+   "hora": "",
+   "fonte": "Portal da NF-e (SVRS)",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "NFS-e informa: diretrizes sobre a Obrigatoriedade da Emissão da NFS-e Nacional para Optantes do Simples Nacional",
+   "data": "2026-10-29",
+   "hora": "",
+   "fonte": "Portal da NFS-e",
+   "link": "https://www.gov.br/nfse/pt-br/noticias/nfs-e-informa-diretrizes-sobre-a-obrigatoriedade-da-emissao-da-nfs-e-nacional-para-optantes-do-simples-nacional",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal",
+    "MEI e Simples"
+   ]
+  },
+  {
+   "titulo": "NFS-e Nacional: confira as orientações sobre leiaute em produção, regras de preenchimento de IBS/CBS e status da Nota Técnica 009",
+   "data": "2026-10-29",
+   "hora": "",
+   "fonte": "Portal da NFS-e",
+   "link": "https://www.gov.br/nfse/pt-br/noticias/nfs-e-nacional-confira-oas-rientacoes-sobre-leiaute-em-producao-regras-de-preenchimento-de-ibs-cbs-e-status-da-nota-tecnica-009",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "Comitê Gestor do IBS e União assinam contrato de operação de crédito para financiar a implantação do órgão",
+   "data": "2026-10-28",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-uniao-assinam-contrato-de-operacao-de-credito-para-financiar-a-implantacao-do-orgao",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Nova versão 1.0.0 de calculadora-rtc-gerador-danfse (Receita Federal)",
+   "data": "2026-10-27",
+   "hora": "",
+   "fonte": "Receita Federal no GitHub",
+   "link": "https://github.com/ReceitaFederal/calculadora-rtc-gerador-danfse/releases/tag/1.0.0",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "Nota Técnica 2023.002 v1.02",
+   "data": "2026-10-26",
+   "hora": "",
+   "fonte": "Portal da NF-e (SVRS)",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "PGFN lança edital para negociar dívidas de FGTS e contribuições sociais de até R$ 45 mi",
+   "data": "2026-10-23",
+   "hora": "",
+   "fonte": "PGFN",
+   "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-lanca-edital-para-negociar-dividas-de-fgts-e-contribuicoes-sociais-de-ate-r-45-mi",
+   "editoria": "Crédito e dívidas",
+   "tags": [
+    "Crédito e dívidas",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "CGNFS-e informa: disponibilizadas no ambiente de testes o release 1 das evoluções da Nota Técnica 009",
+   "data": "2026-10-20",
+   "hora": "",
+   "fonte": "Portal da NFS-e",
+   "link": "https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-disponibilizadas-no-ambiente-de-testes-o-release-1-das-evolucoes-da-nota-tecnica-009",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "Perdão de dívidas tributárias para MEIs",
+   "data": "2026-10-19",
+   "hora": "",
+   "fonte": "PGFN",
+   "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/perdao-de-dividas-tributarias-para-meis",
+   "editoria": "Crédito e dívidas",
+   "tags": [
+    "Crédito e dívidas"
+   ]
+  },
+  {
+   "titulo": "Receita Federal publica no GitHub: calculadora-rtc-gerador-danfse",
+   "data": "2026-10-13",
+   "hora": "",
+   "fonte": "Receita Federal no GitHub",
+   "link": "https://github.com/ReceitaFederal/calculadora-rtc-gerador-danfse",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "Publicado o Ato Técnico Conjunto RFB/CGIBS nº 7 aprovando a versão 1.01 da Nota Técnica 009 NFS-e e a Nota Técnica 010 da NFS-e Via",
+   "data": "2026-10-09",
+   "hora": "",
+   "fonte": "Portal da NFS-e",
+   "link": "https://www.gov.br/nfse/pt-br/noticias/publicado-o-ato-tecnico-conjunto-rfb-cgibs-no-7-aprovando-a-versao-1-01-da-nota-tecnica-009-nfs-e-e-a-nota-tecnica-010-da-nfs-e-via",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "Comitê Gestor da NFS-e se reúne Belo Horizonte/MG para homologar novas funcionalidades para a Reforma Tributária",
+   "data": "2026-10-09",
+   "hora": "",
+   "fonte": "Portal da NFS-e",
+   "link": "https://www.gov.br/nfse/pt-br/noticias/comite-gestor-da-nfs-e-se-reune-belo-horizonte-mg-para-homologar-novas-funcionalidades-para-a-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Nota fiscal"
+   ]
+  }
+ ]
+}

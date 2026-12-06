@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T10:12:03.947Z",
+ "atualizado": "2026-12-06T14:20:00.573Z",
  "aviso": "Lista automática de notícias de fontes oficiais. Só títulos e links; o conteúdo pertence a cada fonte.",
  "assuntos": [
   "CBS e IBS",
@@ -12,17 +12,23 @@
   "Pessoa física"
  ],
  "fontes": {
-  "Receita Federal": "ok: 7 de 45",
-  "Agência Gov": "ok: 0 de 15",
-  "Agência Senado": "ok: 1 de 15",
-  "Agência Câmara": "ok: 1 de 10",
-  "Agência Câmara (últimas)": "ok: 0 de 20",
-  "Comitê Gestor do IBS": "ok: 20 de 20",
-  "Portal da NF-e": "ok: 20 de 56",
-  "Portal da NFS-e": "ok: 16 de 30",
-  "Receita no GitHub": "ok: 9 de 9"
+  "Receita Federal": "ok: 7 (reforma) / 12 (linha do tempo) de 45",
+  "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
+  "Agência Senado": "ok: 1 (reforma) / 0 (linha do tempo) de 15",
+  "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "Comitê Gestor do IBS": "ok: 20 (reforma) / 10 (linha do tempo) de 20",
+  "Portal da NF-e": "ok: 20 (reforma) / 10 (linha do tempo) de 56",
+  "Portal da NFS-e": "ok: 16 (reforma) / 11 (linha do tempo) de 30",
+  "Receita no GitHub": "ok: 9 (reforma) / 9 (linha do tempo) de 9",
+  "Ministério da Fazenda": "ok: 5 (reforma) / 5 (linha do tempo) de 30",
+  "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
+  "Ministério do Trabalho": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
+  "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
+  "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "Agência Sebrae": "ok: 1 (reforma) / 2 (linha do tempo) de 10"
  },
- "total": 53,
+ "total": 55,
  "itens": [
   {
    "titulo": "Cálculo da alíquota da CBS e empréstimos externos estão na pauta da CAE",
@@ -55,6 +61,17 @@
     "Nota fiscal"
    ],
    "resumo": "Notícia oficial (Receita Federal) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
+   "destaque": false
+  },
+  {
+   "titulo": "Reforma Tributária: 376 mil pedidos de pequenos negócios pelo Simples Nacional foram aceitos",
+   "data": "2026-12-04",
+   "fonte": "Agência Sebrae",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-376-mil-pedidos-de-pequenos-negocios-pelo-simples-nacional-foram-aceitos/",
+   "assuntos": [
+    "Simples Nacional"
+   ],
+   "resumo": "Notícia oficial (Agência Sebrae) sobre Simples Nacional. Abra a fonte para ler a íntegra.",
    "destaque": false
   },
   {
@@ -187,6 +204,18 @@
     "CBS e IBS"
    ],
    "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "destaque": false
+  },
+  {
+   "titulo": "Receita Federal e CGIBS esclarecem sobre emissão de documento fiscal por condomínios",
+   "data": "2026-11-27",
+   "fonte": "Ministério da Fazenda",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-sobre-emissao-de-documento-fiscal-por-condominios",
+   "assuntos": [
+    "CBS e IBS",
+    "Nota fiscal"
+   ],
+   "resumo": "Notícia oficial (Ministério da Fazenda) sobre CBS e IBS e Nota fiscal. Abra a fonte para ler a íntegra.",
    "destaque": false
   },
   {
