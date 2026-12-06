@@ -59,7 +59,7 @@ function testarEnvio() {
   const eu = Session.getEffectiveUser().getEmail();
   const j = feed_();
   const m = montarEmail_('Mateus', j.itens.slice(0, 3), 'TESTE');
-  GmailApp.sendEmail(eu, '[Teste] ' + m.assunto, m.texto, { htmlBody: m.html, name: CFG.REMETENTE, replyTo: CFG.RESPONDER });
+  MailApp.sendEmail(eu, '[Teste] ' + m.assunto, m.texto, { htmlBody: m.html, name: CFG.REMETENTE, replyTo: CFG.RESPONDER });
   console.log('E-mail de teste enviado para ' + eu);
 }
 
@@ -166,7 +166,7 @@ function enviarNovidades() {
     if (cota < 2) { semCota++; continue; }
     const m = montarEmail_(v[1], meus, v[4]);
     try {
-      GmailApp.sendEmail(v[0], m.assunto, m.texto, { htmlBody: m.html, name: CFG.REMETENTE, replyTo: CFG.RESPONDER });
+      MailApp.sendEmail(v[0], m.assunto, m.texto, { htmlBody: m.html, name: CFG.REMETENTE, replyTo: CFG.RESPONDER });
       sh.getRange(k + 1, 9).setValue(new Date());
       cota--; total++;
     } catch (err) {
@@ -234,7 +234,7 @@ function enviarConfirmacao_(email, nome, token) {
     '<p style="margin:22px 0"><a href="' + link + '" style="display:inline-block;background:#A625D6;color:#FFFFFF;font-size:16px;font-weight:700;padding:14px 22px;border-radius:10px;text-decoration:none">Confirmar inscrição</a></p>' +
     '<p style="margin:0;font-size:13.5px;line-height:1.6;color:#5B5568">Se não foi você que pediu, é só ignorar este e-mail: sem a confirmação, você não recebe nada.</p>';
   const texto = 'Confirme sua inscrição no Jornal Hábeis: ' + link + '\n\nSe não foi você, ignore este e-mail.\n' + rodapeTexto_();
-  GmailApp.sendEmail(email, 'Confirme sua inscrição no Jornal Hábeis', texto,
+  MailApp.sendEmail(email, 'Confirme sua inscrição no Jornal Hábeis', texto,
     { htmlBody: moldura_(corpo, ''), name: CFG.REMETENTE, replyTo: CFG.RESPONDER });
 }
 
