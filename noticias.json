@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T13:35:56.509Z",
+ "atualizado": "2026-12-07T16:21:22.657Z",
  "aviso": "Lista automática de notícias de fontes oficiais. Só títulos e links; o conteúdo pertence a cada fonte.",
  "assuntos": [
   "CBS e IBS",
@@ -18,18 +18,29 @@
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 10 (linha do tempo) de 20",
-  "Portal da NF-e": "ok: 20 (reforma) / 10 (linha do tempo) de 56",
+  "Portal da NF-e": "ok: 21 (reforma) / 11 (linha do tempo) de 57",
   "Portal da NFS-e": "ok: 16 (reforma) / 11 (linha do tempo) de 30",
   "Receita no GitHub": "ok: 9 (reforma) / 9 (linha do tempo) de 9",
-  "Ministério da Fazenda": "ok: 5 (reforma) / 5 (linha do tempo) de 30",
+  "Ministério da Fazenda": "ok: 4 (reforma) / 5 (linha do tempo) de 30",
   "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "Ministério do Trabalho": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Sebrae": "ok: 1 (reforma) / 2 (linha do tempo) de 10"
  },
- "total": 55,
+ "total": 56,
  "itens": [
+  {
+   "titulo": "Nota Técnica 2026.011 v1.00 - Eventos RTC",
+   "data": "2026-12-07",
+   "fonte": "Portal da NF-e (SVRS)",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "assuntos": [
+    "Nota fiscal"
+   ],
+   "resumo": "Nova Nota Técnica publicada para a NF-e/NFC-e. Interessa a quem emite nota: confira com o fornecedor do sistema e com o contador.",
+   "destaque": false
+  },
   {
    "titulo": "Cálculo da alíquota da CBS e empréstimos externos estão na pauta da CAE",
    "data": "2026-12-04",
