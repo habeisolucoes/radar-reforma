@@ -71,8 +71,9 @@ function doPost(e) {
   try {
     if (p.site) return json_({ ok: true });                       // campo invisível: robô de spam
     const email = String(p.email || '').trim().toLowerCase();
-    if (email.length > 120 || !/^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]{2,}$/.test(email)) return json_({ ok: false, erro: 'email' });
-    const nome = String(p.nome || '').replace(/[<>"]/g, '').trim().slice(0, 60);
+    if (email.length > 120 || /^[=+\-@]/.test(email) || !/^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]{2,}$/.test(email)) return json_({ ok: false, erro: 'email' });
+    // nome começando com = + - @ viraria fórmula na planilha: esses sinais no começo são retirados
+    const nome = String(p.nome || '').replace(/[<>"]/g, '').trim().slice(0, 60).replace(/^[=+\-@\t\r]+/, '');
     const temas = String(p.temas || '').split('|').filter(t => EDITORIAS.indexOf(t) >= 0).join('|');
 
     const cache = CacheService.getScriptCache();
