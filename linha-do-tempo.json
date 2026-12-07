@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T19:37:48.845Z",
+ "atualizado": "2026-12-07T22:15:29.111Z",
  "aviso": "Linha do tempo de notícias oficiais que afetam empresários. Títulos e links das fontes; textos \"habeis\" e \"exp\" são explicações próprias da Hábeis Soluções, escritas com auxílio de IA a partir da fonte oficial. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -71,9 +71,9 @@
  "fontes": {
   "Receita Federal": "ok: 7 (reforma) / 11 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
+  "Agência Senado": "ok: 0 (reforma) / 1 (linha do tempo) de 15",
+  "Agência Câmara": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
+  "Agência Câmara (últimas)": "ok: 1 (reforma) / 2 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 10 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 21 (reforma) / 11 (linha do tempo) de 57",
   "Portal da NFS-e": "ok: 16 (reforma) / 11 (linha do tempo) de 30",
@@ -82,11 +82,35 @@
   "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
-  "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "Ministério da Agricultura": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
   "Agência Sebrae": "ok: 1 (reforma) / 2 (linha do tempo) de 10"
  },
- "total": 47,
+ "total": 51,
  "itens": [
+  {
+   "id": "20261207-comissao-debate-desafios-para-implementacao-da-reforma",
+   "titulo": "Comissão debate desafios para implementação da reforma tributária do consumo",
+   "data": "2026-12-07",
+   "hora": "19:01",
+   "fonte": "Agência Câmara",
+   "link": "https://www.camara.leg.br/noticias/1326406-comissao-debate-desafios-para-implementacao-da-reforma-tributaria-do-consumo",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "id": "20261207-audio-protecao-trabalhista-para-o-setor-de-refeicoes",
+   "titulo": "Áudio: Proteção trabalhista para o setor de refeições coletivas segue para o Plenário",
+   "data": "2026-12-07",
+   "hora": "17:28",
+   "fonte": "Agência Senado",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/protecao-trabalhista-para-o-setor-de-refeicoes-coletivas-segue-para-o-plenario",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ]
+  },
   {
    "id": "20261207-comissao-aprova-incentivo-a-feiras-livres-para-agricultores",
    "titulo": "Comissão aprova incentivo a feiras livres para agricultores familiares e pequenos produtores rurais",
@@ -112,6 +136,19 @@
    ]
   },
   {
+   "id": "20261207-nota-fiscal-de-servico-nacional-passa-a-ter-novo-modelo-com",
+   "titulo": "Nota fiscal de serviço nacional passa a ter novo modelo com regras da reforma tributária",
+   "data": "2026-12-07",
+   "hora": "",
+   "fonte": "Ministério da Fazenda",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-passa-a-ter-novo-modelo-com-regras-da-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Nota fiscal"
+   ]
+  },
+  {
    "id": "20261207-mte-orienta-trabalhadores-e-empregadores-de-tupancireta",
    "titulo": "MTE orienta trabalhadores e empregadores de Tupanciretã sobre medidas de apoio após tempestade",
    "data": "2026-12-07",
@@ -121,6 +158,18 @@
    "editoria": "Trabalho e eSocial",
    "tags": [
     "Trabalho e eSocial"
+   ]
+  },
+  {
+   "id": "20261207-mapa-mgi-e-sistema-cna-firmam-parceria-para-ampliar-acesso",
+   "titulo": "Mapa, MGI e Sistema CNA firmam parceria para ampliar acesso de produtores rurais à ferramenta Meu Imóvel Rural",
+   "data": "2026-12-07",
+   "hora": "",
+   "fonte": "Ministério da Agricultura",
+   "link": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-mgi-e-sistema-cna-firmam-parceria-para-ampliar-acesso-de-produtores-rurais-a-ferramenta-meu-imovel-rural",
+   "editoria": "Agro",
+   "tags": [
+    "Agro"
    ]
   },
   {

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T19:37:48.849Z",
+ "atualizado": "2026-12-07T22:15:29.116Z",
  "aviso": "Lista automática de notícias de fontes oficiais. Só títulos e links; o conteúdo pertence a cada fonte.",
  "assuntos": [
   "CBS e IBS",
@@ -14,9 +14,9 @@
  "fontes": {
   "Receita Federal": "ok: 7 (reforma) / 11 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
+  "Agência Senado": "ok: 0 (reforma) / 1 (linha do tempo) de 15",
+  "Agência Câmara": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
+  "Agência Câmara (últimas)": "ok: 1 (reforma) / 2 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 10 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 21 (reforma) / 11 (linha do tempo) de 57",
   "Portal da NFS-e": "ok: 16 (reforma) / 11 (linha do tempo) de 30",
@@ -25,11 +25,33 @@
   "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
-  "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "Ministério da Agricultura": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
   "Agência Sebrae": "ok: 1 (reforma) / 2 (linha do tempo) de 10"
  },
- "total": 56,
+ "total": 58,
  "itens": [
+  {
+   "titulo": "Comissão debate desafios para implementação da reforma tributária do consumo",
+   "data": "2026-12-07",
+   "fonte": "Agência Câmara",
+   "link": "https://www.camara.leg.br/noticias/1326406-comissao-debate-desafios-para-implementacao-da-reforma-tributaria-do-consumo",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "Notícia oficial (Agência Câmara) sobre a Reforma Tributária. Abra a fonte para ler a íntegra.",
+   "destaque": false
+  },
+  {
+   "titulo": "Nota fiscal de serviço nacional passa a ter novo modelo com regras da reforma tributária",
+   "data": "2026-12-07",
+   "fonte": "Ministério da Fazenda",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-passa-a-ter-novo-modelo-com-regras-da-reforma-tributaria",
+   "assuntos": [
+    "Nota fiscal"
+   ],
+   "resumo": "Notícia oficial (Ministério da Fazenda) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
+   "destaque": false
+  },
   {
    "titulo": "Nota Técnica 2026.011 v1.00 - Eventos RTC",
    "data": "2026-12-07",
