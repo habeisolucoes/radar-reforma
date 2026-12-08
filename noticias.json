@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T16:18:32.680Z",
+ "atualizado": "2026-12-08T19:15:10.283Z",
  "aviso": "Lista automática de notícias de fontes oficiais. Só títulos e links; o conteúdo pertence a cada fonte.",
  "assuntos": [
   "CBS e IBS",
@@ -12,23 +12,23 @@
   "Pessoa física"
  ],
  "fontes": {
-  "Receita Federal": "ok: 8 (reforma) / 12 (linha do tempo) de 45",
+  "Receita Federal": "ok: 8 (reforma) / 13 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 2 (reforma) / 1 (linha do tempo) de 15",
-  "Agência Câmara": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
+  "Agência Senado": "ok: 0 (reforma) / 1 (linha do tempo) de 15",
+  "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 10 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 21 (reforma) / 11 (linha do tempo) de 57",
   "Portal da NFS-e": "ok: 16 (reforma) / 11 (linha do tempo) de 30",
   "Receita no GitHub": "ok: 9 (reforma) / 9 (linha do tempo) de 9",
-  "Ministério da Fazenda": "ok: 4 (reforma) / 5 (linha do tempo) de 30",
+  "Ministério da Fazenda": "ok: 5 (reforma) / 7 (linha do tempo) de 30",
   "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
   "Agência Sebrae": "ok: 1 (reforma) / 1 (linha do tempo) de 10"
  },
- "total": 61,
+ "total": 62,
  "itens": [
   {
    "titulo": "Comissão debate desafios para implementação da reforma tributária do consumo",
@@ -50,6 +50,17 @@
     "Nota fiscal"
    ],
    "resumo": "Notícia oficial (Agência Senado) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
+   "destaque": false
+  },
+  {
+   "titulo": "Receita Federal reúne influenciadores digitais para esclarecer a Reforma Tributária",
+   "data": "2026-12-08",
+   "fonte": "Ministério da Fazenda",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-reune-influenciadores-digitais-para-esclarecer-a-reforma-tributaria",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "Notícia oficial (Ministério da Fazenda) sobre a Reforma Tributária. Abra a fonte para ler a íntegra.",
    "destaque": false
   },
   {
