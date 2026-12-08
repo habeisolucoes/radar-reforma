@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T10:21:27.437Z",
+ "atualizado": "2026-12-08T13:31:51.388Z",
  "aviso": "Linha do tempo de notícias oficiais que afetam empresários. Títulos e links das fontes; textos \"habeis\" e \"exp\" são explicações próprias da Hábeis Soluções, escritas com auxílio de IA a partir da fonte oficial. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -71,9 +71,9 @@
  "fontes": {
   "Receita Federal": "ok: 8 (reforma) / 12 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 0 (reforma) / 1 (linha do tempo) de 15",
+  "Agência Senado": "ok: 1 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 1 (reforma) / 2 (linha do tempo) de 20",
+  "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 10 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 21 (reforma) / 11 (linha do tempo) de 57",
   "Portal da NFS-e": "ok: 16 (reforma) / 11 (linha do tempo) de 30",
@@ -83,15 +83,15 @@
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
-  "Agência Sebrae": "ok: 1 (reforma) / 2 (linha do tempo) de 10"
+  "Agência Sebrae": "ok: 1 (reforma) / 1 (linha do tempo) de 10"
  },
  "total": 51,
  "itens": [
   {
-   "id": "20261207-comissao-debate-desafios-para-implementacao-da-reforma",
+   "id": "20261208-comissao-debate-desafios-para-implementacao-da-reforma",
    "titulo": "Comissão debate desafios para implementação da reforma tributária do consumo",
-   "data": "2026-12-07",
-   "hora": "19:01",
+   "data": "2026-12-08",
+   "hora": "07:40",
    "fonte": "Agência Câmara",
    "link": "https://www.camara.leg.br/noticias/1326406-comissao-debate-desafios-para-implementacao-da-reforma-tributaria-do-consumo",
    "editoria": "Reforma Tributária",

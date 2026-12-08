@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T10:21:27.441Z",
+ "atualizado": "2026-12-08T13:31:51.391Z",
  "aviso": "Lista automática de notícias de fontes oficiais. Só títulos e links; o conteúdo pertence a cada fonte.",
  "assuntos": [
   "CBS e IBS",
@@ -14,9 +14,9 @@
  "fontes": {
   "Receita Federal": "ok: 8 (reforma) / 12 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 0 (reforma) / 1 (linha do tempo) de 15",
+  "Agência Senado": "ok: 1 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 1 (reforma) / 2 (linha do tempo) de 20",
+  "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 10 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 21 (reforma) / 11 (linha do tempo) de 57",
   "Portal da NFS-e": "ok: 16 (reforma) / 11 (linha do tempo) de 30",
@@ -26,19 +26,30 @@
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
-  "Agência Sebrae": "ok: 1 (reforma) / 2 (linha do tempo) de 10"
+  "Agência Sebrae": "ok: 1 (reforma) / 1 (linha do tempo) de 10"
  },
- "total": 58,
+ "total": 59,
  "itens": [
   {
    "titulo": "Comissão debate desafios para implementação da reforma tributária do consumo",
-   "data": "2026-12-07",
+   "data": "2026-12-08",
    "fonte": "Agência Câmara",
    "link": "https://www.camara.leg.br/noticias/1326406-comissao-debate-desafios-para-implementacao-da-reforma-tributaria-do-consumo",
    "assuntos": [
     "Reforma"
    ],
    "resumo": "Notícia oficial (Agência Câmara) sobre a Reforma Tributária. Abra a fonte para ler a íntegra.",
+   "destaque": false
+  },
+  {
+   "titulo": "Vídeo: Ao vivo: CAE debate cálculo da alíquota da CBS - 8/12/26",
+   "data": "2026-12-08",
+   "fonte": "Agência Senado",
+   "link": "https://www12.senado.leg.br/noticias/videos/2026/12/ao-vivo-cae-debate-calculo-da-aliquota-da-cbs-8-12-26",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "Notícia oficial (Agência Senado) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
    "destaque": false
   },
   {
