@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T19:15:10.279Z",
+ "atualizado": "2026-12-08T22:07:46.129Z",
  "aviso": "Linha do tempo de notícias oficiais que afetam empresários. Títulos e links das fontes; textos \"habeis\" e \"exp\" são explicações próprias da Hábeis Soluções, escritas com auxílio de IA a partir da fonte oficial. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -71,22 +71,34 @@
  "fontes": {
   "Receita Federal": "ok: 8 (reforma) / 13 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 0 (reforma) / 1 (linha do tempo) de 15",
-  "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "Agência Senado": "ok: 1 (reforma) / 0 (linha do tempo) de 15",
+  "Agência Câmara": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
+  "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 10 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 21 (reforma) / 11 (linha do tempo) de 57",
   "Portal da NFS-e": "ok: 16 (reforma) / 11 (linha do tempo) de 30",
   "Receita no GitHub": "ok: 9 (reforma) / 9 (linha do tempo) de 9",
-  "Ministério da Fazenda": "ok: 5 (reforma) / 7 (linha do tempo) de 30",
+  "Ministério da Fazenda": "ok: 5 (reforma) / 6 (linha do tempo) de 30",
   "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
   "Agência Sebrae": "ok: 1 (reforma) / 1 (linha do tempo) de 10"
  },
- "total": 55,
+ "total": 56,
  "itens": [
+  {
+   "id": "20261208-empresarios-defendem-mais-um-ano-de-testes-para-nova",
+   "titulo": "Empresários defendem mais um ano de testes para nova Contribuição sobre Bens e Serviços",
+   "data": "2026-12-08",
+   "hora": "18:33",
+   "fonte": "Agência Câmara",
+   "link": "https://www.camara.leg.br/noticias/1327346-empresarios-defendem-mais-um-ano-de-testes-para-nova-contribuicao-sobre-bens-e-servicos",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ]
+  },
   {
    "id": "20261208-lula-sanciona-lei-de-renegociacao-de-dividas-rurais-com",
    "titulo": "Lula sanciona lei de renegociação de dívidas rurais com três vetos",
