@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T22:07:46.129Z",
+ "atualizado": "2026-12-09T10:58:00.044Z",
  "aviso": "Linha do tempo de notícias oficiais que afetam empresários. Títulos e links das fontes; textos \"habeis\" e \"exp\" são explicações próprias da Hábeis Soluções, escritas com auxílio de IA a partir da fonte oficial. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -69,14 +69,14 @@
   }
  ],
  "fontes": {
-  "Receita Federal": "ok: 8 (reforma) / 13 (linha do tempo) de 45",
+  "Receita Federal": "ok: 7 (reforma) / 11 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 1 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Câmara": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
+  "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
+  "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
-  "Comitê Gestor do IBS": "ok: 20 (reforma) / 10 (linha do tempo) de 20",
-  "Portal da NF-e": "ok: 21 (reforma) / 11 (linha do tempo) de 57",
-  "Portal da NFS-e": "ok: 16 (reforma) / 11 (linha do tempo) de 30",
+  "Comitê Gestor do IBS": "ok: 20 (reforma) / 11 (linha do tempo) de 20",
+  "Portal da NF-e": "erro: fetch failed",
+  "Portal da NFS-e": "ok: 17 (reforma) / 10 (linha do tempo) de 30",
   "Receita no GitHub": "ok: 9 (reforma) / 9 (linha do tempo) de 9",
   "Ministério da Fazenda": "ok: 5 (reforma) / 6 (linha do tempo) de 30",
   "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
@@ -85,7 +85,7 @@
   "Ministério da Agricultura": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
   "Agência Sebrae": "ok: 1 (reforma) / 1 (linha do tempo) de 10"
  },
- "total": 56,
+ "total": 58,
  "itens": [
   {
    "id": "20261208-empresarios-defendem-mais-um-ano-de-testes-para-nova",
@@ -149,6 +149,30 @@
    ]
   },
   {
+   "id": "20261208-na-7-edicao-da-aconcarf-itinerante-cgibs-debate-contencioso",
+   "titulo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
+   "data": "2026-12-08",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/cgibs-debate-contencioso-do-ibs-e-cbs-durante-7-edicao-da-aconcarf-itinerante",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "id": "20261208-releases-1-2-e-3-da-nota-tecnica-009-sao-disponibilizadas",
+   "titulo": "Releases 1, 2 e 3 da Nota Técnica 009 são disponibilizadas em Ambiente de Produção",
+   "data": "2026-12-08",
+   "hora": "",
+   "fonte": "Portal da NFS-e",
+   "link": "https://www.gov.br/nfse/pt-br/noticias/releases-1-2-e-3-em-producao",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ]
+  },
+  {
    "id": "20261208-receita-federal-reune-influenciadores-digitais-para",
    "titulo": "Receita Federal reúne influenciadores digitais para esclarecer a Reforma Tributária",
    "data": "2026-12-08",
@@ -198,18 +222,6 @@
    ]
   },
   {
-   "id": "20261207-nota-tecnica-2026011-v100-eventos",
-   "titulo": "Nota Técnica 2026.011 v1.00 - Eventos RTC",
-   "data": "2026-12-07",
-   "hora": "",
-   "fonte": "Portal da NF-e (SVRS)",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
-   ]
-  },
-  {
    "id": "20261207-mte-orienta-trabalhadores-e-empregadores-de-tupancireta",
    "titulo": "MTE orienta trabalhadores e empregadores de Tupanciretã sobre medidas de apoio após tempestade",
    "data": "2026-12-07",
@@ -231,6 +243,18 @@
    "editoria": "Agro",
    "tags": [
     "Agro"
+   ]
+  },
+  {
+   "id": "20261207-nota-tecnica-2026011-v100-eventos",
+   "titulo": "Nota Técnica 2026.011 v1.00 - Eventos RTC",
+   "data": "2026-12-07",
+   "hora": "",
+   "fonte": "Portal da NF-e (SVRS)",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
    ]
   },
   {
@@ -466,38 +490,6 @@
    }
   },
   {
-   "id": "20261204-nota-tecnica-2025002-v160",
-   "titulo": "Nota Técnica 2025.002 v1.60 - RTC",
-   "data": "2026-12-04",
-   "hora": "",
-   "fonte": "Portal da NF-e (SVRS)",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
-   ],
-   "exp": {
-    "resumo": "Saiu a versão 1.60 da nota técnica da NF-e para a Reforma Tributária (RTC). É um documento técnico para quem faz os sistemas emissores.",
-    "explicacao": [
-     "A Nota Técnica 2025.002 define como os campos de IBS, CBS e Imposto Seletivo entram na NF-e e na NFC-e. Ela recebe novas versões conforme as regras são ajustadas.",
-     "A versão 1.60 foi publicada no portal nacional da NF-e. Na prática, quem precisa agir são as empresas que desenvolvem os sistemas de emissão de notas."
-    ],
-    "muda": [
-     "Os sistemas emissores precisam seguir a versão mais nova.",
-     "Para o empresário, a mudança chega pela atualização do sistema."
-    ],
-    "paraQuem": [
-     "Empresas que emitem NF-e e NFC-e",
-     "Desenvolvedores de sistemas",
-     "Contadores"
-    ],
-    "quando": "Publicada em 04/12/2026; vale para a emissão com IBS e CBS a partir de 2027.",
-    "fazer": [
-     "Confirme com o fornecedor do seu sistema se ele acompanha as versões das notas técnicas."
-    ]
-   }
-  },
-  {
    "id": "20261204-luiz-marinho-apresenta-mudancas-na-jornada-de-trabalho-a",
    "titulo": "Luiz Marinho apresenta mudanças na jornada de trabalho a representantes do empresariado francês",
    "data": "2026-12-04",
@@ -528,6 +520,38 @@
     "fazer": [
      "Revise as escalas com o contador ou o departamento pessoal antes de 16/12.",
      "Veja se o sindicato da sua categoria tem convenção com regras próprias."
+    ]
+   }
+  },
+  {
+   "id": "20261204-nota-tecnica-2025002-v160",
+   "titulo": "Nota Técnica 2025.002 v1.60 - RTC",
+   "data": "2026-12-04",
+   "hora": "",
+   "fonte": "Portal da NF-e (SVRS)",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ],
+   "exp": {
+    "resumo": "Saiu a versão 1.60 da nota técnica da NF-e para a Reforma Tributária (RTC). É um documento técnico para quem faz os sistemas emissores.",
+    "explicacao": [
+     "A Nota Técnica 2025.002 define como os campos de IBS, CBS e Imposto Seletivo entram na NF-e e na NFC-e. Ela recebe novas versões conforme as regras são ajustadas.",
+     "A versão 1.60 foi publicada no portal nacional da NF-e. Na prática, quem precisa agir são as empresas que desenvolvem os sistemas de emissão de notas."
+    ],
+    "muda": [
+     "Os sistemas emissores precisam seguir a versão mais nova.",
+     "Para o empresário, a mudança chega pela atualização do sistema."
+    ],
+    "paraQuem": [
+     "Empresas que emitem NF-e e NFC-e",
+     "Desenvolvedores de sistemas",
+     "Contadores"
+    ],
+    "quando": "Publicada em 04/12/2026; vale para a emissão com IBS e CBS a partir de 2027.",
+    "fazer": [
+     "Confirme com o fornecedor do seu sistema se ele acompanha as versões das notas técnicas."
     ]
    }
   },

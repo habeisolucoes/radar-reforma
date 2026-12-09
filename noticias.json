@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T22:07:46.135Z",
+ "atualizado": "2026-12-09T10:58:00.049Z",
  "aviso": "Lista automática de notícias de fontes oficiais. Só títulos e links; o conteúdo pertence a cada fonte.",
  "assuntos": [
   "CBS e IBS",
@@ -12,14 +12,14 @@
   "Pessoa física"
  ],
  "fontes": {
-  "Receita Federal": "ok: 8 (reforma) / 13 (linha do tempo) de 45",
+  "Receita Federal": "ok: 7 (reforma) / 11 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 1 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Câmara": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
+  "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
+  "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
-  "Comitê Gestor do IBS": "ok: 20 (reforma) / 10 (linha do tempo) de 20",
-  "Portal da NF-e": "ok: 21 (reforma) / 11 (linha do tempo) de 57",
-  "Portal da NFS-e": "ok: 16 (reforma) / 11 (linha do tempo) de 30",
+  "Comitê Gestor do IBS": "ok: 20 (reforma) / 11 (linha do tempo) de 20",
+  "Portal da NF-e": "erro: fetch failed",
+  "Portal da NFS-e": "ok: 17 (reforma) / 10 (linha do tempo) de 30",
   "Receita no GitHub": "ok: 9 (reforma) / 9 (linha do tempo) de 9",
   "Ministério da Fazenda": "ok: 5 (reforma) / 6 (linha do tempo) de 30",
   "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
@@ -28,7 +28,7 @@
   "Ministério da Agricultura": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
   "Agência Sebrae": "ok: 1 (reforma) / 1 (linha do tempo) de 10"
  },
- "total": 64,
+ "total": 66,
  "itens": [
   {
    "titulo": "Comissão debate desafios para implementação da reforma tributária do consumo",
@@ -75,6 +75,17 @@
    "destaque": false
   },
   {
+   "titulo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
+   "data": "2026-12-08",
+   "fonte": "Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/cgibs-debate-contencioso-do-ibs-e-cbs-durante-7-edicao-da-aconcarf-itinerante",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "destaque": false
+  },
+  {
    "titulo": "Receita Federal reúne influenciadores digitais para esclarecer a Reforma Tributária",
    "data": "2026-12-08",
    "fonte": "Ministério da Fazenda",
@@ -94,6 +105,17 @@
     "CBS e IBS"
    ],
    "resumo": "Notícia oficial (Agência Senado) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "destaque": false
+  },
+  {
+   "titulo": "Releases 1, 2 e 3 da Nota Técnica 009 são disponibilizadas em Ambiente de Produção",
+   "data": "2026-12-08",
+   "fonte": "Portal da NFS-e",
+   "link": "https://www.gov.br/nfse/pt-br/noticias/releases-1-2-e-3-em-producao",
+   "assuntos": [
+    "Nota fiscal"
+   ],
+   "resumo": "Notícia oficial (Portal da NFS-e) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
    "destaque": false
   },
   {
