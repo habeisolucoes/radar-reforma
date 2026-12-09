@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T16:54:58.031Z",
+ "atualizado": "2026-12-09T19:18:27.794Z",
  "aviso": "Linha do tempo de notícias oficiais que afetam empresários. Títulos e links das fontes; textos \"habeis\" e \"exp\" são explicações próprias da Hábeis Soluções, escritas com auxílio de IA a partir da fonte oficial. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -69,13 +69,13 @@
   }
  ],
  "fontes": {
-  "Receita Federal": "ok: 7 (reforma) / 11 (linha do tempo) de 45",
+  "Receita Federal": "ok: 4 (reforma) / 8 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 1 (reforma) / 0 (linha do tempo) de 15",
+  "Agência Senado": "ok: 2 (reforma) / 1 (linha do tempo) de 15",
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 11 (linha do tempo) de 20",
-  "Portal da NF-e": "ok: 21 (reforma) / 11 (linha do tempo) de 57",
+  "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 17 (reforma) / 10 (linha do tempo) de 30",
   "Receita no GitHub": "ok: 9 (reforma) / 9 (linha do tempo) de 9",
   "Ministério da Fazenda": "ok: 5 (reforma) / 6 (linha do tempo) de 30",
@@ -85,8 +85,32 @@
   "Ministério da Agricultura": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
   "Agência Sebrae": "ok: 1 (reforma) / 0 (linha do tempo) de 10"
  },
- "total": 58,
+ "total": 60,
  "itens": [
+  {
+   "id": "20261209-audio-reforma-tributaria-vai-ao-plenario-cbs-de-105-a",
+   "titulo": "Áudio: Reforma tributária: vai ao Plenário CBS de 10,5% a partir de 2027",
+   "data": "2026-12-09",
+   "hora": "14:55",
+   "fonte": "Agência Senado",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/reforma-tributaria-vai-ao-plenario-cbs-de-10-5-a-partir-de-2027",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "id": "20261209-nota-tecnica-2025002-v161",
+   "titulo": "Nota Técnica 2025.002 v1.61 - RTC",
+   "data": "2026-12-09",
+   "hora": "",
+   "fonte": "Portal da NF-e (SVRS)",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ]
+  },
   {
    "id": "20261208-empresarios-defendem-mais-um-ano-de-testes-para-nova",
    "titulo": "Empresários defendem mais um ano de testes para nova Contribuição sobre Bens e Serviços",
@@ -258,45 +282,10 @@
    ]
   },
   {
-   "id": "20261204-ambiente-de-producao-beta-da-dere-passa-a-receber-os",
-   "titulo": "Ambiente de produção (Beta) da DeRE passa a receber os eventos mensais nesta sexta-feira (04/12)",
-   "data": "2026-12-04",
-   "hora": "18:01",
-   "fonte": "Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "exp": {
-    "resumo": "A declaração usada por bancos, planos de saúde e loterias para calcular IBS e CBS começou a receber os envios mensais. A primeira entrega, referente a novembro, vence em 15/12/2026.",
-    "explicacao": [
-     "A Receita Federal e o Comitê Gestor do IBS abriram o ambiente oficial da DeRE (Declaração de Regimes Específicos) para os eventos mensais, como balancete e fechamento do mês.",
-     "A DeRE não é para todo mundo: ela vale para setores com regras próprias na Reforma Tributária, como serviços financeiros, planos de saúde e apostas/loterias. É por ela que esses setores informam os dados para o cálculo do IBS, da CBS e, quando for o caso, do Imposto Seletivo."
-    ],
-    "muda": [
-     "Quem está nesses regimes específicos já precisa transmitir os dados de novembro/2026.",
-     "Os eventos do dia a dia (transacionais) passam a ser exigidos a partir de 1º/01/2027.",
-     "Os sistemas precisam usar as versões de leiaute indicadas para produção."
-    ],
-    "paraQuem": [
-     "Bancos e instituições financeiras",
-     "Planos de saúde",
-     "Loterias e apostas",
-     "Contadores e desenvolvedores de sistemas desses setores"
-    ],
-    "quando": "Entrega de novembro/2026 até 15/12/2026; novos eventos a partir de janeiro/2027 (entrega até 15/02/2027).",
-    "fazer": [
-     "Se sua empresa não é financeira, de plano de saúde ou de loteria, esta mudança não afeta você diretamente.",
-     "Se for, confirme com o contador e com o fornecedor do sistema se o envio de novembro está pronto."
-    ]
-   }
-  },
-  {
-   "id": "20261204-novas-versoes-das-notas-tecnicas-da",
+   "id": "20261206-novas-versoes-das-notas-tecnicas-da",
    "titulo": "Novas versões das Notas Técnicas da NF-e",
-   "data": "2026-12-04",
-   "hora": "17:55",
+   "data": "2026-12-06",
+   "hora": "",
    "fonte": "Portal da NF-e / Receita Federal",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
    "editoria": "Nota fiscal",
@@ -331,6 +320,41 @@
     "fazer": [
      "Pergunte ao fornecedor do seu sistema se ele já está na versão nova das notas técnicas.",
      "Tire dúvidas sobre o preenchimento de IBS e CBS com o seu contador."
+    ]
+   }
+  },
+  {
+   "id": "20261204-ambiente-de-producao-beta-da-dere-passa-a-receber-os",
+   "titulo": "Ambiente de produção (Beta) da DeRE passa a receber os eventos mensais nesta sexta-feira (04/12)",
+   "data": "2026-12-04",
+   "hora": "18:01",
+   "fonte": "Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "A declaração usada por bancos, planos de saúde e loterias para calcular IBS e CBS começou a receber os envios mensais. A primeira entrega, referente a novembro, vence em 15/12/2026.",
+    "explicacao": [
+     "A Receita Federal e o Comitê Gestor do IBS abriram o ambiente oficial da DeRE (Declaração de Regimes Específicos) para os eventos mensais, como balancete e fechamento do mês.",
+     "A DeRE não é para todo mundo: ela vale para setores com regras próprias na Reforma Tributária, como serviços financeiros, planos de saúde e apostas/loterias. É por ela que esses setores informam os dados para o cálculo do IBS, da CBS e, quando for o caso, do Imposto Seletivo."
+    ],
+    "muda": [
+     "Quem está nesses regimes específicos já precisa transmitir os dados de novembro/2026.",
+     "Os eventos do dia a dia (transacionais) passam a ser exigidos a partir de 1º/01/2027.",
+     "Os sistemas precisam usar as versões de leiaute indicadas para produção."
+    ],
+    "paraQuem": [
+     "Bancos e instituições financeiras",
+     "Planos de saúde",
+     "Loterias e apostas",
+     "Contadores e desenvolvedores de sistemas desses setores"
+    ],
+    "quando": "Entrega de novembro/2026 até 15/12/2026; novos eventos a partir de janeiro/2027 (entrega até 15/02/2027).",
+    "fazer": [
+     "Se sua empresa não é financeira, de plano de saúde ou de loteria, esta mudança não afeta você diretamente.",
+     "Se for, confirme com o contador e com o fornecedor do sistema se o envio de novembro está pronto."
     ]
    }
   },
@@ -490,36 +514,17 @@
    }
   },
   {
-   "id": "20261204-nota-tecnica-2025002-v160",
-   "titulo": "Nota Técnica 2025.002 v1.60 - RTC",
+   "id": "20261204-nota-tecnica-da-receita-amplia-flexibilidade-para",
+   "titulo": "Nota Técnica da Receita amplia flexibilidade para implementação da Reforma Tributária",
    "data": "2026-12-04",
    "hora": "",
-   "fonte": "Portal da NF-e (SVRS)",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "editoria": "Nota fiscal",
+   "fonte": "Ministério da Fazenda",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
+   "editoria": "Reforma Tributária",
    "tags": [
+    "Reforma Tributária",
     "Nota fiscal"
-   ],
-   "exp": {
-    "resumo": "Saiu a versão 1.60 da nota técnica da NF-e para a Reforma Tributária (RTC). É um documento técnico para quem faz os sistemas emissores.",
-    "explicacao": [
-     "A Nota Técnica 2025.002 define como os campos de IBS, CBS e Imposto Seletivo entram na NF-e e na NFC-e. Ela recebe novas versões conforme as regras são ajustadas.",
-     "A versão 1.60 foi publicada no portal nacional da NF-e. Na prática, quem precisa agir são as empresas que desenvolvem os sistemas de emissão de notas."
-    ],
-    "muda": [
-     "Os sistemas emissores precisam seguir a versão mais nova.",
-     "Para o empresário, a mudança chega pela atualização do sistema."
-    ],
-    "paraQuem": [
-     "Empresas que emitem NF-e e NFC-e",
-     "Desenvolvedores de sistemas",
-     "Contadores"
-    ],
-    "quando": "Publicada em 04/12/2026; vale para a emissão com IBS e CBS a partir de 2027.",
-    "fazer": [
-     "Confirme com o fornecedor do seu sistema se ele acompanha as versões das notas técnicas."
-    ]
-   }
+   ]
   },
   {
    "id": "20261204-luiz-marinho-apresenta-mudancas-na-jornada-de-trabalho-a",
