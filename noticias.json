@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T13:54:34.544Z",
+ "atualizado": "2026-12-09T16:54:58.038Z",
  "aviso": "Lista automática de notícias de fontes oficiais. Só títulos e links; o conteúdo pertence a cada fonte.",
  "assuntos": [
   "CBS e IBS",
@@ -14,7 +14,7 @@
  "fontes": {
   "Receita Federal": "ok: 7 (reforma) / 11 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
+  "Agência Senado": "ok: 1 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 11 (linha do tempo) de 20",
@@ -26,9 +26,9 @@
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
-  "Agência Sebrae": "ok: 2 (reforma) / 1 (linha do tempo) de 10"
+  "Agência Sebrae": "ok: 1 (reforma) / 0 (linha do tempo) de 10"
  },
- "total": 67,
+ "total": 68,
  "itens": [
   {
    "titulo": "Brasil está a um passo de bater o recorde de abertura de pequenos negócios",
@@ -39,6 +39,17 @@
     "MEI"
    ],
    "resumo": "Notícia oficial (Agência Sebrae) sobre MEI. Abra a fonte para ler a íntegra.",
+   "destaque": false
+  },
+  {
+   "titulo": "Vídeo: CAE analisa cálculo da alíquota de referência da CBS - 9/12/26",
+   "data": "2026-12-09",
+   "fonte": "Agência Senado",
+   "link": "https://www12.senado.leg.br/noticias/videos/2026/12/ao-vivo-cae-analisa-calculo-da-aliquota-de-referencia-da-cbs-9-12-26",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "Notícia oficial (Agência Senado) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
    "destaque": false
   },
   {
