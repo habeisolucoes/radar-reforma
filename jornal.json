@@ -1,7 +1,123 @@
 {
- "atualizado": "2026-12-06",
+ "atualizado": "2026-12-07",
  "sobre": "Jornal semanal da Reforma Tributária da Hábeis Soluções. Resumo próprio das notícias oficiais da semana: o que mudou e para quem. Informativo; não substitui o contador.",
  "edicoes": [
+  {
+   "numero": 2,
+   "data": "2026-12-07",
+   "periodo": "01/12 a 07/12/2026",
+   "manchete": "Semana decisiva: Senado vota a CBS, escala 6x1 acaba em 16/12 e Simples fecha prazo de desistência",
+   "resumo": "A Comissão de Assuntos Econômicos do Senado analisa nesta terça (08/12) a alíquota da CBS de 2027, que precisa ser fixada até 15/12. Para quem tem funcionários, a jornada máxima cai para 42 horas em 16/12. E quem escolheu como pagar IBS e CBS no Simples tem até 20/12 para desistir.",
+   "itens": [
+    {
+     "titulo": "Alíquota da CBS de 2027 vai à votação na CAE nesta terça (08/12)",
+     "texto": "A Comissão de Assuntos Econômicos do Senado analisa na terça, 08/12, às 10h, o cálculo do TCU para a CBS de 2027: 11,3%. O relator é o senador Eduardo Braga. O Senado tem até 15/12 para fixar a alíquota; se não decidir, vale o número do TCU. Até lá, o valor final está pendente.",
+     "paraQuem": [
+      "Todas as empresas",
+      "Contadores"
+     ],
+     "fonte": "Agência Senado",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae",
+     "editoria": "Reforma Tributária",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "Fim da escala 6x1: jornada de 42 horas a partir de 16/12",
+     "texto": "A partir de 16/12/2026 a jornada máxima passa a 42 horas semanais, com dois dias de descanso e sem redução de salário; no fim de 2027 cai para 40 horas. Toda empresa com empregados precisa atualizar a jornada de cada contrato no eSocial até 15/01/2027, com os novos códigos.",
+     "paraQuem": [
+      "Empregadores",
+      "Empregador doméstico",
+      "Departamento pessoal e contadores"
+     ],
+     "fonte": "eSocial",
+     "link": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro",
+     "editoria": "Escala 6x1",
+     "data": "2026-11-27"
+    },
+    {
+     "titulo": "Simples Nacional: 376 mil pedidos aceitos para 2027",
+     "texto": "A Receita aceitou cerca de 376 mil pedidos de entrada no Simples para 2027 e mais de 1 milhão de opções pelo regime regular de IBS e CBS. Quem quiser cancelar a opção feita tem até 20/12/2026, e o cancelamento não pode ser desfeito. Nova escolha, para o segundo semestre, a partir de março de 2027.",
+     "paraQuem": [
+      "Simples Nacional",
+      "Microempresas e EPP",
+      "Contadores"
+     ],
+     "fonte": "Agência Sebrae",
+     "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-376-mil-pedidos-de-pequenos-negocios-pelo-simples-nacional-foram-aceitos/",
+     "editoria": "Reforma Tributária",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "Produtor rural pessoa física já pode se inscrever no CNPJ",
+     "texto": "A Receita liberou para todo o país o cadastro do produtor rural pessoa física e de outras pessoas físicas que vão recolher IBS e CBS. O número serve para cadastro e tributos: a pessoa continua pessoa física, não vira empresa. A baixa desse cadastro só estará disponível em março de 2027.",
+     "paraQuem": [
+      "Produtor rural pessoa física",
+      "Pessoa física com atividade econômica",
+      "Contadores"
+     ],
+     "fonte": "Receita Federal",
+     "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
+     "editoria": "Agro",
+     "data": "2026-12-01"
+    },
+    {
+     "titulo": "Bancos, planos de saúde e loterias começam a enviar a DeRE",
+     "texto": "A declaração dos regimes específicos (DeRE), usada por setores como serviços financeiros, planos de saúde e loterias, já recebe os envios mensais. A primeira entrega, de novembro, vence em 15/12/2026. Comércio e serviços comuns não são afetados.",
+     "paraQuem": [
+      "Instituições financeiras",
+      "Planos de saúde",
+      "Loterias e apostas"
+     ],
+     "fonte": "Receita Federal",
+     "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
+     "editoria": "Reforma Tributária",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "Marco dos mercados digitais avança no Congresso",
+     "texto": "Foi aprovado o projeto que cria regras para grandes plataformas, como marketplaces e apps de entrega: mais clareza sobre ranqueamento, aviso prévio de mudança de taxas e acesso do lojista aos dados das próprias vendas. As regras ainda dependem do fim da tramitação e da sanção.",
+     "paraQuem": [
+      "Lojas em marketplaces",
+      "Restaurantes em apps de entrega",
+      "Pequenos negócios digitais"
+     ],
+     "fonte": "Agência Sebrae",
+     "link": "https://agenciasebrae.com.br/economia-e-politica/congresso-aprova-pl-dos-mercados-digitais-marco-trara-mais-transparencia-e-equilibrio-para-pequenos-negocios/",
+     "editoria": "MEI e Simples",
+     "data": "2026-12-03"
+    }
+   ],
+   "prazos": [
+    {
+     "data": "2026-12-08",
+     "texto": "CAE do Senado analisa a alíquota da CBS de 2027 (10h)"
+    },
+    {
+     "data": "2026-12-15",
+     "texto": "Prazo para o Senado fixar a CBS de 2027; fim da opção das cooperativas; primeira entrega da DeRE"
+    },
+    {
+     "data": "2026-12-16",
+     "texto": "Fim da escala 6x1: jornada máxima de 42 horas semanais"
+    },
+    {
+     "data": "2026-12-20",
+     "texto": "Último dia para cancelar a opção do Simples para 2027 (Simples híbrido)"
+    },
+    {
+     "data": "2027-01-01",
+     "texto": "A CBS passa a ser cobrada; PIS e Cofins deixam de existir"
+    },
+    {
+     "data": "2027-01-15",
+     "texto": "Prazo para atualizar a jornada dos contratos no eSocial"
+    },
+    {
+     "data": "2027-03-01",
+     "texto": "Nova escolha da forma de pagar IBS e CBS no Simples, para o 2º semestre"
+    }
+   ]
+  },
   {
    "numero": 1,
    "data": "2026-12-06",
@@ -12,14 +128,20 @@
     {
      "titulo": "Regulamento da CBS e do IBS é ajustado",
      "texto": "Ministério da Fazenda e Comitê Gestor do IBS atualizaram o regulamento: há regras para substituir nota emitida com erro, detalhes sobre quando a nota é obrigatória e preparação da apuração assistida. Não cria tributo nem aumenta carga.",
-     "paraQuem": ["Todas as empresas", "Contadores"],
+     "paraQuem": [
+      "Todas as empresas",
+      "Contadores"
+     ],
      "fonte": "Receita Federal",
      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria"
     },
     {
      "titulo": "Boa-fé reconhecida na transição de 2027",
      "texto": "Receita e Comitê Gestor anunciaram um programa de conformidade para 2027 que reconhece a boa-fé do contribuinte durante a adaptação às novas regras.",
-     "paraQuem": ["Regime regular", "Simples híbrido"],
+     "paraQuem": [
+      "Regime regular",
+      "Simples híbrido"
+     ],
      "fonte": "Receita Federal",
      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
     },
@@ -27,38 +149,63 @@
      "titulo": "Alíquota da CBS de 2027 entra na pauta do Senado",
      "data": "2026-12-04",
      "texto": "O cálculo da alíquota de referência da CBS está na pauta da Comissão de Assuntos Econômicos. O TCU calculou 11,3%; se o Senado não decidir até meados de dezembro, vale o número do TCU.",
-     "paraQuem": ["Todas as empresas"],
+     "paraQuem": [
+      "Todas as empresas"
+     ],
      "fonte": "Agência Senado",
      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae"
     },
     {
      "titulo": "Nota de serviço: novas regras entram em produção em 07/12",
      "texto": "As três primeiras etapas da Nota Técnica 009 da NFS-e Nacional entram em produção. Quem presta serviço deve conferir com o fornecedor do sistema se a emissão já está atualizada.",
-     "paraQuem": ["Prestadores de serviço", "Fornecedores de sistema"],
+     "paraQuem": [
+      "Prestadores de serviço",
+      "Fornecedores de sistema"
+     ],
      "fonte": "Portal da NFS-e",
      "link": "https://www.gov.br/nfse/pt-br/noticias/releases-1-2-e-3-da-nota-tecnica-009-entram-em-producao-em-07-de-dezembro"
     },
     {
      "titulo": "Novas versões das Notas Técnicas da NF-e",
      "texto": "Saíram novas versões das Notas Técnicas da reforma para NF-e e NFC-e, incluindo a do Simples Nacional, a de vinculação de pagamento e a de valor líquido. A Receita também divulgou nota técnica que dá mais flexibilidade para a implementação.",
-     "paraQuem": ["Comércio e indústria", "Simples Nacional"],
+     "paraQuem": [
+      "Comércio e indústria",
+      "Simples Nacional"
+     ],
      "fonte": "Portal da NF-e / Receita Federal",
      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria"
     },
     {
      "titulo": "Cooperativas ganham prazo até 15/12",
      "texto": "Receita e Comitê Gestor prorrogaram até 15 de dezembro o prazo para as cooperativas optarem pelo regime específico do IBS e da CBS em 2027.",
-     "paraQuem": ["Cooperativas"],
+     "paraQuem": [
+      "Cooperativas"
+     ],
      "fonte": "Comitê Gestor do IBS",
      "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i"
     }
    ],
    "prazos": [
-    { "data": "2026-12-07", "texto": "Novas regras da NFS-e Nacional (Nota Técnica 009) entram em produção" },
-    { "data": "2026-12-09", "texto": "Parecer sobre a alíquota da CBS na Comissão de Assuntos Econômicos do Senado" },
-    { "data": "2026-12-15", "texto": "Senado decide a alíquota da CBS de 2027; fim do prazo de opção das cooperativas" },
-    { "data": "2026-12-20", "texto": "Último dia para desistir do Simples híbrido em 2027" },
-    { "data": "2027-01-01", "texto": "A CBS passa a ser cobrada; PIS e Cofins deixam de existir" }
+    {
+     "data": "2026-12-07",
+     "texto": "Novas regras da NFS-e Nacional (Nota Técnica 009) entram em produção"
+    },
+    {
+     "data": "2026-12-09",
+     "texto": "Parecer sobre a alíquota da CBS na Comissão de Assuntos Econômicos do Senado"
+    },
+    {
+     "data": "2026-12-15",
+     "texto": "Senado decide a alíquota da CBS de 2027; fim do prazo de opção das cooperativas"
+    },
+    {
+     "data": "2026-12-20",
+     "texto": "Último dia para desistir do Simples híbrido em 2027"
+    },
+    {
+     "data": "2027-01-01",
+     "texto": "A CBS passa a ser cobrada; PIS e Cofins deixam de existir"
+    }
    ]
   }
  ]

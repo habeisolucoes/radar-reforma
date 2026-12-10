@@ -216,6 +216,13 @@ function montarEmail_(nome, itens, token) {
     html += '<tr><td style="padding:16px 0"><a href="' + CFG.SITE + '/noticias" style="font-size:14.5px;font-weight:700;color:#A625D6">Ver mais ' + resto + (resto === 1 ? ' notícia' : ' notícias') + ' no site →</a></td></tr>';
     texto += 'Mais ' + resto + ' no site: ' + CFG.SITE + '/noticias\n\n';
   }
+  const dica = dicaDoDia_();
+  if (dica) {
+    html += '<tr><td style="padding:18px 0 4px"><div style="background:#F6FFE0;border:1px solid #D9F59A;border-radius:12px;padding:14px 16px">' +
+      '<div style="font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#4D7C0F">Dica do dia · ' + esc_(dica.tema) + '</div>' +
+      '<p style="margin:6px 0 0;font-size:15px;line-height:1.55;color:#1F2A0A">' + esc_(dica.texto) + '</p></div></td></tr>';
+    texto += 'Dica do dia (' + dica.tema + '): ' + dica.texto + '\n\n';
+  }
   const corpo =
     '<p style="margin:0;font-size:16px;color:#0B0A10">' + (primeiro ? 'Olá, ' + esc_(primeiro) + '!' : 'Olá!') + '</p>' +
     '<p style="margin:8px 0 0;font-size:15px;line-height:1.6;color:#2A2533">Saiu novidade que pode afetar sua empresa. Explicamos em linguagem simples:</p>' +
@@ -274,6 +281,17 @@ function pagina_(titulo, texto) {
 // ---------------------------------------------------------------------------
 // Utilidades
 // ---------------------------------------------------------------------------
+// Dica do dia: mesmo rodízio do site (um dia por dica, horário de Brasília)
+function dicaDoDia_() {
+  try {
+    const r = UrlFetchApp.fetch(CFG.FEED.replace('linha-do-tempo.json', 'dicas.json') + '?t=' + Date.now(), { muteHttpExceptions: true });
+    if (r.getResponseCode() !== 200) return null;
+    const l = (JSON.parse(r.getContentText()).dicas || []);
+    if (!l.length) return null;
+    return l[Math.floor((Date.now() - 3 * 3600e3) / 864e5) % l.length];
+  } catch (e) { return null; }
+}
+
 let feedCache_ = null;
 function feed_() {
   const r = UrlFetchApp.fetch(CFG.FEED + '?t=' + Date.now(), { muteHttpExceptions: true });
