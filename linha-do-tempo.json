@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T19:59:11.939Z",
+ "atualizado": "2026-12-10T22:27:16.968Z",
  "aviso": "Linha do tempo de notícias oficiais que afetam empresários. Títulos e links das fontes; textos \"habeis\" e \"exp\" são explicações próprias da Hábeis Soluções, escritas com auxílio de IA a partir da fonte oficial. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -99,7 +99,7 @@
   {
    "tema": "Crédito para empresas",
    "q": "crédito",
-   "n": 3
+   "n": 4
   },
   {
    "tema": "Simples Nacional",
@@ -113,32 +113,56 @@
   }
  ],
  "fontes": {
-  "Receita Federal": "ok: 3 (reforma) / 6 (linha do tempo) de 45",
+  "Receita Federal": "ok: 4 (reforma) / 7 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
+  "Agência Senado": "ok: 0 (reforma) / 2 (linha do tempo) de 15",
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 12 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 16 (reforma) / 10 (linha do tempo) de 30",
   "Receita no GitHub": "ok: 9 (reforma) / 9 (linha do tempo) de 9",
-  "Ministério da Fazenda": "ok: 5 (reforma) / 6 (linha do tempo) de 30",
+  "Ministério da Fazenda": "ok: 3 (reforma) / 4 (linha do tempo) de 30",
   "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "Agência Sebrae": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
-  "Agência Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Agência Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 17",
   "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "CFC": "ok: 2 (reforma) / 3 (linha do tempo) de 10",
+  "CFC": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30"
  },
- "total": 72,
+ "total": 75,
  "itens": [
+  {
+   "id": "20261210-politica-nacional-de-incentivo-a-fruticultura-segue-para-o",
+   "titulo": "Política nacional de incentivo à fruticultura segue para o Plenário",
+   "data": "2026-12-10",
+   "hora": "18:16",
+   "fonte": "Agência Senado",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/politica-nacional-de-incentivo-a-fruticultura-segue-para-o-plenario",
+   "editoria": "Agro",
+   "tags": [
+    "Agro"
+   ]
+  },
+  {
+   "id": "20261210-comissao-aprova-uso-de-credito-rural-para-pequenas-usinas",
+   "titulo": "Comissão aprova uso de crédito rural para pequenas usinas de energia solar",
+   "data": "2026-12-10",
+   "hora": "17:55",
+   "fonte": "Agência Senado",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/comissao-aprova-uso-de-credito-rural-para-pequenas-usinas-de-energia-solar",
+   "editoria": "Agro",
+   "tags": [
+    "Agro"
+   ]
+  },
   {
    "id": "20261210-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao",
    "titulo": "Ajuste fiscal aprovado pela Câmara incorpora regulamentação do Imposto Seletivo",
@@ -460,53 +484,41 @@
    }
   },
   {
-   "id": "20261204-bancos-planos-de-saude-e-loterias-comecam-a-enviar-a",
-   "titulo": "Bancos, planos de saúde e loterias começam a enviar a DeRE",
+   "id": "20261204-banco-central-decreta-liquidacao-extrajudicial-de-sociedade",
+   "titulo": "Banco Central decreta Liquidação Extrajudicial de Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda (SCMEPP) e de Sociedade de Crédito Direto (SCD)",
    "data": "2026-12-04",
-   "hora": "18:01",
-   "fonte": "Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
+   "hora": "08:17",
+   "fonte": "Banco Central",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21344/nota",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ]
+  },
+  {
+   "id": "20261204-aliquota-da-cbs-de-2027-vai-a-votacao-na-cae-nesta-terca",
+   "titulo": "Alíquota da CBS de 2027 vai à votação na CAE nesta terça (08/12)",
+   "data": "2026-12-04",
+   "hora": "",
+   "fonte": "Agência Senado",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
    ],
    "habeis": true,
-   "texto": "A declaração dos regimes específicos (DeRE), usada por setores como serviços financeiros, planos de saúde e loterias, já recebe os envios mensais. A primeira entrega, de novembro, vence em 15/12/2026. Comércio e serviços comuns não são afetados.",
+   "texto": "A Comissão de Assuntos Econômicos do Senado analisa na terça, 08/12, às 10h, o cálculo do TCU para a CBS de 2027: 11,3%. O relator é o senador Eduardo Braga. O Senado tem até 15/12 para fixar a alíquota; se não decidir, vale o número do TCU. Até lá, o valor final está pendente.",
    "paraQuem": [
-    "Instituições financeiras",
-    "Planos de saúde",
-    "Loterias e apostas"
+    "Todas as empresas",
+    "Contadores"
    ],
-   "edicao": 2,
-   "exp": {
-    "resumo": "A declaração usada por bancos, planos de saúde e loterias para calcular IBS e CBS começou a receber os envios mensais. A primeira entrega, referente a novembro, vence em 15/12/2026.",
-    "explicacao": [
-     "A Receita Federal e o Comitê Gestor do IBS abriram o ambiente oficial da DeRE (Declaração de Regimes Específicos) para os eventos mensais, como balancete e fechamento do mês.",
-     "A DeRE não é para todo mundo: ela vale para setores com regras próprias na Reforma Tributária, como serviços financeiros, planos de saúde e apostas/loterias. É por ela que esses setores informam os dados para o cálculo do IBS, da CBS e, quando for o caso, do Imposto Seletivo."
-    ],
-    "muda": [
-     "Quem está nesses regimes específicos já precisa transmitir os dados de novembro/2026.",
-     "Os eventos do dia a dia (transacionais) passam a ser exigidos a partir de 1º/01/2027.",
-     "Os sistemas precisam usar as versões de leiaute indicadas para produção."
-    ],
-    "paraQuem": [
-     "Bancos e instituições financeiras",
-     "Planos de saúde",
-     "Loterias e apostas",
-     "Contadores e desenvolvedores de sistemas desses setores"
-    ],
-    "quando": "Entrega de novembro/2026 até 15/12/2026; novos eventos a partir de janeiro/2027 (entrega até 15/02/2027).",
-    "fazer": [
-     "Se sua empresa não é financeira, de plano de saúde ou de loteria, esta mudança não afeta você diretamente.",
-     "Se for, confirme com o contador e com o fornecedor do sistema se o envio de novembro está pronto."
-    ]
-   }
+   "edicao": 2
   },
   {
    "id": "20261204-simples-nacional-376-mil-pedidos-aceitos-para",
    "titulo": "Simples Nacional: 376 mil pedidos aceitos para 2027",
    "data": "2026-12-04",
-   "hora": "10:00",
+   "hora": "",
    "fonte": "Agência Sebrae",
    "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-376-mil-pedidos-de-pequenos-negocios-pelo-simples-nacional-foram-aceitos/",
    "editoria": "Reforma Tributária",
@@ -545,35 +557,47 @@
    }
   },
   {
-   "id": "20261204-banco-central-decreta-liquidacao-extrajudicial-de-sociedade",
-   "titulo": "Banco Central decreta Liquidação Extrajudicial de Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda (SCMEPP) e de Sociedade de Crédito Direto (SCD)",
-   "data": "2026-12-04",
-   "hora": "08:17",
-   "fonte": "Banco Central",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21344/nota",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples"
-   ]
-  },
-  {
-   "id": "20261204-aliquota-da-cbs-de-2027-vai-a-votacao-na-cae-nesta-terca",
-   "titulo": "Alíquota da CBS de 2027 vai à votação na CAE nesta terça (08/12)",
+   "id": "20261204-bancos-planos-de-saude-e-loterias-comecam-a-enviar-a",
+   "titulo": "Bancos, planos de saúde e loterias começam a enviar a DeRE",
    "data": "2026-12-04",
    "hora": "",
-   "fonte": "Agência Senado",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae",
+   "fonte": "Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
    ],
    "habeis": true,
-   "texto": "A Comissão de Assuntos Econômicos do Senado analisa na terça, 08/12, às 10h, o cálculo do TCU para a CBS de 2027: 11,3%. O relator é o senador Eduardo Braga. O Senado tem até 15/12 para fixar a alíquota; se não decidir, vale o número do TCU. Até lá, o valor final está pendente.",
+   "texto": "A declaração dos regimes específicos (DeRE), usada por setores como serviços financeiros, planos de saúde e loterias, já recebe os envios mensais. A primeira entrega, de novembro, vence em 15/12/2026. Comércio e serviços comuns não são afetados.",
    "paraQuem": [
-    "Todas as empresas",
-    "Contadores"
+    "Instituições financeiras",
+    "Planos de saúde",
+    "Loterias e apostas"
    ],
-   "edicao": 2
+   "edicao": 2,
+   "exp": {
+    "resumo": "A declaração usada por bancos, planos de saúde e loterias para calcular IBS e CBS começou a receber os envios mensais. A primeira entrega, referente a novembro, vence em 15/12/2026.",
+    "explicacao": [
+     "A Receita Federal e o Comitê Gestor do IBS abriram o ambiente oficial da DeRE (Declaração de Regimes Específicos) para os eventos mensais, como balancete e fechamento do mês.",
+     "A DeRE não é para todo mundo: ela vale para setores com regras próprias na Reforma Tributária, como serviços financeiros, planos de saúde e apostas/loterias. É por ela que esses setores informam os dados para o cálculo do IBS, da CBS e, quando for o caso, do Imposto Seletivo."
+    ],
+    "muda": [
+     "Quem está nesses regimes específicos já precisa transmitir os dados de novembro/2026.",
+     "Os eventos do dia a dia (transacionais) passam a ser exigidos a partir de 1º/01/2027.",
+     "Os sistemas precisam usar as versões de leiaute indicadas para produção."
+    ],
+    "paraQuem": [
+     "Bancos e instituições financeiras",
+     "Planos de saúde",
+     "Loterias e apostas",
+     "Contadores e desenvolvedores de sistemas desses setores"
+    ],
+    "quando": "Entrega de novembro/2026 até 15/12/2026; novos eventos a partir de janeiro/2027 (entrega até 15/02/2027).",
+    "fazer": [
+     "Se sua empresa não é financeira, de plano de saúde ou de loteria, esta mudança não afeta você diretamente.",
+     "Se for, confirme com o contador e com o fornecedor do sistema se o envio de novembro está pronto."
+    ]
+   }
   },
   {
    "id": "20261204-aliquota-da-cbs-de-2027-entra-na-pauta-do",
@@ -723,10 +747,41 @@
    }
   },
   {
+   "id": "20261203-comissao-aprova-proposta-que-permite-usar-creditos-do-ibs",
+   "titulo": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
+   "data": "2026-12-03",
+   "hora": "17:06",
+   "fonte": "Agência Câmara",
+   "link": "https://www.camara.leg.br/noticias/1325744-comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Uma proposta na Câmara quer permitir que estados e municípios deem créditos do IBS a empresas que patrocinam projetos culturais e esportivos. Ainda é o primeiro passo.",
+    "explicacao": [
+     "Hoje há incentivos à cultura e ao esporte ligados ao ICMS e ao ISS. Como esses impostos serão substituídos pelo IBS, a PEC 13/26 busca manter esse tipo de incentivo no novo sistema.",
+     "A Comissão de Constituição e Justiça aprovou só a admissibilidade, ou seja, que a proposta pode seguir. Ainda faltam a comissão especial e duas votações no Plenário, além do Senado."
+    ],
+    "muda": [
+     "Por enquanto, nada muda: é uma proposta em tramitação.",
+     "Se aprovada, empresas patrocinadoras poderão receber créditos do IBS em programas estaduais e municipais."
+    ],
+    "paraQuem": [
+     "Empresas que patrocinam cultura e esporte",
+     "Produtores culturais e entidades esportivas"
+    ],
+    "quando": "Sem data: a proposta ainda está no início da tramitação.",
+    "fazer": [
+     "Se você usa leis de incentivo hoje, acompanhe a proposta com seu contador."
+    ]
+   }
+  },
+  {
    "id": "20261203-marco-dos-mercados-digitais-avanca-no",
    "titulo": "Marco dos mercados digitais avança no Congresso",
    "data": "2026-12-03",
-   "hora": "21:08",
+   "hora": "",
    "fonte": "Agência Sebrae",
    "link": "https://agenciasebrae.com.br/economia-e-politica/congresso-aprova-pl-dos-mercados-digitais-marco-trara-mais-transparencia-e-equilibrio-para-pequenos-negocios/",
    "editoria": "MEI e Simples",
@@ -765,35 +820,16 @@
    }
   },
   {
-   "id": "20261203-comissao-aprova-proposta-que-permite-usar-creditos-do-ibs",
-   "titulo": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
+   "id": "20261203-ambiente-de-producao-beta-da-dere-passa-a-receber-os",
+   "titulo": "Ambiente de produção (beta) da DeRE passa a receber os eventos mensais nesta sexta-feira, 04 de dezembro",
    "data": "2026-12-03",
-   "hora": "17:06",
-   "fonte": "Agência Câmara",
-   "link": "https://www.camara.leg.br/noticias/1325744-comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ],
-   "exp": {
-    "resumo": "Uma proposta na Câmara quer permitir que estados e municípios deem créditos do IBS a empresas que patrocinam projetos culturais e esportivos. Ainda é o primeiro passo.",
-    "explicacao": [
-     "Hoje há incentivos à cultura e ao esporte ligados ao ICMS e ao ISS. Como esses impostos serão substituídos pelo IBS, a PEC 13/26 busca manter esse tipo de incentivo no novo sistema.",
-     "A Comissão de Constituição e Justiça aprovou só a admissibilidade, ou seja, que a proposta pode seguir. Ainda faltam a comissão especial e duas votações no Plenário, além do Senado."
-    ],
-    "muda": [
-     "Por enquanto, nada muda: é uma proposta em tramitação.",
-     "Se aprovada, empresas patrocinadoras poderão receber créditos do IBS em programas estaduais e municipais."
-    ],
-    "paraQuem": [
-     "Empresas que patrocinam cultura e esporte",
-     "Produtores culturais e entidades esportivas"
-    ],
-    "quando": "Sem data: a proposta ainda está no início da tramitação.",
-    "fazer": [
-     "Se você usa leis de incentivo hoje, acompanhe a proposta com seu contador."
-    ]
-   }
+   ]
   },
   {
    "id": "20261203-programa-de-conformidade-tem-como-principal-meta-trazer",
@@ -1039,7 +1075,7 @@
    "id": "20261201-produtor-rural-pessoa-fisica-ja-pode-se-inscrever-no",
    "titulo": "Produtor rural pessoa física já pode se inscrever no CNPJ",
    "data": "2026-12-01",
-   "hora": "12:04",
+   "hora": "",
    "fonte": "Receita Federal",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
    "editoria": "Agro",
