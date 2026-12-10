@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T10:53:36.418Z",
+ "atualizado": "2026-12-10T14:01:06.966Z",
  "aviso": "Linha do tempo de notícias oficiais que afetam empresários. Títulos e links das fontes; textos \"habeis\" e \"exp\" são explicações próprias da Hábeis Soluções, escritas com auxílio de IA a partir da fonte oficial. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -72,8 +72,8 @@
   "Receita Federal": "ok: 4 (reforma) / 8 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 11 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 16 (reforma) / 10 (linha do tempo) de 30",
@@ -83,10 +83,34 @@
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
-  "Agência Sebrae": "ok: 1 (reforma) / 0 (linha do tempo) de 10"
+  "Agência Sebrae": "ok: 1 (reforma) / 1 (linha do tempo) de 10"
  },
- "total": 61,
+ "total": 63,
  "itens": [
+  {
+   "id": "20261210-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao",
+   "titulo": "Ajuste fiscal aprovado pela Câmara incorpora regulamentação do Imposto Seletivo",
+   "data": "2026-12-10",
+   "hora": "09:54",
+   "fonte": "Agência Câmara",
+   "link": "https://www.camara.leg.br/noticias/1328149-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao-do-imposto-seletivo",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "id": "20261210-politica-nacional-de-bioeconomia-vai-tornar-pequenos",
+   "titulo": "Política Nacional de Bioeconomia vai tornar pequenos negócios do setor mais competitivos",
+   "data": "2026-12-10",
+   "hora": "08:59",
+   "fonte": "Agência Sebrae",
+   "link": "https://agenciasebrae.com.br/inovacao-e-tecnologia/politica-nacional-de-bioeconomia-vai-tornar-pequenos-negocios-do-setor-mais-competitivos/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ]
+  },
   {
    "id": "20261209-audio-reforma-tributaria-vai-ao-plenario-cbs-de-105-a",
    "titulo": "Áudio: Reforma tributária: vai ao Plenário CBS de 10,5% a partir de 2027",

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T10:53:36.424Z",
+ "atualizado": "2026-12-10T14:01:06.970Z",
  "aviso": "Lista automática de notícias de fontes oficiais. Só títulos e links; o conteúdo pertence a cada fonte.",
  "assuntos": [
   "CBS e IBS",
@@ -15,8 +15,8 @@
   "Receita Federal": "ok: 4 (reforma) / 8 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 11 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 16 (reforma) / 10 (linha do tempo) de 30",
@@ -26,10 +26,21 @@
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
-  "Agência Sebrae": "ok: 1 (reforma) / 0 (linha do tempo) de 10"
+  "Agência Sebrae": "ok: 1 (reforma) / 1 (linha do tempo) de 10"
  },
- "total": 70,
+ "total": 71,
  "itens": [
+  {
+   "titulo": "Ajuste fiscal aprovado pela Câmara incorpora regulamentação do Imposto Seletivo",
+   "data": "2026-12-10",
+   "fonte": "Agência Câmara",
+   "link": "https://www.camara.leg.br/noticias/1328149-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao-do-imposto-seletivo",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "Notícia oficial (Agência Câmara) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "destaque": false
+  },
   {
    "titulo": "Áudio: Reforma tributária: vai ao Plenário CBS de 10,5% a partir de 2027",
    "data": "2026-12-09",
