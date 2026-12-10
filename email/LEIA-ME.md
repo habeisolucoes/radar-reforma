@@ -33,14 +33,13 @@ O passo a passo leva uns 10 minutos.
   - **só o resumo diário:** no máximo um e-mail por dia, às 20h30. É o padrão para os clientes.
   - O resumo diário espera até 2 dias pela explicação de cada notícia, escrita pela tarefa `explicar-noticias`. Quem está em "na hora" não recebe de novo no resumo o que já recebeu.
 - **Proteção da cota:** antes de cada envio "na hora", o robô guarda na cota do dia um envio para cada inscrito ativo, mais 20 para confirmações e boas-vindas. Se não couber, aquela rodada fica para o resumo das 20h30. Cada destinatário conta um envio; o robô não usa cópia oculta.
-- **Clientes da Hábeis (sem passar pelo site):** abra a planilha **"Jornal Hábeis – inscritos por e-mail"** no Drive da contato@habeis.net, aba **Inscritos**. Em cada linha nova, preencha:
-  - **coluna A:** e-mail;
-  - **coluna B:** nome;
-  - **coluna J (`origem`):** escreva `cliente`;
-  - **deixe a coluna D (`status`) vazia.**
-  - Em até 1 hora o robô manda um e-mail de boas-vindas (o que a pessoa vai receber, por que recebe e o link para sair) e marca a linha como `ativo`.
-  - E-mail com erro fica marcado como `e-mail inválido`.
-  - As colunas J, K e L aparecem sozinhas na primeira vez que o código novo rodar.
+- **Clientes da Hábeis (sem passar pelo site):** abra a planilha **"Jornal Hábeis – inscritos por e-mail"** no Drive da contato@habeis.net e vá para a aba **Importar clientes**. Cole a lista nas colunas **A (email), B (nome) e C (empresa)**. O modelo está em `habeis-cc/modelos/clientes-para-jornal.csv`.
+  - De hora em hora o robô processa a aba. Para não esperar, rode a função **importarClientes** no Apps Script.
+  - Para cada linha ele confere o e-mail, tira repetidos e pula quem já está na lista. **Quem cancelou nunca volta.**
+  - Quem passa entra na aba **Inscritos** como `ativo`, com `origem = cliente` e o resumo diário, e recebe as boas-vindas: o que vai receber, por que recebe e o link para sair.
+  - A linha some da aba de importação. Ficam só os e-mails inválidos (marcados para corrigir) e a fila: se a cota do dia acabar, o resto sai nas próximas horas ou dias.
+  - Não cole clientes direto na aba Inscritos: eles ficariam sem boas-vindas e sem link de saída.
+  - A aba e as colunas novas aparecem sozinhas na primeira vez que o código novo rodar.
 - **Convite para o sistema:** aparece só nas notícias em que o sistema ajuda de verdade (Reforma, nota fiscal, MEI e Simples, Pix, Agro, certificado digital), uma vez por tema em cada e-mail. Ele leva para habeis.net/como-a-habeis-ajuda.
 - **Sair da lista:** todo e-mail tem o link "Não quero mais receber", que funciona na hora.
 - **Planilha de inscritos:** a coluna `status` mostra `pendente`, `ativo` ou `cancelado`. Para tirar alguém, troque o status para `cancelado`. Não apague linhas.

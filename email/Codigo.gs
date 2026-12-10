@@ -38,7 +38,9 @@ const TEMAS = {
 const EDITORIAS = ['Reforma Tributária', 'Nota fiscal', 'MEI e Simples', 'Crédito e dívidas', 'Escala 6x1', 'Trabalho e eSocial',
   'Pix e pagamentos', 'Agro', 'Certificado digital', 'Consumidor e dados'];
 
-const COLUNAS = ['email', 'nome', 'temas', 'status', 'token', 'criadoEm', 'confirmadoEm', 'canceladoEm', 'ultimoEnvio', 'origem', 'frequencia', 'boasVindasEm'];
+const COLUNAS = ['email', 'nome', 'temas', 'status', 'token', 'criadoEm', 'confirmadoEm', 'canceladoEm', 'ultimoEnvio', 'origem', 'frequencia', 'boasVindasEm', 'empresa'];
+const ABA_IMPORTAR = 'Importar clientes';
+const COLS_IMPORTAR = ['email', 'nome', 'empresa', 'resultado'];
 // frequencia: 'hora' = recebe a cada novidade (no máximo um e-mail por rodada do robô); 'diario' = só o resumo das 20h30.
 // Inscrição pelo site começa em 'hora'; cliente colado pela Hábeis começa em 'diario'. Vazio vale como 'diario'.
 const RESERVA_EXTRA = 20; // e-mails guardados na cota para confirmações e boas-vindas
@@ -315,31 +317,53 @@ function enviarNaHora_(novas) {
   console.log('Na hora: ' + total + ' e-mails.');
 }
 
-// Clientes colados na planilha pela Hábeis (coluna origem = cliente, status vazio):
-// ganham token, entram como ativos no resumo diário e recebem um e-mail de boas-vindas com o link para sair.
-// Roda sozinho de hora em hora (dentro do avisarMudancas) e também pode ser rodado à mão.
+// Clientes da Hábeis: a lista é colada na aba "Importar clientes" (email, nome, empresa).
+// De hora em hora (e quando rodado à mão): valida, tira duplicados, pula quem já está na lista
+// (inclusive quem cancelou: quem saiu nunca volta), cria a linha ativa com token e origem = cliente,
+// manda as boas-vindas com o link de saída e apaga a linha da aba de importação.
+// Respeita a cota: o que não couber hoje fica na aba e sai nas próximas horas/dias.
+function importarClientes() { boasVindasClientes(); }
+
 function boasVindasClientes() {
   const sh = planilha_();
-  const n = sh.getLastRow();
-  if (n < 2) return;
-  const dados = sh.getRange(2, 1, n - 1, COLUNAS.length).getValues();
-  const ativos = dados.filter(v => v[3] === 'ativo').length;
-  let feitos = 0;
-  for (let k = 0; k < dados.length; k++) {
-    const v = dados[k];
-    if (String(v[9]).trim().toLowerCase() !== 'cliente' || String(v[3]).trim()) continue;
-    const email = String(v[0]).trim().toLowerCase();
-    const linha = k + 2;
-    if (!/^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]{2,}$/.test(email)) { sh.getRange(linha, 4).setValue('e-mail inválido'); continue; }
-    if (MailApp.getRemainingDailyQuota() < ativos + 5) { console.log('Cota apertada: boas-vindas continuam na próxima hora.'); break; }
-    const token = v[4] || novoToken_();
-    const freq = v[10] || 'diario';
-    sh.getRange(linha, 1, 1, 7).setValues([[email, v[1], v[2], 'ativo', token, v[5] || new Date(), new Date()]]);
-    sh.getRange(linha, 10, 1, 3).setValues([['cliente', freq, new Date()]]);
-    try { enviarBoasVindas_(email, v[1], token, freq); feitos++; }
-    catch (err) { console.error('Falha nas boas-vindas para ' + email + ': ' + err); }
+  const imp = sh.getParent().getSheetByName(ABA_IMPORTAR);
+  if (!imp || imp.getLastRow() < 2) return;
+  const lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try {
+    const lin = imp.getRange(2, 1, imp.getLastRow() - 1, COLS_IMPORTAR.length).getValues();
+    const n = sh.getLastRow();
+    const base = n >= 2 ? sh.getRange(2, 1, n - 1, COLUNAS.length).getValues() : [];
+    const existe = {};
+    base.forEach(v => { existe[String(v[0]).trim().toLowerCase()] = true; });
+    const ativos = base.filter(v => v[3] === 'ativo').length;
+    const fica = [];
+    let feitos = 0, pulados = 0, semCota = 0;
+    for (const v of lin) {
+      const email = String(v[0] || '').trim().toLowerCase();
+      if (!email && !v[1] && !v[2]) continue;                           // linha vazia
+      if (email.length > 120 || /^[=+\-@]/.test(email) || !/^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]{2,}$/.test(email)) {
+        fica.push([v[0], v[1], v[2], 'e-mail inválido: corrija ou apague']); continue;
+      }
+      if (existe[email]) { pulados++; continue; }                        // já inscrito, cancelado ou repetido na lista
+      if (MailApp.getRemainingDailyQuota() < ativos + feitos + RESERVA_EXTRA + 1) {
+        semCota++; fica.push([v[0], v[1], v[2], 'na fila: sai assim que houver cota']); continue;
+      }
+      const limpa = x => String(x || '').replace(/[<>"]/g, '').trim().slice(0, 80).replace(/^[=+\-@\t\r]+/, '');
+      const nome = limpa(v[1]), empresa = limpa(v[2]);
+      const token = novoToken_();
+      sh.appendRow([email, nome, '', 'ativo', token, new Date(), new Date(), '', '', 'cliente', 'diario', '', empresa]);
+      existe[email] = true;
+      try { enviarBoasVindas_(email, nome, token, 'diario'); sh.getRange(sh.getLastRow(), 12).setValue(new Date()); feitos++; }
+      catch (err) { console.error('Falha nas boas-vindas para ' + email + ': ' + err); }
+    }
+    // reescreve a aba de importação só com o que ficou (inválidos e fila)
+    imp.getRange(2, 1, imp.getMaxRows() - 1, COLS_IMPORTAR.length).clearContent();
+    if (fica.length) imp.getRange(2, 1, fica.length, COLS_IMPORTAR.length).setValues(fica);
+    if (feitos || pulados || semCota) console.log('Clientes: ' + feitos + ' importados, ' + pulados + ' já estavam na lista (ou repetidos), ' + semCota + ' na fila por cota.');
+  } finally {
+    lock.releaseLock();
   }
-  if (feitos) console.log('Boas-vindas enviadas: ' + feitos);
 }
 
 function enviarBoasVindas_(email, nome, token, freq) {
@@ -515,6 +539,11 @@ function planilha_() {
   const sh = ss.getSheetByName(CFG.ABA);
   // planilha antiga: acrescenta os títulos das colunas novas
   if (sh.getLastColumn() < COLUNAS.length) sh.getRange(1, 1, 1, COLUNAS.length).setValues([COLUNAS]);
+  if (!ss.getSheetByName(ABA_IMPORTAR)) {
+    const imp = ss.insertSheet(ABA_IMPORTAR);
+    imp.getRange(1, 1, 1, COLS_IMPORTAR.length).setValues([COLS_IMPORTAR]);
+    imp.setFrozenRows(1);
+  }
   return sh;
 }
 
