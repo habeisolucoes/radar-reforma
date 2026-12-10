@@ -388,6 +388,43 @@ function idDe(i) {
   const sl = normTitulo(i.titulo).split(' ').filter(Boolean).join('-').slice(0, 60).replace(/-[^-]*$/, '');
   return String(i.data || '').replace(/-/g, '') + '-' + (sl || 'noticia');
 }
+// Endereços que já foram ao ar (e-mail, WhatsApp, Google) nunca quebram:
+// - notícia trocada por outra (repetição tirada, título corrigido): o id antigo vira apelido do novo;
+// - notícia que saiu de vez (áudio/vídeo do Senado, limite da lista, idade): fica no arquivo com título, fonte e link.
+// Os dois guardam até ~18 meses; depois o site mostra o aviso de notícia que saiu da lista.
+const MIDIA_PREFIXO = /^\s*(?:[aá]udio|v[ií]deo)\s*[:\-–]\s*/i;
+function memoriaDeIds(antigo, itens) {
+  const limite = new Date(Date.now() - DIAS_MAX * 864e5).toISOString().slice(0, 10).replace(/-/g, '');
+  const vivo = (id) => /^\d{8}-/.test(id) && id.slice(0, 8) >= limite;
+  const atual = new Set(itens.map(i => i.id));
+  const porLink = {};
+  for (const i of itens) { const k = normLink(i.link); porLink[k] = porLink[k] ? null : i; }
+  const sucessor = (o) => {
+    const t = { titulo: String(o.titulo || '').replace(MIDIA_PREFIXO, ''), data: o.data };
+    const nt = normTitulo(t.titulo);
+    return itens.find(i => normTitulo(i.titulo) === nt)
+      || (o.fonte !== 'Portal da NF-e (SVRS)' && o.link ? porLink[normLink(o.link)] : null)
+      || itens.find(i => parecida(t, [i]))
+      || null;
+  };
+  const apelidos = {};
+  const arquivo = {};
+  const velhos = [...(antigo.itens || []), ...Object.entries(antigo.arquivo || {}).map(([id, v]) => ({ ...v, id }))];
+  for (const o of velhos) {
+    if (!o || !o.id || !o.titulo || atual.has(o.id) || apelidos[o.id] || arquivo[o.id] || !vivo(o.id)) continue;
+    const s = sucessor(o);
+    if (s) apelidos[o.id] = s.id;
+    else arquivo[o.id] = { titulo: o.titulo, data: o.data, hora: o.hora || '', fonte: o.fonte || '', link: o.link || '', editoria: o.editoria || '' };
+  }
+  for (const [de, para] of Object.entries(antigo.apelidos || {})) {
+    if (atual.has(de) || apelidos[de] || arquivo[de] || !vivo(de)) continue;
+    let p = para;
+    for (let n = 0; n < 5 && p && !atual.has(p) && apelidos[p]; n++) p = apelidos[p];
+    if (p && (atual.has(p) || arquivo[p])) apelidos[de] = p;
+  }
+  return { apelidos, arquivo };
+}
+
 async function linhaDoTempo(novos, status, resumos) {
   const limite = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
   let antigo = { itens: [] };
@@ -457,6 +494,7 @@ async function linhaDoTempo(novos, status, resumos) {
   for (const i of itens) { const n = (vistos[i.id] = (vistos[i.id] || 0) + 1); if (n > 1) i.id += '-' + n; }
 
   const ultima = eds[0] || null;
+  const { apelidos, arquivo } = memoriaDeIds(antigo, itens);
   const saida = {
     atualizado: new Date().toISOString(),
     aviso: 'Linha do tempo de notícias oficiais que afetam empresários. Títulos e links das fontes; textos "habeis" e "exp" são explicações próprias da Hábeis Soluções, escritas com auxílio de IA a partir da fonte oficial. Informativo: confirme com seu contador.',
@@ -467,6 +505,8 @@ async function linhaDoTempo(novos, status, resumos) {
     fontes: status,
     total: itens.length,
     itens,
+    apelidos,
+    arquivo,
   };
   await writeFile(ARQ_LINHA, JSON.stringify(saida, null, 1) + '\n');
 }

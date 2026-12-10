@@ -1959,5 +1959,35 @@
     ]
    }
   }
- ]
+ ],
+ "apelidos": {
+  "20261204-ambiente-de-producao-beta-da-dere-passa-a-receber-os": "20261204-bancos-planos-de-saude-e-loterias-comecam-a-enviar-a",
+  "20261204-novas-versoes-das-notas-tecnicas-da": "20261206-novas-versoes-das-notas-tecnicas-da",
+  "20261204-reforma-tributaria-376-mil-pedidos-de-pequenos-negocios": "20261204-simples-nacional-376-mil-pedidos-aceitos-para",
+  "20261203-congresso-aprova-pl-dos-mercados-digitais-marco-trara-mais": "20261203-marco-dos-mercados-digitais-avanca-no",
+  "20261201-rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com": "20261201-produtor-rural-pessoa-fisica-ja-pode-se-inscrever-no",
+  "20261127-fim-da-escala-6x1-empregadores-devem-informar-as-mudancas": "20261127-fim-da-escala-6x1-jornada-de-42-horas-a-partir-de",
+  "20261207-comissao-debate-desafios-para-implementacao-da-reforma": "20261208-comissao-debate-desafios-para-implementacao-da-reforma",
+  "20261207-nota-fiscal-de-servico-nacional-passa-a-ter-novo-modelo-com": "20261207-nota-fiscal-de-servico-nacional-ganha-novo-modelo-em",
+  "20261209-audio-reforma-tributaria-vai-ao-plenario-cbs-de-105-a": "20261209-reforma-tributaria-senado-aprova-cbs-de-105-para",
+  "20261206-cooperativas-ganham-prazo-ate": "20261204-cooperativas-ganham-prazo-ate"
+ },
+ "arquivo": {
+  "20261204-nota-tecnica-2025002-v160": {
+   "titulo": "Nota Técnica 2025.002 v1.60 - RTC",
+   "data": "2026-12-04",
+   "hora": "",
+   "fonte": "Portal da NF-e (SVRS)",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "editoria": "Nota fiscal"
+  },
+  "20261207-audio-protecao-trabalhista-para-o-setor-de-refeicoes": {
+   "titulo": "Áudio: Proteção trabalhista para o setor de refeições coletivas segue para o Plenário",
+   "data": "2026-12-07",
+   "hora": "17:28",
+   "fonte": "Agência Senado",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/protecao-trabalhista-para-o-setor-de-refeicoes-coletivas-segue-para-o-plenario",
+   "editoria": "Trabalho e eSocial"
+  }
+ }
 }
