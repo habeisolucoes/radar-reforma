@@ -34,6 +34,16 @@ O passo a passo leva uns 10 minutos.
 - **Planilha de inscritos:** a coluna `status` mostra `pendente`, `ativo` ou `cancelado`. Para tirar alguém, troque o status para `cancelado`. Não apague linhas.
 - **Limite:** o Google Workspace manda até cerca de 1.500 e-mails por dia. Se a lista passar disso, quem ficou de fora recebe no dia seguinte.
 
+## Avisos internos para a Hábeis (desde 2026-12-10)
+- De hora em hora, o robô confere o site. Se entrou algo novo, manda **um único e-mail** para `contato@habeis.net` com a lista e os links.
+  - O que ele confere: notícias novas, notícias que ganharam explicação, edição nova do Jornal da Reforma e rascunhos do robô jornalista esperando aprovação.
+  - Sem mudança, não manda nada. Os inscritos não recebem esses avisos: para eles continua só o resumo das 20h30.
+- **Ligar:** depois de colar o código novo, escolha a função **ligarAvisos** e clique em **Executar**. Na primeira vez, ela marca o que já está no ar como visto.
+- **Desligar:** rode **desligarAvisos**.
+- **Trocar quem recebe:** mude `AVISO_PARA` no começo do código.
+- **Cota:** no máximo um e-mail por hora, e só quando houver mudança. Se a cota do dia estiver no fim, o aviso fica para a hora seguinte.
+- Mudanças de layout do site (por exemplo, um guia novo) não aparecem nesses avisos, porque o robô só lê os arquivos de notícias. O Claude avisa essas mudanças na conversa.
+
 ## Para mudar o código
 Edite `Codigo.gs` aqui no repositório, cole a versão nova no script.google.com e clique em **Implantar › Gerenciar implantações**. Edite a implantação atual (ícone de lápis), escolha **Nova versão** e clique em **Implantar**. Assim o endereço não muda.
 
