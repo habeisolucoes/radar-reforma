@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T19:43:04.329Z",
+ "atualizado": "2026-12-10T19:59:11.939Z",
  "aviso": "Linha do tempo de notícias oficiais que afetam empresários. Títulos e links das fontes; textos \"habeis\" e \"exp\" são explicações próprias da Hábeis Soluções, escritas com auxílio de IA a partir da fonte oficial. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -17,6 +17,10 @@
   {
    "id": "Crédito e dívidas",
    "cor": "#DC2626"
+  },
+  {
+   "id": "Escala 6x1",
+   "cor": "#EA580C"
   },
   {
    "id": "Trabalho e eSocial",
@@ -40,32 +44,72 @@
   }
  ],
  "destaque": {
-  "numero": 1,
-  "data": "2026-12-06",
-  "periodo": "30/11 a 06/12/2026",
-  "manchete": "Reta final de 2026: regulamento ajustado, Senado perto de decidir a CBS e notas de serviço com novas regras",
-  "resumo": "A semana trouxe ajustes no regulamento da CBS e do IBS, um programa que reconhece a boa-fé de quem errar na transição e a pauta da alíquota da CBS no Senado. Para quem emite nota, saíram novas versões das Notas Técnicas da NF-e e da NFS-e."
+  "numero": 2,
+  "data": "2026-12-07",
+  "periodo": "01/12 a 07/12/2026",
+  "manchete": "Semana decisiva: Senado vota a CBS, escala 6x1 acaba em 16/12 e Simples fecha prazo de desistência",
+  "resumo": "A Comissão de Assuntos Econômicos do Senado analisa nesta terça (08/12) a alíquota da CBS de 2027, que precisa ser fixada até 15/12. Para quem tem funcionários, a jornada máxima cai para 42 horas em 16/12. E quem escolheu como pagar IBS e CBS no Simples tem até 20/12 para desistir."
  },
  "prazos": [
   {
-   "data": "2026-12-07",
-   "texto": "Novas regras da NFS-e Nacional (Nota Técnica 009) entram em produção"
-  },
-  {
-   "data": "2026-12-09",
-   "texto": "Parecer sobre a alíquota da CBS na Comissão de Assuntos Econômicos do Senado"
+   "data": "2026-12-08",
+   "texto": "CAE do Senado analisa a alíquota da CBS de 2027 (10h)"
   },
   {
    "data": "2026-12-15",
-   "texto": "Senado decide a alíquota da CBS de 2027; fim do prazo de opção das cooperativas"
+   "texto": "Prazo para o Senado fixar a CBS de 2027; fim da opção das cooperativas; primeira entrega da DeRE"
+  },
+  {
+   "data": "2026-12-16",
+   "texto": "Fim da escala 6x1: jornada máxima de 42 horas semanais"
   },
   {
    "data": "2026-12-20",
-   "texto": "Último dia para desistir do Simples híbrido em 2027"
+   "texto": "Último dia para cancelar a opção do Simples para 2027 (Simples híbrido)"
   },
   {
    "data": "2027-01-01",
    "texto": "A CBS passa a ser cobrada; PIS e Cofins deixam de existir"
+  },
+  {
+   "data": "2027-01-15",
+   "texto": "Prazo para atualizar a jornada dos contratos no eSocial"
+  },
+  {
+   "data": "2027-03-01",
+   "texto": "Nova escolha da forma de pagar IBS e CBS no Simples, para o 2º semestre"
+  }
+ ],
+ "emAlta": [
+  {
+   "tema": "CBS e IBS",
+   "q": "IBS",
+   "n": 10
+  },
+  {
+   "tema": "Nota fiscal",
+   "q": "nota",
+   "n": 7
+  },
+  {
+   "tema": "Alíquota da CBS",
+   "q": "CBS",
+   "n": 4
+  },
+  {
+   "tema": "Crédito para empresas",
+   "q": "crédito",
+   "n": 3
+  },
+  {
+   "tema": "Simples Nacional",
+   "q": "Simples",
+   "n": 2
+  },
+  {
+   "tema": "Dívidas e renegociação",
+   "q": "dívida",
+   "n": 2
   }
  ],
  "fontes": {
@@ -83,9 +127,17 @@
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
-  "Agência Sebrae": "ok: 1 (reforma) / 1 (linha do tempo) de 10"
+  "Agência Sebrae": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
+  "Agência Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
+  "Banco Central (notas)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 17",
+  "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "CFC": "ok: 2 (reforma) / 3 (linha do tempo) de 10",
+  "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30"
  },
- "total": 64,
+ "total": 72,
  "itens": [
   {
    "id": "20261210-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao",
@@ -112,6 +164,18 @@
    ]
   },
   {
+   "id": "20261210-cfc-lamenta-o-falecimento-de-bruno-quick-diretor-tecnico-do",
+   "titulo": "CFC lamenta o falecimento de Bruno Quick, diretor técnico do Sebrae e parceiro da classe contábil",
+   "data": "2026-12-10",
+   "hora": "08:25",
+   "fonte": "Conselho Federal de Contabilidade",
+   "link": "https://cfc.org.br/noticias/cfc-lamenta-o-falecimento-de-bruno-quick-diretor-tecnico-do-sebrae-e-parceiro-da-classe-contabil/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ]
+  },
+  {
    "id": "20261210-cgibs-e-receita-federal-disponibilizam-nos-ambientes-da",
    "titulo": "CGIBS e Receita Federal disponibilizam nos ambientes da DeRE os códigos de tributação da versão 1.4.0",
    "data": "2026-12-10",
@@ -124,15 +188,51 @@
    ]
   },
   {
-   "id": "20261209-audio-reforma-tributaria-vai-ao-plenario-cbs-de-105-a",
-   "titulo": "Áudio: Reforma tributária: vai ao Plenário CBS de 10,5% a partir de 2027",
+   "id": "20261209-reforma-tributaria-senado-aprova-cbs-de-105-para",
+   "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
    "data": "2026-12-09",
-   "hora": "14:55",
-   "fonte": "Agência Senado",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/reforma-tributaria-vai-ao-plenario-cbs-de-10-5-a-partir-de-2027",
+   "hora": "20:48",
+   "fonte": "Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
+   ]
+  },
+  {
+   "id": "20261209-joaquim-bezerra-destaca-desafios-da-reforma-tributaria-em",
+   "titulo": "Joaquim Bezerra destaca desafios da Reforma Tributária em entrevista à Record",
+   "data": "2026-12-09",
+   "hora": "16:30",
+   "fonte": "Conselho Federal de Contabilidade",
+   "link": "https://cfc.org.br/noticias/joaquim-bezerra-destaca-desafios-da-reforma-tributaria-em-entrevista-a-record/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "id": "20261209-relatorio-aprovado-no-senado-reduz-aliquota-da-cbs-e",
+   "titulo": "Relatório aprovado no Senado reduz alíquota da CBS e contempla contribuições do CFC",
+   "data": "2026-12-09",
+   "hora": "15:41",
+   "fonte": "Conselho Federal de Contabilidade",
+   "link": "https://cfc.org.br/noticias/relatorio-aprovado-no-senado-reduz-aliquota-da-cbs-e-contempla-contribuicoes-do-cfc/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "id": "20261209-brasil-esta-a-um-passo-de-bater-o-recorde-de-abertura-de",
+   "titulo": "Brasil está a um passo de bater o recorde de abertura de pequenos negócios",
+   "data": "2026-12-09",
+   "hora": "08:59",
+   "fonte": "Agência Sebrae",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/brasil-esta-a-um-passo-de-bater-o-recorde-de-abertura-de-pequenos-negocios/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
    ]
   },
   {
@@ -257,18 +357,6 @@
    ]
   },
   {
-   "id": "20261207-audio-protecao-trabalhista-para-o-setor-de-refeicoes",
-   "titulo": "Áudio: Proteção trabalhista para o setor de refeições coletivas segue para o Plenário",
-   "data": "2026-12-07",
-   "hora": "17:28",
-   "fonte": "Agência Senado",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/protecao-trabalhista-para-o-setor-de-refeicoes-coletivas-segue-para-o-plenario",
-   "editoria": "Trabalho e eSocial",
-   "tags": [
-    "Trabalho e eSocial"
-   ]
-  },
-  {
    "id": "20261207-nota-fiscal-de-servico-nacional-ganha-novo-modelo-em",
    "titulo": "Nota fiscal de serviço nacional ganha novo modelo em dezembro com regras da reforma tributária",
    "data": "2026-12-07",
@@ -372,8 +460,8 @@
    }
   },
   {
-   "id": "20261204-ambiente-de-producao-beta-da-dere-passa-a-receber-os",
-   "titulo": "Ambiente de produção (Beta) da DeRE passa a receber os eventos mensais nesta sexta-feira (04/12)",
+   "id": "20261204-bancos-planos-de-saude-e-loterias-comecam-a-enviar-a",
+   "titulo": "Bancos, planos de saúde e loterias começam a enviar a DeRE",
    "data": "2026-12-04",
    "hora": "18:01",
    "fonte": "Receita Federal",
@@ -382,6 +470,14 @@
    "tags": [
     "Reforma Tributária"
    ],
+   "habeis": true,
+   "texto": "A declaração dos regimes específicos (DeRE), usada por setores como serviços financeiros, planos de saúde e loterias, já recebe os envios mensais. A primeira entrega, de novembro, vence em 15/12/2026. Comércio e serviços comuns não são afetados.",
+   "paraQuem": [
+    "Instituições financeiras",
+    "Planos de saúde",
+    "Loterias e apostas"
+   ],
+   "edicao": 2,
    "exp": {
     "resumo": "A declaração usada por bancos, planos de saúde e loterias para calcular IBS e CBS começou a receber os envios mensais. A primeira entrega, referente a novembro, vence em 15/12/2026.",
     "explicacao": [
@@ -407,17 +503,24 @@
    }
   },
   {
-   "id": "20261204-reforma-tributaria-376-mil-pedidos-de-pequenos-negocios",
-   "titulo": "Reforma Tributária: 376 mil pedidos de pequenos negócios pelo Simples Nacional foram aceitos",
+   "id": "20261204-simples-nacional-376-mil-pedidos-aceitos-para",
+   "titulo": "Simples Nacional: 376 mil pedidos aceitos para 2027",
    "data": "2026-12-04",
    "hora": "10:00",
    "fonte": "Agência Sebrae",
    "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-376-mil-pedidos-de-pequenos-negocios-pelo-simples-nacional-foram-aceitos/",
    "editoria": "Reforma Tributária",
    "tags": [
-    "Reforma Tributária",
-    "MEI e Simples"
+    "Reforma Tributária"
    ],
+   "habeis": true,
+   "texto": "A Receita aceitou cerca de 376 mil pedidos de entrada no Simples para 2027 e mais de 1 milhão de opções pelo regime regular de IBS e CBS. Quem quiser cancelar a opção feita tem até 20/12/2026, e o cancelamento não pode ser desfeito. Nova escolha, para o segundo semestre, a partir de março de 2027.",
+   "paraQuem": [
+    "Simples Nacional",
+    "Microempresas e EPP",
+    "Contadores"
+   ],
+   "edicao": 2,
    "exp": {
     "resumo": "A Receita aceitou 376 mil pedidos de entrada no Simples Nacional para 2027. Quem fez alguma opção sobre como pagar IBS e CBS ainda pode desistir até 20/12/2026.",
     "explicacao": [
@@ -442,6 +545,37 @@
    }
   },
   {
+   "id": "20261204-banco-central-decreta-liquidacao-extrajudicial-de-sociedade",
+   "titulo": "Banco Central decreta Liquidação Extrajudicial de Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda (SCMEPP) e de Sociedade de Crédito Direto (SCD)",
+   "data": "2026-12-04",
+   "hora": "08:17",
+   "fonte": "Banco Central",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21344/nota",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ]
+  },
+  {
+   "id": "20261204-aliquota-da-cbs-de-2027-vai-a-votacao-na-cae-nesta-terca",
+   "titulo": "Alíquota da CBS de 2027 vai à votação na CAE nesta terça (08/12)",
+   "data": "2026-12-04",
+   "hora": "",
+   "fonte": "Agência Senado",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "habeis": true,
+   "texto": "A Comissão de Assuntos Econômicos do Senado analisa na terça, 08/12, às 10h, o cálculo do TCU para a CBS de 2027: 11,3%. O relator é o senador Eduardo Braga. O Senado tem até 15/12 para fixar a alíquota; se não decidir, vale o número do TCU. Até lá, o valor final está pendente.",
+   "paraQuem": [
+    "Todas as empresas",
+    "Contadores"
+   ],
+   "edicao": 2
+  },
+  {
    "id": "20261204-aliquota-da-cbs-de-2027-entra-na-pauta-do",
    "titulo": "Alíquota da CBS de 2027 entra na pauta do Senado",
    "data": "2026-12-04",
@@ -457,28 +591,7 @@
    "paraQuem": [
     "Todas as empresas"
    ],
-   "edicao": 1,
-   "exp": {
-    "resumo": "O Senado vai analisar a alíquota da CBS, o novo imposto federal que substitui PIS e Cofins a partir de 2027. O TCU calculou 11,3%.",
-    "explicacao": [
-     "A CBS (Contribuição sobre Bens e Serviços) começa a ser cobrada em 2027 no lugar do PIS e da Cofins. A alíquota de referência foi calculada pelo Tribunal de Contas da União em 11,3% e precisa passar pelo Senado.",
-     "O assunto entrou na pauta da Comissão de Assuntos Econômicos (CAE). Se o Senado não decidir até 15/12/2026, vale o percentual calculado pelo TCU."
-    ],
-    "muda": [
-     "É a alíquota que vai aparecer nas notas fiscais e nos preços a partir de 2027.",
-     "Ainda pode haver ajuste até a decisão do Senado."
-    ],
-    "paraQuem": [
-     "Empresas do regime regular",
-     "Comércio, serviços e indústria",
-     "Contadores"
-    ],
-    "quando": "Parecer na CAE em 09/12/2026; decisão do Senado até 15/12/2026.",
-    "fazer": [
-     "Acompanhe a decisão antes de revisar a tabela de preços para 2027.",
-     "Converse com o contador sobre o impacto da CBS nos seus custos e preços."
-    ]
-   }
+   "edicao": 1
   },
   {
    "id": "20261204-nota-de-servico-novas-regras-entram-em-producao-em",
@@ -581,8 +694,9 @@
    "hora": "",
    "fonte": "Ministério do Trabalho e Emprego",
    "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/luiz-marinho-apresenta-mudancas-na-jornada-de-trabalho-a-representantes-do-empresariado-frances",
-   "editoria": "Trabalho e eSocial",
+   "editoria": "Escala 6x1",
    "tags": [
+    "Escala 6x1",
     "Trabalho e eSocial"
    ],
    "exp": {
@@ -609,8 +723,8 @@
    }
   },
   {
-   "id": "20261203-congresso-aprova-pl-dos-mercados-digitais-marco-trara-mais",
-   "titulo": "Congresso aprova PL dos Mercados Digitais: marco trará mais transparência e equilíbrio para pequenos negócios",
+   "id": "20261203-marco-dos-mercados-digitais-avanca-no",
+   "titulo": "Marco dos mercados digitais avança no Congresso",
    "data": "2026-12-03",
    "hora": "21:08",
    "fonte": "Agência Sebrae",
@@ -619,6 +733,14 @@
    "tags": [
     "MEI e Simples"
    ],
+   "habeis": true,
+   "texto": "Foi aprovado o projeto que cria regras para grandes plataformas, como marketplaces e apps de entrega: mais clareza sobre ranqueamento, aviso prévio de mudança de taxas e acesso do lojista aos dados das próprias vendas. As regras ainda dependem do fim da tramitação e da sanção.",
+   "paraQuem": [
+    "Lojas em marketplaces",
+    "Restaurantes em apps de entrega",
+    "Pequenos negócios digitais"
+   ],
+   "edicao": 2,
    "exp": {
     "resumo": "A Câmara aprovou o marco dos mercados digitais, que cria regras para grandes plataformas e garantias para pequenas empresas que vendem em apps e marketplaces.",
     "explicacao": [
@@ -914,8 +1036,8 @@
    }
   },
   {
-   "id": "20261201-rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com",
-   "titulo": "RFB disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE) e expansão do atendimento ao Produtor Rural (PRPF)",
+   "id": "20261201-produtor-rural-pessoa-fisica-ja-pode-se-inscrever-no",
+   "titulo": "Produtor rural pessoa física já pode se inscrever no CNPJ",
    "data": "2026-12-01",
    "hora": "12:04",
    "fonte": "Receita Federal",
@@ -924,6 +1046,14 @@
    "tags": [
     "Agro"
    ],
+   "habeis": true,
+   "texto": "A Receita liberou para todo o país o cadastro do produtor rural pessoa física e de outras pessoas físicas que vão recolher IBS e CBS. O número serve para cadastro e tributos: a pessoa continua pessoa física, não vira empresa. A baixa desse cadastro só estará disponível em março de 2027.",
+   "paraQuem": [
+    "Produtor rural pessoa física",
+    "Pessoa física com atividade econômica",
+    "Contadores"
+   ],
+   "edicao": 2,
    "exp": {
     "resumo": "Pessoas físicas que vão pagar IBS e CBS, como produtores rurais, já podem se inscrever no CNPJ da pessoa física. Isso não transforma ninguém em empresa.",
     "explicacao": [
@@ -947,14 +1077,56 @@
    }
   },
   {
+   "id": "20261127-fim-da-escala-6x1-jornada-de-42-horas-a-partir-de",
+   "titulo": "Fim da escala 6x1: jornada de 42 horas a partir de 16/12",
+   "data": "2026-11-27",
+   "hora": "",
+   "fonte": "eSocial",
+   "link": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "habeis": true,
+   "texto": "A partir de 16/12/2026 a jornada máxima passa a 42 horas semanais, com dois dias de descanso e sem redução de salário; no fim de 2027 cai para 40 horas. Toda empresa com empregados precisa atualizar a jornada de cada contrato no eSocial até 15/01/2027, com os novos códigos.",
+   "paraQuem": [
+    "Empregadores",
+    "Empregador doméstico",
+    "Departamento pessoal e contadores"
+   ],
+   "edicao": 2,
+   "exp": {
+    "resumo": "Todas as empresas com funcionários precisam atualizar a jornada de cada empregado no eSocial até 15/01/2027, por causa do fim da escala 6x1.",
+    "explicacao": [
+     "A emenda que acabou com a escala 6x1 começa a valer em 16/12/2026: dois dias de descanso por semana, jornada máxima de 42 horas e nenhuma redução de salário. Daqui a um ano o limite cai para 40 horas.",
+     "O eSocial ganhou novos códigos de jornada. A maioria dos códigos antigos deixa de ser aceita, então todo contrato ativo precisa ser atualizado, mesmo de quem já trabalhava dentro dos novos limites."
+    ],
+    "muda": [
+     "As novas regras valem desde 16/12/2026; o prazo de janeiro é só para informar no eSocial.",
+     "Admissões a partir de 16/12 já usam os novos códigos.",
+     "Escalas e horários precisam ser reorganizados para caber em 42 horas."
+    ],
+    "paraQuem": [
+     "Todas as empresas com empregados",
+     "Departamento pessoal e contadores"
+    ],
+    "quando": "Regras a partir de 16/12/2026; envio ao eSocial até 15/01/2027.",
+    "fazer": [
+     "Peça ao contador ou ao departamento pessoal para revisar todos os contratos.",
+     "Verifique se o sistema de folha já tem os novos códigos de jornada."
+    ]
+   }
+  },
+  {
    "id": "20261127-fim-da-escala-6x1-empregador-domestico-precisa-atualizar-o",
    "titulo": "Fim da escala 6x1: empregador doméstico precisa atualizar o contrato de todos os empregados no eSocial",
    "data": "2026-11-27",
    "hora": "",
    "fonte": "eSocial",
    "link": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregador-domestico-precisa-atualizar-o-contrato-de-todos-os-empregados-no-esocial",
-   "editoria": "Trabalho e eSocial",
+   "editoria": "Escala 6x1",
    "tags": [
+    "Escala 6x1",
     "Trabalho e eSocial"
    ],
    "exp": {
@@ -979,37 +1151,16 @@
    }
   },
   {
-   "id": "20261127-fim-da-escala-6x1-empregadores-devem-informar-as-mudancas",
-   "titulo": "Fim da escala 6x1: empregadores devem informar as mudanças nas jornadas de trabalho no eSocial até 15 de janeiro",
-   "data": "2026-11-27",
-   "hora": "",
-   "fonte": "eSocial",
-   "link": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro",
-   "editoria": "Trabalho e eSocial",
+   "id": "20261126-forum-pix-projeta-avancos-para",
+   "titulo": "Fórum Pix projeta avanços para 2027",
+   "data": "2026-11-26",
+   "hora": "17:45",
+   "fonte": "Banco Central",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21337/noticia",
+   "editoria": "Pix e pagamentos",
    "tags": [
-    "Trabalho e eSocial"
-   ],
-   "exp": {
-    "resumo": "Todas as empresas com funcionários precisam atualizar a jornada de cada empregado no eSocial até 15/01/2027, por causa do fim da escala 6x1.",
-    "explicacao": [
-     "A emenda que acabou com a escala 6x1 começa a valer em 16/12/2026: dois dias de descanso por semana, jornada máxima de 42 horas e nenhuma redução de salário. Daqui a um ano o limite cai para 40 horas.",
-     "O eSocial ganhou novos códigos de jornada. A maioria dos códigos antigos deixa de ser aceita, então todo contrato ativo precisa ser atualizado, mesmo de quem já trabalhava dentro dos novos limites."
-    ],
-    "muda": [
-     "As novas regras valem desde 16/12/2026; o prazo de janeiro é só para informar no eSocial.",
-     "Admissões a partir de 16/12 já usam os novos códigos.",
-     "Escalas e horários precisam ser reorganizados para caber em 42 horas."
-    ],
-    "paraQuem": [
-     "Todas as empresas com empregados",
-     "Departamento pessoal e contadores"
-    ],
-    "quando": "Regras a partir de 16/12/2026; envio ao eSocial até 15/01/2027.",
-    "fazer": [
-     "Peça ao contador ou ao departamento pessoal para revisar todos os contratos.",
-     "Verifique se o sistema de folha já tem os novos códigos de jornada."
-    ]
-   }
+    "Pix e pagamentos"
+   ]
   },
   {
    "id": "20261126-nova-versao-173-de-calculadorartcregimeregular-receita",
@@ -1081,8 +1232,9 @@
    "hora": "",
    "fonte": "Ministério do Trabalho e Emprego",
    "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/mte-debate-impactos-da-inteligencia-artificial-e-da-reducao-da-jornada-na-saude-dos-trabalhadores",
-   "editoria": "Trabalho e eSocial",
+   "editoria": "Escala 6x1",
    "tags": [
+    "Escala 6x1",
     "Trabalho e eSocial"
    ],
    "exp": {
@@ -1233,6 +1385,18 @@
    }
   },
   {
+   "id": "20261116-pix-celebra-6-anos-como-motor-de-inclusao-e-eficiencia",
+   "titulo": "Pix celebra 6 anos como motor de inclusão e eficiência financeira em todo o Brasil",
+   "data": "2026-11-16",
+   "hora": "07:46",
+   "fonte": "Banco Central",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21320/noticia",
+   "editoria": "Pix e pagamentos",
+   "tags": [
+    "Pix e pagamentos"
+   ]
+  },
+  {
    "id": "20261113-cgnfse-informa-ato-conjunto-rfbcgibs-n-72026-atualiza-o",
    "titulo": "CGNFS-e informa: Ato Conjunto RFB/CGIBS nº 7/2026 atualiza o cronograma de obrigatoriedade de emissão da NFS-e para IBS e CBS.",
    "data": "2026-11-13",
@@ -1299,6 +1463,18 @@
      "Peça ao contador para conferir se as mudanças afetam a sua atividade."
     ]
    }
+  },
+  {
+   "id": "20261110-novas-regras-reforcam-seguranca-e-ampliam-uso-do-open",
+   "titulo": "Novas regras reforçam segurança e ampliam uso do Open Finance por clientes pessoas jurídicas",
+   "data": "2026-11-10",
+   "hora": "10:54",
+   "fonte": "Banco Central",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21313/noticia",
+   "editoria": "Pix e pagamentos",
+   "tags": [
+    "Pix e pagamentos"
+   ]
   },
   {
    "id": "20261109-receita-federal-disponibiliza-calculadora-para-apoiar",

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T19:43:04.335Z",
+ "atualizado": "2026-12-10T19:59:11.945Z",
  "aviso": "Lista automática de notícias de fontes oficiais. Só títulos e links; o conteúdo pertence a cada fonte.",
  "assuntos": [
   "CBS e IBS",
@@ -26,9 +26,17 @@
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
-  "Agência Sebrae": "ok: 1 (reforma) / 1 (linha do tempo) de 10"
+  "Agência Sebrae": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
+  "Agência Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
+  "Banco Central (notas)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 17",
+  "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "CFC": "ok: 2 (reforma) / 3 (linha do tempo) de 10",
+  "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30"
  },
- "total": 72,
+ "total": 76,
  "itens": [
   {
    "titulo": "Ajuste fiscal aprovado pela Câmara incorpora regulamentação do Imposto Seletivo",
@@ -75,14 +83,14 @@
    "destaque": false
   },
   {
-   "titulo": "Comissão do Senado aprova Contribuição sobre Bens e Serviços de 10,5% para 2027",
+   "titulo": "Joaquim Bezerra destaca desafios da Reforma Tributária em entrevista à Record",
    "data": "2026-12-09",
-   "fonte": "Agência Senado",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027",
+   "fonte": "Conselho Federal de Contabilidade",
+   "link": "https://cfc.org.br/noticias/joaquim-bezerra-destaca-desafios-da-reforma-tributaria-em-entrevista-a-record/",
    "assuntos": [
-    "CBS e IBS"
+    "Reforma"
    ],
-   "resumo": "Notícia oficial (Agência Senado) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "resumo": "Notícia oficial (Conselho Federal de Contabilidade) sobre a Reforma Tributária. Abra a fonte para ler a íntegra.",
    "destaque": false
   },
   {
@@ -94,6 +102,28 @@
     "Nota fiscal"
    ],
    "resumo": "Nova Nota Técnica publicada para a NF-e/NFC-e. Interessa a quem emite nota: confira com o fornecedor do sistema e com o contador.",
+   "destaque": false
+  },
+  {
+   "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
+   "data": "2026-12-09",
+   "fonte": "Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "Notícia oficial (Agência Brasil) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "destaque": false
+  },
+  {
+   "titulo": "Relatório aprovado no Senado reduz alíquota da CBS e contempla contribuições do CFC",
+   "data": "2026-12-09",
+   "fonte": "Conselho Federal de Contabilidade",
+   "link": "https://cfc.org.br/noticias/relatorio-aprovado-no-senado-reduz-aliquota-da-cbs-e-contempla-contribuicoes-do-cfc/",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "Notícia oficial (Conselho Federal de Contabilidade) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
    "destaque": false
   },
   {
@@ -227,6 +257,17 @@
     "Nota fiscal"
    ],
    "resumo": "Nova Nota Técnica publicada para a NF-e/NFC-e. Interessa a quem emite nota: confira com o fornecedor do sistema e com o contador.",
+   "destaque": false
+  },
+  {
+   "titulo": "Banco Central decreta Liquidação Extrajudicial de Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda (SCMEPP) e de Sociedade de Crédito Direto (SCD)",
+   "data": "2026-12-04",
+   "fonte": "Banco Central",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21344/nota",
+   "assuntos": [
+    "MEI"
+   ],
+   "resumo": "Notícia oficial (Banco Central) sobre MEI. Abra a fonte para ler a íntegra.",
    "destaque": false
   },
   {
@@ -622,6 +663,17 @@
     "Nota fiscal"
    ],
    "resumo": "Notícia oficial (Portal da NFS-e) sobre CBS e IBS e Nota fiscal. Abra a fonte para ler a íntegra.",
+   "destaque": false
+  },
+  {
+   "titulo": "BC passa a divulgar mensalmente indicadores de reajustes salariais negociados",
+   "data": "2026-10-06",
+   "fonte": "Banco Central",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21280/noticia",
+   "assuntos": [
+    "Nota fiscal"
+   ],
+   "resumo": "Notícia oficial (Banco Central) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
    "destaque": false
   },
   {
