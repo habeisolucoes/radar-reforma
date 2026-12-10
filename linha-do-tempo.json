@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T22:27:16.968Z",
+ "atualizado": "2026-12-10T22:43:39.277Z",
  "aviso": "Linha do tempo de notícias oficiais que afetam empresários. Títulos e links das fontes; textos \"habeis\" e \"exp\" são explicações próprias da Hábeis Soluções, escritas com auxílio de IA a partir da fonte oficial. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -113,9 +113,9 @@
   }
  ],
  "fontes": {
-  "Receita Federal": "ok: 4 (reforma) / 7 (linha do tempo) de 45",
+  "Receita Federal": "ok: 3 (reforma) / 6 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 0 (reforma) / 2 (linha do tempo) de 15",
+  "Agência Senado": "ok: 1 (reforma) / 3 (linha do tempo) de 15",
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 12 (linha do tempo) de 20",
@@ -137,8 +137,20 @@
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30"
  },
- "total": 75,
+ "total": 76,
  "itens": [
+  {
+   "id": "20261210-izalci-exalta-trabalha-dos-auditores-independentes-em",
+   "titulo": "Izalci exalta trabalha dos auditores independentes em sessão especial",
+   "data": "2026-12-10",
+   "hora": "19:30",
+   "fonte": "Agência Senado",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/izalci-exalta-trabalha-dos-auditores-independentes-em-sessao-especial",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
   {
    "id": "20261210-politica-nacional-de-incentivo-a-fruticultura-segue-para-o",
    "titulo": "Política nacional de incentivo à fruticultura segue para o Plenário",
@@ -149,7 +161,30 @@
    "editoria": "Agro",
    "tags": [
     "Agro"
-   ]
+   ],
+   "exp": {
+    "resumo": "Uma comissão do Senado aprovou a criação de uma política nacional de apoio a quem produz frutas. O projeto ainda precisa passar pelo Plenário do Senado.",
+    "explicacao": [
+     "A Comissão de Agricultura do Senado aprovou o projeto de lei que cria a Política Nacional de Incentivo à Produção de Frutas. A ideia é dar ao setor um conjunto de regras e ferramentas de apoio, da plantação até a venda, incluindo frutas nativas e produtos feitos a partir delas.",
+     "Entre as ferramentas previstas estão crédito rural em condições melhores, pesquisa, assistência técnica e selos de origem e qualidade. O texto também fala em estimular a agricultura familiar, a exportação e o consumo de frutas em escolas e universidades públicas. Foi aprovado pedido de urgência para acelerar a votação no Plenário."
+    ],
+    "muda": [
+     "Nada muda de imediato: o projeto ainda não virou lei.",
+     "Se aprovado, abre caminho para linhas de crédito e assistência técnica específicas para fruticultores.",
+     "Pode criar selos de origem e qualidade que ajudam na venda e na exportação."
+    ],
+    "paraQuem": [
+     "Produtor rural de frutas",
+     "Agricultura familiar",
+     "Agroindústrias de polpas, sucos e derivados",
+     "Cooperativas"
+    ],
+    "quando": "Pendente: aguarda votação no Plenário do Senado e, depois, sanção. As regras práticas ainda dependerão de regulamentação.",
+    "fazer": [
+     "Acompanhe a votação se você produz ou beneficia frutas.",
+     "Quando virar lei, pergunte ao seu banco ou cooperativa de crédito quais linhas passaram a existir."
+    ]
+   }
   },
   {
    "id": "20261210-comissao-aprova-uso-de-credito-rural-para-pequenas-usinas",
@@ -161,7 +196,30 @@
    "editoria": "Agro",
    "tags": [
     "Agro"
-   ]
+   ],
+   "exp": {
+    "resumo": "Comissão do Senado aprovou projeto que deixa cooperativas da agricultura familiar usarem crédito rural para montar pequenas usinas solares. O texto ainda passa por outra comissão antes de seguir adiante.",
+    "explicacao": [
+     "A Comissão de Agricultura do Senado aprovou uma nova versão de um projeto vindo da Câmara. Ele permite que cooperativas de agricultores familiares atendidos pelo Pronaf (o programa federal de crédito para a agricultura familiar) financiem a construção de pequenas usinas de energia solar com crédito rural.",
+     "O texto também deixa essas cooperativas usarem o FGO, um fundo do governo que serve de garantia para empréstimos, com possibilidade de reservar até R$ 400 milhões para isso. Além disso, cria dois programas: um para sistemas agroflorestais (que misturam árvores e lavoura) e outro de florestas produtivas, ambos dependentes de dinheiro disponível no Orçamento."
+    ],
+    "muda": [
+     "Nada muda de imediato: o projeto ainda está em tramitação.",
+     "Se aprovado, cooperativas da agricultura familiar terão mais facilidade de garantia para financiar energia solar.",
+     "Cria programas de apoio técnico e de crédito para produção que combina árvores e lavoura."
+    ],
+    "paraQuem": [
+     "Cooperativas da agricultura familiar",
+     "Agricultores familiares (Pronaf)",
+     "Assentados, indígenas, quilombolas e comunidades tradicionais",
+     "Empresas de energia solar que atendem o campo"
+    ],
+    "quando": "Pendente: segue para a Comissão de Assuntos Econômicos do Senado; depois ainda depende de votação e sanção.",
+    "fazer": [
+     "Se você participa de uma cooperativa, acompanhe o andamento junto à diretoria.",
+     "Não conte com essa linha de crédito até a lei ser publicada e regulamentada."
+    ]
+   }
   },
   {
    "id": "20261210-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao",
@@ -173,7 +231,31 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
+   ],
+   "exp": {
+    "resumo": "A Câmara aprovou o projeto de ajuste fiscal e colocou dentro dele as regras de cobrança do Imposto Seletivo, que pela proposta começa em fevereiro de 2027. O texto ainda não é a palavra final.",
+    "explicacao": [
+     "O Imposto Seletivo é um tributo novo da Reforma Tributária, pensado para pesar mais sobre produtos que fazem mal à saúde ou ao meio ambiente. As regras de cobrança tinham sido propostas numa medida provisória, e a Câmara incluiu esse conteúdo no projeto de ajuste fiscal para ganhar tempo.",
+     "Ele substitui só em parte o IPI (imposto sobre produtos industrializados): incide sobre bebidas alcoólicas, cigarro e derivados, bebidas açucaradas, carros de passeio, aviões e iates, além de minério, petróleo, gás e loterias. Caminhões de carga ficam de fora, mas picapes não. Em 2027 há reduções temporárias, como desconto para pequenos produtores de bebidas alcoólicas conforme o volume produzido e alíquota zero para ambulâncias e carros funerários."
+    ],
+    "muda": [
+     "Pela proposta, o Imposto Seletivo passa a ser cobrado a partir de 2/02/2027.",
+     "Produtos como armas, perfumes e ar-condicionado deixam de ter IPI e não entram no Seletivo.",
+     "Pequenas cervejarias, vinícolas e destilarias podem ter redução de 10% a 40% no imposto em 2027, conforme o volume.",
+     "Bebidas alcoólicas e fumo pagam em 2027 só o percentual sobre o preço (exceto cigarros, que também pagam valor fixo por maço)."
+    ],
+    "paraQuem": [
+     "Fabricantes e distribuidores de bebidas alcoólicas e açucaradas",
+     "Indústria e comércio de fumo",
+     "Revendas de veículos, embarcações e aeronaves",
+     "Contadores"
+    ],
+    "quando": "Pendente: o texto foi aprovado na Câmara em 9/12/2026 e ainda depende das próximas etapas no Congresso e de sanção. A proposta prevê início da cobrança em 2/02/2027.",
+    "fazer": [
+     "Se você fabrica ou vende os produtos citados, confirme com o contador como fica o preço a partir de 2027.",
+     "Peça ao fornecedor do sistema que acompanhe as regras finais para ajustar o cálculo nas notas."
+    ]
+   }
   },
   {
    "id": "20261210-politica-nacional-de-bioeconomia-vai-tornar-pequenos",
@@ -185,7 +267,30 @@
    "editoria": "MEI e Simples",
    "tags": [
     "MEI e Simples"
-   ]
+   ],
+   "exp": {
+    "resumo": "A Câmara aprovou a Política Nacional de Bioeconomia, que prevê financiamento e incentivos para negócios que usam a biodiversidade de forma sustentável. O texto ainda vai ao Senado.",
+    "explicacao": [
+     "Bioeconomia é o conjunto de negócios que usam recursos naturais renováveis como matéria-prima, como açaí, óleos vegetais, plantas medicinais e insumos para cosméticos. A maior parte desse setor é formada por pequenos negócios.",
+     "O projeto aprovado na Câmara quer que essas empresas deixem de vender só a matéria-prima e passem a processar, criar produtos e marcas próprias. Ele prevê mecanismos de financiamento, apoio a cooperativas, valorização de povos tradicionais e agricultores familiares e permite dar preferência de até 20% a produtos da bioeconomia nas compras do governo."
+    ],
+    "muda": [
+     "Nada muda de imediato: o projeto ainda depende do Senado.",
+     "Se aprovado, negócios da bioeconomia podem ganhar vantagem em licitações públicas.",
+     "Abre espaço para linhas de financiamento e apoio específicas para o setor."
+    ],
+    "paraQuem": [
+     "Pequenos negócios de alimentos, cosméticos e produtos naturais",
+     "Agricultores familiares e cooperativas",
+     "Povos e comunidades tradicionais",
+     "Empresas que vendem para o governo"
+    ],
+    "quando": "Pendente: aprovado na Câmara; aguarda análise do Senado, sanção e regulamentação.",
+    "fazer": [
+     "Se o seu negócio usa insumos da biodiversidade, acompanhe a tramitação.",
+     "Procure o Sebrae da sua região para conhecer programas de apoio já existentes."
+    ]
+   }
   },
   {
    "id": "20261210-cfc-lamenta-o-falecimento-de-bruno-quick-diretor-tecnico-do",
@@ -197,7 +302,25 @@
    "editoria": "MEI e Simples",
    "tags": [
     "MEI e Simples"
-   ]
+   ],
+   "exp": {
+    "resumo": "O Conselho Federal de Contabilidade lamentou a morte de Bruno Quick, diretor técnico do Sebrae, em 9/12/2026. É uma nota de pesar, sem regra nova.",
+    "explicacao": [
+     "Bruno Quick era diretor técnico do Sebrae, a instituição que apoia micro e pequenas empresas no Brasil. Ele trabalhou durante anos na defesa do empreendedorismo e dos pequenos negócios.",
+     "O CFC, órgão que representa os contadores, destacou o papel dele na aproximação entre o Sebrae e a classe contábil. Em setembro, ele havia sido homenageado nos 80 anos do sistema de conselhos de contabilidade."
+    ],
+    "muda": [
+     "Nada muda de imediato: é uma nota de pesar, sem efeito sobre regras ou obrigações."
+    ],
+    "paraQuem": [
+     "Contadores",
+     "Pequenos empresários que acompanham o Sebrae"
+    ],
+    "quando": "Falecimento em 9/12/2026; nota publicada em 10/12/2026. Não há prazo envolvido.",
+    "fazer": [
+     "Nenhuma providência é necessária."
+    ]
+   }
   },
   {
    "id": "20261210-cgibs-e-receita-federal-disponibilizam-nos-ambientes-da",
@@ -209,7 +332,30 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
+   ],
+   "exp": {
+    "resumo": "A DeRE, declaração dos setores com regime específico na Reforma, passou a aceitar desde 10/12/2026 os novos códigos da versão 1.4.0, sem derrubar os antigos. A entrega de novembro vence em 15/12/2026.",
+    "explicacao": [
+     "A DeRE (Declaração de Regimes Específicos) é usada por setores com regras próprias na Reforma Tributária, como bancos, planos de saúde e loterias. Nela, cada conta do plano de contas recebe um código que indica como ela é tratada para IBS e CBS.",
+     "A Receita e o Comitê Gestor do IBS liberaram os códigos da versão 1.4.0, mas os da versão 1.3.0 continuam valendo por enquanto. Quem já entregou com os códigos antigos não precisa reenviar. Para trocar de versão, basta mandar um novo plano de contas antes dos eventos do mês em que quiser começar. O aviso pede para não misturar as duas versões, porque alguns números foram reaproveitados com sentido diferente."
+    ],
+    "muda": [
+     "Os dados de novembro/2026 podem ser entregues com a versão 1.3.0 ou a 1.4.0.",
+     "A versão 1.3.0 será desligada numa data que ainda será anunciada com antecedência.",
+     "Há tabelas de correspondência entre as versões para ajudar na revisão do plano de contas."
+    ],
+    "paraQuem": [
+     "Bancos e instituições financeiras",
+     "Planos de saúde",
+     "Loterias e apostas",
+     "Contadores e desenvolvedores de sistemas desses setores"
+    ],
+    "quando": "Novos códigos aceitos desde 10/12/2026; entrega de novembro até 15/12/2026; fim da versão 1.3.0 ainda sem data.",
+    "fazer": [
+     "Se sua empresa não é desses setores, esta mudança não afeta você diretamente.",
+     "Se for, combine com o contador e o fornecedor do sistema em qual versão o plano de contas será entregue."
+    ]
+   }
   },
   {
    "id": "20261209-reforma-tributaria-senado-aprova-cbs-de-105-para",
@@ -221,7 +367,32 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
+   ],
+   "exp": {
+    "resumo": "O Senado aprovou 10,5% como alíquota de referência da CBS para 2027, abaixo dos 11,3% calculados pelo TCU. O texto segue para promulgação e o percentual será recalculado para 2028.",
+    "explicacao": [
+     "A CBS (Contribuição sobre Bens e Serviços) é o novo tributo federal sobre o consumo que entra no lugar do PIS, da Cofins e de parte do IPI. A alíquota de referência é o percentual padrão, que serve de base: muitos produtos e serviços pagam menos por causa de reduções previstas na Reforma, como cesta básica, saúde e educação.",
+     "Para chegar a 10,5%, o relator mudou duas premissas do cálculo do Tribunal de Contas da União: considerou que haverá menos sonegação e inadimplência com as novas ferramentas e usou só 2024 como ano-base. O Ministério da Fazenda concordou. Segundo o relator, considerando as reduções, a cobrança média na cesta de consumo das famílias fica perto de 7,1%."
+    ],
+    "muda": [
+     "A alíquota padrão da CBS em 2027 será de 10,5%, e não 11,3% como previa o cálculo do TCU.",
+     "O percentual vale só para 2027; para 2028 será recalculado com base na arrecadação real.",
+     "O split payment (imposto separado na hora do pagamento) começa opcional e gradual em 2027, com obrigatoriedade prevista para 2028.",
+     "Famílias de baixa renda do CadÚnico terão devolução de parte dos tributos (cashback)."
+    ],
+    "paraQuem": [
+     "Comércio",
+     "Prestadores de serviço",
+     "Indústria",
+     "Empresas do Lucro Real e Presumido",
+     "Contadores"
+    ],
+    "quando": "Aprovado pelo Senado em 9/12/2026; falta a promulgação pelo Congresso. Vale para 2027.",
+    "fazer": [
+     "Confirme com o contador como a alíquota de 10,5% entra na formação de preços de 2027.",
+     "Peça ao fornecedor do sistema que atualize a alíquota da CBS assim que o texto for promulgado."
+    ]
+   }
   },
   {
    "id": "20261209-joaquim-bezerra-destaca-desafios-da-reforma-tributaria-em",
@@ -233,7 +404,28 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
+   ],
+   "exp": {
+    "resumo": "O presidente do Conselho Federal de Contabilidade falou em entrevista sobre os desafios da Reforma Tributária e pediu que pequenos empresários se preparem desde já. Não há regra nova.",
+    "explicacao": [
+     "Joaquim Bezerra, presidente do CFC (órgão que representa os contadores), deu entrevista a um podcast da Record sobre o efeito da Reforma Tributária nos preços e no bolso da população. Ele se disse otimista, mas lembrou que a mudança exige trabalho em tecnologia, processos e instituições, não só leis.",
+     "Segundo ele, o novo sistema deve deixar mais claro quanto de imposto existe em cada produto ou serviço. O recado principal foi para o pequeno empresário não esperar a reforma começar para se organizar, e contar com o contador no planejamento."
+    ],
+    "muda": [
+     "Nada muda de imediato: é uma entrevista, sem regra nova."
+    ],
+    "paraQuem": [
+     "MEI",
+     "Simples Nacional",
+     "Pequenos empresários em geral",
+     "Contadores"
+    ],
+    "quando": "Entrevista divulgada em 9/12/2026. As mudanças da Reforma começam em 2027.",
+    "fazer": [
+     "Marque uma conversa com seu contador para entender o que a Reforma muda no seu negócio.",
+     "Verifique com o fornecedor do sistema se as notas fiscais já estão preparadas para os novos campos."
+    ]
+   }
   },
   {
    "id": "20261209-relatorio-aprovado-no-senado-reduz-aliquota-da-cbs-e",
@@ -245,7 +437,30 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
+   ],
+   "exp": {
+    "resumo": "O relatório que fixa a CBS de 2027 em 10,5% foi aprovado no Senado, e o Conselho Federal de Contabilidade diz que suas sugestões foram aceitas. O ponto principal é a revisão da estimativa de sonegação usada no cálculo.",
+    "explicacao": [
+     "A CBS é o novo tributo federal sobre o consumo. O relatório do senador Eduardo Braga, aprovado em 9/12/2026 na comissão de economia do Senado, definiu a alíquota de referência de 2027 em 10,5%, abaixo dos 11,3% que o Tribunal de Contas da União havia calculado.",
+     "O CFC, que representa os contadores, tinha pedido em audiência pública mais transparência nos critérios e atenção ao chamado hiato de conformidade, que é a diferença entre o que deveria ser arrecadado e o que de fato entra nos cofres. O relator reduziu essa estimativa de 15,9% para 12,5%, considerando que ferramentas novas, como o split payment (imposto separado na hora do pagamento) e a apuração assistida, devem diminuir perdas."
+    ],
+    "muda": [
+     "A alíquota de referência da CBS para 2027 fica em 10,5%.",
+     "O cálculo passa a considerar menos perdas com sonegação e inadimplência.",
+     "Parlamentares falam que o percentual pode cair mais quando as novas ferramentas estiverem funcionando, mas isso não está definido."
+    ],
+    "paraQuem": [
+     "Comércio",
+     "Prestadores de serviço",
+     "Indústria",
+     "Contadores"
+    ],
+    "quando": "Relatório aprovado em 9/12/2026; vale para 2027, depois da promulgação. Nova alíquota será calculada para 2028.",
+    "fazer": [
+     "Converse com o contador sobre o impacto da alíquota nos preços de 2027.",
+     "Confirme com o fornecedor do sistema a atualização da alíquota quando o texto for promulgado."
+    ]
+   }
   },
   {
    "id": "20261209-brasil-esta-a-um-passo-de-bater-o-recorde-de-abertura-de",
@@ -257,7 +472,28 @@
    "editoria": "MEI e Simples",
    "tags": [
     "MEI e Simples"
-   ]
+   ],
+   "exp": {
+    "resumo": "Levantamento do Sebrae mostra que quase 4,9 milhões de MEI, micro e pequenas empresas foram abertos de janeiro a outubro de 2026, quase o total de 2025 inteiro. É um dado estatístico, sem regra nova.",
+    "explicacao": [
+     "O Sebrae analisou os CNPJs abertos na Receita Federal e concluiu que o Brasil está perto de bater o recorde anual de abertura de pequenos negócios. Só em outubro foram mais de 469 mil, quase 97% de todas as empresas criadas no mês.",
+     "O setor de serviços lidera com folga, seguido pelo comércio. Entre os MEI, as atividades mais procuradas foram entregas, transporte de carga, beleza e publicidade. O presidente do Sebrae citou o programa Prospera MEI, que ampliou o limite de faturamento do microempreendedor e abriu espaço em compras públicas."
+    ],
+    "muda": [
+     "Nada muda de imediato: é um levantamento de números.",
+     "Mostra mais concorrência em serviços como entregas, transporte e beleza."
+    ],
+    "paraQuem": [
+     "MEI",
+     "Micro e pequenas empresas",
+     "Quem pensa em abrir um negócio"
+    ],
+    "quando": "Dados de janeiro a outubro de 2026, divulgados em 9/12/2026.",
+    "fazer": [
+     "Se é MEI, confira com o contador se o novo limite de faturamento se aplica ao seu caso.",
+     "Se vai abrir empresa, avalie com o contador qual enquadramento é mais adequado."
+    ]
+   }
   },
   {
    "id": "20261209-nota-tecnica-2025002-v161",
@@ -269,7 +505,28 @@
    "editoria": "Nota fiscal",
    "tags": [
     "Nota fiscal"
-   ]
+   ],
+   "exp": {
+    "resumo": "Saiu a versão 1.61 da Nota Técnica 2025.002, com novas regras de validação da NF-e para IBS, CBS e Imposto Seletivo. É uma atualização técnica para quem faz sistemas emissores.",
+    "explicacao": [
+     "Notas Técnicas são documentos que explicam como os sistemas devem montar e enviar a nota fiscal eletrônica. A NT 2025.002 trata dos campos da Reforma Tributária na NF-e e na NFC-e.",
+     "A versão 1.61 cria e ajusta regras de validação, que são as checagens automáticas feitas pela Sefaz antes de autorizar a nota. Quem usa sistema de gestão não precisa fazer nada sozinho: o ajuste cabe ao fornecedor do software."
+    ],
+    "muda": [
+     "Novas regras de validação para os campos de IBS, CBS e Imposto Seletivo na NF-e/NFC-e.",
+     "Sistemas emissores precisam ser atualizados para evitar rejeição de notas."
+    ],
+    "paraQuem": [
+     "Desenvolvedores de sistemas emissores de NF-e/NFC-e",
+     "Empresas que emitem nota fiscal de produto",
+     "Contadores"
+    ],
+    "quando": "Publicada em 9/12/2026. As datas de vigência de cada regra estão no próprio documento técnico.",
+    "fazer": [
+     "Pergunte ao fornecedor do sistema se a versão 1.61 já está prevista nas atualizações.",
+     "Mantenha o sistema emissor sempre atualizado."
+    ]
+   }
   },
   {
    "id": "20261209-credito-rural-para-a-agricultura-empresarial-soma-r-1822",
@@ -281,7 +538,30 @@
    "editoria": "Agro",
    "tags": [
     "Agro"
-   ]
+   ],
+   "exp": {
+    "resumo": "Os produtores da agricultura empresarial contrataram R$ 182,2 bilhões em crédito rural de julho a novembro de 2026, 17,3% a menos que no mesmo período da safra anterior. A CPR já responde por quase metade do total.",
+    "explicacao": [
+     "O Ministério da Agricultura divulgou o balanço do crédito rural dos cinco primeiros meses da safra 2026/2027, sem contar o Pronaf (agricultura familiar). O volume caiu em relação ao ano anterior.",
+     "O destaque foi a CPR (Cédula de Produto Rural), um título em que o produtor se compromete a entregar produção ou pagar no futuro em troca de recursos agora. Ela cresceu 3,4% e chegou a 49,1% de tudo o que foi contratado, à frente do custeio tradicional. Ainda há recursos com juros subsidiados disponíveis: foram usados R$ 33,7 bilhões de R$ 97,6 bilhões programados."
+    ],
+    "muda": [
+     "Nada muda de imediato: é um balanço de números, sem regra nova.",
+     "Mostra que a CPR virou a principal forma de financiamento do produtor empresarial.",
+     "Ainda há saldo de crédito com juros equalizados (subsidiados) para esta safra."
+    ],
+    "paraQuem": [
+     "Produtor rural médio e grande",
+     "Produtores do Pronamp",
+     "Cooperativas e revendas de insumos",
+     "Contadores do agro"
+    ],
+    "quando": "Dados de julho a novembro de 2026, divulgados em 9/12/2026.",
+    "fazer": [
+     "Se precisa de crédito, consulte seu banco ou cooperativa sobre o saldo das linhas com juros subsidiados.",
+     "Antes de emitir CPR, avalie com o contador e o assessor financeiro os compromissos assumidos."
+    ]
+   }
   },
   {
    "id": "20261208-empresarios-defendem-mais-um-ano-de-testes-para-nova",
@@ -293,7 +573,30 @@
    "editoria": "Nota fiscal",
    "tags": [
     "Nota fiscal"
-   ]
+   ],
+   "exp": {
+    "resumo": "Em audiência na Câmara, empresários pediram que 2027 também seja um ano de testes para a CBS, alegando falta de regulamentação. A Receita disse que não vai punir quem não tiver sido informado a tempo.",
+    "explicacao": [
+     "A CBS (Contribuição sobre Bens e Serviços) é o tributo federal que começa a valer em 2027 no lugar do PIS e da Cofins. Representantes do comércio e da tecnologia disseram na Comissão de Finanças da Câmara que boa parte das normas ainda não saiu e pediram mais um ano de testes.",
+     "Um representante da Federaminas reclamou da regra que divide em 12 parcelas, ao longo de 2027, o aproveitamento dos créditos do estoque de fim de 2026, o que, segundo ele, faz empresas adiarem compras. A Receita respondeu que vai publicar um ato sobre essa transição dos créditos, que ainda deve editar cerca de 90 atos e que cerca de 80% das empresas já destacam a CBS nas notas."
+    ],
+    "muda": [
+     "Nada muda de imediato: foi um debate, sem decisão nova.",
+     "A Receita prometeu publicar regras sobre a transição dos créditos de PIS/Cofins.",
+     "A Receita afirmou que não vai exigir o que não tiver sido divulgado a tempo."
+    ],
+    "paraQuem": [
+     "Comércio",
+     "Indústria e distribuidores",
+     "Empresas do Lucro Real e Presumido",
+     "Contadores"
+    ],
+    "quando": "Audiência em 8/12/2026. A CBS começa em 2027; novas regras da Receita ainda pendentes. Nova audiência com o secretário da Receita prevista para 16/12/2026.",
+    "fazer": [
+     "Converse com o contador sobre como ficam os créditos do estoque de dezembro antes de mudar sua política de compras.",
+     "Confirme com o fornecedor do sistema se as notas já destacam a CBS."
+    ]
+   }
   },
   {
    "id": "20261208-lula-sanciona-lei-de-renegociacao-de-dividas-rurais-com",
@@ -306,7 +609,30 @@
    "tags": [
     "Crédito e dívidas",
     "Agro"
-   ]
+   ],
+   "exp": {
+    "resumo": "Foi publicada em 8/12/2026 a Lei 15.577, que cria linhas de crédito para renegociar dívidas de produtores rurais atingidos por clima extremo ou queda de preços. Três trechos foram vetados.",
+    "explicacao": [
+     "A nova lei veio de uma medida provisória de julho e permite que produtores e cooperativas com perdas em duas ou mais safras entre 2019 e 2025 (com queda de pelo menos 30% da renda esperada) refinanciem dívidas com juros de 5% a 12% ao ano, conforme o porte. Em regiões da Sudam, Sudene e Sudeco, o percentual mínimo de perda é menor.",
+     "Pelas condições gerais, agricultores familiares do Pronaf podem pegar até R$ 400 mil a 6% ao ano; produtores do Pronamp, até R$ 2 milhões a 9%; e os demais, até R$ 4 milhões a 12%, com até oito anos para pagar e dois de carência. Quem teve perdas maiores tem condições especiais. Foi vetada, entre outros pontos, a inclusão de dívidas feitas por crédito bancário comum, como as Cédulas de Crédito Bancário."
+    ],
+    "muda": [
+     "Produtores com perdas comprovadas podem renegociar dívidas rurais com juros e prazos definidos em lei.",
+     "Laudos técnicos coletivos podem ser usados para comprovar as perdas.",
+     "Dívidas de crédito bancário comum (CCB) ficaram de fora por veto."
+    ],
+    "paraQuem": [
+     "Produtor rural",
+     "Agricultura familiar (Pronaf)",
+     "Médio produtor (Pronamp)",
+     "Cooperativas agropecuárias"
+    ],
+    "quando": "Lei em vigor desde 8/12/2026. Os vetos ainda serão analisados pelo Congresso, que pode mantê-los ou derrubá-los.",
+    "fazer": [
+     "Procure seu banco ou cooperativa para saber se você se enquadra.",
+     "Reúna com o contador ou o técnico agrícola os documentos que comprovam as perdas."
+    ]
+   }
   },
   {
    "id": "20261208-transacao-tributaria-receita-federal-amplia-opcoes-de",
@@ -318,7 +644,29 @@
    "editoria": "Crédito e dívidas",
    "tags": [
     "Crédito e dívidas"
-   ]
+   ],
+   "exp": {
+    "resumo": "A Receita Federal mudou as regras da transação tributária: agora dá para usar créditos ganhos em decisão judicial definitiva para abater débitos negociados, e a via simplificada passou a valer para débitos de R$ 1 milhão a R$ 10 milhões.",
+    "explicacao": [
+     "Transação tributária é um acordo entre a empresa e a Receita para encerrar uma discussão sobre impostos devidos, com condições negociadas. A Portaria RFB 767, de 3/12/2026, mudou as regras para débitos que estão sendo discutidos em processo administrativo na própria Receita.",
+     "A primeira novidade é poder usar créditos que a empresa ganhou na Justiça, em decisão definitiva, para reduzir o valor devido, incluindo multa e juros. A segunda é que débitos entre R$ 1 milhão e R$ 10 milhões passam a poder ser negociados pela modalidade simplificada, que é mais rápida. A Receita também deixou mais claras as regras de análise desses créditos."
+    ],
+    "muda": [
+     "Créditos reconhecidos por decisão judicial definitiva podem abater débitos em transação.",
+     "Débitos em discussão entre R$ 1 milhão e R$ 10 milhões podem usar a transação individual simplificada.",
+     "Regras mais claras para conferir os créditos usados nos acordos."
+    ],
+    "paraQuem": [
+     "Empresas com débitos em discussão administrativa na Receita",
+     "Empresas com créditos ganhos na Justiça",
+     "Contadores e advogados tributaristas"
+    ],
+    "quando": "Regras da Portaria RFB 767, de 3/12/2026, já publicadas.",
+    "fazer": [
+     "Se sua empresa tem débito em discussão na Receita, peça ao contador ou advogado para avaliar se a transação compensa.",
+     "Confirme com o contador se há créditos judiciais que podem ser usados."
+    ]
+   }
   },
   {
    "id": "20261208-reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para",

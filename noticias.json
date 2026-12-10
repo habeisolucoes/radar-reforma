@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T22:27:17.017Z",
+ "atualizado": "2026-12-10T22:43:39.284Z",
  "aviso": "Lista automática de notícias de fontes oficiais. Só títulos e links; o conteúdo pertence a cada fonte.",
  "assuntos": [
   "CBS e IBS",
@@ -12,9 +12,9 @@
   "Pessoa física"
  ],
  "fontes": {
-  "Receita Federal": "ok: 4 (reforma) / 7 (linha do tempo) de 45",
+  "Receita Federal": "ok: 3 (reforma) / 6 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 0 (reforma) / 2 (linha do tempo) de 15",
+  "Agência Senado": "ok: 1 (reforma) / 3 (linha do tempo) de 15",
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 12 (linha do tempo) de 20",
@@ -36,7 +36,7 @@
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30"
  },
- "total": 76,
+ "total": 77,
  "itens": [
   {
    "titulo": "Ajuste fiscal aprovado pela Câmara incorpora regulamentação do Imposto Seletivo",
@@ -58,6 +58,17 @@
     "CBS e IBS"
    ],
    "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "destaque": false
+  },
+  {
+   "titulo": "Izalci exalta trabalha dos auditores independentes em sessão especial",
+   "data": "2026-12-10",
+   "fonte": "Agência Senado",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/izalci-exalta-trabalha-dos-auditores-independentes-em-sessao-especial",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "Notícia oficial (Agência Senado) sobre a Reforma Tributária. Abra a fonte para ler a íntegra.",
    "destaque": false
   },
   {
