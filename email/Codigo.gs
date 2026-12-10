@@ -20,7 +20,9 @@ const CFG = {
   RESPONDER: 'contato@habeis.net',
   ABA: 'Inscritos',
   MAX_ITENS: 8,          // notícias por e-mail (o resto fica no link "ver todas")
-  ESPERA_EXPLICACAO: 2   // dias que uma notícia espera a explicação antes de ir sem ela
+  ESPERA_EXPLICACAO: 2,  // dias que uma notícia espera a explicação antes de ir sem ela
+  AVISO_PARA: 'contato@habeis.net',  // avisos internos de mudanças (só para a Hábeis, nunca para os inscritos)
+  RASCUNHOS: 'https://habeisolucoes.github.io/radar-reforma/rascunhos.json'  // rascunhos do robô jornalista (se existir)
 };
 
 // Onde o sistema ajuda de verdade (só o que o site já afirma). Outras editorias não recebem convite.
@@ -33,7 +35,7 @@ const TEMAS = {
   'Certificado digital': { id: 'certificado', chamada: 'A Hábeis emite e-CNPJ e e-CPF, A1 e A3, com validação por vídeo.' }
 };
 
-const EDITORIAS = ['Reforma Tributária', 'Nota fiscal', 'MEI e Simples', 'Crédito e dívidas', 'Trabalho e eSocial',
+const EDITORIAS = ['Reforma Tributária', 'Nota fiscal', 'MEI e Simples', 'Crédito e dívidas', 'Escala 6x1', 'Trabalho e eSocial',
   'Pix e pagamentos', 'Agro', 'Certificado digital', 'Consumidor e dados'];
 
 const COLUNAS = ['email', 'nome', 'temas', 'status', 'token', 'criadoEm', 'confirmadoEm', 'canceladoEm', 'ultimoEnvio'];
@@ -48,9 +50,10 @@ function configurar() {
   });
   ScriptApp.newTrigger('enviarNovidades').timeBased().everyDays(1).atHour(20).nearMinute(30)
     .inTimezone('America/Sao_Paulo').create();
+  ligarAvisos();
   // As notícias que já estão no ar contam como enviadas: o primeiro e-mail só traz as novas.
   const j = feed_();
-  PropertiesService.getScriptProperties().setProperty('enviados', JSON.stringify(j.itens.map(i => i.id)));
+  PropertiesService.getScriptProperties().setProperty('enviados', JSON.stringify(j.itens.map(i => h_(i.id)).slice(-600)));
   console.log('Pronto. Planilha: ' + SpreadsheetApp.openById(PropertiesService.getScriptProperties().getProperty('planilha')).getUrl());
 }
 
@@ -148,10 +151,10 @@ function enviarNovidades() {
   const props = PropertiesService.getScriptProperties();
   const enviados = JSON.parse(props.getProperty('enviados') || '[]');
   const ja = {};
-  enviados.forEach(id => { ja[id] = true; });
+  enviados.forEach(id => { ja[id] = true; });  // ids antigos (inteiros) ou códigos curtos
   const j = feed_();
   const limite = Date.now() - CFG.ESPERA_EXPLICACAO * 864e5;
-  const novos = j.itens.filter(i => i.id && !ja[i.id] && (i.exp || new Date(i.data + 'T12:00:00-03:00').getTime() < limite));
+  const novos = j.itens.filter(i => i.id && !ja[i.id] && !ja[h_(i.id)] && (i.exp || new Date(i.data + 'T12:00:00-03:00').getTime() < limite));
   if (!novos.length) { console.log('Nada novo.'); return; }
 
   const sh = planilha_();
@@ -174,13 +177,104 @@ function enviarNovidades() {
       console.error('Falha ao enviar para ' + v[0] + ': ' + err);
     }
   }
-  props.setProperty('enviados', JSON.stringify(enviados.concat(novos.map(i => i.id)).slice(-1000)));
+  props.setProperty('enviados', JSON.stringify(enviados.map(x => x.length > 7 ? h_(x) : x).concat(novos.map(i => h_(i.id))).slice(-600)));
   console.log('Enviados: ' + total + (semCota ? ' · sem cota hoje: ' + semCota : ''));
 }
 
 // ---------------------------------------------------------------------------
 // Montagem dos e-mails
 // ---------------------------------------------------------------------------
+// ---------------------------------------------------------------------------
+// Avisos para a Hábeis (contato@habeis.net): um e-mail por rodada, só quando algo mudou.
+// Confere de hora em hora: notícias novas, explicações novas, edição nova do jornal e
+// rascunhos do robô jornalista esperando aprovação. Não manda nada para os inscritos.
+// ---------------------------------------------------------------------------
+function ligarAvisos() {
+  ScriptApp.getProjectTriggers().forEach(t => { if (t.getHandlerFunction() === 'avisarMudancas') ScriptApp.deleteTrigger(t); });
+  ScriptApp.newTrigger('avisarMudancas').timeBased().everyHours(1).create();
+  // o que já está no ar conta como visto: o primeiro aviso só traz o que mudar depois
+  PropertiesService.getScriptProperties().setProperty('aviso_estado', JSON.stringify(estadoAtual_(feed_(), rascunhos_())));
+  console.log('Avisos ligados: ' + CFG.AVISO_PARA + ' recebe um e-mail quando o robô publicar algo novo.');
+}
+
+function desligarAvisos() {
+  ScriptApp.getProjectTriggers().forEach(t => { if (t.getHandlerFunction() === 'avisarMudancas') ScriptApp.deleteTrigger(t); });
+  console.log('Avisos desligados.');
+}
+
+function estadoAtual_(j, r) {
+  return {
+    ids: j.itens.slice(0, 300).map(i => h_(i.id)),
+    exp: j.itens.slice(0, 300).filter(i => i.exp).map(i => h_(i.id)),
+    ed: j.destaque && j.destaque.numero || 0,
+    rasc: r.map(x => h_(x.id || x.link || ''))
+  };
+}
+
+function rascunhos_() {
+  try {
+    const resp = UrlFetchApp.fetch(CFG.RASCUNHOS + '?t=' + Date.now(), { muteHttpExceptions: true });
+    if (resp.getResponseCode() !== 200) return [];
+    const r = JSON.parse(resp.getContentText());
+    const lista = Array.isArray(r) ? r : (r.rascunhos || r.itens || []);
+    return lista.filter(x => x && (x.status || 'pendente') === 'pendente');
+  } catch (e) { return []; }
+}
+
+function avisarMudancas() {
+  const props = PropertiesService.getScriptProperties();
+  let j;
+  try { j = feed_(); } catch (e) { console.log('Feed indisponível agora: ' + e); return; }
+  const r = rascunhos_();
+  const antes = JSON.parse(props.getProperty('aviso_estado') || 'null');
+  const agora = estadoAtual_(j, r);
+  if (!antes) { props.setProperty('aviso_estado', JSON.stringify(agora)); console.log('Estado inicial gravado.'); return; }
+  const viu = {}; antes.ids.forEach(x => { viu[x] = true; });
+  const tinhaExp = {}; (antes.exp || []).forEach(x => { tinhaExp[x] = true; });
+  const tinhaRasc = {}; (antes.rasc || []).forEach(x => { tinhaRasc[x] = true; });
+  const novas = j.itens.slice(0, 300).filter(i => !viu[h_(i.id)]);
+  const explicadas = j.itens.slice(0, 300).filter(i => i.exp && viu[h_(i.id)] && !tinhaExp[h_(i.id)]);
+  const edicaoNova = agora.ed && agora.ed !== antes.ed ? j.destaque : null;
+  const rascNovos = r.filter(x => !tinhaRasc[h_(x.id || x.link || '')]);
+  if (!novas.length && !explicadas.length && !edicaoNova && !rascNovos.length) { props.setProperty('aviso_estado', JSON.stringify(agora)); return; }
+  if (MailApp.getRemainingDailyQuota() < 5) { console.log('Cota de e-mail baixa: aviso fica para a próxima hora.'); return; }
+
+  const linha = (i) => '<li style="margin:0 0 8px"><a href="' + CFG.SITE + '/noticias?n=' + encodeURIComponent(i.id) + '" style="color:#0B0A10;font-weight:700;text-decoration:none">' + esc_(i.titulo) + '</a>' +
+    '<br><span style="font-size:12.5px;color:#8A8496">' + esc_(i.editoria || '') + ' · ' + dataCurta_(i.data) + ' · ' + esc_(i.fonte || '') + ' · <a href="' + esc_(i.link) + '" style="color:#A625D6">fonte</a></span></li>';
+  const bloco = (titulo, itens) => itens.length ? '<h3 style="margin:18px 0 8px;font-size:16px;color:#A625D6">' + titulo + ' (' + itens.length + ')</h3><ul style="margin:0;padding-left:18px;font-size:14.5px;line-height:1.45">' + itens.slice(0, 40).map(linha).join('') + '</ul>' + (itens.length > 40 ? '<p style="font-size:13px;color:#8A8496">… e mais ' + (itens.length - 40) + '.</p>' : '') : '';
+  let corpo = '<p style="margin:0;font-size:15px;color:#2A2533">Aviso interno do robô do Jornal Hábeis: isto entrou no site desde o último aviso.</p>';
+  let texto = 'Aviso interno do robô do Jornal Hábeis.\n\n';
+  const partes = [];
+  if (edicaoNova) {
+    partes.push('edição nº ' + edicaoNova.numero);
+    corpo += '<h3 style="margin:18px 0 8px;font-size:16px;color:#A625D6">Nova edição do Jornal da Reforma</h3><p style="margin:0;font-size:14.5px"><b>Nº ' + esc_(edicaoNova.numero) + ' (' + esc_(edicaoNova.periodo || '') + '):</b> ' + esc_(edicaoNova.manchete || '') + ' <a href="' + CFG.SITE + '/reforma-tributaria" style="color:#A625D6">ver no site</a></p>';
+    texto += 'Nova edição nº ' + edicaoNova.numero + ': ' + (edicaoNova.manchete || '') + '\n\n';
+  }
+  if (novas.length) partes.push(novas.length + (novas.length === 1 ? ' notícia nova' : ' notícias novas'));
+  if (explicadas.length) partes.push(explicadas.length + (explicadas.length === 1 ? ' explicação' : ' explicações'));
+  corpo += bloco('Notícias novas na linha do tempo', novas) + bloco('Notícias que ganharam explicação', explicadas);
+  novas.concat(explicadas).slice(0, 60).forEach(i => { texto += '• ' + i.titulo + '\n  ' + CFG.SITE + '/noticias?n=' + encodeURIComponent(i.id) + '\n'; });
+  if (rascNovos.length) {
+    partes.push(rascNovos.length + (rascNovos.length === 1 ? ' rascunho para aprovar' : ' rascunhos para aprovar'));
+    corpo += '<h3 style="margin:18px 0 8px;font-size:16px;color:#C2410C">Rascunhos do robô jornalista esperando aprovação (' + rascNovos.length + ')</h3><ul style="margin:0;padding-left:18px;font-size:14.5px;line-height:1.45">' +
+      rascNovos.slice(0, 30).map(x => '<li style="margin:0 0 6px">' + esc_(x.titulo || x.id || x.link) + (x.link ? ' · <a href="' + esc_(x.link) + '" style="color:#A625D6">fonte</a>' : '') + '</li>').join('') + '</ul>' +
+      '<p style="margin:8px 0 0;font-size:14px;color:#2A2533">Para aprovar: peça ao Claude "aprove os rascunhos do jornal" (ou rode <code>node aprovar.mjs</code> no repositório radar-reforma). Nada vai ao site sem a sua aprovação enquanto o modo rascunho estiver ligado.</p>';
+    texto += '\nRascunhos esperando aprovação: ' + rascNovos.length + '. Para aprovar, peça ao Claude "aprove os rascunhos do jornal".\n';
+  }
+  corpo += '<p style="margin:18px 0 0;font-size:12.5px;color:#8A8496">Você recebe este aviso porque os avisos internos estão ligados no robô (Apps Script "Jornal Hábeis por e-mail"). Para parar, rode a função desligarAvisos. Os inscritos não recebem este e-mail.</p>';
+  const assunto = '[Aviso interno] Jornal Hábeis: ' + partes.join(', ');
+  MailApp.sendEmail(CFG.AVISO_PARA, assunto, texto + rodapeTexto_(), { htmlBody: moldura_(corpo, ''), name: 'Robô do Jornal Hábeis' });
+  props.setProperty('aviso_estado', JSON.stringify(agora));
+  console.log('Aviso enviado: ' + assunto);
+}
+
+// código curto de um id (cabe nas propriedades do script, que aceitam ~9 KB por valor)
+function h_(s) {
+  let x = 5381; s = String(s || '');
+  for (let k = 0; k < s.length; k++) x = ((x * 33) ^ s.charCodeAt(k)) >>> 0;
+  return x.toString(36);
+}
+
 function montarEmail_(nome, itens, token) {
   const lista = itens.slice(0, CFG.MAX_ITENS);
   const resto = itens.length - lista.length;
