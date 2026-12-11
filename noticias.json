@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T13:54:15.647Z",
+ "atualizado": "2026-12-11T16:44:00.707Z",
  "aviso": "Lista automática de notícias de fontes oficiais. Só títulos e links; o conteúdo pertence a cada fonte.",
  "assuntos": [
   "CBS e IBS",
@@ -14,11 +14,11 @@
  "fontes": {
   "Receita Federal": "ok: 3 (reforma) / 6 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 1 (reforma) / 1 (linha do tempo) de 15",
+  "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "Comitê Gestor do IBS": "ok: 20 (reforma) / 12 (linha do tempo) de 20",
-  "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
+  "Agência Câmara (últimas)": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
+  "Comitê Gestor do IBS": "erro: fetch failed",
+  "Portal da NF-e": "erro: fetch failed",
   "Portal da NFS-e": "ok: 16 (reforma) / 10 (linha do tempo) de 30",
   "Receita no GitHub": "ok: 9 (reforma) / 9 (linha do tempo) de 9",
   "Ministério da Fazenda": "ok: 3 (reforma) / 4 (linha do tempo) de 30",
@@ -29,10 +29,10 @@
   "Agência Sebrae": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Agência Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
-  "Banco Central (notas)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Banco Central (notas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 17",
   "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "CFC": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
+  "CFC": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30"
  },
