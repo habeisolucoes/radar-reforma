@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T22:43:39.284Z",
+ "atualizado": "2026-12-11T10:51:57.923Z",
  "aviso": "Lista automática de notícias de fontes oficiais. Só títulos e links; o conteúdo pertence a cada fonte.",
  "assuntos": [
   "CBS e IBS",
@@ -16,7 +16,7 @@
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "ok: 1 (reforma) / 3 (linha do tempo) de 15",
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
+  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 12 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 16 (reforma) / 10 (linha do tempo) de 30",
@@ -61,7 +61,7 @@
    "destaque": false
   },
   {
-   "titulo": "Izalci exalta trabalha dos auditores independentes em sessão especial",
+   "titulo": "Izalci exalta trabalho dos auditores independentes em sessão especial",
    "data": "2026-12-10",
    "fonte": "Agência Senado",
    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/izalci-exalta-trabalha-dos-auditores-independentes-em-sessao-especial",

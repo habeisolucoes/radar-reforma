@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T22:43:39.277Z",
+ "atualizado": "2026-12-11T10:51:57.914Z",
  "aviso": "Linha do tempo de notícias oficiais que afetam empresários. Títulos e links das fontes; textos \"habeis\" e \"exp\" são explicações próprias da Hábeis Soluções, escritas com auxílio de IA a partir da fonte oficial. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,7 +84,7 @@
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 10
+   "n": 8
   },
   {
    "tema": "Nota fiscal",
@@ -99,7 +99,7 @@
   {
    "tema": "Crédito para empresas",
    "q": "crédito",
-   "n": 4
+   "n": 3
   },
   {
    "tema": "Simples Nacional",
@@ -117,7 +117,7 @@
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "ok: 1 (reforma) / 3 (linha do tempo) de 15",
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
+  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 12 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 16 (reforma) / 10 (linha do tempo) de 30",
@@ -140,8 +140,8 @@
  "total": 76,
  "itens": [
   {
-   "id": "20261210-izalci-exalta-trabalha-dos-auditores-independentes-em",
-   "titulo": "Izalci exalta trabalha dos auditores independentes em sessão especial",
+   "id": "20261210-izalci-exalta-trabalho-dos-auditores-independentes-em",
+   "titulo": "Izalci exalta trabalho dos auditores independentes em sessão especial",
    "data": "2026-12-10",
    "hora": "19:30",
    "fonte": "Agência Senado",
@@ -2345,6 +2345,7 @@
   }
  ],
  "apelidos": {
+  "20261210-izalci-exalta-trabalha-dos-auditores-independentes-em": "20261210-izalci-exalta-trabalho-dos-auditores-independentes-em",
   "20261204-ambiente-de-producao-beta-da-dere-passa-a-receber-os": "20261204-bancos-planos-de-saude-e-loterias-comecam-a-enviar-a",
   "20261204-novas-versoes-das-notas-tecnicas-da": "20261206-novas-versoes-das-notas-tecnicas-da",
   "20261204-reforma-tributaria-376-mil-pedidos-de-pequenos-negocios": "20261204-simples-nacional-376-mil-pedidos-aceitos-para",
