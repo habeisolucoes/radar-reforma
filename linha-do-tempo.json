@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T12:13:45.467Z",
+ "atualizado": "2026-12-11T13:54:15.634Z",
  "aviso": "Linha do tempo de notícias oficiais que afetam empresários. Títulos e links das fontes; textos \"habeis\" e \"exp\" são explicações próprias da Hábeis Soluções, escritas com auxílio de IA a partir da fonte oficial. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -115,7 +115,7 @@
  "fontes": {
   "Receita Federal": "ok: 3 (reforma) / 6 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 1 (reforma) / 2 (linha do tempo) de 15",
+  "Agência Senado": "ok: 1 (reforma) / 1 (linha do tempo) de 15",
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 12 (linha do tempo) de 20",
@@ -127,7 +127,7 @@
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
-  "Agência Sebrae": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
+  "Agência Sebrae": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Agência Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
@@ -137,8 +137,32 @@
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30"
  },
- "total": 76,
+ "total": 78,
  "itens": [
+  {
+   "id": "20261211-a-voz-de-milhoes-escreve-um-novo-capitulo-na",
+   "titulo": "A voz de milhões escreve um novo capítulo na Constituição",
+   "data": "2026-12-11",
+   "hora": "09:32",
+   "fonte": "Agência Sebrae",
+   "link": "https://agenciasebrae.com.br/cultura-empreendedora/a-voz-de-milhoes-escreve-um-novo-capitulo-na-constituicao/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ]
+  },
+  {
+   "id": "20261211-bioeconomia-80-produtos-brasileiros-chegam-a",
+   "titulo": "Bioeconomia: 80 produtos brasileiros chegam à China",
+   "data": "2026-12-11",
+   "hora": "09:31",
+   "fonte": "Agência Sebrae",
+   "link": "https://agenciasebrae.com.br/inovacao-e-tecnologia/bioeconomia-80-produtos-brasileiros-chegam-a-china/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ]
+  },
   {
    "id": "20261210-izalci-exalta-trabalho-dos-auditores-independentes-em",
    "titulo": "Izalci exalta trabalho dos auditores independentes em sessão especial",
