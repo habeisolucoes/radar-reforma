@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T22:18:08.782Z",
+ "atualizado": "2026-12-11T22:44:15.771Z",
  "aviso": "Linha do tempo de notícias oficiais que afetam empresários. Títulos e links das fontes; textos \"habeis\" e \"exp\" são explicações próprias da Hábeis Soluções, escritas com auxílio de IA a partir da fonte oficial. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -161,7 +161,29 @@
    "editoria": "Agro",
    "tags": [
     "Agro"
-   ]
+   ],
+   "exp": {
+    "resumo": "Uma comissão da Câmara aprovou projeto que facilita a justiça gratuita para produtores rurais em processos sobre dívidas do crédito rural. Ainda não é lei.",
+    "explicacao": [
+     "A Comissão de Agricultura da Câmara aprovou o PL 1917/26. Ele trata de processos em que o produtor discute crédito rural: prorrogação, renegociação, revisão de contrato e defesa em cobrança.",
+     "Pelo texto, se houver quebra de safra ou calamidade no município do imóvel, presume-se que o produtor não pode pagar as custas. O juiz deve olhar o caixa real do produtor. Se negar a gratuidade total, as custas ficam limitadas a 1% do valor da causa, pagas no fim do processo."
+    ],
+    "muda": [
+     "Não, por enquanto nada muda: o projeto ainda está em tramitação.",
+     "Se virar lei, produtores rurais em dificuldade terão mais facilidade para entrar na Justiça sem pagar custas.",
+     "Se a gratuidade total for negada, as custas teriam teto de 1% do valor da causa."
+    ],
+    "paraQuem": [
+     "Produtor rural (pessoa física ou empresa)",
+     "Quem tem dívida de crédito rural",
+     "Advogados"
+    ],
+    "quando": "Pendente. Ainda passa pelas comissões de Finanças e Tributação e de Constituição e Justiça da Câmara e depois pelo Senado.",
+    "fazer": [
+     "Se você tem dívida rural em discussão, converse com o seu advogado sobre a situação atual.",
+     "Acompanhe a tramitação: a regra só vale depois de aprovada e sancionada."
+    ]
+   }
   },
   {
    "id": "20261211-a-voz-de-milhoes-escreve-um-novo-capitulo-na",
@@ -185,7 +207,26 @@
    "editoria": "MEI e Simples",
    "tags": [
     "MEI e Simples"
-   ]
+   ],
+   "exp": {
+    "resumo": "Sebrae e Embratur levam cerca de 80 produtos de pequenos negócios da Amazônia e do Pantanal a uma missão comercial em Xangai, de 14 a 18 de dezembro de 2026.",
+    "explicacao": [
+     "Sebrae e Embratur (agência que promove o turismo do Brasil no exterior) vão participar de uma missão comercial em Xangai, na China. A delegação leva cerca de 80 produtos de pequenos negócios da Amazônia e do Pantanal.",
+     "Em 15 de dezembro haverá um encontro de negócios sobre bioeconomia, que é a produção a partir de recursos naturais de forma sustentável. A ideia é aproximar esses produtores de compradores e plataformas chinesas."
+    ],
+    "muda": [
+     "Não, nada muda de imediato: é um evento de promoção comercial, sem regra nova.",
+     "Pode abrir portas para pequenos negócios da bioeconomia que querem exportar."
+    ],
+    "paraQuem": [
+     "Pequenos negócios da Amazônia e do Pantanal",
+     "Empresas que pensam em exportar"
+    ],
+    "quando": "Missão de 14 a 18 de dezembro de 2026, em Xangai.",
+    "fazer": [
+     "Se você produz itens da bioeconomia e quer exportar, procure o Sebrae do seu estado para saber dos programas de exportação."
+    ]
+   }
   },
   {
    "id": "20261210-izalci-exalta-trabalho-dos-auditores-independentes-em",
@@ -197,7 +238,25 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
+   ],
+   "exp": {
+    "resumo": "O Senado fez sessão especial pelos 55 anos do Ibracon e 80 anos do CFC. Foi uma homenagem, sem regra nova.",
+    "explicacao": [
+     "Em 10/12/2026, o Senado homenageou o Ibracon (instituto dos auditores independentes) e o CFC (Conselho Federal de Contabilidade). A sessão foi pedida pelo senador Izalci Lucas.",
+     "Os convidados falaram de inteligência artificial, tecnologia, sustentabilidade e reforma tributária. O CFC pediu mais contadores em órgãos reguladores e contabilidade de custos nos governos."
+    ],
+    "muda": [
+     "Não, nada muda de imediato: foi uma sessão de homenagem e debate."
+    ],
+    "paraQuem": [
+     "Contadores",
+     "Auditores"
+    ],
+    "quando": "Sessão realizada em 10/12/2026. Não há prazo nem regra nova.",
+    "fazer": [
+     "Nenhuma ação necessária."
+    ]
+   }
   },
   {
    "id": "20261210-politica-nacional-de-incentivo-a-fruticultura-segue-para-o",
@@ -728,7 +787,30 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
+   ],
+   "exp": {
+    "resumo": "A CAE do Senado adiou para 9/12 a análise da alíquota da CBS de 2027. O TCU sugeriu 11,3%. Se o Senado não votar até 22/12, essa taxa vale provisoriamente em 2027.",
+    "explicacao": [
+     "A CBS é o novo imposto federal que substitui PIS, Cofins e IPI. O TCU (tribunal que fiscaliza as contas do governo) calculou uma alíquota de 11,3% para 2027. Cabe ao Senado aprovar esse número.",
+     "Na CAE (Comissão de Assuntos Econômicos do Senado), o relator Eduardo Braga pediu mais tempo para conversar com o Ministério da Fazenda. Ele disse achar a alíquota alta. A análise passou de 8 para 9 de dezembro."
+    ],
+    "muda": [
+     "Não, ainda não: a alíquota da CBS de 2027 segue pendente de votação no Senado.",
+     "Se o Senado não votar até 22 de dezembro, os 11,3% sugeridos pelo TCU passam a valer provisoriamente.",
+     "A cobrança da CBS começa em 2027 de qualquer forma."
+    ],
+    "paraQuem": [
+     "Todas as empresas",
+     "Comércio",
+     "Prestadores de serviço",
+     "Contadores"
+    ],
+    "quando": "Pendente. Relatório na CAE marcado para 9/12/2026. Prazo do Senado: 22/12/2026.",
+    "fazer": [
+     "Acompanhe a decisão do Senado nos próximos dias.",
+     "Confirme com o seu contador como a alíquota final afeta seus preços em 2027."
+    ]
+   }
   },
   {
    "id": "20261208-comissao-debate-desafios-para-implementacao-da-reforma",
@@ -740,7 +822,27 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
+   ],
+   "exp": {
+    "resumo": "A Comissão de Finanças da Câmara fez audiência pública em 8/12 sobre as dificuldades para colocar a reforma tributária em prática. Foi um debate, sem regra nova.",
+    "explicacao": [
+     "A Comissão de Finanças e Tributação da Câmara reuniu convidados para discutir a reforma tributária do consumo. A preocupação é a chegada da CBS (novo imposto federal) em 2027.",
+     "Os temas foram prazos de adaptação, regras ainda não definidas, limites dos sistemas de cálculo e o impacto nas micro e pequenas empresas, principalmente as do Simples Nacional."
+    ],
+    "muda": [
+     "Não, nada muda de imediato: foi uma audiência de debate."
+    ],
+    "paraQuem": [
+     "Simples Nacional",
+     "Micro e pequenas empresas",
+     "Contadores"
+    ],
+    "quando": "Audiência em 8/12/2026. A CBS começa em 2027.",
+    "fazer": [
+     "Use o fim do ano para conversar com o seu contador sobre a preparação para 2027.",
+     "Pergunte ao fornecedor do seu sistema se ele já está pronto para a CBS."
+    ]
+   }
   },
   {
    "id": "20261208-na-7-edicao-da-aconcarf-itinerante-cgibs-debate-contencioso",
@@ -752,7 +854,26 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
+   ],
+   "exp": {
+    "resumo": "O Comitê Gestor do IBS participou de um debate sobre como vão funcionar os julgamentos de disputas do IBS e da CBS. Foi um evento, sem regra nova.",
+    "explicacao": [
+     "O CGIBS (Comitê Gestor do IBS, que vai administrar o novo imposto de estados e municípios) participou de um painel em São Paulo, em 8/12/2026. O tema foi o contencioso: os julgamentos quando a empresa discorda de uma cobrança.",
+     "Foi dito que a estrutura de julgamento do IBS ainda está sendo montada. Ela precisa conciliar 27 estados e mais de 5,5 mil municípios. Também se falou em harmonizar as decisões com as da CBS (novo imposto federal)."
+    ],
+    "muda": [
+     "Não, nada muda de imediato: foi um debate sobre algo ainda em construção."
+    ],
+    "paraQuem": [
+     "Contadores",
+     "Advogados tributaristas",
+     "Empresas em geral"
+    ],
+    "quando": "Evento em 8/12/2026. Regras do julgamento do IBS ainda não definidas por completo.",
+    "fazer": [
+     "Nenhuma ação necessária agora."
+    ]
+   }
   },
   {
    "id": "20261208-releases-1-2-e-3-da-nota-tecnica-009-sao-disponibilizadas",
@@ -764,7 +885,29 @@
    "editoria": "Nota fiscal",
    "tags": [
     "Nota fiscal"
-   ]
+   ],
+   "exp": {
+    "resumo": "A plataforma nacional da NFS-e colocou em produção, em 8/12/2026, as atualizações da Nota Técnica 009. É uma mudança técnica para quem faz sistemas emissores.",
+    "explicacao": [
+     "A NFS-e é a nota fiscal de serviço. A plataforma nacional ativou três pacotes de mudanças técnicas (as releases 1, 2 e 3 da Nota Técnica 009), ligados às regras da reforma tributária.",
+     "Os novos endereços de envio aceitam só o novo layout (versão 1.02). Os endereços antigos continuam funcionando por enquanto. A data para desligá-los ainda não foi definida."
+    ],
+    "muda": [
+     "Não, para quem emite pelo emissor web nacional quase nada muda: a atualização é técnica.",
+     "Quem usa sistema próprio precisa que o fornecedor adapte o envio ao novo layout.",
+     "O layout antigo segue aceito por um período de transição."
+    ],
+    "paraQuem": [
+     "Prestadores de serviço",
+     "Desenvolvedores de sistemas",
+     "Prefeituras",
+     "Contadores"
+    ],
+    "quando": "Em produção desde 8/12/2026. Fim do layout antigo: ainda não definido.",
+    "fazer": [
+     "Se você emite NFS-e por sistema próprio, confirme com o fornecedor se ele já usa a versão 1.02."
+    ]
+   }
   },
   {
    "id": "20261208-receita-federal-reune-influenciadores-digitais-para",
@@ -776,7 +919,29 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
+   ],
+   "exp": {
+    "resumo": "A Receita Federal reuniu influenciadores digitais para explicar a reforma tributária, que começa em 1º de janeiro de 2027. Foi um evento de divulgação, sem regra nova.",
+    "explicacao": [
+     "Em 7/12/2026, o secretário da Receita, Robinson Barreirinhas, e a equipe da Fazenda explicaram a reforma a influenciadores. O objetivo foi combater informação errada.",
+     "Foram lembrados pontos já previstos em lei. Um deles é o cashback: devolução de imposto para famílias do CadÚnico (cadastro de programas sociais). Outro é o prazo para a Receita devolver créditos às empresas. A Receita disse que, até agora, está só orientando, sem multar."
+    ],
+    "muda": [
+     "Não, nada muda de imediato: o evento só explicou regras que já existem.",
+     "A reforma começa a valer em 1º de janeiro de 2027.",
+     "Pela lei, a Receita tem 30, 60 ou 180 dias para analisar pedidos de devolução de créditos."
+    ],
+    "paraQuem": [
+     "Todas as empresas",
+     "Consumidores",
+     "Contadores"
+    ],
+    "quando": "Reforma em vigor a partir de 1º/01/2027 (Lei Complementar 214/2025).",
+    "fazer": [
+     "Prefira informações de fontes oficiais e desconfie de boatos nas redes.",
+     "Confirme com o seu contador o que muda para a sua empresa em 2027."
+    ]
+   }
   },
   {
    "id": "20261207-nota-fiscal-de-servico-nacional-ganha-novo-modelo-em",
@@ -789,7 +954,31 @@
    "tags": [
     "Reforma Tributária",
     "Nota fiscal"
-   ]
+   ],
+   "exp": {
+    "resumo": "A nota fiscal de serviço nacional (NFS-e) ganhou novo modelo em dezembro de 2026, com campos para o IBS e a CBS. Até o fim de 2026, notas sem esses dados não são rejeitadas.",
+    "explicacao": [
+     "A NFS-e nacional mudou para se adaptar à reforma tributária. Ela agora tem campos para o IBS (novo imposto de estados e municípios) e a CBS (novo imposto federal). Também ganhou campos para aluguel de bens e operações de condomínio.",
+     "Quem emite pelo portal nacional não precisa calcular esses impostos: uma calculadora oficial faz a conta. Quem usa programa próprio depende da atualização feita pelo fornecedor."
+    ],
+    "muda": [
+     "Sim, para quem emite nota de serviço: a nota passa a ter campos de IBS e CBS.",
+     "Até o fim de 2026, a nota sem esses dados não é rejeitada, mas a falta pode ser vista como irregularidade.",
+     "Locadores e condomínios ganharam campos próprios na nota."
+    ],
+    "paraQuem": [
+     "MEI",
+     "Simples Nacional",
+     "Prestadores de serviço",
+     "Locadores e condomínios",
+     "Contadores"
+    ],
+    "quando": "Novo modelo em vigor desde dezembro de 2026. Preenchimento completo esperado para 2027.",
+    "fazer": [
+     "Se usa sistema próprio, confirme com o fornecedor se ele já preenche IBS e CBS.",
+     "Confirme com o seu contador como preencher as notas a partir de janeiro de 2027."
+    ]
+   }
   },
   {
    "id": "20261207-comissao-aprova-incentivo-a-feiras-livres-para-agricultores",
@@ -801,7 +990,27 @@
    "editoria": "Agro",
    "tags": [
     "Agro"
-   ]
+   ],
+   "exp": {
+    "resumo": "Uma comissão da Câmara aprovou projeto que cria uma política nacional de apoio a feiras livres de agricultores familiares. Ainda não é lei.",
+    "explicacao": [
+     "A Comissão de Agricultura da Câmara aprovou o PL 1540/2026. Ele cria uma política para incentivar feiras livres de agricultores familiares e pequenos produtores rurais.",
+     "O texto prevê capacitação, assistência técnica, apoio para montar e modernizar feiras e incentivo a cooperativas e ferramentas digitais. A União poderá ajudar estados e municípios, inclusive com licenças mais simples e taxas menores."
+    ],
+    "muda": [
+     "Não, por enquanto nada muda: o projeto ainda está em tramitação.",
+     "Se virar lei, pode haver mais apoio do governo para quem vende em feiras."
+    ],
+    "paraQuem": [
+     "Agricultor familiar",
+     "Pequeno produtor rural",
+     "Feirantes"
+    ],
+    "quando": "Pendente. Ainda passa pela Comissão de Constituição e Justiça e depois pelo Senado.",
+    "fazer": [
+     "Acompanhe a tramitação; nada precisa ser feito agora."
+    ]
+   }
   },
   {
    "id": "20261207-nota-tecnica-2026011-v100-eventos",
@@ -813,7 +1022,27 @@
    "editoria": "Nota fiscal",
    "tags": [
     "Nota fiscal"
-   ]
+   ],
+   "exp": {
+    "resumo": "Nota técnica de 7/12/2026 que define os eventos da reforma tributária na NF-e e na NFC-e. É uma atualização técnica para quem faz sistemas emissores.",
+    "explicacao": [
+     "NF-e é a nota fiscal de produtos e NFC-e é a nota do consumidor, usada no varejo. Esta nota técnica descreve os novos eventos ligados à reforma tributária. Evento é um registro enviado depois da nota, ligado a ela.",
+     "É um documento para programadores. Os prazos de teste e de uso obrigatório não aparecem na listagem do portal."
+    ],
+    "muda": [
+     "Não, para quem só emite notas nada muda diretamente: quem precisa se adaptar é o fornecedor do sistema.",
+     "Os sistemas emissores vão precisar enviar esses novos eventos."
+    ],
+    "paraQuem": [
+     "Desenvolvedores de sistemas",
+     "Comércio e indústria (de forma indireta)",
+     "Contadores"
+    ],
+    "quando": "Publicada em 7/12/2026. Prazos de implantação: ainda não informados na listagem.",
+    "fazer": [
+     "Pergunte ao fornecedor do seu sistema se ele está acompanhando as notas técnicas da reforma."
+    ]
+   }
   },
   {
    "id": "20261207-mte-orienta-trabalhadores-e-empregadores-de-tupancireta",
@@ -825,7 +1054,27 @@
    "editoria": "Trabalho e eSocial",
    "tags": [
     "Trabalho e eSocial"
-   ]
+   ],
+   "exp": {
+    "resumo": "O Ministério do Trabalho orientou Tupanciretã (RS), atingida por tempestade em 20/11, sobre o saque do FGTS por calamidade e outras ajudas. Vale só para quem é desse município.",
+    "explicacao": [
+     "A tempestade de 20/11 destruiu grande parte de Tupanciretã, no Rio Grande do Sul. O MTE (Ministério do Trabalho e Emprego) se reuniu com a prefeitura e o governo gaúcho para explicar as ajudas disponíveis.",
+     "Trabalhadores da cidade podem pedir o Saque Calamidade do FGTS pelo aplicativo, até 19/02/2027, com teto de R$ 6.220 por conta. Empresas podem, com acordo com o sindicato, suspender contratos por até cinco meses, e o trabalhador recebe uma bolsa parecida com o seguro-desemprego."
+    ],
+    "muda": [
+     "Sim, só para trabalhadores e empresas de Tupanciretã (RS): há saque do FGTS e bolsa para contratos suspensos.",
+     "Para quem é de outros municípios, nada muda."
+    ],
+    "paraQuem": [
+     "Empregadores de Tupanciretã (RS)",
+     "Trabalhadores de Tupanciretã (RS)"
+    ],
+    "quando": "Saque Calamidade do FGTS aberto até 19/02/2027.",
+    "fazer": [
+     "Se você é de Tupanciretã, confira as regras no aplicativo do FGTS.",
+     "Empresas da cidade: confirmem com o contador e o sindicato antes de suspender contratos."
+    ]
+   }
   },
   {
    "id": "20261207-mapa-mgi-e-sistema-cna-firmam-parceria-para-ampliar-acesso",
@@ -837,7 +1086,26 @@
    "editoria": "Agro",
    "tags": [
     "Agro"
-   ]
+   ],
+   "exp": {
+    "resumo": "Governo federal e CNA assinaram acordo para ajudar produtores rurais a usar a ferramenta Meu Imóvel Rural. Nada muda de imediato.",
+    "explicacao": [
+     "Em 7/12/2026, o Ministério da Agricultura, o Ministério da Gestão, a CNA (confederação dos produtores rurais) e o Senar assinaram um acordo de cooperação.",
+     "O objetivo é divulgar a ferramenta Meu Imóvel Rural, que reúne dados e documentos do imóvel em bases do governo. O acordo também prevê apoio para o produtor atualizar o CAR (Cadastro Ambiental Rural)."
+    ],
+    "muda": [
+     "Não, nada muda de imediato: o acordo trata de divulgação e orientação.",
+     "Produtores devem ter mais apoio para usar a ferramenta e atualizar o CAR."
+    ],
+    "paraQuem": [
+     "Produtor rural",
+     "Pequeno produtor"
+    ],
+    "quando": "Acordo assinado em 7/12/2026. Prazos de execução: ainda não definidos.",
+    "fazer": [
+     "Procure o sindicato rural ou o Senar da sua região se precisar de ajuda com o CAR."
+    ]
+   }
   },
   {
    "id": "20261206-novas-versoes-das-notas-tecnicas-da",
