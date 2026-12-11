@@ -45,15 +45,17 @@
   ]
  },
  "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-376-mil-pedidos-de-pequenos-negocios-pelo-simples-nacional-foram-aceitos/": {
-  "resumo": "A Receita aceitou 376 mil pedidos de entrada no Simples Nacional para 2027. Quem fez alguma opção sobre como pagar IBS e CBS ainda pode desistir até 20/12/2026.",
+  "resumo": "A Receita aceitou 376 mil pedidos de entrada no Simples Nacional para 2027. Quem escolheu pagar IBS e CBS por fora ainda pode desistir até 20/12/2026.",
   "explicacao": [
-   "Das 657 mil empresas que pediram para entrar no Simples Nacional, cerca de 6 em cada 10 foram aceitas e passam a valer a partir de 1º/01/2027, junto com a Reforma Tributária. Mais de 1 milhão de pedidos de opção pelo regime regular de IBS e CBS também foram aceitos.",
-   "A diferença está na forma de pagar os novos tributos: no Simples, IBS e CBS vêm na mesma guia (DAS); no regime regular, são calculados e pagos à parte. A escolha vale por seis meses, e em março de 2027 será possível escolher de novo para o segundo semestre."
+   "657 mil empresas pediram para entrar no Simples. Cerca de 6 em cada 10 foram aceitas e entram em 1º/01/2027.",
+   "Também foram aceitos mais de 1 milhão de pedidos para pagar IBS e CBS por fora do Simples (regime regular).",
+   "A diferença: no Simples, IBS e CBS vêm na mesma guia (DAS). No regime regular, são calculados e pagos à parte.",
+   "A escolha vale por seis meses. Em março de 2027 dá para escolher de novo para o segundo semestre."
   ],
   "muda": [
-   "Quem foi aceito começa 2027 no Simples Nacional.",
-   "O cancelamento da opção pode ser feito até 20/12/2026 e não pode ser desfeito depois.",
-   "Quem já está no Simples continua automaticamente, se não foi excluído."
+   "Sim, para micro e pequenas empresas que pediram para entrar no Simples ou mudaram a forma de pagar IBS e CBS.",
+   "Desistir da opção: até 20/12/2026. Depois não dá para voltar atrás.",
+   "Quem já está no Simples continua, se não foi excluído."
   ],
   "paraQuem": [
    "Microempresas e empresas de pequeno porte",
@@ -618,14 +620,15 @@
   ]
  },
  "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-esclarece-regras-sobre-perdao-de-dividas-tributarias-para-meis": {
-  "resumo": "As dívidas da contribuição mensal do MEI vencidas até 13/10/2026 serão perdoadas automaticamente a partir de 1º/01/2027. Para manter o perdão, é preciso pagar em dia daqui para frente.",
+  "resumo": "As dívidas federais do MEI vencidas até 13/10/2026 serão perdoadas sozinhas a partir de 1º/01/2027. Para manter o perdão, pague em dia daqui para frente.",
   "explicacao": [
-   "Uma lei complementar e uma portaria da PGFN com a Receita perdoaram as dívidas federais da contribuição do MEI vencidas até 13 de outubro de 2026, mesmo que estejam parceladas ou em dívida ativa. Não é preciso fazer pedido.",
-   "O perdão não vale para ICMS e ISS, que continuam sendo cobrados mesmo estando na mesma guia (DAS MEI). E valores já pagos não serão devolvidos."
+   "Uma lei e uma portaria (norma) da PGFN, que cobra as dívidas com a União, e da Receita perdoaram as dívidas federais da guia do MEI vencidas até 13/10/2026.",
+   "Vale mesmo para dívida parcelada ou já em dívida ativa. Não precisa pedir.",
+   "O perdão não vale para ICMS e ISS, mesmo vindo na mesma guia (DAS). E o que você já pagou não volta."
   ],
   "muda": [
-   "Cerca de 3,6 milhões de MEIs terão dívidas federais canceladas automaticamente.",
-   "Se o MEI deixar de pagar as próximas guias, o perdão é cancelado e a dívida volta.",
+   "Sim, se você é MEI e tem guias federais atrasadas até 13/10/2026.",
+   "Se deixar de pagar as próximas guias, perde o perdão e a dívida volta.",
    "Quem discute a dívida na Justiça precisa desistir da ação."
   ],
   "paraQuem": [
@@ -771,15 +774,17 @@
   ]
  },
  "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-lanca-edital-para-negociar-dividas-de-fgts-e-contribuicoes-sociais-de-ate-r-45-mi": {
-  "resumo": "Empregadores com dívida de FGTS em dívida ativa podem negociar até 29/01/2027, com descontos de até 70% para MEI, pequenas empresas e outros, e parcelas de rescisão em até 12 vezes.",
+  "resumo": "Quem deve FGTS em dívida ativa pode negociar até 29/01/2027. MEI e pequenas empresas têm até 70% de desconto.",
   "explicacao": [
-   "A PGFN abriu o edital PGDAU nº 12/2026 para negociar dívidas de FGTS e de contribuições sociais inscritas em dívida ativa, de até R$ 45 milhões. A adesão é feita no portal Regularize.",
-   "A novidade é que a parte do FGTS devida aos trabalhadores por rescisão pode ser parcelada em até 12 meses, sem desconto. Para MEI, empresas de pequeno porte, Santas Casas, cooperativas e entidades, o desconto chega a 70% e o prazo a 133 meses; para os demais, até 65% e 108 meses."
+   "A PGFN (Procuradoria-Geral da Fazenda Nacional, que cobra as dívidas com a União) abriu uma negociação para dívidas de FGTS e de contribuições sociais de até R$ 45 milhões. O pedido é feito no portal Regularize.",
+   "A parte do FGTS que é dos trabalhadores (rescisão) pode ser dividida em até 12 vezes, sem desconto.",
+   "MEI, pequenas empresas, Santas Casas, cooperativas e entidades: até 70% de desconto e até 133 meses. Demais empresas: até 65% e 108 meses."
   ],
   "muda": [
-   "Parcelas mínimas de R$ 100 (R$ 25 para MEI).",
-   "É preciso individualizar os valores nas contas dos trabalhadores em até 30 dias após o primeiro pagamento, ou o acordo cai.",
-   "Deixar de pagar três parcelas também cancela a negociação."
+   "Sim, se a sua empresa tem dívida de FGTS em dívida ativa.",
+   "Parcela mínima de R$ 100 (R$ 25 para MEI).",
+   "Depois do primeiro pagamento, você tem 30 dias para lançar os valores na conta de cada trabalhador. Se não fizer, o acordo cai.",
+   "Três parcelas sem pagar também cancelam o acordo."
   ],
   "paraQuem": [
    "Empregadores com dívida de FGTS",
@@ -813,15 +818,16 @@
   ]
  },
  "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/perdao-de-dividas-tributarias-para-meis": {
-  "resumo": "Lei do Prospera MEI perdoa as dívidas federais do MEI vencidas até 13/10/2026, aumenta o limite de faturamento para R$ 110 mil em 2027 e permite contratar até dois funcionários.",
+  "resumo": "Nova lei perdoa as dívidas federais do MEI vencidas até 13/10/2026. O MEI também poderá faturar até R$ 110 mil em 2027 e ter até dois funcionários.",
   "explicacao": [
-   "A Lei Complementar 238/2026 criou o Prospera MEI. O perdão das dívidas federais da contribuição mensal do MEI é automático, sem pedido, e pode beneficiar cerca de 3,6 milhões de microempreendedores.",
-   "A lei também muda o teto de faturamento do MEI de R$ 81 mil para R$ 110 mil em 2027 e R$ 140 mil em 2028, permite até dois empregados e aumenta para R$ 100 mil o limite das licitações exclusivas para pequenos negócios."
+   "A Lei Complementar 238/2026 criou o programa Prospera MEI.",
+   "O perdão vale para as dívidas federais da guia mensal do MEI. É automático: não precisa pedir. Cerca de 3,6 milhões de MEIs podem ser beneficiados.",
+   "A lei também aumenta o limite do MEI: de R$ 81 mil para R$ 110 mil por ano em 2027 e R$ 140 mil em 2028. E o MEI poderá ter até dois empregados."
   ],
   "muda": [
-   "Dívidas federais do MEI vencidas até 13/10/2026 serão canceladas.",
-   "Para manter o perdão, é preciso pagar em dia os boletos do MEI dos meses seguintes.",
-   "MEI pode faturar mais e contratar até dois funcionários."
+   "Sim, se você é MEI e tem guias federais atrasadas até 13/10/2026: elas serão canceladas.",
+   "Para não perder o perdão, pague em dia as próximas guias.",
+   "Você poderá faturar mais e contratar até dois funcionários."
   ],
   "paraQuem": [
    "MEI"
@@ -1028,16 +1034,17 @@
   ]
  },
  "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027": {
-  "resumo": "O Senado aprovou 10,5% como alíquota de referência da CBS para 2027, abaixo dos 11,3% calculados pelo TCU. O texto segue para promulgação e o percentual será recalculado para 2028.",
+  "resumo": "O Senado aprovou 10,5% como alíquota padrão da CBS em 2027. É menos que os 11,3% calculados pelo TCU. Falta a promulgação.",
   "explicacao": [
-   "A CBS (Contribuição sobre Bens e Serviços) é o novo tributo federal sobre o consumo que entra no lugar do PIS, da Cofins e de parte do IPI. A alíquota de referência é o percentual padrão, que serve de base: muitos produtos e serviços pagam menos por causa de reduções previstas na Reforma, como cesta básica, saúde e educação.",
-   "Para chegar a 10,5%, o relator mudou duas premissas do cálculo do Tribunal de Contas da União: considerou que haverá menos sonegação e inadimplência com as novas ferramentas e usou só 2024 como ano-base. O Ministério da Fazenda concordou. Segundo o relator, considerando as reduções, a cobrança média na cesta de consumo das famílias fica perto de 7,1%."
+   "A CBS é o novo imposto federal sobre o que se vende e os serviços. Ela entra no lugar do PIS, da Cofins e de parte do IPI em 2027.",
+   "10,5% é a alíquota padrão. Muitos produtos e serviços pagam menos, porque têm redução: cesta básica, saúde e educação, por exemplo.",
+   "O relator usou contas diferentes das do TCU (Tribunal de Contas da União): considerou menos sonegação e usou só o ano de 2024 como base. O Ministério da Fazenda concordou."
   ],
   "muda": [
-   "A alíquota padrão da CBS em 2027 será de 10,5%, e não 11,3% como previa o cálculo do TCU.",
-   "O percentual vale só para 2027; para 2028 será recalculado com base na arrecadação real.",
-   "O split payment (imposto separado na hora do pagamento) começa opcional e gradual em 2027, com obrigatoriedade prevista para 2028.",
-   "Famílias de baixa renda do CadÚnico terão devolução de parte dos tributos (cashback)."
+   "Sim, para quase todas as empresas: a CBS de 2027 terá alíquota padrão de 10,5%, e não 11,3%.",
+   "O número vale só para 2027. Para 2028 será calculado de novo.",
+   "O split payment (imposto separado na hora do pagamento) começa opcional em 2027 e deve ser obrigatório em 2028.",
+   "Famílias de baixa renda do CadÚnico terão parte do imposto devolvida (cashback)."
   ],
   "paraQuem": [
    "Comércio",
@@ -1074,15 +1081,15 @@
   ]
  },
  "https://cfc.org.br/noticias/relatorio-aprovado-no-senado-reduz-aliquota-da-cbs-e-contempla-contribuicoes-do-cfc/": {
-  "resumo": "O relatório que fixa a CBS de 2027 em 10,5% foi aprovado no Senado, e o Conselho Federal de Contabilidade diz que suas sugestões foram aceitas. O ponto principal é a revisão da estimativa de sonegação usada no cálculo.",
+  "resumo": "O Senado aprovou a CBS de 2027 em 10,5%. O CFC, conselho dos contadores, diz que suas sugestões foram aceitas.",
   "explicacao": [
-   "A CBS é o novo tributo federal sobre o consumo. O relatório do senador Eduardo Braga, aprovado em 9/12/2026 na comissão de economia do Senado, definiu a alíquota de referência de 2027 em 10,5%, abaixo dos 11,3% que o Tribunal de Contas da União havia calculado.",
-   "O CFC, que representa os contadores, tinha pedido em audiência pública mais transparência nos critérios e atenção ao chamado hiato de conformidade, que é a diferença entre o que deveria ser arrecadado e o que de fato entra nos cofres. O relator reduziu essa estimativa de 15,9% para 12,5%, considerando que ferramentas novas, como o split payment (imposto separado na hora do pagamento) e a apuração assistida, devem diminuir perdas."
+   "A CBS é o novo imposto federal sobre o consumo. O relatório aprovado em 9/12/2026 fixou a alíquota padrão de 2027 em 10,5%, menos que os 11,3% calculados pelo TCU (Tribunal de Contas da União).",
+   "O CFC (Conselho Federal de Contabilidade) pediu contas mais claras sobre a sonegação prevista. O relator baixou essa estimativa de 15,9% para 12,5%.",
+   "O motivo: ferramentas novas, como o split payment (imposto separado na hora do pagamento), devem reduzir a sonegação."
   ],
   "muda": [
-   "A alíquota de referência da CBS para 2027 fica em 10,5%.",
-   "O cálculo passa a considerar menos perdas com sonegação e inadimplência.",
-   "Parlamentares falam que o percentual pode cair mais quando as novas ferramentas estiverem funcionando, mas isso não está definido."
+   "Sim, para quase todas as empresas: a alíquota padrão da CBS em 2027 fica em 10,5%.",
+   "Parlamentares dizem que o número pode cair mais no futuro, mas isso não está definido."
   ],
   "paraQuem": [
    "Comércio",
@@ -1162,15 +1169,16 @@
   ]
  },
  "https://www.camara.leg.br/noticias/1327346-empresarios-defendem-mais-um-ano-de-testes-para-nova-contribuicao-sobre-bens-e-servicos": {
-  "resumo": "Em audiência na Câmara, empresários pediram que 2027 também seja um ano de testes para a CBS, alegando falta de regulamentação. A Receita disse que não vai punir quem não tiver sido informado a tempo.",
+  "resumo": "Empresários pediram na Câmara que 2027 também seja ano de teste da CBS. A Receita disse que não vai punir quem não foi avisado a tempo. Nada foi decidido.",
   "explicacao": [
-   "A CBS (Contribuição sobre Bens e Serviços) é o tributo federal que começa a valer em 2027 no lugar do PIS e da Cofins. Representantes do comércio e da tecnologia disseram na Comissão de Finanças da Câmara que boa parte das normas ainda não saiu e pediram mais um ano de testes.",
-   "Um representante da Federaminas reclamou da regra que divide em 12 parcelas, ao longo de 2027, o aproveitamento dos créditos do estoque de fim de 2026, o que, segundo ele, faz empresas adiarem compras. A Receita respondeu que vai publicar um ato sobre essa transição dos créditos, que ainda deve editar cerca de 90 atos e que cerca de 80% das empresas já destacam a CBS nas notas."
+   "A CBS é o imposto federal que substitui o PIS e a Cofins em 2027. Representantes do comércio e da tecnologia disseram que muitas regras ainda não saíram e pediram mais um ano de testes.",
+   "Uma reclamação: o crédito do estoque de fim de 2026 será aproveitado em 12 parcelas em 2027. Segundo os empresários, isso faz empresas adiarem compras.",
+   "A Receita respondeu que vai publicar uma regra sobre esses créditos, que ainda deve editar cerca de 90 normas e que 80% das empresas já mostram a CBS nas notas."
   ],
   "muda": [
-   "Nada muda de imediato: foi um debate, sem decisão nova.",
-   "A Receita prometeu publicar regras sobre a transição dos créditos de PIS/Cofins.",
-   "A Receita afirmou que não vai exigir o que não tiver sido divulgado a tempo."
+   "Não, por enquanto: foi só um debate, sem decisão nova.",
+   "A Receita prometeu regras sobre a passagem dos créditos de PIS e Cofins.",
+   "A Receita disse que não vai exigir o que não foi divulgado a tempo."
   ],
   "paraQuem": [
    "Comércio",
