@@ -22,6 +22,10 @@ Robô da **Hábeis Soluções** que, 5 vezes por dia (06h17, 09h17, 12h17, 15h17
 - `linha-do-tempo.json`: tudo o que muda para o empresário, em ordem de publicação, para a página https://www.habeis.net/noticias.
 - Editorias: Reforma Tributária, Nota fiscal, MEI e Simples, Crédito e dívidas, Trabalho e eSocial, Pix e pagamentos, Agro, Certificado digital, Consumidor e dados.
 - Fontes a mais: Ministério da Fazenda, eSocial, Ministério do Trabalho, PGFN, Ministério da Agricultura e Agência Sebrae.
+- Desde 2026-12-12: STF, PGR (MPF) e Agência Brasil (justiça), com filtro rígido: só entra o que é assunto de empresa (tributo, nota, MEI/Simples, folha, jornada/escala 6x1, eSocial).
+- Portais de notícias (não oficiais): Portal Contábeis. Para somar outro portal, use um RSS público e a opção `{ portal: true }` em `FONTES`.
+- Créditos: todo item leva `fonte`, `credito` ("Fonte: …") e `tipo` (`oficial` ou `portal`). Guardamos só título, data e link; o texto é de cada veículo. Nunca copiar matérias de portais.
+- Erros de rede agora mostram a causa no `fontes` (ex.: certificado), para diagnosticar o Comitê Gestor do IBS e o Portal da NF-e.
 - As matérias do `jornal.json` entram como "Explicado pela Hábeis" (com `texto` e `paraQuem`) e substituem a notícia automática do mesmo link. Campos opcionais por item: `data`, `hora`, `editoria`.
 - Um push que muda `jornal.json` ou `resumos.json` roda o robô na hora.
 

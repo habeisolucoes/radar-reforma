@@ -99,10 +99,25 @@ function parecida(i, lista) {
     return c / Math.min(a.size || 1, b.size || 1) >= 0.6;
   });
 }
+// fetch com 2 tentativas; em falha de rede, mostra a causa (ex.: certificado) no status da fonte
+async function pega(url, extra = {}) {
+  let ultimo;
+  for (let t = 0; t < 2; t++) {
+    try {
+      const r = await fetch(url, { headers: { 'User-Agent': UA, ...extra }, signal: AbortSignal.timeout(30000) });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r;
+    } catch (e) {
+      ultimo = e;
+      if (String(e.message).startsWith('HTTP 4')) break;
+      await new Promise(ok => setTimeout(ok, 3000));
+    }
+  }
+  const causa = ultimo && ultimo.cause ? ' (' + (ultimo.cause.code || ultimo.cause.message || ultimo.cause) + ')' : '';
+  throw new Error((ultimo ? ultimo.message : 'falha') + causa);
+}
 async function baixa(url, extra = {}) {
-  const r = await fetch(url, { headers: { 'User-Agent': UA, ...extra }, signal: AbortSignal.timeout(30000) });
-  if (!r.ok) throw new Error('HTTP ' + r.status);
-  return r.text();
+  return (await pega(url, extra)).text();
 }
 
 // ---------- leitores ----------
@@ -140,10 +155,15 @@ async function atom(fonte, url) {
   });
 }
 
+// tenta o RSS; se falhar, lê a lista de notícias da página (Plone)
+async function rssOuLista(fonte, feed, pagina) {
+  try { const r = await rss(fonte, feed); if (r.length) return r; } catch {}
+  return govbr(fonte, pagina);
+}
+
 // Lista de notícias de um site gov.br (Plone): links da própria pasta com a data ao lado
 async function govbr(fonte, pagina, extra = {}) {
-  const r = await fetch(pagina, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) });
-  if (!r.ok) throw new Error('HTTP ' + r.status);
+  const r = await pega(pagina);
   const buf = Buffer.from(await r.arrayBuffer());
   let html = buf.toString('utf8');
   if (html.includes('�')) html = buf.toString('latin1');
@@ -191,8 +211,7 @@ async function cgibs() {
 async function notasTecnicas() {
   // Lista oficial de documentos da NF-e/NFC-e (ambiente SVRS, que hospeda as Notas Técnicas nacionais)
   const pagina = 'https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos';
-  const r = await fetch(pagina, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) });
-  if (!r.ok) throw new Error('HTTP ' + r.status);
+  const r = await pega(pagina);
   const buf = Buffer.from(await r.arrayBuffer());
   let html = buf.toString('utf8');
   if (html.includes('�')) html = buf.toString('latin1');
@@ -214,8 +233,7 @@ async function notasTecnicas() {
 async function nfse() {
   // Portal Nacional da NFS-e (gov.br): lista de notícias em HTML (codificação latin-1)
   const pagina = 'https://www.gov.br/nfse/pt-br/noticias';
-  const r = await fetch(pagina, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) });
-  if (!r.ok) throw new Error('HTTP ' + r.status);
+  const r = await pega(pagina);
   const buf = Buffer.from(await r.arrayBuffer());
   let html = buf.toString('utf8');
   if (html.includes('�')) html = buf.toString('latin1');
@@ -309,12 +327,18 @@ const FONTES = [
   ['CFC', () => rss('Conselho Federal de Contabilidade', 'https://cfc.org.br/feed/'), { dedicado: true }],
   ['ITI (certificado digital)', () => govbr('ITI', 'https://www.gov.br/iti/pt-br/assuntos/noticias/indice-de-noticias'), { dedicado: true, padrao: 'Certificado digital', mudanca: true }],
   ['Ministério da Justiça', () => govbr('Ministério da Justiça', 'https://www.gov.br/mj/pt-br/assuntos/noticias')],
+  // fontes somadas em 2026-12-12: decisões e pareceres que mudam regras para empresas (ex.: escala 6x1 no STF)
+  ['STF', () => rss('Supremo Tribunal Federal', 'https://noticias.stf.jus.br/feed/'), { estrito: true }],
+  ['PGR', () => rssOuLista('Procuradoria-Geral da República', 'https://www.mpf.mp.br/o-mpf/unidades/procuradoria-geral-da-republica-pgr/noticias/RSS', 'https://www.mpf.mp.br/o-mpf/unidades/procuradoria-geral-da-republica-pgr/noticias'), { estrito: true }],
+  ['Agência Brasil (justiça)', () => rss('Agência Brasil', 'https://agenciabrasil.ebc.com.br/rss/justica/feed.xml'), { estrito: true }],
+  // portais de notícias (não oficiais): entram só título, data, link e o nome do portal como crédito
+  ['Contábeis', () => rss('Portal Contábeis', 'https://www.contabeis.com.br/rss/noticias/'), { portal: true }],
 ];
 
 // ---------- editorias da linha do tempo (tudo que muda a vida do empresário) ----------
 const EDITORIAS = [
   { id: 'Reforma Tributária', cor: '#A625D6', re: /\b(CBS|IBS)\b|imposto seletivo|comit[eê] gestor do ibs|\bCGIBS\b|reforma tribut[aá]ria|split payment|cashback do|nanoempreend|tributa[cç][aã]o (sobre o )?consumo|\bDeRE\b/i },
-  { id: 'Nota fiscal', cor: '#2563EB', re: /nota fiscal|notas fiscais|\bNF-?e\b|\bNFC-?e\b|\bNFS-?e\b|nota t[eé]cnica|\bCT-?e\b|\bMDF-?e\b|\bSPED\b|\bEFD\b|documentos? fisca(l|is)|\bDANFE\b/i },
+  { id: 'Nota fiscal', cor: '#2563EB', re: /nota fiscal|notas fiscais|\bNF-?e\b|\bNFC-?e\b|\bNFS-?e\b|nota t[eé]cnica|\bCT-?e\b|\bMDF-?e\b|\bSPED\b|\bEFD\b|documentos? fisca(l|is)|\bDANFE\b|\bDirbi\b|\bDCTF(Web)?\b|obriga[cç][aã]o acess[oó]ria/i },
   { id: 'MEI e Simples', cor: '#0E9F6E', re: /\bMEI\b|microempreendedor|simples nacional|microempresa|pequenos neg[oó]cios|pequenas empresas|empresas? de pequeno porte|\bEPP\b/i },
   { id: 'Crédito e dívidas', cor: '#DC2626', re: /pronampe|cr[eé]dito para (empresas|empreendedores|micro|pequen)|linhas? de cr[eé]dito|renegocia|transa[cç][aã]o tribut|d[ií]vida ativa|d[ií]vidas (com a uni[aã]o|tribut)|parcelamento|desenrola|regulariza[cç][aã]o (de|das) d[ií]vidas|acredita exporta|programa acredita|negocia(r|[cç][aã]o) (de )?d[ií]vidas|edital de (transa|negocia)/i },
   { id: 'Escala 6x1', cor: '#EA580C', re: /escala 6x1|\b6x1\b|\b5x2\b|fim da escala|redu[cç][aã]o da jornada|jornada (de trabalho|semanal|m[aá]xima)|\b4[02] horas semanais|\b42 horas\b/i },
@@ -327,6 +351,8 @@ const EDITORIAS = [
 // precisa falar de empresa/negócio (para fontes gerais, como Senado, Câmara e ministérios)
 const NEGOCIO = /empresa|empres[aá]ri|empreend|com[eé]rcio|comerciante|lojista|varejo|contribuinte|empregador|neg[oó]cio|ind[uú]stria|setor produtivo|produtor|prestador|\bMEI\b|microempre|aut[oô]nomo|cooperativa|\bCNPJ\b|nota fiscal|tribut|imposto|trabalhador/i;
 // para fontes de dicas (Sebrae): só entra o que indica mudança de regra, prazo ou programa
+// fontes gerais (STF, PGR, justiça): só entra o que é claramente assunto de empresa
+const EMPRESA = /empresa|empres[aá]ri|empregador|com[eé]rcio|lojista|varejo|ind[uú]stria|\bCNPJ\b|\bMEI\b|microempre|simples nacional|tribut|imposto|\bCBS\b|\bIBS\b|nota fiscal|folha de pagamento|escala 6x1|\b6x1\b|\b5x2\b|jornada de trabalho|redu[cç][aã]o da jornada|\bFGTS\b|esocial|contribuinte/i;
 const MUDANCA = /\blei\b|aprova|prazo|regra|muda|\bnov[oa]s?\b|passa a|come[cç]a|decreto|portaria|resolu[cç]|programa|limite|obrigat|san[cç]|vig[eê]ncia|edital/i;
 // ruído comum
 // mídia repetida (Rádio e TV Senado): "Áudio: …", "Vídeo: …"
@@ -363,9 +389,11 @@ function emAltaDe(itens) {
 function editoriaDe(texto, op = {}) {
   if (RUIDO.test(texto)) return null;
   if (op.mudanca && !MUDANCA.test(texto)) return null;
+  if (op.estrito && !EMPRESA.test(texto)) return null;
   const tags = EDITORIAS.filter(e => e.re.test(texto)).map(e => e.id);
   if (!tags.length) return op.padrao ? { editoria: op.padrao, tags: [op.padrao] } : null;
-  if (!op.dedicado && !NEGOCIO.test(texto)) return null;
+  // escala 6x1 é sempre assunto de quem emprega: não exige a palavra "empresa"
+  if (!op.dedicado && tags[0] !== 'Escala 6x1' && !NEGOCIO.test(texto)) return null;
   return { editoria: tags[0], tags };
 }
 
@@ -451,7 +479,7 @@ async function linhaDoTempo(novos, status, resumos) {
     if (chaves.has(kl) || chaves.has('t:' + kt)) continue;
     if (parecida(i, auto)) continue;
     chaves.add(kl); chaves.add('t:' + kt);
-    auto.push({ titulo: i.titulo, data: i.data, hora: i.hora || '', fonte: i.fonte, link: i.link, editoria: i.editoria, tags: i.tags || [i.editoria] });
+    auto.push({ titulo: i.titulo, data: i.data, hora: i.hora || '', fonte: i.fonte, tipo: i.tipo || 'oficial', credito: 'Fonte: ' + i.fonte, link: i.link, editoria: i.editoria, tags: i.tags || [i.editoria] });
   }
 
   // 2) matérias da Hábeis (jornal.json): substituem a automática do mesmo link e herdam a data/hora dela
@@ -466,7 +494,7 @@ async function linhaDoTempo(novos, status, resumos) {
       const ed2 = x.editoria ? { editoria: x.editoria, tags: [x.editoria] } : editoriaDe(x.titulo + ' ' + (x.texto || ''), { dedicado: true, padrao: 'Reforma Tributária' });
       habeis.push({
         titulo: x.titulo, data: x.data || (par && par.data) || ed.data, hora: x.hora || (par && par.hora) || '',
-        fonte: x.fonte || (par && par.fonte) || 'fonte oficial', link: x.link,
+        fonte: x.fonte || (par && par.fonte) || 'fonte oficial', credito: 'Fonte: ' + (x.fonte || (par && par.fonte) || 'fonte oficial'), link: x.link,
         editoria: ed2.editoria, tags: ed2.tags,
         habeis: true, texto: x.texto || '', paraQuem: x.paraQuem || [], edicao: ed.numero || null,
       });
@@ -497,7 +525,7 @@ async function linhaDoTempo(novos, status, resumos) {
   const { apelidos, arquivo } = memoriaDeIds(antigo, itens);
   const saida = {
     atualizado: new Date().toISOString(),
-    aviso: 'Linha do tempo de notícias oficiais que afetam empresários. Títulos e links das fontes; textos "habeis" e "exp" são explicações próprias da Hábeis Soluções, escritas com auxílio de IA a partir da fonte oficial. Informativo: confirme com seu contador.',
+    aviso: 'Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo "tipo"). Títulos e links das fontes, sempre com o crédito (campo "credito"); o conteúdo pertence a cada veículo. Textos "habeis" e "exp" são explicações próprias da Hábeis Soluções, escritas com auxílio de IA a partir da fonte oficial. Informativo: confirme com seu contador.',
     editorias: EDITORIAS.map(e => ({ id: e.id, cor: e.cor })),
     destaque: ultima ? { numero: ultima.numero, data: ultima.data, periodo: ultima.periodo, manchete: ultima.manchete, resumo: ultima.resumo } : null,
     prazos: ultima ? (ultima.prazos || []) : [],
@@ -539,13 +567,13 @@ async function main() {
       // linha do tempo de empresários (todas as editorias)
       if (i.data >= limiteLinha) {
         const ed = editoriaDe(i.titulo + ' ' + (i.texto || '').slice(0, 300), op);
-        if (ed) { novosLinha.push({ titulo: i.titulo.slice(0, 220), data: i.data, hora: i.hora || '', fonte: i.fonte, link: i.link, editoria: ed.editoria, tags: ed.tags }); okL++; }
+        if (ed) { novosLinha.push({ titulo: i.titulo.slice(0, 220), data: i.data, hora: i.hora || '', fonte: i.fonte, tipo: op.portal ? 'portal' : 'oficial', link: i.link, editoria: ed.editoria, tags: ed.tags }); okL++; }
       }
       // mural da Reforma (noticias.json, regra antiga)
       if (i.data < limiteNovo) continue;
       const assuntos = i.nt ? ['Nota fiscal'] : i.nfse ? (assuntosDe(i.titulo) || ['Nota fiscal']) : i.gh ? ['Nota fiscal', 'CBS e IBS'] : assuntosDe(i.titulo + ' ' + i.texto) || (i.todos ? ['CBS e IBS'] : null);
       if (!assuntos) continue;
-      novos.push({ titulo: i.titulo.slice(0, 220), data: i.data, fonte: i.fonte, link: i.link, assuntos });
+      novos.push({ titulo: i.titulo.slice(0, 220), data: i.data, fonte: i.fonte, tipo: op.portal ? 'portal' : 'oficial', link: i.link, assuntos });
       ok++;
     }
     status[nome] = 'ok: ' + ok + ' (reforma) / ' + okL + ' (linha do tempo) de ' + r.value.length;
@@ -568,7 +596,7 @@ async function main() {
   let itens = [...porChave.values()].filter(i => i.data >= limiteVelho);
   itens.sort((a, b) => b.data.localeCompare(a.data) || a.titulo.localeCompare(b.titulo));
   itens = itens.slice(0, MAX_ITENS).map(i => {
-    const base = { titulo: i.titulo, data: i.data, fonte: i.fonte, link: i.link, assuntos: i.assuntos };
+    const base = { titulo: i.titulo, data: i.data, fonte: i.fonte, tipo: i.tipo || 'oficial', credito: 'Fonte: ' + i.fonte, link: i.link, assuntos: i.assuntos };
     base.resumo = resumos[i.link] || resumoPadrao(base);
     base.destaque = !!resumos[i.link];
     return base;
@@ -576,7 +604,7 @@ async function main() {
 
   const saida = {
     atualizado: new Date().toISOString(),
-    aviso: 'Lista automática de notícias de fontes oficiais. Só títulos e links; o conteúdo pertence a cada fonte.',
+    aviso: 'Lista automática de notícias de fontes oficiais e de portais de notícias (campo "tipo"). Só títulos e links, sempre com o crédito da fonte (campo "credito"); o conteúdo pertence a cada veículo.',
     assuntos: ASSUNTOS.map(a => a.id).filter(x => x !== 'Reforma'),
     fontes: status,
     total: itens.length,
