@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T22:18:08.792Z",
+ "atualizado": "2026-12-12T16:21:32.851Z",
  "aviso": "Lista automática de notícias de fontes oficiais. Só títulos e links; o conteúdo pertence a cada fonte.",
  "assuntos": [
   "CBS e IBS",
@@ -12,13 +12,13 @@
   "Pessoa física"
  ],
  "fontes": {
-  "Receita Federal": "ok: 3 (reforma) / 5 (linha do tempo) de 45",
+  "Receita Federal": "ok: 3 (reforma) / 4 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "ok: 1 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
-  "Comitê Gestor do IBS": "ok: 20 (reforma) / 12 (linha do tempo) de 20",
-  "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
+  "Comitê Gestor do IBS": "erro: fetch failed",
+  "Portal da NF-e": "erro: fetch failed",
   "Portal da NFS-e": "ok: 16 (reforma) / 10 (linha do tempo) de 30",
   "Receita no GitHub": "ok: 9 (reforma) / 9 (linha do tempo) de 9",
   "Ministério da Fazenda": "ok: 4 (reforma) / 4 (linha do tempo) de 30",
