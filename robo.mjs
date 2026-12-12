@@ -134,6 +134,7 @@ async function rss(fonte, url) {
       data: dataISO(quando),
       hora: horaBR(quando),
       texto: limpa(tag(b, 'description')).slice(0, 600),
+      corpo: limpa(tag(b, 'content:encoded') || tag(b, 'description')).slice(0, 14000),
       fonte,
     };
   });
@@ -335,6 +336,13 @@ const FONTES = [
   ['Agência Brasil (justiça)', () => rss('Agência Brasil', 'https://agenciabrasil.ebc.com.br/rss/justica/feed.xml'), { estrito: true }],
   // portais de notícias (não oficiais): entram só título, data, link e o nome do portal como crédito
   ['Contábeis', () => rss('Portal Contábeis', 'https://www.contabeis.com.br/rss/noticias/'), { portal: true }],
+  // portais de notícias: quando o órgão oficial não deixa ler (ex.: PGR, STF), a matéria vem daqui, com crédito ao veículo
+  ['Agência Brasil (últimas)', () => rss('Agência Brasil', 'https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml'), { estrito: true }],
+  ['g1 Economia', () => rss('g1', 'https://g1.globo.com/rss/g1/economia/'), { portal: true, estrito: true }],
+  ['Poder360', () => rss('Poder360', 'https://www.poder360.com.br/feed/'), { portal: true, estrito: true }],
+  ['CNN Brasil', () => rss('CNN Brasil', 'https://www.cnnbrasil.com.br/feed/'), { portal: true, estrito: true }],
+  ['Metrópoles', () => rss('Metrópoles', 'https://www.metropoles.com/feed'), { portal: true, estrito: true }],
+  ['InfoMoney', () => rss('InfoMoney', 'https://www.infomoney.com.br/feed/'), { portal: true, estrito: true }],
 ];
 
 // ---------- editorias da linha do tempo (tudo que muda a vida do empresário) ----------
@@ -469,6 +477,7 @@ const GEMINI_MODELOS = (process.env.MODELO_GEMINI || 'gemini-flash-latest,gemini
 const GH_TOKEN = process.env.USAR_GITHUB_MODELS === 'sim' ? (process.env.GITHUB_TOKEN || '') : '';
 const GH_MODELO = process.env.MODELO_GITHUB || 'openai/gpt-4.1-mini';
 const IA_LIGADA = !!(IA_CHAVE || GEMINI_CHAVE || GH_TOKEN);
+const TEXTO_RSS = {}; // link -> texto que o próprio feed trouxe (usado se a página bloquear o robô)
 let iaUsada = '';
 const IA_MAX_POR_RODADA = Number(process.env.IA_MAX || (process.env.ANTHROPIC_API_KEY ? 15 : 10));
 const IA_DIAS = 10; // só redige notícias dos últimos 10 dias
@@ -487,6 +496,10 @@ function textoDaPagina(html) {
 
 const IA_SISTEMA = `Você é jornalista do Jornal Hábeis, publicação da Hábeis Soluções voltada a donos de pequenas e médias empresas no Brasil (comércio, serviços, indústria, agro, MEI e Simples Nacional).
 Você recebe o texto de uma notícia de uma fonte (órgão oficial ou portal). Estude o texto e escreva uma matéria curta e própria, como um jornalista que foi à fonte e explica a mudança ao empresário.
+
+Estilo: entenda o assunto e explique, como quem estudou a notícia e conta ao dono do negócio o que aconteceu, por que importa e o que muda na prática. Simples, direto e com conteúdo.
+
+Crédito no texto (obrigatório): cite a fonte de forma natural, como fazem os jornais. Para portal de notícias, abra o resumo com "Segundo o <nome do veículo>, ..." ou "De acordo com o <nome do veículo>, ...". Para órgão oficial, cite o órgão ("A Receita Federal informou que ..."). Nunca atribua ao veículo algo que não está no texto.
 
 Regras obrigatórias:
 - Use só fatos que estão no texto da fonte. Não invente números, datas, nomes nem consequências. Se algo não está claro na fonte, não afirme.
@@ -564,10 +577,14 @@ async function chamaIA(sistema, pedido) {
 }
 
 async function redige(item) {
-  const html = await baixa(item.link, { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36', 'Accept-Language': 'pt-BR,pt;q=0.9' });
-  const texto = textoDaPagina(html);
+  let texto = '';
+  try {
+    const html = await baixa(item.link, { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36', 'Accept-Language': 'pt-BR,pt;q=0.9' });
+    texto = textoDaPagina(html);
+  } catch (e) { if (!TEXTO_RSS[item.link]) throw e; }
+  if (texto.length < 400 && TEXTO_RSS[item.link]) texto = TEXTO_RSS[item.link];
   if (texto.length < 400) throw new Error('texto da fonte curto demais');
-  const pedido = `Fonte: ${item.fonte}\nData: ${item.data}\nTítulo original: ${item.titulo}\nLink: ${item.link}\n\nTexto da fonte:\n${texto}`;
+  const pedido = `Fonte: ${item.fonte} (${item.tipo === 'portal' ? 'portal de notícias' : 'órgão oficial'})\nData: ${item.data}\nTítulo original: ${item.titulo}\nLink: ${item.link}\n\nTexto da fonte:\n${texto}`;
   const out = await chamaIA(IA_SISTEMA, pedido);
   const j = JSON.parse(out.slice(out.indexOf('{'), out.lastIndexOf('}') + 1));
   if (j.relevante === false) return { descartar: true, por: 'ia', em: new Date().toISOString().slice(0, 10) };
@@ -630,7 +647,7 @@ async function linhaDoTempo(novos, status, resumos) {
   // 1) automáticas: novas + histórico (sem as da Hábeis, que são refeitas do jornal.json)
   const auto = [];
   const chaves = new Set();
-  const todos = [...novos, ...(antigo.itens || []).filter(i => !i.habeis)].sort((a, b) => (b.data + (b.hora || '')).localeCompare(a.data + (a.hora || '')));
+  const todos = [...novos, ...(antigo.itens || []).filter(i => !i.habeis), ...(antigo.pendentes || [])].sort((a, b) => (b.data + (b.hora || '')).localeCompare(a.data + (a.hora || '')));
   for (const i of todos) {
     if (i.data < limite) continue;
     if (MIDIA.test(i.titulo)) continue;
@@ -687,6 +704,10 @@ async function linhaDoTempo(novos, status, resumos) {
     for (const o of itens) { const e = explica[o.chaveExp]; if (e && (e.descartar || (e.falhas >= 3 && !o.exp && !o.habeis))) o.descartar = true; else if (!o.exp) comExp(o, e); }
   }
   itens = itens.filter(o => !o.descartar);
+  // no site só entra notícia com matéria escrita (texto da Hábeis ou explicação). As outras esperam a IA.
+  const limPend = new Date(Date.now() - (IA_DIAS + 5) * 864e5).toISOString().slice(0, 10);
+  const pendentes = itens.filter(o => !o.exp && !o.habeis && o.data >= limPend).map(o => ({ titulo: o.titulo, data: o.data, hora: o.hora || '', fonte: o.fonte, tipo: o.tipo, link: o.link, editoria: o.editoria, tags: o.tags }));
+  if (IA_LIGADA) itens = itens.filter(o => o.exp || o.habeis);
   // ids repetidos (mesmo título no mesmo dia) ganham sufixo
   const vistos = {};
   for (const i of itens) { const n = (vistos[i.id] = (vistos[i.id] || 0) + 1); if (n > 1) i.id += '-' + n; }
@@ -703,6 +724,7 @@ async function linhaDoTempo(novos, status, resumos) {
     fontes: status,
     total: itens.length,
     itens,
+    pendentes: pendentes.slice(0, 200),
     descartados: Object.entries(explica).filter(([, v]) => v && v.descartar).map(([k]) => k).slice(-400),
     apelidos,
     arquivo,
@@ -733,6 +755,7 @@ async function main() {
     let ok = 0, okL = 0;
     for (const i of r.value) {
       if (!i.titulo || !i.link || !i.data) continue;
+      if (i.corpo && i.corpo.length > 400) TEXTO_RSS[i.link] = i.corpo;
       if (i.data > hoje) continue;
       if (MIDIA.test(i.titulo)) continue;
       // linha do tempo de empresários (todas as editorias)
@@ -774,8 +797,12 @@ async function main() {
     const ex = await expDoLink(i.link);
     base.resumo = resumos[i.link] || (ex && ex.resumo) || resumoPadrao(base);
     base.destaque = !!resumos[i.link];
+    if (!resumos[i.link] && !ex) base.semTexto = true;
     return base;
   }));
+  // no site só vai notícia com texto próprio (resumo à mão ou matéria da IA)
+  if (IA_LIGADA) itens = itens.filter(i => !i.semTexto);
+  itens.forEach(i => delete i.semTexto);
 
   const saida = {
     atualizado: new Date().toISOString(),

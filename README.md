@@ -44,3 +44,8 @@ Provedores de IA, na ordem: `ANTHROPIC_API_KEY` (pago), `GEMINI_API_KEY` (camada
 4. notícia que a IA julga sem efeito para empresas é gravada como `{ "descartar": true }` e sai do jornal.
 Regras do texto (em `IA_SISTEMA`): só fatos da fonte, nunca copiar frases, foco no empresário, sem recomendação individual, sem citar a Hábeis. O crédito da fonte continua em todo item.
 O resultado de cada rodada aparece em `fontes["Redação (IA)"]` no `linha-do-tempo.json`. Explicações escritas à mão continuam valendo e nunca são sobrescritas.
+
+### Só notícia com matéria (desde 2026-12-12)
+- Com a IA ligada, só entra no site (linha-do-tempo e mural) a notícia que já tem matéria escrita (`exp`) ou texto da Hábeis. As outras ficam em `pendentes` e entram quando a IA terminar.
+- Se a página bloquear o robô, ele usa o texto que o próprio RSS trouxe; se ainda assim não der, desiste depois de 3 tentativas.
+- Portais com crédito no texto ("Segundo o <veículo>, ..."): Agência Brasil, g1 Economia, Poder360, CNN Brasil, Metrópoles, InfoMoney, Portal Contábeis — todos com filtro de assunto de empresa.
