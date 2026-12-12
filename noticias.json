@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T20:28:48.984Z",
+ "atualizado": "2026-12-12T20:35:17.432Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -17,8 +17,8 @@
   "Agência Senado": "ok: 1 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
-  "Comitê Gestor do IBS": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-  "Portal da NF-e": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Comitê Gestor do IBS": "ok: 20 (reforma) / 12 (linha do tempo) de 20",
+  "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 16 (reforma) / 10 (linha do tempo) de 30",
   "Receita no GitHub": "ok: 9 (reforma) / 9 (linha do tempo) de 9",
   "Ministério da Fazenda": "ok: 4 (reforma) / 4 (linha do tempo) de 30",
@@ -39,7 +39,7 @@
   "PGR": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 8 (reforma) / 4 (linha do tempo) de 30",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 10 com erro, de 10 | Portal Contábeis: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais | Agência Brasil: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 10 com erro, de 10 | Portal Contábeis: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais | Agência Brasil: Gemini HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"s"
  },
  "total": 87,
  "itens": [
