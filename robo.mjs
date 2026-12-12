@@ -1,7 +1,9 @@
 // Robô de notícias da Reforma Tributária – Hábeis Soluções
 // Lê fontes oficiais, filtra por assunto e grava noticias.json.
-// Sem IA e sem dependências: roda com Node 20+ (fetch nativo).
-// Regra: guarda só título, data, fonte, link e um resumo curto próprio. Nunca copia o texto das matérias.
+// Sem dependências: roda com Node 20+ (fetch nativo).
+// Regra: guarda só título, data, fonte e link das fontes. O texto que aparece no site é próprio:
+// com ANTHROPIC_API_KEY configurada, a IA lê a matéria na fonte e escreve a explicação com palavras nossas
+// (explicacoes.json). Nunca copia o texto das matérias.
 
 import { readFile, writeFile } from 'node:fs/promises';
 
@@ -453,6 +455,93 @@ function memoriaDeIds(antigo, itens) {
   return { apelidos, arquivo };
 }
 
+// ---------- redação própria com IA (explicacoes.json) ----------
+// Para cada notícia nova sem explicação: baixa a página da fonte, tira o texto e pede à IA
+// uma matéria curta com palavras próprias, no formato que o site mostra (resumo, explicação,
+// o que muda, para quem, quando, o que fazer). Notícia que não interessa a empresas é descartada.
+const IA_CHAVE = process.env.ANTHROPIC_API_KEY || '';
+const IA_MODELO = process.env.MODELO_IA || 'claude-sonnet-5-5';
+const IA_MAX_POR_RODADA = Number(process.env.IA_MAX || 15);
+const IA_DIAS = 10; // só redige notícias dos últimos 10 dias
+
+function textoDaPagina(html) {
+  let h = String(html || '');
+  // o maior <article> da página (portais têm vários cartões pequenos); senão o miolo do gov.br ou o <main>
+  const arts = h.match(/<article[\s\S]*?<\/article>/gi) || [];
+  const maior = arts.sort((a, b) => b.length - a.length)[0];
+  const corpo = (maior && maior.length > 1500 && maior) || (h.match(/id=["']content-core["'][\s\S]*?(?=<footer|$)/i) || [])[0] || (h.match(/<main[\s\S]*?<\/main>/i) || [])[0];
+  if (corpo) h = corpo;
+  h = h.replace(/<(script|style|noscript|svg|nav|header|footer|form|aside)[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<\/(p|div|li|h\d|br|tr)>/gi, '\n').replace(/<br\s*\/?>/gi, '\n');
+  return limpa(h).replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n').trim().slice(0, 14000);
+}
+
+const IA_SISTEMA = `Você é jornalista do Jornal Hábeis, publicação da Hábeis Soluções voltada a donos de pequenas e médias empresas no Brasil (comércio, serviços, indústria, agro, MEI e Simples Nacional).
+Você recebe o texto de uma notícia de uma fonte (órgão oficial ou portal). Estude o texto e escreva uma matéria curta e própria, como um jornalista que foi à fonte e explica a mudança ao empresário.
+
+Regras obrigatórias:
+- Use só fatos que estão no texto da fonte. Não invente números, datas, nomes nem consequências. Se algo não está claro na fonte, não afirme.
+- Escreva com palavras próprias. Nunca copie frases da fonte (no máximo 6 palavras seguidas iguais, salvo nomes oficiais, números de leis e datas).
+- Linguagem simples e direta, frases curtas, português do Brasil. Explique siglas na primeira vez.
+- Foco no impacto para empresas e empregadores. Sem opinião política, sem sensacionalismo.
+- Não dê recomendação tributária ou jurídica individual; quando couber, oriente a confirmar com o contador.
+- Não cite a Hábeis, não venda nada, não use emojis.
+- Se a notícia não afeta empresas, empregadores ou empreendedores (ex.: crime, evento, homenagem, assunto só de pessoa física, política sem efeito prático), responda relevante=false.
+
+Responda APENAS com um JSON válido, sem texto antes ou depois, neste formato:
+{"relevante": true,
+ "resumo": "lide jornalístico em 2 ou 3 frases: o que aconteceu, quem decidiu, quando vale",
+ "explicacao": ["2 a 4 parágrafos curtos contando a notícia e o contexto"],
+ "muda": ["2 a 4 itens: o que muda na prática para a empresa"],
+ "paraQuem": ["perfis de empresa afetados"],
+ "quando": "datas e prazos citados na fonte, ou \\"Sem data definida na fonte\\"",
+ "fazer": ["1 a 3 itens: o que o empresário deve fazer agora"]}`;
+
+async function redige(item) {
+  const html = await baixa(item.link, { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36', 'Accept-Language': 'pt-BR,pt;q=0.9' });
+  const texto = textoDaPagina(html);
+  if (texto.length < 400) throw new Error('texto da fonte curto demais');
+  const r = await fetch('https://api.anthropic.com/v1/messages', {
+    method: 'POST',
+    headers: { 'x-api-key': IA_CHAVE, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
+    body: JSON.stringify({
+      model: IA_MODELO,
+      max_tokens: 1800,
+      system: IA_SISTEMA,
+      messages: [{ role: 'user', content: `Fonte: ${item.fonte}\nData: ${item.data}\nTítulo original: ${item.titulo}\nLink: ${item.link}\n\nTexto da fonte:\n${texto}` }],
+    }),
+    signal: AbortSignal.timeout(90000),
+  });
+  if (!r.ok) throw new Error('IA HTTP ' + r.status + ' ' + (await r.text()).slice(0, 200));
+  const d = await r.json();
+  const out = (d.content || []).map(c => c.text || '').join('');
+  const j = JSON.parse(out.slice(out.indexOf('{'), out.lastIndexOf('}') + 1));
+  if (j.relevante === false) return { descartar: true, por: 'ia', em: new Date().toISOString().slice(0, 10) };
+  const lista = (x) => (Array.isArray(x) ? x : x ? [x] : []).map(String).filter(Boolean);
+  if (!j.resumo) throw new Error('IA sem resumo');
+  return { resumo: String(j.resumo), explicacao: lista(j.explicacao), muda: lista(j.muda), paraQuem: lista(j.paraQuem), quando: String(j.quando || ''), fazer: lista(j.fazer), autor: 'ia', em: new Date().toISOString().slice(0, 10) };
+}
+
+// devolve quantas foram redigidas; grava explicacoes.json quando muda algo
+async function redigeNovas(itens, explica, linkUnico, status) {
+  if (!IA_CHAVE) { status['Redação (IA)'] = 'desligada: falta o segredo ANTHROPIC_API_KEY'; return 0; }
+  const limite = new Date(Date.now() - IA_DIAS * 864e5).toISOString().slice(0, 10);
+  const fila = itens.filter(i => !i.habeis && !i.exp && i.data >= limite && !explica[i.chaveExp]).slice(0, IA_MAX_POR_RODADA);
+  let ok = 0, fora = 0; const erros = [];
+  for (let k = 0; k < fila.length; k += 3) {
+    const lote = fila.slice(k, k + 3);
+    const res = await Promise.allSettled(lote.map(redige));
+    res.forEach((r, n) => {
+      const i = lote[n];
+      if (r.status === 'fulfilled') { explica[i.chaveExp] = r.value; if (r.value.descartar) fora++; else ok++; }
+      else erros.push(i.fonte + ': ' + String(r.reason?.message || r.reason).slice(0, 120));
+    });
+  }
+  status['Redação (IA)'] = `ok: ${ok} redigidas, ${fora} descartadas (não são de empresa), ${erros.length} com erro, de ${fila.length}` + (erros.length ? ' | ' + erros.slice(0, 3).join(' | ') : '');
+  if (ok || fora) await writeFile(ARQ_EXPLICA, JSON.stringify(explica, null, 1) + '\n');
+  return ok;
+}
+
 async function linhaDoTempo(novos, status, resumos) {
   const limite = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
   let antigo = { itens: [] };
@@ -462,6 +551,14 @@ async function linhaDoTempo(novos, status, resumos) {
   // explicações em linguagem simples (escritas com auxílio de IA e conferidas na fonte): { link: {...} }
   let explica = {};
   try { explica = JSON.parse(await readFile(ARQ_EXPLICA, 'utf8')); } catch {}
+  // memória extra: matérias já redigidas e descartes que estão no linha-do-tempo.json anterior
+  // (garante que nada é redigido duas vezes, mesmo se explicacoes.json não for publicado)
+  for (const o of antigo.itens || []) {
+    if (!o.exp || o.habeis) continue;
+    const k = explica[o.link] || explica[o.id] ? null : (o.link && (antigo.itens || []).filter(x => x.link === o.link).length === 1 ? o.link : o.id);
+    if (k) explica[k] = { ...o.exp, autor: 'ia' };
+  }
+  for (const k of antigo.descartados || []) if (!explica[k]) explica[k] = { descartar: true };
   const expDe = {};
   for (const [k, v] of Object.entries(explica)) if (v && typeof v === 'object') expDe[normLink(k)] = v;
 
@@ -509,14 +606,21 @@ async function linhaDoTempo(novos, status, resumos) {
   const linkUnico = {};
   for (const i of itens) linkUnico[normLink(i.link)] = (linkUnico[normLink(i.link)] || 0) + 1;
   for (const k in linkUnico) linkUnico[k] = linkUnico[k] === 1;
+  const comExp = (o, e) => { if (e && !e.descartar) o.exp = { resumo: e.resumo || '', explicacao: e.explicacao || [], muda: e.muda || [], paraQuem: e.paraQuem || [], quando: e.quando || '', fazer: e.fazer || [] }; return o; };
   itens = itens
     .map(i => {
       const o = { id: idDe(i), ...i };
       // procura pelo id; pelo link só quando ele é exclusivo (o portal da NF-e usa o mesmo link para várias notas técnicas)
       const e = explica[o.id] || (linkUnico[normLink(i.link)] ? expDe[normLink(i.link)] : null);
-      if (e) o.exp = { resumo: e.resumo || '', explicacao: e.explicacao || [], muda: e.muda || [], paraQuem: e.paraQuem || [], quando: e.quando || '', fazer: e.fazer || [] };
-      return o;
+      if (e && e.descartar) o.descartar = true;
+      return comExp(o, e);
     });
+  // notícias novas sem explicação: a IA lê a fonte e redige (chave = link quando exclusivo, senão o id)
+  itens.forEach(o => { Object.defineProperty(o, 'chaveExp', { value: linkUnico[normLink(o.link)] ? o.link : o.id, enumerable: false }); });
+  if (await redigeNovas(itens.filter(o => !o.descartar), explica, linkUnico, status) >= 0) {
+    for (const o of itens) { const e = explica[o.chaveExp]; if (e && e.descartar) o.descartar = true; else if (!o.exp) comExp(o, e); }
+  }
+  itens = itens.filter(o => !o.descartar);
   // ids repetidos (mesmo título no mesmo dia) ganham sufixo
   const vistos = {};
   for (const i of itens) { const n = (vistos[i.id] = (vistos[i.id] || 0) + 1); if (n > 1) i.id += '-' + n; }
@@ -525,7 +629,7 @@ async function linhaDoTempo(novos, status, resumos) {
   const { apelidos, arquivo } = memoriaDeIds(antigo, itens);
   const saida = {
     atualizado: new Date().toISOString(),
-    aviso: 'Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo "tipo"). Títulos e links das fontes, sempre com o crédito (campo "credito"); o conteúdo pertence a cada veículo. Textos "habeis" e "exp" são explicações próprias da Hábeis Soluções, escritas com auxílio de IA a partir da fonte oficial. Informativo: confirme com seu contador.',
+    aviso: 'Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo "tipo"). Títulos e links das fontes, sempre com o crédito (campo "credito"); o conteúdo pertence a cada veículo. Textos "habeis" e "exp" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.',
     editorias: EDITORIAS.map(e => ({ id: e.id, cor: e.cor })),
     destaque: ultima ? { numero: ultima.numero, data: ultima.data, periodo: ultima.periodo, manchete: ultima.manchete, resumo: ultima.resumo } : null,
     prazos: ultima ? (ultima.prazos || []) : [],
@@ -533,6 +637,7 @@ async function linhaDoTempo(novos, status, resumos) {
     fontes: status,
     total: itens.length,
     itens,
+    descartados: Object.entries(explica).filter(([, v]) => v && v.descartar).map(([k]) => k).slice(-400),
     apelidos,
     arquivo,
   };
@@ -595,16 +700,20 @@ async function main() {
   }
   let itens = [...porChave.values()].filter(i => i.data >= limiteVelho);
   itens.sort((a, b) => b.data.localeCompare(a.data) || a.titulo.localeCompare(b.titulo));
-  itens = itens.slice(0, MAX_ITENS).map(i => {
+  let expAll = {};
+  try { expAll = JSON.parse(await readFile(ARQ_EXPLICA, 'utf8')); } catch {}
+  const expDoLink = async (l) => { const e = expAll[l]; return e && !e.descartar ? e : null; };
+  itens = await Promise.all(itens.slice(0, MAX_ITENS).map(async i => {
     const base = { titulo: i.titulo, data: i.data, fonte: i.fonte, tipo: i.tipo || 'oficial', credito: 'Fonte: ' + i.fonte, link: i.link, assuntos: i.assuntos };
-    base.resumo = resumos[i.link] || resumoPadrao(base);
+    const ex = await expDoLink(i.link);
+    base.resumo = resumos[i.link] || (ex && ex.resumo) || resumoPadrao(base);
     base.destaque = !!resumos[i.link];
     return base;
-  });
+  }));
 
   const saida = {
     atualizado: new Date().toISOString(),
-    aviso: 'Lista automática de notícias de fontes oficiais e de portais de notícias (campo "tipo"). Só títulos e links, sempre com o crédito da fonte (campo "credito"); o conteúdo pertence a cada veículo.',
+    aviso: 'Lista automática de notícias de fontes oficiais e de portais de notícias (campo "tipo"), sempre com o crédito da fonte (campo "credito"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.',
     assuntos: ASSUNTOS.map(a => a.id).filter(x => x !== 'Reforma'),
     fontes: status,
     total: itens.length,

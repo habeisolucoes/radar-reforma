@@ -3,7 +3,7 @@
 Robô da **Hábeis Soluções** que, 5 vezes por dia (06h17, 09h17, 12h17, 15h17 e 18h17, Brasília), lê fontes oficiais sobre a Reforma Tributária do Consumo e publica a lista em
 **https://habeisolucoes.github.io/radar-reforma/noticias.json**, lida pela página https://www.habeis.net/reforma-tributaria.
 
-- Sem IA e sem custo: GitHub Actions + GitHub Pages.
+- GitHub Actions + GitHub Pages. A redação das matérias usa a API da Anthropic (opcional, segredo `ANTHROPIC_API_KEY`).
 - Guarda **só título, data, fonte, link e assunto**, mais um resumo curto próprio. O conteúdo das matérias pertence a cada fonte.
 - Fontes: Receita Federal, Agência Gov, Agência Senado, Agência Câmara, Comitê Gestor do IBS, Portal da NF-e (Notas Técnicas, SVRS), Portal da NFS-e e repositórios da Receita Federal no GitHub.
 - Assuntos: CBS e IBS, Nanoempreendedor, MEI, Simples Nacional, Nota fiscal, Cashback, Split payment, Pessoa física.
@@ -35,3 +35,12 @@ Formato: `{ "<link da notícia ou id>": { "resumo", "explicacao": [parágrafos],
 - Use o **link** como chave; quando vários itens têm o mesmo link (portal da NF-e), use o **id** que aparece em `linha-do-tempo.json`.
 - Nunca copie o texto da fonte: explique com palavras próprias, sem recomendação tributária individual ("confirme com seu contador").
 - O robô junta a explicação no item (`exp`) e gera o `id` de cada notícia.
+
+## Redação automática das matérias (desde 2026-12-12)
+Com o segredo `ANTHROPIC_API_KEY` cadastrado (Settings › Secrets and variables › Actions), a cada rodada o robô:
+1. pega as notícias dos últimos 10 dias que ainda não têm explicação (até 15 por rodada, `IA_MAX`);
+2. baixa a página da fonte e tira o texto;
+3. pede à IA (`MODELO_IA`, padrão `claude-sonnet-5-5`; troque por `claude-haiku-5-5` para gastar menos) uma matéria curta com palavras próprias, no formato de `explicacoes.json`;
+4. notícia que a IA julga sem efeito para empresas é gravada como `{ "descartar": true }` e sai do jornal.
+Regras do texto (em `IA_SISTEMA`): só fatos da fonte, nunca copiar frases, foco no empresário, sem recomendação individual, sem citar a Hábeis. O crédito da fonte continua em todo item.
+O resultado de cada rodada aparece em `fontes["Redação (IA)"]` no `linha-do-tempo.json`. Explicações escritas à mão continuam valendo e nunca são sobrescritas.
