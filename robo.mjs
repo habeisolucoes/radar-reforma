@@ -459,9 +459,17 @@ function memoriaDeIds(antigo, itens) {
 // Para cada notícia nova sem explicação: baixa a página da fonte, tira o texto e pede à IA
 // uma matéria curta com palavras próprias, no formato que o site mostra (resumo, explicação,
 // o que muda, para quem, quando, o que fazer). Notícia que não interessa a empresas é descartada.
+// Provedores, nesta ordem: Anthropic (pago, segredo ANTHROPIC_API_KEY), Google Gemini (camada grátis,
+// segredo GEMINI_API_KEY) e GitHub Models (grátis com limite, usa o próprio GITHUB_TOKEN com models: read).
 const IA_CHAVE = process.env.ANTHROPIC_API_KEY || '';
 const IA_MODELO = process.env.MODELO_IA || 'claude-sonnet-5-5';
-const IA_MAX_POR_RODADA = Number(process.env.IA_MAX || 15);
+const GEMINI_CHAVE = process.env.GEMINI_API_KEY || '';
+const GEMINI_MODELOS = (process.env.MODELO_GEMINI || 'gemini-flash-latest,gemini-2.5-flash').split(',');
+const GH_TOKEN = process.env.USAR_GITHUB_MODELS === 'nao' ? '' : (process.env.GITHUB_TOKEN || '');
+const GH_MODELO = process.env.MODELO_GITHUB || 'openai/gpt-4.1-mini';
+const IA_LIGADA = !!(IA_CHAVE || GEMINI_CHAVE || GH_TOKEN);
+let iaUsada = '';
+const IA_MAX_POR_RODADA = Number(process.env.IA_MAX || (process.env.ANTHROPIC_API_KEY ? 15 : 10));
 const IA_DIAS = 10; // só redige notícias dos últimos 10 dias
 
 function textoDaPagina(html) {
@@ -497,47 +505,95 @@ Responda APENAS com um JSON válido, sem texto antes ou depois, neste formato:
  "quando": "datas e prazos citados na fonte, ou \\"Sem data definida na fonte\\"",
  "fazer": ["1 a 3 itens: o que o empresário deve fazer agora"]}`;
 
+async function chamaAnthropic(sistema, pedido) {
+  const r = await fetch('https://api.anthropic.com/v1/messages', {
+    method: 'POST',
+    headers: { 'x-api-key': IA_CHAVE, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
+    body: JSON.stringify({ model: IA_MODELO, max_tokens: 1800, system: sistema, messages: [{ role: 'user', content: pedido }] }),
+    signal: AbortSignal.timeout(90000),
+  });
+  if (!r.ok) throw new Error('Anthropic HTTP ' + r.status + ' ' + (await r.text()).slice(0, 150));
+  const d = await r.json();
+  return (d.content || []).map(c => c.text || '').join('');
+}
+async function chamaGemini(sistema, pedido) {
+  let ultimo;
+  for (const m of GEMINI_MODELOS) {
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m.trim()}:generateContent`, {
+      method: 'POST',
+      headers: { 'x-goog-api-key': GEMINI_CHAVE, 'content-type': 'application/json' },
+      body: JSON.stringify({
+        systemInstruction: { parts: [{ text: sistema }] },
+        contents: [{ role: 'user', parts: [{ text: pedido }] }],
+        generationConfig: { responseMimeType: 'application/json', maxOutputTokens: 4000, temperature: 0.4 },
+      }),
+      signal: AbortSignal.timeout(90000),
+    });
+    if (r.status === 404) { ultimo = new Error('Gemini: modelo ' + m + ' não existe'); continue; }
+    if (!r.ok) throw new Error('Gemini HTTP ' + r.status + ' ' + (await r.text()).slice(0, 150));
+    const d = await r.json();
+    return ((d.candidates || [])[0]?.content?.parts || []).map(p => p.text || '').join('');
+  }
+  throw ultimo;
+}
+async function chamaGitHub(sistema, pedido) {
+  const r = await fetch('https://models.github.ai/inference/chat/completions', {
+    method: 'POST',
+    headers: { authorization: 'Bearer ' + GH_TOKEN, 'content-type': 'application/json', accept: 'application/json' },
+    body: JSON.stringify({ model: GH_MODELO, max_tokens: 1800, temperature: 0.4, messages: [{ role: 'system', content: sistema }, { role: 'user', content: pedido.slice(0, 7000) }] }),
+    signal: AbortSignal.timeout(90000),
+  });
+  if (!r.ok) throw new Error('GitHub Models HTTP ' + r.status + ' ' + (await r.text()).slice(0, 150));
+  const d = await r.json();
+  return d.choices?.[0]?.message?.content || '';
+}
+// usa o primeiro provedor configurado; se ele falhar (limite, erro), tenta o próximo
+async function chamaIA(sistema, pedido) {
+  const fila = [];
+  if (IA_CHAVE) fila.push(['Anthropic', chamaAnthropic]);
+  if (GEMINI_CHAVE) fila.push(['Gemini', chamaGemini]);
+  if (GH_TOKEN) fila.push(['GitHub Models', chamaGitHub]);
+  let ultimo;
+  for (const [nome, f] of fila) {
+    try { const t = await f(sistema, pedido); if (t) { iaUsada = nome; return t; } }
+    catch (e) { ultimo = e; }
+  }
+  throw ultimo || new Error('nenhuma IA configurada');
+}
+
 async function redige(item) {
   const html = await baixa(item.link, { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36', 'Accept-Language': 'pt-BR,pt;q=0.9' });
   const texto = textoDaPagina(html);
   if (texto.length < 400) throw new Error('texto da fonte curto demais');
-  const r = await fetch('https://api.anthropic.com/v1/messages', {
-    method: 'POST',
-    headers: { 'x-api-key': IA_CHAVE, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
-    body: JSON.stringify({
-      model: IA_MODELO,
-      max_tokens: 1800,
-      system: IA_SISTEMA,
-      messages: [{ role: 'user', content: `Fonte: ${item.fonte}\nData: ${item.data}\nTítulo original: ${item.titulo}\nLink: ${item.link}\n\nTexto da fonte:\n${texto}` }],
-    }),
-    signal: AbortSignal.timeout(90000),
-  });
-  if (!r.ok) throw new Error('IA HTTP ' + r.status + ' ' + (await r.text()).slice(0, 200));
-  const d = await r.json();
-  const out = (d.content || []).map(c => c.text || '').join('');
+  const pedido = `Fonte: ${item.fonte}\nData: ${item.data}\nTítulo original: ${item.titulo}\nLink: ${item.link}\n\nTexto da fonte:\n${texto}`;
+  const out = await chamaIA(IA_SISTEMA, pedido);
   const j = JSON.parse(out.slice(out.indexOf('{'), out.lastIndexOf('}') + 1));
   if (j.relevante === false) return { descartar: true, por: 'ia', em: new Date().toISOString().slice(0, 10) };
   const lista = (x) => (Array.isArray(x) ? x : x ? [x] : []).map(String).filter(Boolean);
   if (!j.resumo) throw new Error('IA sem resumo');
-  return { resumo: String(j.resumo), explicacao: lista(j.explicacao), muda: lista(j.muda), paraQuem: lista(j.paraQuem), quando: String(j.quando || ''), fazer: lista(j.fazer), autor: 'ia', em: new Date().toISOString().slice(0, 10) };
+  return { resumo: String(j.resumo), explicacao: lista(j.explicacao), muda: lista(j.muda), paraQuem: lista(j.paraQuem), quando: String(j.quando || ''), fazer: lista(j.fazer), autor: 'ia', ia: iaUsada, em: new Date().toISOString().slice(0, 10) };
 }
 
 // devolve quantas foram redigidas; grava explicacoes.json quando muda algo
 async function redigeNovas(itens, explica, linkUnico, status) {
-  if (!IA_CHAVE) { status['Redação (IA)'] = 'desligada: falta o segredo ANTHROPIC_API_KEY'; return 0; }
+  if (!IA_LIGADA) { status['Redação (IA)'] = 'desligada: falta o segredo GEMINI_API_KEY (grátis) ou ANTHROPIC_API_KEY'; return 0; }
   const limite = new Date(Date.now() - IA_DIAS * 864e5).toISOString().slice(0, 10);
   const fila = itens.filter(i => !i.habeis && !i.exp && i.data >= limite && !explica[i.chaveExp]).slice(0, IA_MAX_POR_RODADA);
   let ok = 0, fora = 0; const erros = [];
-  for (let k = 0; k < fila.length; k += 3) {
-    const lote = fila.slice(k, k + 3);
+  const passo = IA_CHAVE ? 3 : 1; // nas camadas grátis, uma de cada vez (limite por minuto)
+  for (let k = 0; k < fila.length; k += passo) {
+    if (k && !IA_CHAVE) await new Promise(ok => setTimeout(ok, 7000));
+    const lote = fila.slice(k, k + passo);
     const res = await Promise.allSettled(lote.map(redige));
     res.forEach((r, n) => {
       const i = lote[n];
       if (r.status === 'fulfilled') { explica[i.chaveExp] = r.value; if (r.value.descartar) fora++; else ok++; }
       else erros.push(i.fonte + ': ' + String(r.reason?.message || r.reason).slice(0, 120));
     });
+    // IA recusando de cara (sem permissão, limite do dia): para e tenta na próxima rodada
+    if (!ok && !fora && erros.filter(e => /HTTP (401|403|429)/.test(e)).length >= 2) break;
   }
-  status['Redação (IA)'] = `ok: ${ok} redigidas, ${fora} descartadas (não são de empresa), ${erros.length} com erro, de ${fila.length}` + (erros.length ? ' | ' + erros.slice(0, 3).join(' | ') : '');
+  status['Redação (IA)'] = (iaUsada ? '[' + iaUsada + '] ' : '') + `ok: ${ok} redigidas, ${fora} descartadas (não são de empresa), ${erros.length} com erro, de ${fila.length}` + (erros.length ? ' | ' + erros.slice(0, 3).join(' | ') : '');
   if (ok || fora) await writeFile(ARQ_EXPLICA, JSON.stringify(explica, null, 1) + '\n');
   return ok;
 }

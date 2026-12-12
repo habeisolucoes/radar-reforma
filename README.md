@@ -37,7 +37,7 @@ Formato: `{ "<link da notícia ou id>": { "resumo", "explicacao": [parágrafos],
 - O robô junta a explicação no item (`exp`) e gera o `id` de cada notícia.
 
 ## Redação automática das matérias (desde 2026-12-12)
-Com o segredo `ANTHROPIC_API_KEY` cadastrado (Settings › Secrets and variables › Actions), a cada rodada o robô:
+Provedores de IA, na ordem: `ANTHROPIC_API_KEY` (pago), `GEMINI_API_KEY` (camada grátis do Google AI Studio, aistudio.google.com/apikey) e GitHub Models (grátis com limite, usa o próprio `GITHUB_TOKEN` com `permissions: models: read`). Se um falha, tenta o próximo. Cadastre a chave em Settings › Secrets and variables › Actions. A cada rodada o robô:
 1. pega as notícias dos últimos 10 dias que ainda não têm explicação (até 15 por rodada, `IA_MAX`);
 2. baixa a página da fonte e tira o texto;
 3. pede à IA (`MODELO_IA`, padrão `claude-sonnet-5-5`; troque por `claude-haiku-5-5` para gastar menos) uma matéria curta com palavras próprias, no formato de `explicacoes.json`;
