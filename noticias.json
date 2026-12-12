@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T20:46:32.698Z",
+ "atualizado": "2026-12-12T21:02:02.698Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -39,88 +39,16 @@
   "PGR": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 8 (reforma) / 4 (linha do tempo) de 30",
-  "Redação (IA)": "[Gemini] ok: 8 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Banco Central: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais"
+  "Agência Brasil (últimas)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
+  "g1 Economia": "ok: 4 (reforma) / 7 (linha do tempo) de 100",
+  "Poder360": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 0 (reforma) / 2 (linha do tempo) de 60",
+  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Redação (IA)": "[Gemini] ok: 7 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 10 | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Portal Contábeis: texto da fonte curto demais"
  },
- "total": 87,
+ "total": 43,
  "itens": [
-  {
-   "titulo": "Como pagar prestadores PJ: nota fiscal, impostos e prazos",
-   "data": "2026-12-12",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "credito": "Fonte: Portal Contábeis",
-   "link": "https://www.contabeis.com.br/noticias/81724/como-pagar-prestadores-pj-nota-fiscal-impostos-e-prazos/",
-   "assuntos": [
-    "Nota fiscal"
-   ],
-   "resumo": "Notícia oficial (Portal Contábeis) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "Reforma tributária: menos de 12% das empresas concluíram a análise de impacto financeiro",
-   "data": "2026-12-12",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "credito": "Fonte: Portal Contábeis",
-   "link": "https://www.contabeis.com.br/noticias/81636/reforma-tributaria-menos-de-12-das-empresas-concluiram-a-analise-de-impacto-financeiro/",
-   "assuntos": [
-    "Reforma"
-   ],
-   "resumo": "Notícia oficial (Portal Contábeis) sobre a Reforma Tributária. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "ANP terá acesso a notas fiscais de empresas reguladas",
-   "data": "2026-12-11",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "credito": "Fonte: Portal Contábeis",
-   "link": "https://www.contabeis.com.br/noticias/81720/anp-tera-acesso-a-notas-fiscais-de-empresas-reguladas/",
-   "assuntos": [
-    "Nota fiscal"
-   ],
-   "resumo": "Notícia oficial (Portal Contábeis) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "CBS em 2027: CNS pede ao STF respeito à noventena",
-   "data": "2026-12-11",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "credito": "Fonte: Portal Contábeis",
-   "link": "https://www.contabeis.com.br/noticias/81718/cbs-em-2027-cns-pede-ao-stf-respeito-a-noventena/",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "Notícia oficial (Portal Contábeis) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "CBS em 2028: TCU homologa metodologia da alíquota",
-   "data": "2026-12-11",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "credito": "Fonte: Portal Contábeis",
-   "link": "https://www.contabeis.com.br/noticias/81715/cbs-em-2028-tcu-homologa-metodologia-da-aliquota/",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "Notícia oficial (Portal Contábeis) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "Dirbi 2027 terá 38 novos itens a partir de janeiro",
-   "data": "2026-12-11",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "credito": "Fonte: Portal Contábeis",
-   "link": "https://www.contabeis.com.br/noticias/81735/dirbi-2027-tera-38-novos-itens-a-partir-de-janeiro/",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "Notícia oficial (Portal Contábeis) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
   {
    "titulo": "Liberadas novas APIs para Apuração de CBS",
    "data": "2026-12-11",
@@ -135,19 +63,6 @@
    "destaque": false
   },
   {
-   "titulo": "NF-e no lugar da NFC-e terá limite de R$ 200 mil",
-   "data": "2026-12-11",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "credito": "Fonte: Portal Contábeis",
-   "link": "https://www.contabeis.com.br/noticias/81723/nf-e-no-lugar-da-nfc-e-tera-limite-de-r-200-mil/",
-   "assuntos": [
-    "Nota fiscal"
-   ],
-   "resumo": "Notícia oficial (Portal Contábeis) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
    "titulo": "Reforma Tributária do Consumo: Ambiente Beta da CBS será fechado a partir de 14 de dezembro para preparar entrada em produção",
    "data": "2026-12-11",
    "fonte": "Receita Federal",
@@ -158,32 +73,6 @@
     "CBS e IBS"
    ],
    "resumo": "A Receita Federal vai desativar o Ambiente Beta da Contribuição sobre Bens e Serviços (CBS) em 14 de dezembro de 2026. O objetivo é limpar bases e estruturar os sistemas para o início oficial da operação em janeiro de 2027. Os testes práticos continuam disponíveis no ambiente piloto.",
-   "destaque": false
-  },
-  {
-   "titulo": "Senado define alíquota da CBS",
-   "data": "2026-12-11",
-   "fonte": "Agência Senado",
-   "tipo": "oficial",
-   "credito": "Fonte: Agência Senado",
-   "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/senado-define-aliquota-da-cbs",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "Notícia oficial (Agência Senado) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "Split payment: prepare sistemas e capital de giro",
-   "data": "2026-12-11",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "credito": "Fonte: Portal Contábeis",
-   "link": "https://www.contabeis.com.br/noticias/81699/split-payment-prepare-sistemas-e-capital-de-giro/",
-   "assuntos": [
-    "Split payment"
-   ],
-   "resumo": "Notícia oficial (Portal Contábeis) sobre Split payment. Abra a fonte para ler a íntegra.",
    "destaque": false
   },
   {
@@ -226,19 +115,6 @@
    "destaque": false
   },
   {
-   "titulo": "Áudio: Reforma tributária: vai ao Plenário CBS de 10,5% a partir de 2027",
-   "data": "2026-12-09",
-   "fonte": "Agência Senado",
-   "tipo": "oficial",
-   "credito": "Fonte: Agência Senado",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/reforma-tributaria-vai-ao-plenario-cbs-de-10-5-a-partir-de-2027",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "Notícia oficial (Agência Senado) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
    "titulo": "Brasil está a um passo de bater o recorde de abertura de pequenos negócios",
    "data": "2026-12-09",
    "fonte": "Agência Sebrae",
@@ -265,19 +141,6 @@
    "destaque": false
   },
   {
-   "titulo": "Nota Técnica 2025.002 v1.61 - RTC",
-   "data": "2026-12-09",
-   "fonte": "Portal da NF-e (SVRS)",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NF-e (SVRS)",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "assuntos": [
-    "Nota fiscal"
-   ],
-   "resumo": "Nova Nota Técnica publicada para a NF-e/NFC-e. Interessa a quem emite nota: confira com o fornecedor do sistema e com o contador.",
-   "destaque": false
-  },
-  {
    "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
    "data": "2026-12-09",
    "fonte": "Agência Brasil",
@@ -288,19 +151,6 @@
     "CBS e IBS"
    ],
    "resumo": "O Senado aprovou 10,5% como alíquota padrão da CBS em 2027. É menos que os 11,3% calculados pelo TCU. Falta a promulgação.",
-   "destaque": false
-  },
-  {
-   "titulo": "Vídeo: CAE analisa cálculo da alíquota de referência da CBS - 9/12/26",
-   "data": "2026-12-09",
-   "fonte": "Agência Senado",
-   "tipo": "oficial",
-   "credito": "Fonte: Agência Senado",
-   "link": "https://www12.senado.leg.br/noticias/videos/2026/12/ao-vivo-cae-analisa-calculo-da-aliquota-de-referencia-da-cbs-9-12-26",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "Notícia oficial (Agência Senado) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
    "destaque": false
   },
   {
@@ -317,19 +167,6 @@
    "destaque": false
   },
   {
-   "titulo": "Em sessão no Senado, prefeitos pedem reforma do pacto federativo",
-   "data": "2026-12-08",
-   "fonte": "Agência Senado",
-   "tipo": "oficial",
-   "credito": "Fonte: Agência Senado",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/em-sessao-no-senado-prefeitos-pedem-reforma-do-pacto-federativo",
-   "assuntos": [
-    "Reforma"
-   ],
-   "resumo": "Notícia oficial (Agência Senado) sobre a Reforma Tributária. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
    "titulo": "Empresários defendem mais um ano de testes para nova Contribuição sobre Bens e Serviços",
    "data": "2026-12-08",
    "fonte": "Agência Câmara",
@@ -340,19 +177,6 @@
     "Nota fiscal"
    ],
    "resumo": "Empresários pediram na Câmara que 2027 também seja ano de teste da CBS. A Receita disse que não vai punir quem não foi avisado a tempo. Nada foi decidido.",
-   "destaque": false
-  },
-  {
-   "titulo": "Lei autoriza ANP a usar notas fiscais no combate a fraudes em combustíveis",
-   "data": "2026-12-08",
-   "fonte": "Agência Senado",
-   "tipo": "oficial",
-   "credito": "Fonte: Agência Senado",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/lei-autoriza-anp-a-usar-notas-fiscais-no-combate-a-fraudes-em-combustiveis",
-   "assuntos": [
-    "Nota fiscal"
-   ],
-   "resumo": "Notícia oficial (Agência Senado) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
    "destaque": false
   },
   {
@@ -408,19 +232,6 @@
    "destaque": false
   },
   {
-   "titulo": "Vídeo: Ao vivo: CAE debate cálculo da alíquota da CBS - 8/12/26",
-   "data": "2026-12-08",
-   "fonte": "Agência Senado",
-   "tipo": "oficial",
-   "credito": "Fonte: Agência Senado",
-   "link": "https://www12.senado.leg.br/noticias/videos/2026/12/ao-vivo-cae-debate-calculo-da-aliquota-da-cbs-8-12-26",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "Notícia oficial (Agência Senado) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
    "titulo": "Nota fiscal de serviço nacional ganha novo modelo em dezembro com regras da reforma tributária",
    "data": "2026-12-07",
    "fonte": "Receita Federal",
@@ -432,32 +243,6 @@
     "Pessoa física"
    ],
    "resumo": "A nota fiscal de serviço nacional (NFS-e) ganhou novo modelo em dezembro de 2026, com campos para o IBS e a CBS. Até o fim de 2026, notas sem esses dados não são rejeitadas.",
-   "destaque": false
-  },
-  {
-   "titulo": "Nota Técnica 2026.011 v1.00 - Eventos RTC",
-   "data": "2026-12-07",
-   "fonte": "Portal da NF-e (SVRS)",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NF-e (SVRS)",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "assuntos": [
-    "Nota fiscal"
-   ],
-   "resumo": "Nova Nota Técnica publicada para a NF-e/NFC-e. Interessa a quem emite nota: confira com o fornecedor do sistema e com o contador.",
-   "destaque": false
-  },
-  {
-   "titulo": "Banco Central decreta Liquidação Extrajudicial de Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda (SCMEPP) e de Sociedade de Crédito Direto (SCD)",
-   "data": "2026-12-04",
-   "fonte": "Banco Central",
-   "tipo": "oficial",
-   "credito": "Fonte: Banco Central",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21344/nota",
-   "assuntos": [
-    "MEI"
-   ],
-   "resumo": "Notícia oficial (Banco Central) sobre MEI. Abra a fonte para ler a íntegra.",
    "destaque": false
   },
   {
@@ -591,45 +376,6 @@
    "destaque": false
   },
   {
-   "titulo": "Nota Técnica 2026.005 v1.01 - RTC - Simples Nacional",
-   "data": "2026-12-02",
-   "fonte": "Portal da NF-e (SVRS)",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NF-e (SVRS)",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "assuntos": [
-    "Nota fiscal"
-   ],
-   "resumo": "Nova Nota Técnica publicada para a NF-e/NFC-e. Interessa a quem emite nota: confira com o fornecedor do sistema e com o contador.",
-   "destaque": false
-  },
-  {
-   "titulo": "Nota Técnica 2026.006 v1.02 - RTC - Vinculação Pagamento",
-   "data": "2026-12-02",
-   "fonte": "Portal da NF-e (SVRS)",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NF-e (SVRS)",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "assuntos": [
-    "Nota fiscal"
-   ],
-   "resumo": "Nova Nota Técnica publicada para a NF-e/NFC-e. Interessa a quem emite nota: confira com o fornecedor do sistema e com o contador.",
-   "destaque": false
-  },
-  {
-   "titulo": "Nota Técnica 2026.008 v1.02 - Valor Líquido",
-   "data": "2026-12-02",
-   "fonte": "Portal da NF-e (SVRS)",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NF-e (SVRS)",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "assuntos": [
-    "Nota fiscal"
-   ],
-   "resumo": "Nova Nota Técnica publicada para a NF-e/NFC-e. Interessa a quem emite nota: confira com o fornecedor do sistema e com o contador.",
-   "destaque": false
-  },
-  {
    "titulo": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
    "data": "2026-12-02",
    "fonte": "Receita Federal",
@@ -640,33 +386,6 @@
     "CBS e IBS"
    ],
    "resumo": "Em 2027, quem errar de boa-fé por causa de uma dúvida real sobre IBS e CBS não leva multa nas obrigações acessórias. A participação no programa é automática.",
-   "destaque": false
-  },
-  {
-   "titulo": "CGIBS participa do Congresso de Direito Tributário do CODECON/SP e discute impactos da Reforma Tributária no país",
-   "data": "2026-11-27",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "credito": "Fonte: Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/cgibs-participa-do-congresso-de-direito-tributario-do-codecon-sp",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "Receita Federal e CGIBS esclarecem sobre emissão de documento fiscal por condomínios",
-   "data": "2026-11-27",
-   "fonte": "Ministério da Fazenda",
-   "tipo": "oficial",
-   "credito": "Fonte: Ministério da Fazenda",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-sobre-emissao-de-documento-fiscal-por-condominios",
-   "assuntos": [
-    "CBS e IBS",
-    "Nota fiscal"
-   ],
-   "resumo": "Notícia oficial (Ministério da Fazenda) sobre CBS e IBS e Nota fiscal. Abra a fonte para ler a íntegra.",
    "destaque": false
   },
   {
@@ -792,19 +511,6 @@
    "destaque": false
   },
   {
-   "titulo": "Nota Técnica 2026.007 v1.11",
-   "data": "2026-10-30",
-   "fonte": "Portal da NF-e (SVRS)",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NF-e (SVRS)",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "assuntos": [
-    "Nota fiscal"
-   ],
-   "resumo": "Nova Nota Técnica publicada para a NF-e/NFC-e. Interessa a quem emite nota: confira com o fornecedor do sistema e com o contador.",
-   "destaque": false
-  },
-  {
    "titulo": "NFS-e informa: diretrizes sobre a Obrigatoriedade da Emissão da NFS-e Nacional para Optantes do Simples Nacional",
    "data": "2026-10-29",
    "fonte": "Portal da NFS-e",
@@ -859,19 +565,6 @@
    "destaque": false
   },
   {
-   "titulo": "Nota Técnica 2023.002 v1.02",
-   "data": "2026-10-26",
-   "fonte": "Portal da NF-e (SVRS)",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NF-e (SVRS)",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "assuntos": [
-    "Nota fiscal"
-   ],
-   "resumo": "Nova Nota Técnica publicada para a NF-e/NFC-e. Interessa a quem emite nota: confira com o fornecedor do sistema e com o contador.",
-   "destaque": false
-  },
-  {
    "titulo": "CGNFS-e informa: disponibilizadas no ambiente de testes o release 1 das evoluções da Nota Técnica 009",
    "data": "2026-10-20",
    "fonte": "Portal da NFS-e",
@@ -923,269 +616,6 @@
     "Nota fiscal"
    ],
    "resumo": "Foram aprovadas novas regras da nota de serviço nacional para a Reforma: endereço do cliente precisa bater com o cadastro, regras para comércio exterior, eventos e condomínios.",
-   "destaque": false
-  },
-  {
-   "titulo": "BC passa a divulgar mensalmente indicadores de reajustes salariais negociados",
-   "data": "2026-10-06",
-   "fonte": "Banco Central",
-   "tipo": "oficial",
-   "credito": "Fonte: Banco Central",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21280/noticia",
-   "assuntos": [
-    "Nota fiscal"
-   ],
-   "resumo": "Notícia oficial (Banco Central) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "Portaria Conjunta define como serão calculadas as alíquotas do IBS e da CBS incidentes sobre os combustíveis",
-   "data": "2026-10-06",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "credito": "Fonte: Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/combustiveis-portaria-conjunta-define-como-serao-calculadas-as-aliquotas-do-ibs-e-da-cbs",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "DeRE: CGIBS e Receita Federal publicam versão 1.3.0 da documentação técnica e disponibilizam Manual do Usuário",
-   "data": "2026-10-03",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "credito": "Fonte: Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/dere-cgibs-e-receita-federal-publicam-versao-1-3-0-da-documentacao-tecnica-e-disponibilizam-manual-do-usuario",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "Comitê Gestor da NFS-e e Fiscos da União, Estados e Municípios reúnem-se em São Paulo",
-   "data": "2026-10-01",
-   "fonte": "Portal da NFS-e",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NFS-e",
-   "link": "https://www.gov.br/nfse/pt-br/noticias/comite-gestor-da-nfs-e-e-fiscos-da-uniao-estados-e-municipios-reunem-se-em-sao-paulo",
-   "assuntos": [
-    "Nota fiscal"
-   ],
-   "resumo": "Notícia oficial (Portal da NFS-e) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "Nota Técnica 2026.002 RTC v1.11",
-   "data": "2026-10-01",
-   "fonte": "Portal da NF-e (SVRS)",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NF-e (SVRS)",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "assuntos": [
-    "Nota fiscal"
-   ],
-   "resumo": "Nova Nota Técnica publicada para a NF-e/NFC-e. Interessa a quem emite nota: confira com o fornecedor do sistema e com o contador.",
-   "destaque": false
-  },
-  {
-   "titulo": "Nota Técnica 2026.010 v1.00",
-   "data": "2026-10-01",
-   "fonte": "Portal da NF-e (SVRS)",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NF-e (SVRS)",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "assuntos": [
-    "Nota fiscal"
-   ],
-   "resumo": "Nova Nota Técnica publicada para a NF-e/NFC-e. Interessa a quem emite nota: confira com o fornecedor do sistema e com o contador.",
-   "destaque": false
-  },
-  {
-   "titulo": "Opção do contribuinte por Simples Nacional ou pelo regime regular de CBS e IBS para 2027 tem novos prazos",
-   "data": "2026-09-30",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "credito": "Fonte: Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/embora-os-periodos-sejam-parecidos-tratam-de-escolhas-diferentes-por-isso-e-importante-entender-cada-situacao",
-   "assuntos": [
-    "CBS e IBS",
-    "Simples Nacional"
-   ],
-   "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS e Simples Nacional. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "Declaração de Regimes Específicos: CGIBS e Receita Federal divulgam endpoints do ambiente de produção",
-   "data": "2026-09-28",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "credito": "Fonte: Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/dere-cgibs-e-receita-federal-divulgam-endpoints-do-ambiente-de-producao",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "Nova funcionalidade no Painel Administrativo Municipal permite antecipar a adoção do Emissor Nacional para optantes pelo Simples Nacional",
-   "data": "2026-09-28",
-   "fonte": "Portal da NFS-e",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NFS-e",
-   "link": "https://www.gov.br/nfse/pt-br/noticias/nova-funcionalidade-no-painel-administrativo-municipal-permite-antecipar-a-adocao-do-emissor-nacional-para-optantes-pelo-simples-nacional",
-   "assuntos": [
-    "Nota fiscal"
-   ],
-   "resumo": "Notícia oficial (Portal da NFS-e) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "Nota Técnica 2021.003 v.1.50",
-   "data": "2026-09-25",
-   "fonte": "Portal da NF-e (SVRS)",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NF-e (SVRS)",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "assuntos": [
-    "Nota fiscal"
-   ],
-   "resumo": "Nova Nota Técnica publicada para a NF-e/NFC-e. Interessa a quem emite nota: confira com o fornecedor do sistema e com o contador.",
-   "destaque": false
-  },
-  {
-   "titulo": "Informe: conta do Comitê Gestor do IBS no Instagram (cgibs.oficial) passa por instabilidade temporária",
-   "data": "2026-09-24",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "credito": "Fonte: Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/informe-instabilidade-da-conta-do-cgibs-no-instagram",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "Receita Federal e Comitê Gestor do IBS divulgam Orientação Conjunta destinada às sociedades cooperativas",
-   "data": "2026-09-21",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "credito": "Fonte: Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-imposto-sobre-bens-e-servicos-divulgam-orientacao-conjunta",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "Regimes Específicos: veja atualização dos esquemas XSD dos eventos D-1011 e D-1101 na Produção Restrita",
-   "data": "2026-09-21",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "credito": "Fonte: Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/dere-atualizacao-dos-esquemas-xsd-dos-eventos-d-1011-e-d-1101-na-producao-restrita",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "Presidente e segunda vice do CGIBS participam de missão à OCDE em Paris sobre IVA e modernização tributária",
-   "data": "2026-09-18",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "credito": "Fonte: Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/presidente-e-segunda-vice-do-cgibs-participam-de-missao-a-ocde-sobre-iva-e-modernizacao-tributaria",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "CGIBS debate Reforma Tributária e administração pública em evento do Tribunal de Justiça de São Paulo",
-   "data": "2026-09-16",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "credito": "Fonte: Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/cgibs-debate-reforma-tributaria-em-evento-do-tribunal-de-justica-de-sao-paulo",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "Publicado o Perguntas e Respostas da NFS-e",
-   "data": "2026-09-16",
-   "fonte": "Portal da NFS-e",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NFS-e",
-   "link": "https://www.gov.br/nfse/pt-br/noticias/publicado-o-perguntas-e-respostas-da-nfs-e",
-   "assuntos": [
-    "Nota fiscal"
-   ],
-   "resumo": "Notícia oficial (Portal da NFS-e) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "Nota Técnica 2026.009 v.1.00",
-   "data": "2026-09-09",
-   "fonte": "Portal da NF-e (SVRS)",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NF-e (SVRS)",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "assuntos": [
-    "Nota fiscal"
-   ],
-   "resumo": "Nova Nota Técnica publicada para a NF-e/NFC-e. Interessa a quem emite nota: confira com o fornecedor do sistema e com o contador.",
-   "destaque": false
-  },
-  {
-   "titulo": "Secretaria Executiva do CGNFS-e participa de homologação de novas funcionalidades da Nota Fiscal de Serviço Eletrônica para a Reforma Tributária",
-   "data": "2026-09-05",
-   "fonte": "Portal da NFS-e",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NFS-e",
-   "link": "https://www.gov.br/nfse/pt-br/noticias/secretaria-executiva-do-cgnfs-e-participa-de-homologacao-de-novas-funcionalidades-da-nota-fiscal-de-servico-eletronica-para-a-reforma-tributaria",
-   "assuntos": [
-    "Nota fiscal"
-   ],
-   "resumo": "Notícia oficial (Portal da NFS-e) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "Comitê Gestor do Simples Nacional prorroga a obrigatoriedade de emissão de notas fiscais de serviço pelo Emissor Nacional da NFS-e",
-   "data": "2026-08-11",
-   "fonte": "Portal da NFS-e",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NFS-e",
-   "link": "https://www.gov.br/nfse/pt-br/noticias/comite-gestor-do-simples-nacional-prorroga-a-obrigatoriedade-de-emissao-de-notas-fiscais-de-servico-pelo-emissor-nacional-da-nfs-e",
-   "assuntos": [
-    "Simples Nacional",
-    "Nota fiscal"
-   ],
-   "resumo": "Notícia oficial (Portal da NFS-e) sobre Simples Nacional e Nota fiscal. Abra a fonte para ler a íntegra.",
-   "destaque": false
-  },
-  {
-   "titulo": "CGNFS-e orienta sobre os prazos para destaque de IBS/CBS nas notas fiscais de serviço",
-   "data": "2026-08-07",
-   "fonte": "Portal da NFS-e",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NFS-e",
-   "link": "https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-orienta-sobre-os-prazos-para%20destaque-de-ibs-cbs-nas-notas-fiscais-de-servico",
-   "assuntos": [
-    "CBS e IBS",
-    "Nota fiscal"
-   ],
-   "resumo": "Notícia oficial (Portal da NFS-e) sobre CBS e IBS e Nota fiscal. Abra a fonte para ler a íntegra.",
    "destaque": false
   }
  ]

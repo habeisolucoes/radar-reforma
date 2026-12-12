@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T20:46:32.685Z",
+ "atualizado": "2026-12-12T21:02:02.688Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -82,14 +82,19 @@
  ],
  "emAlta": [
   {
-   "tema": "Nota fiscal",
-   "q": "nota",
-   "n": 7
-  },
-  {
    "tema": "CBS e IBS",
    "q": "IBS",
    "n": 6
+  },
+  {
+   "tema": "Escala 6x1",
+   "q": "6x1",
+   "n": 6
+  },
+  {
+   "tema": "Nota fiscal",
+   "q": "nota",
+   "n": 5
   },
   {
    "tema": "Produtor rural",
@@ -99,11 +104,6 @@
   {
    "tema": "Alíquota da CBS",
    "q": "CBS",
-   "n": 2
-  },
-  {
-   "tema": "Escala 6x1",
-   "q": "6x1",
    "n": 2
   },
   {
@@ -140,37 +140,211 @@
   "PGR": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 8 (reforma) / 4 (linha do tempo) de 30",
-  "Redação (IA)": "[Gemini] ok: 8 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Banco Central: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais"
+  "Agência Brasil (últimas)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
+  "g1 Economia": "ok: 4 (reforma) / 7 (linha do tempo) de 100",
+  "Poder360": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 0 (reforma) / 2 (linha do tempo) de 60",
+  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Redação (IA)": "[Gemini] ok: 7 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 10 | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Portal Contábeis: texto da fonte curto demais"
  },
- "total": 89,
+ "total": 88,
  "itens": [
   {
-   "id": "20261212-como-pagar-prestadores-pj-nota-fiscal-impostos-e",
-   "titulo": "Como pagar prestadores PJ: nota fiscal, impostos e prazos",
+   "id": "20261212-governo-envia-ao-stf-pedido-para-rejeitar-acao-que-adia-o",
+   "titulo": "Governo envia ao STF pedido para rejeitar ação que adia o fim da 6×1",
    "data": "2026-12-12",
-   "hora": "12:00",
-   "fonte": "Portal Contábeis",
+   "hora": "15:49",
+   "fonte": "CNN Brasil",
    "tipo": "portal",
-   "credito": "Fonte: Portal Contábeis",
-   "link": "https://www.contabeis.com.br/noticias/81724/como-pagar-prestadores-pj-nota-fiscal-impostos-e-prazos/",
-   "editoria": "Nota fiscal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/politica/governo-envia-ao-stf-pedido-para-rejeitar-acao-que-adia-o-fim-da-6x1/",
+   "editoria": "Escala 6x1",
    "tags": [
-    "Nota fiscal"
-   ]
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Segundo a CNN Brasil, o governo federal solicitou ao Supremo Tribunal Federal (STF) a rejeição dos pedidos empresariais que buscam adiar o início da jornada 5x2 e o término da escala 6x1. O julgamento virtual na Corte começa na segunda-feira (14), a apenas dois dias da data prevista para a nova regra entrar em vigor, na quarta-feira (16).",
+    "explicacao": [
+     "A manifestação da Advocacia-Geral da União (AGU) rebate ações movidas por entidades da indústria e do setor de ensino, que apontaram prazo insuficiente para a adaptação das empresas. O governo defendeu a manutenção do cronograma original, afirmando que suspender as regras regulamentares traria mais insegurança jurídica ao mercado.",
+     "Caso o cronograma seja mantido pelo STF, o teto da jornada semanal de trabalho cairá de 44 para 42 horas a partir de quarta-feira (16), assegurando dois dias de repouso remunerado sem corte de salários. Uma segunda etapa da redução está agendada para dezembro de 2027, quando o limite passará a ser de 40 horas semanais.",
+     "O Executivo também esclareceu aos ministros do STF aspectos práticos da folha de pagamento. Segundo a AGU, a concessão do segundo dia de folga não gera acréscimo salarial automático, mas apenas impede a perda de remuneração, enquanto o divisor para cálculo do valor da hora de trabalho deve mudar de 220 para 210 nesta primeira fase."
+    ],
+    "muda": [
+     "O limite máximo da jornada de trabalho semanal cai de 44 para 42 horas, com direito a dois dias de descanso remunerado.",
+     "O cálculo do valor da hora de trabalho tem o divisor alterado de 220 para 210.",
+     "A concessão da folga adicional não cria verba salarial extra na folha, servindo apenas para preservar os ganhos do empregado sem redução.",
+     "Regimes especiais como a escala 12x36 continuam permitidos, desde que cumpram o limite médio mensal e os termos de acordo coletivo."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes que utilizam a escala 6x1 ou contratam funcionários com jornada de 44 horas semanais",
+     "Indústrias, comércios, prestadores de serviços e escolas privadas"
+    ],
+    "quando": "Julgamento no STF inicia na segunda-feira (14/12/2026); entrada em vigor prevista para quarta-feira (16/12/2026); próxima redução para 40 horas prevista para dezembro de 2027.",
+    "fazer": [
+     "Acompanhar o resultado do julgamento no STF marcado para segunda-feira (14) para confirmar se a data de início será mantida ou adiada.",
+     "Consultar a contabilidade para mapear o impacto do novo divisor (210) no cálculo de horas extras e adicionais.",
+     "Revisar as escalas de trabalho internas para ajustar a jornada semanal ao teto de 42 horas sem corte nos salários."
+    ]
+   }
   },
   {
-   "id": "20261212-reforma-tributaria-menos-de-12-das-empresas-concluiram-a",
-   "titulo": "Reforma tributária: menos de 12% das empresas concluíram a análise de impacto financeiro",
+   "id": "20261212-lula-critica-empresarios-nao-sabem-o-que-e-jornada-de",
+   "titulo": "Lula critica empresários: “Não sabem o que é jornada de trabalho”",
    "data": "2026-12-12",
-   "hora": "09:00",
-   "fonte": "Portal Contábeis",
+   "hora": "14:57",
+   "fonte": "Poder360",
    "tipo": "portal",
-   "credito": "Fonte: Portal Contábeis",
-   "link": "https://www.contabeis.com.br/noticias/81636/reforma-tributaria-menos-de-12-das-empresas-concluiram-a-analise-de-impacto-financeiro/",
-   "editoria": "Reforma Tributária",
+   "credito": "Fonte: Poder360",
+   "link": "https://www.poder360.com.br/poder-governo/lula-critica-empresarios-nao-sabem-o-que-e-a-jornada-de-trabalho/",
+   "editoria": "Escala 6x1",
    "tags": [
-    "Reforma Tributária"
-   ]
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "De acordo com o portal Poder360, o presidente Luiz Inácio Lula da Silva criticou ações judiciais movidas por entidades empresariais contra o início das novas regras da jornada de trabalho. A Confederação Nacional do Comércio (CNC) e a Confederação Nacional da Indústria (CNI) pediram ao Supremo Tribunal Federal (STF) o adiamento da transição para a escala 5x2, originalmente marcada para 16 de dezembro.",
+    "explicacao": [
+     "Segundo o Poder360, o presidente Lula afirmou durante transmissão ao vivo que as entidades representativas não deveriam recorrer à Justiça para tentar alterar o que foi aprovado pelo Congresso Nacional. O presidente sustentou que impasses operacionais devem ser tratados em negociações diretas e que o governo pretende auxiliar setores que apontarem prejuízos concretos.",
+     "Por outro lado, a CNC e a CNI recorreram ao STF apontando que as empresas enfrentam dificuldades práticas para reorganizar turnos, escalas e contratos de trabalho no prazo estipulado. As confederações solicitam uma prorrogação do cronograma, sob o argumento de que o período de transição estabelecido no país é curto para a complexidade das adaptações necessárias.",
+     "O pedido de mais tempo para o setor produtivo também recebeu apoio da Procuradoria-Geral da República (PGR), que encaminhou petição ao Supremo sugerindo maior prazo de adaptação para os empregadores antes da obrigatoriedade do modelo."
+    ],
+    "muda": [
+     "A previsão formal de entrada em vigor da jornada 5x2 segue fixada para 16 de dezembro, até que haja eventual deliberação em contrário do STF.",
+     "Persiste um cenário de insegurança jurídica enquanto a Corte avalia as solicitações de prorrogação feitas pelas confederações e pela PGR.",
+     "Empresas podem ser obrigadas a aplicar imediatamente alterações em escalas e turnos se o calendário oficial for mantido pelo Judiciário."
+    ],
+    "paraQuem": [
+     "Empresas dos setores de comércio, serviços e indústria que utilizam regimes de trabalho em escala",
+     "Empregadores que operam com jornadas baseadas no modelo 6x1"
+    ],
+    "quando": "Início da escala 5x2 previsto para 16 de dezembro de 2026, com pedidos de adiamento sob julgamento no STF",
+    "fazer": [
+     "Acompanhar as decisões do Supremo Tribunal Federal sobre o calendário oficial da transição da jornada.",
+     "Mapear os impactos operacionais da escala 5x2 na empresa e consultar a assessoria contábil ou jurídica para estruturar planos de contingência."
+    ]
+   }
+  },
+  {
+   "id": "20261212-governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada",
+   "titulo": "Governo pede ao STF rejeição de ações contra jornada 5X2",
+   "data": "2026-12-12",
+   "hora": "13:46",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "A Advocacia-Geral da União informou que o governo federal pediu ao Supremo Tribunal Federal a rejeição de ação apresentada pela Confederação Nacional da Indústria contra a escala de trabalho 5x2. O julgamento sobre o tema está pautado no STF entre os dias 14 e 15 de dezembro, um dia antes da data prevista para o início da transição das novas jornadas.",
+    "explicacao": [
+     "De acordo com a Agência Brasil, o governo defende a validade da Emenda Constitucional nº 141/2026, que determinou a redução da jornada de trabalho de 44 para 40 horas semanais e fixou o direito a dois dias de descanso semanal remunerado sem redução salarial. Em manifestação ao Supremo Tribunal Federal (STF), o Executivo sustentou que as regras editadas limitam-se a regulamentar as normas constitucionais com base na legislação trabalhista em vigor.",
+     "A Confederação Nacional da Indústria (CNI) contesta a medida na Justiça por meio de uma ação direta de inconstitucionalidade, alegando irregularidades na forma de regulamentação. Paralelamente, o procurador-geral da República manifestou-se favorável a um eventual adiamento no início da vigência das regras.",
+     "O presidente do STF marcou a análise do processo em sessão que se inicia na segunda-feira (14) e segue até terça-feira (15). A decisão dos ministros determinará se o calendário original será mantido ou suspenso antes da data estipulada para a primeira fase de adaptação das empresas."
+    ],
+    "muda": [
+     "Redução do limite semanal de trabalho de 44 para 42 horas na primeira etapa, com corte para 40 horas previsto para dezembro de 2027, caso o STF mantenha o calendário.",
+     "Obrigatoriedade de conceder dois dias de repouso semanal remunerado aos empregados, mantendo os salários integrais.",
+     "Possibilidade de adiamento ou suspensão das regras a depender do julgamento do Supremo Tribunal Federal."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes com funcionários em regime CLT",
+     "Comércio, serviços e indústrias que utilizam jornadas de 44 horas semanais ou escalas de 6x1"
+    ],
+    "quando": "Julgamento no STF em 14 e 15 de dezembro de 2026; início da transição previsto para 16 de dezembro de 2026 e etapa final prevista para dezembro de 2027",
+    "fazer": [
+     "Acompanhar o resultado do julgamento no STF para verificar se os prazos serão mantidos ou adiados.",
+     "Mapear as jornadas e escalas da equipe para avaliar os impactos operacionais da exigência de duas folgas semanais.",
+     "Confirmar com a assessoria contábil ou jurídica as orientações adequadas para a eventual alteração dos contratos."
+    ]
+   }
+  },
+  {
+   "id": "20261212-liguei-para-o-pgr-e-disse-que-nao-concordo-com-adiamento-da",
+   "titulo": "Liguei para o PGR e disse que não concordo com adiamento da 5×2, diz Lula",
+   "data": "2026-12-12",
+   "hora": "12:19",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/politica/nao-tem-necessidade-nenhuma-de-atrasar-inicio-da-5x2-diz-lula/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "De acordo com a CNN Brasil, o presidente Luiz Inácio Lula da Silva declarou ser contra adiar o início das regras que encerram a escala 6x1 de trabalho. A aplicação da nova jornada está prevista para 16 de dezembro, mas enfrenta pedidos de adiamento no Supremo Tribunal Federal (STF) por parte de entidades empresariais e da Procuradoria-Geral da República (PGR).",
+    "explicacao": [
+     "O início da transição prevê a redução da jornada de trabalho semanal de 44 para 42 horas a partir de 16 de dezembro. Representantes do setor produtivo acionaram a Justiça apontando dificuldades para ajustar as operações no prazo estabelecido.",
+     "O procurador-geral da República, Paulo Gonet, enviou parecer ao relator do caso no STF, ministro Flávio Dino, argumentando que dois meses seria um período insuficiente para a adaptação das empresas, pedindo a prorrogação do prazo.",
+     "Em transmissão ao vivo, Lula relatou ter entrado em contato diretamente com Gonet para defender a manutenção da data original, afirmando que eventuais dificuldades de adaptação devem ser tratadas por meio de diálogo e negociação entre empresas, sindicatos e governo."
+    ],
+    "muda": [
+     "Manutenção da disputa jurídica sobre a data exata de início da redução de 44 para 42 horas semanais.",
+     "Risco de exigência de adequação operacional imediata a partir de 16 de dezembro caso o STF não acolha o pedido de adiamento.",
+     "Necessidade de planejar escalas e turnos com antecedência para evitar passivos trabalhistas diante da indefinição."
+    ],
+    "paraQuem": [
+     "Empresas do comércio, serviços e indústria que operam na escala 6x1",
+     "Empregadores com colaboradores sob o limite de 44 horas semanais"
+    ],
+    "quando": "Início previsto para 16 de dezembro; decisão sobre o pedido de adiamento depende do STF.",
+    "fazer": [
+     "Acompanhar de perto os desdobramentos e decisões do STF sobre a data de vigência da nova escala.",
+     "Consultar a assessoria jurídica ou a contabilidade para mapear o impacto da redução de horas nos custos e escalas da empresa."
+    ]
+   }
+  },
+  {
+   "id": "20261211-pgr-pede-ao-stf-que-adie-a-primeira-etapa-do-fim-da-escala",
+   "titulo": "PGR pede ao STF que adie a primeira etapa do fim da escala 6x1",
+   "data": "2026-12-11",
+   "hora": "21:00",
+   "fonte": "Metrópoles",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/colunas/manoela-alcantara/gonet-pede-ao-stf-adiamento-do-fim-da-escala-6x1-previsto-para-dezembro",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "habeis": true,
+   "texto": "Segundo o Metrópoles, o procurador-geral da República, Paulo Gonet, enviou na noite de 11/12 um parecer ao ministro Flávio Dino pedindo que o STF adie a jornada de 42 horas e a segunda folga semanal, previstas para 16/12. A meta de 40 horas em dezembro de 2027 seria mantida. É um parecer, não uma decisão: até o STF julgar, a data de 16/12 continua valendo.",
+   "paraQuem": [
+    "Empresas com funcionários",
+    "Comércio e indústria",
+    "Contadores e RH"
+   ],
+   "edicao": 2,
+   "exp": {
+    "resumo": "Segundo o Metrópoles, a Procuradoria-Geral da República (PGR) pediu ao Supremo Tribunal Federal (STF) que adie a primeira etapa do fim da escala 6x1, marcada para 16 de dezembro. O pedido é um parecer: a data continua valendo até o STF decidir.",
+    "explicacao": [
+     "O procurador-geral da República, Paulo Gonet, enviou o parecer na noite de sexta-feira (11/12) ao ministro Flávio Dino, relator das ações que discutem as regras de transição do fim da escala 6x1. As ações foram movidas por entidades do comércio e da indústria, como a CNC e a CNI.",
+     "Pela Emenda Constitucional 141/2026, a primeira etapa começa em 16/12: a jornada máxima cai de 44 para 42 horas por semana, o funcionário ganha o segundo dia de folga remunerada e cláusulas de acordos coletivos que contrariem os novos limites deixam de valer. Para Gonet, dois meses é pouco para as empresas reorganizarem turnos, contratarem e renegociarem com os sindicatos.",
+     "Ele propõe que o STF marque uma nova data, igual para todos, para exigir as 42 horas e a segunda folga. A etapa final, de 40 horas semanais em dezembro de 2027, ficaria como está. Segundo veículos como o Plantão Brasil, o tema deve ser analisado pelo plenário do STF a partir de 14/12."
+    ],
+    "muda": [
+     "Por enquanto, nada: o parecer da PGR é uma opinião ao STF, não uma decisão.",
+     "Se o STF aceitar, a jornada de 42 horas e a segunda folga passam a valer em data posterior, ainda a ser definida.",
+     "A redução para 40 horas em dezembro de 2027 não muda pelo pedido."
+    ],
+    "paraQuem": [
+     "Empresas com funcionários CLT",
+     "Comércio, serviços e indústria que usam escala 6x1",
+     "Empregador doméstico",
+     "Contadores e RH"
+    ],
+    "quando": "Parecer enviado em 11/12/2026. A primeira etapa segue marcada para 16/12/2026 até o STF decidir; o julgamento deve começar em 14/12.",
+    "fazer": [
+     "Mantenha o planejamento para 16/12: escalas, folgas e contratos no eSocial.",
+     "Não conte com o adiamento antes de uma decisão do STF.",
+     "Acompanhe o julgamento a partir de 14/12 e alinhe com o contador e o sindicato da categoria."
+    ]
+   }
   },
   {
    "id": "20261211-escala-5x2-portaria-estende-compensacao-de-folgas-a-mais",
@@ -286,18 +460,42 @@
    }
   },
   {
-   "id": "20261211-bc-amplia-estatisticas-de-pagamentos-e-passa-a-incluir",
-   "titulo": "BC amplia estatísticas de pagamentos e passa a incluir operações via TED",
+   "id": "20261211-fim-da-escala-6x1-portaria-define-regras-para-manter",
+   "titulo": "Fim da escala 6x1: portaria define regras para manter salários e compensar folgas",
    "data": "2026-12-11",
-   "hora": "15:00",
-   "fonte": "Banco Central",
-   "tipo": "oficial",
-   "credito": "Fonte: Banco Central",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21356/nota",
-   "editoria": "Pix e pagamentos",
+   "hora": "14:23",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/11/fim-da-escala-6x1-portaria-detalha-regras-para-manter-salario-e-compensar-folgas.ghtml",
+   "editoria": "Escala 6x1",
    "tags": [
-    "Pix e pagamentos"
-   ]
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Segundo o portal g1, o Ministério do Trabalho e Emprego (MTE) editou uma nova portaria com regras de transição para o encerramento da escala de trabalho 6x1. A norma regulamenta a preservação de salários para diversas formas de contratação e abre espaço para negociações coletivas sobre os descansos.",
+    "explicacao": [
+     "A Portaria MTE nº 2.184 foi publicada para detalhar aspectos práticos da mudança que substitui o modelo 6x1. O projeto maior prevê diminuir o limite de trabalho de 44 para 40 horas por semana de maneira progressiva, assegurando dois dias de repouso remunerado semanalmente.",
+     "Entre as determinações, o governo fixou a obrigatoriedade de manter o rendimento mensal intacto de profissionais pagos por hora, dia, tarefa ou peça, evitando perdas financeiras aos trabalhadores com a redução de tempo em serviço.",
+     "O texto também altera duas portarias anteriores publicadas em 2026 e estabelece que acordos coletivos de trabalho poderão definir formatos e regras próprias de folga para segmentos específicos da economia."
+    ],
+    "muda": [
+     "Garantia de que a remuneração de mensalistas, horistas, diaristas e comissionados por tarefa não seja reduzida com o corte de horas.",
+     "Exigência de readequação de escalas para cumprir a transição da carga horária semanal para 40 horas e dois dias de folga.",
+     "Possibilidade de negociar esquemas diferenciados de descanso mediante acordos ou convenções sindicais."
+    ],
+    "paraQuem": [
+     "Empresas do comércio, serviços, indústria e agro que utilizam escalas contínuas de trabalho",
+     "Empregadores que contratam profissionais sob regime de hora, dia, peça ou tarefa"
+    ],
+    "quando": "A portaria foi editada e publicada em 11 de dezembro de 2026.",
+    "fazer": [
+     "Calcular os reflexos financeiros sobre contratos de trabalhadores horistas e diaristas para preservar o valor mensal.",
+     "Verificar junto ao sindicato patronal ou laboral se existem negociações coletivas com calendários próprios de folga para a sua atividade.",
+     "Consultar o contador ou departamento de pessoal para organizar antecipadamente o novo quadro de escalas da equipe."
+    ]
+   }
   },
   {
    "id": "20261211-comissao-aprova-criterios-de-gratuidade-da-justica-para",
@@ -334,20 +532,6 @@
      "Acompanhe a tramitação: a regra só vale depois de aprovada e sancionada."
     ]
    }
-  },
-  {
-   "id": "20261211-anp-tera-acesso-a-notas-fiscais-de-empresas",
-   "titulo": "ANP terá acesso a notas fiscais de empresas reguladas",
-   "data": "2026-12-11",
-   "hora": "11:30",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "credito": "Fonte: Portal Contábeis",
-   "link": "https://www.contabeis.com.br/noticias/81720/anp-tera-acesso-a-notas-fiscais-de-empresas-reguladas/",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
-   ]
   },
   {
    "id": "20261211-fachin-marca-retomada-de-julgamento-de-acoes-sobre-escala",
@@ -453,20 +637,6 @@
      "Se você produz itens da bioeconomia e quer exportar, procure o Sebrae do seu estado para saber dos programas de exportação."
     ]
    }
-  },
-  {
-   "id": "20261211-dere-aceita-novos-codigos-de-tributacao-da-tabela",
-   "titulo": "DeRE aceita novos códigos de tributação da Tabela 11",
-   "data": "2026-12-11",
-   "hora": "09:30",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "credito": "Fonte: Portal Contábeis",
-   "link": "https://www.contabeis.com.br/noticias/81713/dere-aceita-novos-codigos-de-tributacao-da-tabela-11/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
   },
   {
    "id": "20261210-izalci-exalta-trabalho-dos-auditores-independentes-em",
@@ -831,6 +1001,41 @@
    }
   },
   {
+   "id": "20261209-relator-propoe-reduzir-para-105-aliquota-do-novo-imposto",
+   "titulo": "Relator propõe reduzir para 10,5% alíquota do novo imposto sobre consumo do governo; comissão do Senado deve votar nesta quarta",
+   "data": "2026-12-09",
+   "hora": "09:51",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/09/relator-propoe-reduzir-para-105percent-aliquota-do-novo-imposto-sobre-consumo-do-governo-comissao-do-senado-deve-votar-nesta-quarta.ghtml",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Segundo o portal g1, o relator na Comissão de Assuntos Econômicos (CAE) do Senado, Eduardo Braga, vai propor uma alíquota de 10,5% para a nova Contribuição sobre Bens e Serviços (CBS) em 2027. O percentual sugerido é 0,8 ponto menor do que a taxa de 11,3% calculada pelo Tribunal de Contas da União (TCU).",
+    "explicacao": [
+     "A proposta apresentada pelo senador trata do futuro imposto federal que incidirá sobre o consumo no país. O valor defendido pelo relator reduz a cobrança em comparação com o índice de referência que havia sido apontado pelo órgão de controle externo.",
+     "A CBS tem como objetivo substituir tributos federais atuais: o Programa de Integração Social (PIS), a Contribuição para Financiamento da Seguridade Social (Cofins) e parte do Imposto Sobre Produtos Industrializados (IPI).",
+     "Conforme os prazos divulgados, o PIS e a Cofins serão encerrados em 2026. Por sua vez, o IPI continuará existindo apenas para mercadorias fabricadas na Zona Franca de Manaus, incidindo efetivamente no restante do território nacional."
+    ],
+    "muda": [
+     "Proposta de alíquota inicial da CBS em 10,5% para 2027, abaixo dos 11,3% projetados pelo TCU.",
+     "Fim definitivo da cobrança do PIS e da Cofins no calendário de 2026.",
+     "Restrição do IPI apenas aos itens que competem com a produção da Zona Franca de Manaus fora daquela localidade."
+    ],
+    "paraQuem": [
+     "Empresas do comércio, serviços e indústria sujeitas aos tributos federais sobre consumo e faturamento"
+    ],
+    "quando": "Extinção do PIS e da Cofins em 2026, vigência da alíquota da CBS prevista para 2027 e votação da proposta prevista na comissão do Senado.",
+    "fazer": [
+     "Acompanhar o andamento da tramitação e a votação da proposta no Senado Federal.",
+     "Alinhar com a contabilidade os impactos do encerramento de tributos federais no planejamento da empresa."
+    ]
+   }
+  },
+  {
    "id": "20261209-brasil-esta-a-um-passo-de-bater-o-recorde-de-abertura-de",
    "titulo": "Brasil está a um passo de bater o recorde de abertura de pequenos negócios",
    "data": "2026-12-09",
@@ -862,6 +1067,43 @@
     "fazer": [
      "Se é MEI, confira com o contador se o novo limite de faturamento se aplica ao seu caso.",
      "Se vai abrir empresa, avalie com o contador qual enquadramento é mais adequado."
+    ]
+   }
+  },
+  {
+   "id": "20261209-vaca-com-leite-vazando-entenda-o-que",
+   "titulo": "Vaca com leite vazando: entenda o que acontece",
+   "data": "2026-12-09",
+   "hora": "03:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/09/vaca-com-leite-vazando-entenda-o-que-acontece.ghtml",
+   "editoria": "Agro",
+   "tags": [
+    "Agro"
+   ],
+   "exp": {
+    "resumo": "Segundo o portal g1, o vazamento de leite pelas tetas das vacas é uma reação comum de ejeção, mas exige cuidados no manejo para evitar prejuízos. A abertura do esfíncter facilita o ingresso de bactérias causadoras da mastite no rebanho. Especialistas da Empresa Brasileira de Pesquisa Agropecuária (Embrapa) indicam medidas de higiene e alimentação para proteger os animais.",
+    "explicacao": [
+     "O escape do leite acontece porque o barulho dos aparelhos e a condução para a ordenha ativam a ocitocina. Esse hormônio chega pela corrente sanguínea e contrai o úbere. Quando o anel muscular localizado na ponta da teta está frouxo, o líquido vaza.",
+     "Esse afrouxamento muscular atinge com mais frequência animais mais velhos ou que passaram por diversas lactações. O quadro também é recorrente nas vacas recém-paridas, especialmente nos primeiros dois meses, período em que o aumento na produção eleva a pressão interna.",
+     "A principal ameaça para a propriedade leiteira é a mastite, uma inflamação que surge quando micro-organismos entram pelo canal relaxado. Esse orifício pode continuar vulnerável por até sessenta minutos após a retirada do leite."
+    ],
+    "muda": [
+     "Atenção redobrada com vacas recém-paridas e de maior idade devido à vulnerabilidade à mastite.",
+     "Obrigatoriedade de reforçar protocolos sanitários antes, durante e após a ordenha dos animais.",
+     "Adaptação no fornecimento de comida para incentivar os animais a ficarem de pé após a retirada do leite."
+    ],
+    "paraQuem": [
+     "Produtores de leite",
+     "Pecuaristas e empresas da pecuária leiteira"
+    ],
+    "quando": "Sem data definida na fonte",
+    "fazer": [
+     "Desinfetar os tetos antes e depois da ordenha, secando com toalha de papel descartável individual e higienizando os equipamentos entre os animais.",
+     "Disponibilizar alimentação logo após a ordenha para manter as vacas em pé por até uma hora enquanto o esfíncter fecha.",
+     "Solicitar a visita de um médico-veterinário para avaliar possíveis lesões físicas caso o vazamento continue mesmo com os cuidados aplicados."
     ]
    }
   },
@@ -1441,20 +1683,6 @@
      "Tire dúvidas sobre o preenchimento de IBS e CBS com o seu contador."
     ]
    }
-  },
-  {
-   "id": "20261204-banco-central-decreta-liquidacao-extrajudicial-de-sociedade",
-   "titulo": "Banco Central decreta Liquidação Extrajudicial de Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda (SCMEPP) e de Sociedade de Crédito Direto (SCD)",
-   "data": "2026-12-04",
-   "hora": "08:17",
-   "fonte": "Banco Central",
-   "tipo": "oficial",
-   "credito": "Fonte: Banco Central",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21344/nota",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples"
-   ]
   },
   {
    "id": "20261204-aliquota-da-cbs-de-2027-vai-a-votacao-na-cae-nesta-terca",
@@ -2269,20 +2497,6 @@
    }
   },
   {
-   "id": "20261126-forum-pix-projeta-avancos-para",
-   "titulo": "Fórum Pix projeta avanços para 2027",
-   "data": "2026-11-26",
-   "hora": "17:45",
-   "fonte": "Banco Central",
-   "tipo": "oficial",
-   "credito": "Fonte: Banco Central",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21337/noticia",
-   "editoria": "Pix e pagamentos",
-   "tags": [
-    "Pix e pagamentos"
-   ]
-  },
-  {
    "id": "20261126-nova-versao-173-de-calculadorartcregimeregular-receita",
    "titulo": "Nova versão 1.7.3 de calculadora-rtc-regime-regular (Receita Federal)",
    "data": "2026-11-26",
@@ -2519,20 +2733,6 @@
    }
   },
   {
-   "id": "20261116-pix-celebra-6-anos-como-motor-de-inclusao-e-eficiencia",
-   "titulo": "Pix celebra 6 anos como motor de inclusão e eficiência financeira em todo o Brasil",
-   "data": "2026-11-16",
-   "hora": "07:46",
-   "fonte": "Banco Central",
-   "tipo": "oficial",
-   "credito": "Fonte: Banco Central",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21320/noticia",
-   "editoria": "Pix e pagamentos",
-   "tags": [
-    "Pix e pagamentos"
-   ]
-  },
-  {
    "id": "20261113-cgnfse-informa-ato-conjunto-rfbcgibs-n-72026-atualiza-o",
    "titulo": "CGNFS-e informa: Ato Conjunto RFB/CGIBS nº 7/2026 atualiza o cronograma de obrigatoriedade de emissão da NFS-e para IBS e CBS.",
    "data": "2026-11-13",
@@ -2603,20 +2803,6 @@
      "Peça ao contador para conferir se as mudanças afetam a sua atividade."
     ]
    }
-  },
-  {
-   "id": "20261110-novas-regras-reforcam-seguranca-e-ampliam-uso-do-open",
-   "titulo": "Novas regras reforçam segurança e ampliam uso do Open Finance por clientes pessoas jurídicas",
-   "data": "2026-11-10",
-   "hora": "10:54",
-   "fonte": "Banco Central",
-   "tipo": "oficial",
-   "credito": "Fonte: Banco Central",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21313/noticia",
-   "editoria": "Pix e pagamentos",
-   "tags": [
-    "Pix e pagamentos"
-   ]
   },
   {
    "id": "20261109-receita-federal-disponibiliza-calculadora-para-apoiar",
@@ -3136,6 +3322,104 @@
    }
   }
  ],
+ "pendentes": [
+  {
+   "titulo": "Como pagar prestadores PJ: nota fiscal, impostos e prazos",
+   "data": "2026-12-12",
+   "hora": "12:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81724/como-pagar-prestadores-pj-nota-fiscal-impostos-e-prazos/",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "Reforma tributária: menos de 12% das empresas concluíram a análise de impacto financeiro",
+   "data": "2026-12-12",
+   "hora": "09:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81636/reforma-tributaria-menos-de-12-das-empresas-concluiram-a-analise-de-impacto-financeiro/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Reforma tributária pode encarecer serviços e pressionar inflação de 2027, diz economista",
+   "data": "2026-12-12",
+   "hora": "05:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "BC amplia estatísticas de pagamentos e passa a incluir operações via TED",
+   "data": "2026-12-11",
+   "hora": "15:00",
+   "fonte": "Banco Central",
+   "tipo": "oficial",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21356/nota",
+   "editoria": "Pix e pagamentos",
+   "tags": [
+    "Pix e pagamentos"
+   ]
+  },
+  {
+   "titulo": "ANP terá acesso a notas fiscais de empresas reguladas",
+   "data": "2026-12-11",
+   "hora": "11:30",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81720/anp-tera-acesso-a-notas-fiscais-de-empresas-reguladas/",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "DeRE aceita novos códigos de tributação da Tabela 11",
+   "data": "2026-12-11",
+   "hora": "09:30",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81713/dere-aceita-novos-codigos-de-tributacao-da-tabela-11/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Novo pacote fiscal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram IR, diz CNA",
+   "data": "2026-12-08",
+   "hora": "17:55",
+   "fonte": "g1",
+   "tipo": "portal",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml",
+   "editoria": "Agro",
+   "tags": [
+    "Agro"
+   ]
+  },
+  {
+   "titulo": "Banco Central decreta Liquidação Extrajudicial de Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda (SCMEPP) e de Sociedade de Crédito Direto (SCD)",
+   "data": "2026-12-04",
+   "hora": "08:17",
+   "fonte": "Banco Central",
+   "tipo": "oficial",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21344/nota",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ]
+  }
+ ],
  "descartados": [],
  "apelidos": {
   "20261206-cooperativas-ganham-prazo-ate": "20261204-cooperativas-ganham-prazo-ate",
@@ -3151,6 +3435,78 @@
   "20261209-audio-reforma-tributaria-vai-ao-plenario-cbs-de-105-a": "20261209-reforma-tributaria-senado-aprova-cbs-de-105-para"
  },
  "arquivo": {
+  "20261212-como-pagar-prestadores-pj-nota-fiscal-impostos-e": {
+   "titulo": "Como pagar prestadores PJ: nota fiscal, impostos e prazos",
+   "data": "2026-12-12",
+   "hora": "12:00",
+   "fonte": "Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81724/como-pagar-prestadores-pj-nota-fiscal-impostos-e-prazos/",
+   "editoria": "Nota fiscal"
+  },
+  "20261212-reforma-tributaria-menos-de-12-das-empresas-concluiram-a": {
+   "titulo": "Reforma tributária: menos de 12% das empresas concluíram a análise de impacto financeiro",
+   "data": "2026-12-12",
+   "hora": "09:00",
+   "fonte": "Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81636/reforma-tributaria-menos-de-12-das-empresas-concluiram-a-analise-de-impacto-financeiro/",
+   "editoria": "Reforma Tributária"
+  },
+  "20261211-bc-amplia-estatisticas-de-pagamentos-e-passa-a-incluir": {
+   "titulo": "BC amplia estatísticas de pagamentos e passa a incluir operações via TED",
+   "data": "2026-12-11",
+   "hora": "15:00",
+   "fonte": "Banco Central",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21356/nota",
+   "editoria": "Pix e pagamentos"
+  },
+  "20261211-anp-tera-acesso-a-notas-fiscais-de-empresas": {
+   "titulo": "ANP terá acesso a notas fiscais de empresas reguladas",
+   "data": "2026-12-11",
+   "hora": "11:30",
+   "fonte": "Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81720/anp-tera-acesso-a-notas-fiscais-de-empresas-reguladas/",
+   "editoria": "Nota fiscal"
+  },
+  "20261211-dere-aceita-novos-codigos-de-tributacao-da-tabela": {
+   "titulo": "DeRE aceita novos códigos de tributação da Tabela 11",
+   "data": "2026-12-11",
+   "hora": "09:30",
+   "fonte": "Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81713/dere-aceita-novos-codigos-de-tributacao-da-tabela-11/",
+   "editoria": "Reforma Tributária"
+  },
+  "20261204-banco-central-decreta-liquidacao-extrajudicial-de-sociedade": {
+   "titulo": "Banco Central decreta Liquidação Extrajudicial de Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda (SCMEPP) e de Sociedade de Crédito Direto (SCD)",
+   "data": "2026-12-04",
+   "hora": "08:17",
+   "fonte": "Banco Central",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21344/nota",
+   "editoria": "MEI e Simples"
+  },
+  "20261126-forum-pix-projeta-avancos-para": {
+   "titulo": "Fórum Pix projeta avanços para 2027",
+   "data": "2026-11-26",
+   "hora": "17:45",
+   "fonte": "Banco Central",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21337/noticia",
+   "editoria": "Pix e pagamentos"
+  },
+  "20261116-pix-celebra-6-anos-como-motor-de-inclusao-e-eficiencia": {
+   "titulo": "Pix celebra 6 anos como motor de inclusão e eficiência financeira em todo o Brasil",
+   "data": "2026-11-16",
+   "hora": "07:46",
+   "fonte": "Banco Central",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21320/noticia",
+   "editoria": "Pix e pagamentos"
+  },
+  "20261110-novas-regras-reforcam-seguranca-e-ampliam-uso-do-open": {
+   "titulo": "Novas regras reforçam segurança e ampliam uso do Open Finance por clientes pessoas jurídicas",
+   "data": "2026-11-10",
+   "hora": "10:54",
+   "fonte": "Banco Central",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21313/noticia",
+   "editoria": "Pix e pagamentos"
+  },
   "20261204-nota-tecnica-2025002-v160": {
    "titulo": "Nota Técnica 2025.002 v1.60 - RTC",
    "data": "2026-12-04",
