@@ -465,7 +465,8 @@ const IA_CHAVE = process.env.ANTHROPIC_API_KEY || '';
 const IA_MODELO = process.env.MODELO_IA || 'claude-sonnet-5-5';
 const GEMINI_CHAVE = process.env.GEMINI_API_KEY || '';
 const GEMINI_MODELOS = (process.env.MODELO_GEMINI || 'gemini-flash-latest,gemini-2.5-flash').split(',');
-const GH_TOKEN = process.env.USAR_GITHUB_MODELS === 'nao' ? '' : (process.env.GITHUB_TOKEN || '');
+// GitHub Models respondeu "OK" em texto puro em 12/12/2026 (serviço aparentemente desativado): só liga com USAR_GITHUB_MODELS=sim
+const GH_TOKEN = process.env.USAR_GITHUB_MODELS === 'sim' ? (process.env.GITHUB_TOKEN || '') : '';
 const GH_MODELO = process.env.MODELO_GITHUB || 'openai/gpt-4.1-mini';
 const IA_LIGADA = !!(IA_CHAVE || GEMINI_CHAVE || GH_TOKEN);
 let iaUsada = '';
@@ -544,7 +545,8 @@ async function chamaGitHub(sistema, pedido) {
     signal: AbortSignal.timeout(90000),
   });
   if (!r.ok) throw new Error('GitHub Models HTTP ' + r.status + ' ' + (await r.text()).slice(0, 150));
-  const d = await r.json();
+  const bruto = await r.text();
+  let d; try { d = JSON.parse(bruto); } catch { throw new Error('GitHub Models resposta inválida: ' + bruto.slice(0, 60)); }
   return d.choices?.[0]?.message?.content || '';
 }
 // usa o primeiro provedor configurado; se ele falhar (limite, erro), tenta o próximo
@@ -578,8 +580,10 @@ async function redige(item) {
 async function redigeNovas(itens, explica, linkUnico, status) {
   if (!IA_LIGADA) { status['Redação (IA)'] = 'desligada: falta o segredo GEMINI_API_KEY (grátis) ou ANTHROPIC_API_KEY'; return 0; }
   const limite = new Date(Date.now() - IA_DIAS * 864e5).toISOString().slice(0, 10);
-  const fila = itens.filter(i => !i.habeis && !i.exp && i.data >= limite && !explica[i.chaveExp]).slice(0, IA_MAX_POR_RODADA);
-  let ok = 0, fora = 0; const erros = [];
+  const tentou = (k) => (explica[k] && explica[k].falhas) || 0;
+  const fila = itens.filter(i => !i.habeis && !i.exp && i.data >= limite && (!explica[i.chaveExp] || (tentou(i.chaveExp) && tentou(i.chaveExp) < 3)))
+    .sort((a, b) => tentou(a.chaveExp) - tentou(b.chaveExp)).slice(0, IA_MAX_POR_RODADA);
+  let ok = 0, fora = 0, mudouFalha = false; const erros = [];
   const passo = IA_CHAVE ? 3 : 1; // nas camadas grátis, uma de cada vez (limite por minuto)
   for (let k = 0; k < fila.length; k += passo) {
     if (k && !IA_CHAVE) await new Promise(ok => setTimeout(ok, 7000));
@@ -588,13 +592,18 @@ async function redigeNovas(itens, explica, linkUnico, status) {
     res.forEach((r, n) => {
       const i = lote[n];
       if (r.status === 'fulfilled') { explica[i.chaveExp] = r.value; if (r.value.descartar) fora++; else ok++; }
-      else erros.push(i.fonte + ': ' + String(r.reason?.message || r.reason).slice(0, 120));
+      else {
+        const msg = String(r.reason?.message || r.reason);
+        erros.push(i.fonte + ': ' + msg.slice(0, 120));
+        // falha da fonte (página bloqueada/curta): conta a tentativa; falha da IA não conta
+        if (!/Anthropic|Gemini|GitHub Models|nenhuma IA/.test(msg)) { explica[i.chaveExp] = { falhas: tentou(i.chaveExp) + 1 }; mudouFalha = true; }
+      }
     });
     // IA recusando de cara (sem permissão, limite do dia): para e tenta na próxima rodada
     if (!ok && !fora && erros.filter(e => /HTTP (401|403|429)/.test(e)).length >= 2) break;
   }
   status['Redação (IA)'] = (iaUsada ? '[' + iaUsada + '] ' : '') + `ok: ${ok} redigidas, ${fora} descartadas (não são de empresa), ${erros.length} com erro, de ${fila.length}` + (erros.length ? ' | ' + erros.slice(0, 3).join(' | ') : '');
-  if (ok || fora) await writeFile(ARQ_EXPLICA, JSON.stringify(explica, null, 1) + '\n');
+  if (ok || fora || mudouFalha) await writeFile(ARQ_EXPLICA, JSON.stringify(explica, null, 1) + '\n');
   return ok;
 }
 
@@ -662,7 +671,7 @@ async function linhaDoTempo(novos, status, resumos) {
   const linkUnico = {};
   for (const i of itens) linkUnico[normLink(i.link)] = (linkUnico[normLink(i.link)] || 0) + 1;
   for (const k in linkUnico) linkUnico[k] = linkUnico[k] === 1;
-  const comExp = (o, e) => { if (e && !e.descartar) o.exp = { resumo: e.resumo || '', explicacao: e.explicacao || [], muda: e.muda || [], paraQuem: e.paraQuem || [], quando: e.quando || '', fazer: e.fazer || [] }; return o; };
+  const comExp = (o, e) => { if (e && !e.descartar && e.resumo) o.exp = { resumo: e.resumo || '', explicacao: e.explicacao || [], muda: e.muda || [], paraQuem: e.paraQuem || [], quando: e.quando || '', fazer: e.fazer || [] }; return o; };
   itens = itens
     .map(i => {
       const o = { id: idDe(i), ...i };
@@ -674,7 +683,8 @@ async function linhaDoTempo(novos, status, resumos) {
   // notícias novas sem explicação: a IA lê a fonte e redige (chave = link quando exclusivo, senão o id)
   itens.forEach(o => { Object.defineProperty(o, 'chaveExp', { value: linkUnico[normLink(o.link)] ? o.link : o.id, enumerable: false }); });
   if (await redigeNovas(itens.filter(o => !o.descartar), explica, linkUnico, status) >= 0) {
-    for (const o of itens) { const e = explica[o.chaveExp]; if (e && e.descartar) o.descartar = true; else if (!o.exp) comExp(o, e); }
+    // fonte que não deixou ler a matéria 3 vezes: sai do jornal (não publicamos só manchete e link)
+    for (const o of itens) { const e = explica[o.chaveExp]; if (e && (e.descartar || (e.falhas >= 3 && !o.exp && !o.habeis))) o.descartar = true; else if (!o.exp) comExp(o, e); }
   }
   itens = itens.filter(o => !o.descartar);
   // ids repetidos (mesmo título no mesmo dia) ganham sufixo
@@ -758,7 +768,7 @@ async function main() {
   itens.sort((a, b) => b.data.localeCompare(a.data) || a.titulo.localeCompare(b.titulo));
   let expAll = {};
   try { expAll = JSON.parse(await readFile(ARQ_EXPLICA, 'utf8')); } catch {}
-  const expDoLink = async (l) => { const e = expAll[l]; return e && !e.descartar ? e : null; };
+  const expDoLink = async (l) => { const e = expAll[l]; return e && !e.descartar && e.resumo ? e : null; };
   itens = await Promise.all(itens.slice(0, MAX_ITENS).map(async i => {
     const base = { titulo: i.titulo, data: i.data, fonte: i.fonte, tipo: i.tipo || 'oficial', credito: 'Fonte: ' + i.fonte, link: i.link, assuntos: i.assuntos };
     const ex = await expDoLink(i.link);
