@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T21:02:02.698Z",
+ "atualizado": "2026-12-12T22:27:44.394Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -35,20 +35,31 @@
   "CFC": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "STF": "erro: HTTP 403",
-  "PGR": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 8 (reforma) / 4 (linha do tempo) de 30",
-  "Agência Brasil (últimas)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
+  "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 4 (reforma) / 7 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 2 (linha do tempo) de 60",
+  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 7 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 10 | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Portal Contábeis: texto da fonte curto demais"
+  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 6 com erro, de 8 | Banco Central: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais"
  },
- "total": 43,
+ "total": 44,
  "itens": [
+  {
+   "titulo": "Reforma tributária pode encarecer serviços e pressionar inflação de 2027, diz economista",
+   "data": "2026-12-12",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "Segundo o g1, a reforma tributária pode provocar aumento nos preços do setor de serviços e pressionar a inflação em 2027. A mudança ocorrerá com a entrada em vigor dos novos tributos sobre o consumo, que devem transferir parte da carga fiscal da indústria para os serviços.",
+   "destaque": false
+  },
   {
    "titulo": "Liberadas novas APIs para Apuração de CBS",
    "data": "2026-12-11",

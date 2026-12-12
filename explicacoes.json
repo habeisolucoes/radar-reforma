@@ -1506,19 +1506,19 @@
   ]
  },
  "https://www.contabeis.com.br/noticias/81724/como-pagar-prestadores-pj-nota-fiscal-impostos-e-prazos/": {
-  "falhas": 2
+  "falhas": 3
  },
  "https://www.contabeis.com.br/noticias/81636/reforma-tributaria-menos-de-12-das-empresas-concluiram-a-analise-de-impacto-financeiro/": {
-  "falhas": 2
+  "falhas": 3
  },
  "https://www.bcb.gov.br/detalhenoticia/21356/nota": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.contabeis.com.br/noticias/81720/anp-tera-acesso-a-notas-fiscais-de-empresas-reguladas/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.contabeis.com.br/noticias/81713/dere-aceita-novos-codigos-de-tributacao-da-tabela-11/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias": {
   "resumo": "O Ministério do Trabalho e Emprego (MTE) publicou a Portaria 2.184/2026 para ajustar a transição da escala 6x1 para o modelo 5x2. A norma proíbe a perda salarial de quem recebe por hora ou produção e permite negociar a compensação de folgas por acordo coletivo. As novas regras de jornada começam a valer em 16 de dezembro de 2026.",
@@ -1651,7 +1651,7 @@
   "em": "2026-12-12"
  },
  "https://www.bcb.gov.br/detalhenoticia/21344/nota": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria": {
   "resumo": "A Receita Federal publicou a Nota Técnica 2025.002 com regras mais flexíveis para a Nota Fiscal eletrônica (NF-e) na etapa inicial da Reforma Tributária do Consumo. O objetivo é permitir que empresas e sistemas de faturamento se adaptem aos novos campos sem o risco de rejeições indevidas. Validações fiscais mais rigorosas foram adiadas para fases posteriores da implantação.",
@@ -1936,6 +1936,56 @@
    "Desinfetar os tetos antes e depois da ordenha, secando com toalha de papel descartável individual e higienizando os equipamentos entre os animais.",
    "Disponibilizar alimentação logo após a ordenha para manter as vacas em pé por até uma hora enquanto o esfíncter fecha.",
    "Solicitar a visita de um médico-veterinário para avaliar possíveis lesões físicas caso o vazamento continue mesmo com os cuidados aplicados."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-12"
+ },
+ "https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml": {
+  "resumo": "Segundo o g1, a reforma tributária pode provocar aumento nos preços do setor de serviços e pressionar a inflação em 2027. A mudança ocorrerá com a entrada em vigor dos novos tributos sobre o consumo, que devem transferir parte da carga fiscal da indústria para os serviços.",
+  "explicacao": [
+   "A análise indica que a transição tributária trará impactos imediatos a partir de 2027, período em que a Contribuição sobre Bens e Serviços (CBS), administrada pela União, passará a ser exigida com alíquota integral. Ao mesmo tempo, o Imposto sobre Bens e Serviços (IBS), que abrangerá estados e municípios, iniciará sua cobrança com uma taxa teste de 0,1%.",
+   "O modelo aprovado tem como objetivo substituir gradualmente cinco tributos atuais: o Programa de Integração Social (PIS), a Contribuição para o Financiamento da Seguridade Social (Cofins), o Imposto sobre Produtos Industrializados (IPI), o Imposto sobre Circulação de Mercadorias e Serviços (ICMS) e o Imposto sobre Serviços (ISS).",
+   "Embora a expectativa para o longo prazo seja de maior eficiência econômica e redução de custos operacionais, o deslocamento inicial do peso dos tributos deve exigir ajustes de preços, principalmente nas atividades do setor terciário."
+  ],
+  "muda": [
+   "Início da cobrança da CBS federal com alíquota cheia a partir de 2027.",
+   "Aplicação do IBS estadual e municipal com alíquota inicial de 0,1% em 2027.",
+   "Possível elevação dos custos tributários e dos preços finais para o setor de serviços.",
+   "Substituição progressiva de cinco impostos e contribuições (PIS, Cofins, IPI, ICMS e ISS)."
+  ],
+  "paraQuem": [
+   "Empresas do setor de serviços",
+   "Indústrias",
+   "Empresários que comercializam bens ou prestam serviços no país"
+  ],
+  "quando": "A partir de 2027",
+  "fazer": [
+   "Consultar o contador para analisar como a transição dos novos tributos afetará a carga fiscal do seu negócio.",
+   "Revisar a estrutura de custos e planejar com antecedência a política de preços para 2027."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-12"
+ },
+ "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml": {
+  "resumo": "Segundo o g1, o novo pacote fiscal apresentado pelo governo federal pode atingir cerca de 537 mil produtores rurais em todo o país. O número representa 55% dos produtores que entregam a declaração de Imposto de Renda, de acordo com cálculos da Confederação da Agricultura e Pecuária do Brasil (CNA).",
+  "explicacao": [
+   "A estimativa foi detalhada pelo coordenador do Núcleo Econômico da CNA, Renato Conchon. O plano governamental estabelece a cobrança de tributos sobre ganhos anuais que fiquem acima de R$ 600 mil.",
+   "A entidade aponta que a mudança alcançará principalmente quem utiliza o desconto simplificado de 20% sobre a receita bruta ou faz a compensação de perdas financeiras acumuladas de safras passadas."
+  ],
+  "muda": [
+   "Produtores rurais com faturamento anual superior a R$ 600 mil entram na mira das novas regras de tributação.",
+   "Mecanismos habituais de apuração, como o abatimento simplificado de 20% e a dedução de prejuízos de anos anteriores, podem ter seus impactos alterados."
+  ],
+  "paraQuem": [
+   "Produtores rurais pessoas físicas com ganhos anuais acima de R$ 600 mil",
+   "Empresários do agronegócio que utilizam dedução simplificada ou compensação de prejuízos fiscais"
+  ],
+  "quando": "Sem data definida na fonte",
+  "fazer": [
+   "Acompanhar a tramitação das medidas do pacote fiscal no Congresso Nacional.",
+   "Levantar com o contador o histórico de faturamento e o uso de deduções e prejuízos fiscais para avaliar possíveis reflexos no caixa."
   ],
   "autor": "ia",
   "ia": "Gemini",

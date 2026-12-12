@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T21:02:02.688Z",
+ "atualizado": "2026-12-12T22:27:44.383Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -99,7 +99,7 @@
   {
    "tema": "Produtor rural",
    "q": "produtor",
-   "n": 3
+   "n": 4
   },
   {
    "tema": "Alíquota da CBS",
@@ -136,19 +136,17 @@
   "CFC": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "STF": "erro: HTTP 403",
-  "PGR": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 8 (reforma) / 4 (linha do tempo) de 30",
-  "Agência Brasil (últimas)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
+  "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 4 (reforma) / 7 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 2 (linha do tempo) de 60",
+  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 7 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 10 | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Portal Contábeis: texto da fonte curto demais"
+  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 6 com erro, de 8 | Banco Central: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais"
  },
- "total": 88,
+ "total": 90,
  "itens": [
   {
    "id": "20261212-governo-envia-ao-stf-pedido-para-rejeitar-acao-que-adia-o",
@@ -297,6 +295,44 @@
     "fazer": [
      "Acompanhar de perto os desdobramentos e decisões do STF sobre a data de vigência da nova escala.",
      "Consultar a assessoria jurídica ou a contabilidade para mapear o impacto da redução de horas nos custos e escalas da empresa."
+    ]
+   }
+  },
+  {
+   "id": "20261212-reforma-tributaria-pode-encarecer-servicos-e-pressionar",
+   "titulo": "Reforma tributária pode encarecer serviços e pressionar inflação de 2027, diz economista",
+   "data": "2026-12-12",
+   "hora": "05:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Segundo o g1, a reforma tributária pode provocar aumento nos preços do setor de serviços e pressionar a inflação em 2027. A mudança ocorrerá com a entrada em vigor dos novos tributos sobre o consumo, que devem transferir parte da carga fiscal da indústria para os serviços.",
+    "explicacao": [
+     "A análise indica que a transição tributária trará impactos imediatos a partir de 2027, período em que a Contribuição sobre Bens e Serviços (CBS), administrada pela União, passará a ser exigida com alíquota integral. Ao mesmo tempo, o Imposto sobre Bens e Serviços (IBS), que abrangerá estados e municípios, iniciará sua cobrança com uma taxa teste de 0,1%.",
+     "O modelo aprovado tem como objetivo substituir gradualmente cinco tributos atuais: o Programa de Integração Social (PIS), a Contribuição para o Financiamento da Seguridade Social (Cofins), o Imposto sobre Produtos Industrializados (IPI), o Imposto sobre Circulação de Mercadorias e Serviços (ICMS) e o Imposto sobre Serviços (ISS).",
+     "Embora a expectativa para o longo prazo seja de maior eficiência econômica e redução de custos operacionais, o deslocamento inicial do peso dos tributos deve exigir ajustes de preços, principalmente nas atividades do setor terciário."
+    ],
+    "muda": [
+     "Início da cobrança da CBS federal com alíquota cheia a partir de 2027.",
+     "Aplicação do IBS estadual e municipal com alíquota inicial de 0,1% em 2027.",
+     "Possível elevação dos custos tributários e dos preços finais para o setor de serviços.",
+     "Substituição progressiva de cinco impostos e contribuições (PIS, Cofins, IPI, ICMS e ISS)."
+    ],
+    "paraQuem": [
+     "Empresas do setor de serviços",
+     "Indústrias",
+     "Empresários que comercializam bens ou prestam serviços no país"
+    ],
+    "quando": "A partir de 2027",
+    "fazer": [
+     "Consultar o contador para analisar como a transição dos novos tributos afetará a carga fiscal do seu negócio.",
+     "Revisar a estrutura de custos e planejar com antecedência a política de preços para 2027."
     ]
    }
   },
@@ -1214,6 +1250,40 @@
     "fazer": [
      "Converse com o contador sobre como ficam os créditos do estoque de dezembro antes de mudar sua política de compras.",
      "Confirme com o fornecedor do sistema se as notas já destacam a CBS."
+    ]
+   }
+  },
+  {
+   "id": "20261208-novo-pacote-fiscal-deve-afetar-537-mil-produtores-rurais-o",
+   "titulo": "Novo pacote fiscal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram IR, diz CNA",
+   "data": "2026-12-08",
+   "hora": "17:55",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml",
+   "editoria": "Agro",
+   "tags": [
+    "Agro"
+   ],
+   "exp": {
+    "resumo": "Segundo o g1, o novo pacote fiscal apresentado pelo governo federal pode atingir cerca de 537 mil produtores rurais em todo o país. O número representa 55% dos produtores que entregam a declaração de Imposto de Renda, de acordo com cálculos da Confederação da Agricultura e Pecuária do Brasil (CNA).",
+    "explicacao": [
+     "A estimativa foi detalhada pelo coordenador do Núcleo Econômico da CNA, Renato Conchon. O plano governamental estabelece a cobrança de tributos sobre ganhos anuais que fiquem acima de R$ 600 mil.",
+     "A entidade aponta que a mudança alcançará principalmente quem utiliza o desconto simplificado de 20% sobre a receita bruta ou faz a compensação de perdas financeiras acumuladas de safras passadas."
+    ],
+    "muda": [
+     "Produtores rurais com faturamento anual superior a R$ 600 mil entram na mira das novas regras de tributação.",
+     "Mecanismos habituais de apuração, como o abatimento simplificado de 20% e a dedução de prejuízos de anos anteriores, podem ter seus impactos alterados."
+    ],
+    "paraQuem": [
+     "Produtores rurais pessoas físicas com ganhos anuais acima de R$ 600 mil",
+     "Empresários do agronegócio que utilizam dedução simplificada ou compensação de prejuízos fiscais"
+    ],
+    "quando": "Sem data definida na fonte",
+    "fazer": [
+     "Acompanhar a tramitação das medidas do pacote fiscal no Congresso Nacional.",
+     "Levantar com o contador o histórico de faturamento e o uso de deduções e prejuízos fiscais para avaliar possíveis reflexos no caixa."
     ]
    }
   },
@@ -3324,42 +3394,6 @@
  ],
  "pendentes": [
   {
-   "titulo": "Como pagar prestadores PJ: nota fiscal, impostos e prazos",
-   "data": "2026-12-12",
-   "hora": "12:00",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81724/como-pagar-prestadores-pj-nota-fiscal-impostos-e-prazos/",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
-   ]
-  },
-  {
-   "titulo": "Reforma tributária: menos de 12% das empresas concluíram a análise de impacto financeiro",
-   "data": "2026-12-12",
-   "hora": "09:00",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81636/reforma-tributaria-menos-de-12-das-empresas-concluiram-a-analise-de-impacto-financeiro/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Reforma tributária pode encarecer serviços e pressionar inflação de 2027, diz economista",
-   "data": "2026-12-12",
-   "hora": "05:00",
-   "fonte": "g1",
-   "tipo": "portal",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
    "titulo": "BC amplia estatísticas de pagamentos e passa a incluir operações via TED",
    "data": "2026-12-11",
    "hora": "15:00",
@@ -3393,18 +3427,6 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Novo pacote fiscal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram IR, diz CNA",
-   "data": "2026-12-08",
-   "hora": "17:55",
-   "fonte": "g1",
-   "tipo": "portal",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml",
-   "editoria": "Agro",
-   "tags": [
-    "Agro"
    ]
   },
   {
