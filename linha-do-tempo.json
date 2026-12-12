@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T13:32:27.101Z",
+ "atualizado": "2026-12-12T16:21:32.836Z",
  "aviso": "Linha do tempo de notícias oficiais que afetam empresários. Títulos e links das fontes; textos \"habeis\" e \"exp\" são explicações próprias da Hábeis Soluções, escritas com auxílio de IA a partir da fonte oficial. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -82,14 +82,14 @@
  ],
  "emAlta": [
   {
-   "tema": "Nota fiscal",
-   "q": "nota",
+   "tema": "CBS e IBS",
+   "q": "IBS",
    "n": 5
   },
   {
-   "tema": "CBS e IBS",
-   "q": "IBS",
-   "n": 4
+   "tema": "Nota fiscal",
+   "q": "nota",
+   "n": 5
   },
   {
    "tema": "Produtor rural",
@@ -118,8 +118,8 @@
   "Agência Senado": "ok: 1 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
-  "Comitê Gestor do IBS": "ok: 20 (reforma) / 12 (linha do tempo) de 20",
-  "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
+  "Comitê Gestor do IBS": "erro: fetch failed",
+  "Portal da NF-e": "erro: fetch failed",
   "Portal da NFS-e": "ok: 16 (reforma) / 10 (linha do tempo) de 30",
   "Receita no GitHub": "ok: 9 (reforma) / 9 (linha do tempo) de 9",
   "Ministério da Fazenda": "ok: 4 (reforma) / 4 (linha do tempo) de 30",
@@ -604,39 +604,6 @@
    }
   },
   {
-   "id": "20261209-nota-tecnica-2025002-v161",
-   "titulo": "Nota Técnica 2025.002 v1.61 - RTC",
-   "data": "2026-12-09",
-   "hora": "",
-   "fonte": "Portal da NF-e (SVRS)",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
-   ],
-   "exp": {
-    "resumo": "Saiu a versão 1.61 da Nota Técnica 2025.002, com novas regras de validação da NF-e para IBS, CBS e Imposto Seletivo. É uma atualização técnica para quem faz sistemas emissores.",
-    "explicacao": [
-     "Notas Técnicas são documentos que explicam como os sistemas devem montar e enviar a nota fiscal eletrônica. A NT 2025.002 trata dos campos da Reforma Tributária na NF-e e na NFC-e.",
-     "A versão 1.61 cria e ajusta regras de validação, que são as checagens automáticas feitas pela Sefaz antes de autorizar a nota. Quem usa sistema de gestão não precisa fazer nada sozinho: o ajuste cabe ao fornecedor do software."
-    ],
-    "muda": [
-     "Novas regras de validação para os campos de IBS, CBS e Imposto Seletivo na NF-e/NFC-e.",
-     "Sistemas emissores precisam ser atualizados para evitar rejeição de notas."
-    ],
-    "paraQuem": [
-     "Desenvolvedores de sistemas emissores de NF-e/NFC-e",
-     "Empresas que emitem nota fiscal de produto",
-     "Contadores"
-    ],
-    "quando": "Publicada em 9/12/2026. As datas de vigência de cada regra estão no próprio documento técnico.",
-    "fazer": [
-     "Pergunte ao fornecedor do sistema se a versão 1.61 já está prevista nas atualizações.",
-     "Mantenha o sistema emissor sempre atualizado."
-    ]
-   }
-  },
-  {
    "id": "20261209-credito-rural-para-a-agricultura-empresarial-soma-r-1822",
    "titulo": "Crédito rural para a agricultura empresarial soma R$ 182,2 bilhões nos cinco primeiros meses da safra 2026/2027",
    "data": "2026-12-09",
@@ -668,6 +635,39 @@
     "fazer": [
      "Se precisa de crédito, consulte seu banco ou cooperativa sobre o saldo das linhas com juros subsidiados.",
      "Antes de emitir CPR, avalie com o contador e o assessor financeiro os compromissos assumidos."
+    ]
+   }
+  },
+  {
+   "id": "20261209-nota-tecnica-2025002-v161",
+   "titulo": "Nota Técnica 2025.002 v1.61 - RTC",
+   "data": "2026-12-09",
+   "hora": "",
+   "fonte": "Portal da NF-e (SVRS)",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ],
+   "exp": {
+    "resumo": "Saiu a versão 1.61 da Nota Técnica 2025.002, com novas regras de validação da NF-e para IBS, CBS e Imposto Seletivo. É uma atualização técnica para quem faz sistemas emissores.",
+    "explicacao": [
+     "Notas Técnicas são documentos que explicam como os sistemas devem montar e enviar a nota fiscal eletrônica. A NT 2025.002 trata dos campos da Reforma Tributária na NF-e e na NFC-e.",
+     "A versão 1.61 cria e ajusta regras de validação, que são as checagens automáticas feitas pela Sefaz antes de autorizar a nota. Quem usa sistema de gestão não precisa fazer nada sozinho: o ajuste cabe ao fornecedor do software."
+    ],
+    "muda": [
+     "Novas regras de validação para os campos de IBS, CBS e Imposto Seletivo na NF-e/NFC-e.",
+     "Sistemas emissores precisam ser atualizados para evitar rejeição de notas."
+    ],
+    "paraQuem": [
+     "Desenvolvedores de sistemas emissores de NF-e/NFC-e",
+     "Empresas que emitem nota fiscal de produto",
+     "Contadores"
+    ],
+    "quando": "Publicada em 9/12/2026. As datas de vigência de cada regra estão no próprio documento técnico.",
+    "fazer": [
+     "Pergunte ao fornecedor do sistema se a versão 1.61 já está prevista nas atualizações.",
+     "Mantenha o sistema emissor sempre atualizado."
     ]
    }
   },
@@ -845,37 +845,6 @@
    }
   },
   {
-   "id": "20261208-na-7-edicao-da-aconcarf-itinerante-cgibs-debate-contencioso",
-   "titulo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
-   "data": "2026-12-08",
-   "hora": "",
-   "fonte": "Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/cgibs-debate-contencioso-do-ibs-e-cbs-durante-7-edicao-da-aconcarf-itinerante",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "exp": {
-    "resumo": "O Comitê Gestor do IBS participou de um debate sobre como vão funcionar os julgamentos de disputas do IBS e da CBS. Foi um evento, sem regra nova.",
-    "explicacao": [
-     "O CGIBS (Comitê Gestor do IBS, que vai administrar o novo imposto de estados e municípios) participou de um painel em São Paulo, em 8/12/2026. O tema foi o contencioso: os julgamentos quando a empresa discorda de uma cobrança.",
-     "Foi dito que a estrutura de julgamento do IBS ainda está sendo montada. Ela precisa conciliar 27 estados e mais de 5,5 mil municípios. Também se falou em harmonizar as decisões com as da CBS (novo imposto federal)."
-    ],
-    "muda": [
-     "Não, nada muda de imediato: foi um debate sobre algo ainda em construção."
-    ],
-    "paraQuem": [
-     "Contadores",
-     "Advogados tributaristas",
-     "Empresas em geral"
-    ],
-    "quando": "Evento em 8/12/2026. Regras do julgamento do IBS ainda não definidas por completo.",
-    "fazer": [
-     "Nenhuma ação necessária agora."
-    ]
-   }
-  },
-  {
    "id": "20261208-releases-1-2-e-3-da-nota-tecnica-009-sao-disponibilizadas",
    "titulo": "Releases 1, 2 e 3 da Nota Técnica 009 são disponibilizadas em Ambiente de Produção",
    "data": "2026-12-08",
@@ -940,6 +909,37 @@
     "fazer": [
      "Prefira informações de fontes oficiais e desconfie de boatos nas redes.",
      "Confirme com o seu contador o que muda para a sua empresa em 2027."
+    ]
+   }
+  },
+  {
+   "id": "20261208-na-7-edicao-da-aconcarf-itinerante-cgibs-debate-contencioso",
+   "titulo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
+   "data": "2026-12-08",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/cgibs-debate-contencioso-do-ibs-e-cbs-durante-7-edicao-da-aconcarf-itinerante",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "O Comitê Gestor do IBS participou de um debate sobre como vão funcionar os julgamentos de disputas do IBS e da CBS. Foi um evento, sem regra nova.",
+    "explicacao": [
+     "O CGIBS (Comitê Gestor do IBS, que vai administrar o novo imposto de estados e municípios) participou de um painel em São Paulo, em 8/12/2026. O tema foi o contencioso: os julgamentos quando a empresa discorda de uma cobrança.",
+     "Foi dito que a estrutura de julgamento do IBS ainda está sendo montada. Ela precisa conciliar 27 estados e mais de 5,5 mil municípios. Também se falou em harmonizar as decisões com as da CBS (novo imposto federal)."
+    ],
+    "muda": [
+     "Não, nada muda de imediato: foi um debate sobre algo ainda em construção."
+    ],
+    "paraQuem": [
+     "Contadores",
+     "Advogados tributaristas",
+     "Empresas em geral"
+    ],
+    "quando": "Evento em 8/12/2026. Regras do julgamento do IBS ainda não definidas por completo.",
+    "fazer": [
+     "Nenhuma ação necessária agora."
     ]
    }
   },
@@ -1013,38 +1013,6 @@
    }
   },
   {
-   "id": "20261207-nota-tecnica-2026011-v100-eventos",
-   "titulo": "Nota Técnica 2026.011 v1.00 - Eventos RTC",
-   "data": "2026-12-07",
-   "hora": "",
-   "fonte": "Portal da NF-e (SVRS)",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
-   ],
-   "exp": {
-    "resumo": "Nota técnica de 7/12/2026 que define os eventos da reforma tributária na NF-e e na NFC-e. É uma atualização técnica para quem faz sistemas emissores.",
-    "explicacao": [
-     "NF-e é a nota fiscal de produtos e NFC-e é a nota do consumidor, usada no varejo. Esta nota técnica descreve os novos eventos ligados à reforma tributária. Evento é um registro enviado depois da nota, ligado a ela.",
-     "É um documento para programadores. Os prazos de teste e de uso obrigatório não aparecem na listagem do portal."
-    ],
-    "muda": [
-     "Não, para quem só emite notas nada muda diretamente: quem precisa se adaptar é o fornecedor do sistema.",
-     "Os sistemas emissores vão precisar enviar esses novos eventos."
-    ],
-    "paraQuem": [
-     "Desenvolvedores de sistemas",
-     "Comércio e indústria (de forma indireta)",
-     "Contadores"
-    ],
-    "quando": "Publicada em 7/12/2026. Prazos de implantação: ainda não informados na listagem.",
-    "fazer": [
-     "Pergunte ao fornecedor do seu sistema se ele está acompanhando as notas técnicas da reforma."
-    ]
-   }
-  },
-  {
    "id": "20261207-mte-orienta-trabalhadores-e-empregadores-de-tupancireta",
    "titulo": "MTE orienta trabalhadores e empregadores de Tupanciretã sobre medidas de apoio após tempestade",
    "data": "2026-12-07",
@@ -1108,6 +1076,38 @@
    }
   },
   {
+   "id": "20261207-nota-tecnica-2026011-v100-eventos",
+   "titulo": "Nota Técnica 2026.011 v1.00 - Eventos RTC",
+   "data": "2026-12-07",
+   "hora": "",
+   "fonte": "Portal da NF-e (SVRS)",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ],
+   "exp": {
+    "resumo": "Nota técnica de 7/12/2026 que define os eventos da reforma tributária na NF-e e na NFC-e. É uma atualização técnica para quem faz sistemas emissores.",
+    "explicacao": [
+     "NF-e é a nota fiscal de produtos e NFC-e é a nota do consumidor, usada no varejo. Esta nota técnica descreve os novos eventos ligados à reforma tributária. Evento é um registro enviado depois da nota, ligado a ela.",
+     "É um documento para programadores. Os prazos de teste e de uso obrigatório não aparecem na listagem do portal."
+    ],
+    "muda": [
+     "Não, para quem só emite notas nada muda diretamente: quem precisa se adaptar é o fornecedor do sistema.",
+     "Os sistemas emissores vão precisar enviar esses novos eventos."
+    ],
+    "paraQuem": [
+     "Desenvolvedores de sistemas",
+     "Comércio e indústria (de forma indireta)",
+     "Contadores"
+    ],
+    "quando": "Publicada em 7/12/2026. Prazos de implantação: ainda não informados na listagem.",
+    "fazer": [
+     "Pergunte ao fornecedor do seu sistema se ele está acompanhando as notas técnicas da reforma."
+    ]
+   }
+  },
+  {
    "id": "20261206-novas-versoes-das-notas-tecnicas-da",
    "titulo": "Novas versões das Notas Técnicas da NF-e",
    "data": "2026-12-06",
@@ -1146,6 +1146,45 @@
     "fazer": [
      "Pergunte ao fornecedor do seu sistema se ele já está na versão nova das notas técnicas.",
      "Tire dúvidas sobre o preenchimento de IBS e CBS com o seu contador."
+    ]
+   }
+  },
+  {
+   "id": "20261206-cooperativas-ganham-prazo-ate",
+   "titulo": "Cooperativas ganham prazo até 15/12",
+   "data": "2026-12-06",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "habeis": true,
+   "texto": "Receita e Comitê Gestor prorrogaram até 15 de dezembro o prazo para as cooperativas optarem pelo regime específico do IBS e da CBS em 2027.",
+   "paraQuem": [
+    "Cooperativas"
+   ],
+   "edicao": 1,
+   "exp": {
+    "resumo": "Cooperativas têm até 15/12/2026 para escolher o regime específico de IBS e CBS para 2027. O prazo foi estendido por decisão judicial.",
+    "explicacao": [
+     "A Reforma criou um regime específico de IBS e CBS para as cooperativas. Para usá-lo em 2027, a cooperativa precisa fazer a opção e enviar a lista de associados com a data de entrada de cada um.",
+     "O prazo, que era 30 de novembro, passou para 15 de dezembro. Mesmo que o sistema da Receita ainda mostre a data antiga, vale a nova. Mais de 5 mil cooperativas já fizeram a opção."
+    ],
+    "muda": [
+     "Cooperativas que não fizerem a opção até 15/12 ficam fora do regime específico em 2027.",
+     "A opção é feita no Portal de Serviços da Receita Federal."
+    ],
+    "paraQuem": [
+     "Cooperativas",
+     "Produtores rurais cooperados",
+     "Contadores de cooperativas"
+    ],
+    "quando": "Até 15/12/2026, com efeito em todo o ano de 2027.",
+    "fazer": [
+     "Se você participa de uma cooperativa, confirme com ela se a opção já foi feita.",
+     "Dúvidas sobre o regime: fale com o contador da cooperativa."
     ]
    }
   },
@@ -1324,45 +1363,6 @@
     "fazer": [
      "Se você emite nota de serviço por um sistema, confirme com o fornecedor a data de atualização.",
      "Se usa o emissor do governo, as mudanças aparecem sozinhas."
-    ]
-   }
-  },
-  {
-   "id": "20261204-cooperativas-ganham-prazo-ate",
-   "titulo": "Cooperativas ganham prazo até 15/12",
-   "data": "2026-12-04",
-   "hora": "",
-   "fonte": "Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "habeis": true,
-   "texto": "Receita e Comitê Gestor prorrogaram até 15 de dezembro o prazo para as cooperativas optarem pelo regime específico do IBS e da CBS em 2027.",
-   "paraQuem": [
-    "Cooperativas"
-   ],
-   "edicao": 1,
-   "exp": {
-    "resumo": "Cooperativas têm até 15/12/2026 para escolher o regime específico de IBS e CBS para 2027. O prazo foi estendido por decisão judicial.",
-    "explicacao": [
-     "A Reforma criou um regime específico de IBS e CBS para as cooperativas. Para usá-lo em 2027, a cooperativa precisa fazer a opção e enviar a lista de associados com a data de entrada de cada um.",
-     "O prazo, que era 30 de novembro, passou para 15 de dezembro. Mesmo que o sistema da Receita ainda mostre a data antiga, vale a nova. Mais de 5 mil cooperativas já fizeram a opção."
-    ],
-    "muda": [
-     "Cooperativas que não fizerem a opção até 15/12 ficam fora do regime específico em 2027.",
-     "A opção é feita no Portal de Serviços da Receita Federal."
-    ],
-    "paraQuem": [
-     "Cooperativas",
-     "Produtores rurais cooperados",
-     "Contadores de cooperativas"
-    ],
-    "quando": "Até 15/12/2026, com efeito em todo o ano de 2027.",
-    "fazer": [
-     "Se você participa de uma cooperativa, confirme com ela se a opção já foi feita.",
-     "Dúvidas sobre o regime: fale com o contador da cooperativa."
     ]
    }
   },
@@ -1962,37 +1962,6 @@
    }
   },
   {
-   "id": "20261119-rfb-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais",
-   "titulo": "RFB, CGIBS e CFC vão orientar mais de 25 mil profissionais da contabilidade sobre destaques da CBS/IBS nos DF-e",
-   "data": "2026-11-19",
-   "hora": "",
-   "fonte": "Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/rfb-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais-da-contabilidade-sobre-destaques-da-cbs-ibs",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "exp": {
-    "resumo": "Receita, Comitê Gestor do IBS e Conselho Federal de Contabilidade vão orientar mais de 25 mil contadores sobre como destacar CBS e IBS nas notas fiscais.",
-    "explicacao": [
-     "A partir de 2027, as notas fiscais eletrônicas passam a trazer os valores de CBS e IBS. Para preparar quem orienta as empresas, os órgãos organizaram uma ação de capacitação com os profissionais da contabilidade.",
-     "A orientação trata do preenchimento desses campos nos documentos fiscais eletrônicos (NF-e, NFC-e, NFS-e e outros)."
-    ],
-    "muda": [
-     "Contadores terão orientação oficial sobre o preenchimento de IBS e CBS.",
-     "Para o empresário, é um bom momento para tirar dúvidas com o contador."
-    ],
-    "paraQuem": [
-     "Contadores",
-     "Empresas que emitem nota fiscal"
-    ],
-    "quando": "Ação anunciada em novembro de 2026, antes do início da cobrança em 2027.",
-    "fazer": [
-     "Pergunte ao seu contador como as suas notas devem sair com IBS e CBS em 2027."
-    ]
-   }
-  },
-  {
    "id": "20261119-nova-versao-102-de-calculadorartcsimplesnacional-receita",
    "titulo": "Nova versão 1.0.2 de calculadora-rtc-simples-nacional (Receita Federal)",
    "data": "2026-11-19",
@@ -2021,6 +1990,37 @@
     "quando": "Publicada em 19/11/2026.",
     "fazer": [
      "Nada a fazer, a não ser manter o sistema atualizado."
+    ]
+   }
+  },
+  {
+   "id": "20261119-rfb-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais",
+   "titulo": "RFB, CGIBS e CFC vão orientar mais de 25 mil profissionais da contabilidade sobre destaques da CBS/IBS nos DF-e",
+   "data": "2026-11-19",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/rfb-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais-da-contabilidade-sobre-destaques-da-cbs-ibs",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Receita, Comitê Gestor do IBS e Conselho Federal de Contabilidade vão orientar mais de 25 mil contadores sobre como destacar CBS e IBS nas notas fiscais.",
+    "explicacao": [
+     "A partir de 2027, as notas fiscais eletrônicas passam a trazer os valores de CBS e IBS. Para preparar quem orienta as empresas, os órgãos organizaram uma ação de capacitação com os profissionais da contabilidade.",
+     "A orientação trata do preenchimento desses campos nos documentos fiscais eletrônicos (NF-e, NFC-e, NFS-e e outros)."
+    ],
+    "muda": [
+     "Contadores terão orientação oficial sobre o preenchimento de IBS e CBS.",
+     "Para o empresário, é um bom momento para tirar dúvidas com o contador."
+    ],
+    "paraQuem": [
+     "Contadores",
+     "Empresas que emitem nota fiscal"
+    ],
+    "quando": "Ação anunciada em novembro de 2026, antes do início da cobrança em 2027.",
+    "fazer": [
+     "Pergunte ao seu contador como as suas notas devem sair com IBS e CBS em 2027."
     ]
    }
   },
@@ -2669,7 +2669,7 @@
   }
  ],
  "apelidos": {
-  "20261206-cooperativas-ganham-prazo-ate": "20261204-cooperativas-ganham-prazo-ate",
+  "20261204-cooperativas-ganham-prazo-ate": "20261206-cooperativas-ganham-prazo-ate",
   "20261210-izalci-exalta-trabalha-dos-auditores-independentes-em": "20261210-izalci-exalta-trabalho-dos-auditores-independentes-em",
   "20261204-ambiente-de-producao-beta-da-dere-passa-a-receber-os": "20261204-bancos-planos-de-saude-e-loterias-comecam-a-enviar-a",
   "20261204-novas-versoes-das-notas-tecnicas-da": "20261206-novas-versoes-das-notas-tecnicas-da",
