@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-12T19:27:05.122Z",
- "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"). Só títulos e links, sempre com o crédito da fonte (campo \"credito\"); o conteúdo pertence a cada veículo.",
+ "atualizado": "2026-12-12T20:28:48.984Z",
+ "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
   "Nanoempreendedor",
@@ -17,8 +17,8 @@
   "Agência Senado": "ok: 1 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
-  "Comitê Gestor do IBS": "ok: 20 (reforma) / 12 (linha do tempo) de 20",
-  "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
+  "Comitê Gestor do IBS": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Portal da NF-e": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
   "Portal da NFS-e": "ok: 16 (reforma) / 10 (linha do tempo) de 30",
   "Receita no GitHub": "ok: 9 (reforma) / 9 (linha do tempo) de 9",
   "Ministério da Fazenda": "ok: 4 (reforma) / 4 (linha do tempo) de 30",
@@ -38,7 +38,8 @@
   "STF": "erro: HTTP 403",
   "PGR": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "Contábeis": "ok: 8 (reforma) / 4 (linha do tempo) de 30"
+  "Contábeis": "ok: 8 (reforma) / 4 (linha do tempo) de 30",
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 10 com erro, de 10 | Portal Contábeis: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais | Agência Brasil: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
  },
  "total": 87,
  "itens": [
@@ -195,7 +196,7 @@
    "assuntos": [
     "CBS e IBS"
    ],
-   "resumo": "Notícia oficial (Agência Câmara) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "resumo": "A Câmara aprovou o projeto de ajuste fiscal e colocou dentro dele as regras de cobrança do Imposto Seletivo, que pela proposta começa em fevereiro de 2027. O texto ainda não é a palavra final.",
    "destaque": false
   },
   {
@@ -208,7 +209,7 @@
    "assuntos": [
     "CBS e IBS"
    ],
-   "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "resumo": "A DeRE, declaração dos setores com regime específico na Reforma, passou a aceitar desde 10/12/2026 os novos códigos da versão 1.4.0, sem derrubar os antigos. A entrega de novembro vence em 15/12/2026.",
    "destaque": false
   },
   {
@@ -221,7 +222,7 @@
    "assuntos": [
     "Reforma"
    ],
-   "resumo": "Notícia oficial (Agência Senado) sobre a Reforma Tributária. Abra a fonte para ler a íntegra.",
+   "resumo": "O Senado fez sessão especial pelos 55 anos do Ibracon e 80 anos do CFC. Foi uma homenagem, sem regra nova.",
    "destaque": false
   },
   {
@@ -247,7 +248,7 @@
    "assuntos": [
     "MEI"
    ],
-   "resumo": "Notícia oficial (Agência Sebrae) sobre MEI. Abra a fonte para ler a íntegra.",
+   "resumo": "Levantamento do Sebrae mostra que quase 4,9 milhões de MEI, micro e pequenas empresas foram abertos de janeiro a outubro de 2026, quase o total de 2025 inteiro. É um dado estatístico, sem regra nova.",
    "destaque": false
   },
   {
@@ -260,7 +261,7 @@
    "assuntos": [
     "Reforma"
    ],
-   "resumo": "Notícia oficial (Conselho Federal de Contabilidade) sobre a Reforma Tributária. Abra a fonte para ler a íntegra.",
+   "resumo": "O presidente do Conselho Federal de Contabilidade falou em entrevista sobre os desafios da Reforma Tributária e pediu que pequenos empresários se preparem desde já. Não há regra nova.",
    "destaque": false
   },
   {
@@ -286,7 +287,7 @@
    "assuntos": [
     "CBS e IBS"
    ],
-   "resumo": "Notícia oficial (Agência Brasil) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "resumo": "O Senado aprovou 10,5% como alíquota padrão da CBS em 2027. É menos que os 11,3% calculados pelo TCU. Falta a promulgação.",
    "destaque": false
   },
   {
@@ -312,7 +313,7 @@
    "assuntos": [
     "Reforma"
    ],
-   "resumo": "Notícia oficial (Agência Câmara) sobre a Reforma Tributária. Abra a fonte para ler a íntegra.",
+   "resumo": "A Comissão de Finanças da Câmara fez audiência pública em 8/12 sobre as dificuldades para colocar a reforma tributária em prática. Foi um debate, sem regra nova.",
    "destaque": false
   },
   {
@@ -338,7 +339,7 @@
    "assuntos": [
     "Nota fiscal"
    ],
-   "resumo": "Notícia oficial (Agência Câmara) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
+   "resumo": "Empresários pediram na Câmara que 2027 também seja ano de teste da CBS. A Receita disse que não vai punir quem não foi avisado a tempo. Nada foi decidido.",
    "destaque": false
   },
   {
@@ -364,7 +365,7 @@
    "assuntos": [
     "CBS e IBS"
    ],
-   "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "resumo": "O Comitê Gestor do IBS participou de um debate sobre como vão funcionar os julgamentos de disputas do IBS e da CBS. Foi um evento, sem regra nova.",
    "destaque": false
   },
   {
@@ -377,7 +378,7 @@
    "assuntos": [
     "Reforma"
    ],
-   "resumo": "Notícia oficial (Ministério da Fazenda) sobre a Reforma Tributária. Abra a fonte para ler a íntegra.",
+   "resumo": "A Receita Federal reuniu influenciadores digitais para explicar a reforma tributária, que começa em 1º de janeiro de 2027. Foi um evento de divulgação, sem regra nova.",
    "destaque": false
   },
   {
@@ -390,7 +391,7 @@
    "assuntos": [
     "CBS e IBS"
    ],
-   "resumo": "Notícia oficial (Agência Senado) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "resumo": "A CAE do Senado adiou para 9/12 a análise da alíquota da CBS de 2027. O TCU sugeriu 11,3%. Se o Senado não votar até 22/12, essa taxa vale provisoriamente em 2027.",
    "destaque": false
   },
   {
@@ -403,7 +404,7 @@
    "assuntos": [
     "Nota fiscal"
    ],
-   "resumo": "Notícia oficial (Portal da NFS-e) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
+   "resumo": "A plataforma nacional da NFS-e colocou em produção, em 8/12/2026, as atualizações da Nota Técnica 009. É uma mudança técnica para quem faz sistemas emissores.",
    "destaque": false
   },
   {
@@ -430,7 +431,7 @@
     "Nota fiscal",
     "Pessoa física"
    ],
-   "resumo": "Notícia oficial (Receita Federal) sobre Nota fiscal e Pessoa física. Abra a fonte para ler a íntegra.",
+   "resumo": "A nota fiscal de serviço nacional (NFS-e) ganhou novo modelo em dezembro de 2026, com campos para o IBS e a CBS. Até o fim de 2026, notas sem esses dados não são rejeitadas.",
    "destaque": false
   },
   {
@@ -469,7 +470,7 @@
    "assuntos": [
     "CBS e IBS"
    ],
-   "resumo": "Notícia oficial (Agência Senado) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "resumo": "O Senado vai analisar a alíquota da CBS, o novo imposto federal que substitui PIS e Cofins a partir de 2027. O TCU calculou 11,3%.",
    "destaque": false
   },
   {
@@ -495,7 +496,7 @@
    "assuntos": [
     "Simples Nacional"
    ],
-   "resumo": "Notícia oficial (Agência Sebrae) sobre Simples Nacional. Abra a fonte para ler a íntegra.",
+   "resumo": "A Receita aceitou 376 mil pedidos de entrada no Simples Nacional para 2027. Quem escolheu pagar IBS e CBS por fora ainda pode desistir até 20/12/2026.",
    "destaque": false
   },
   {
@@ -508,7 +509,7 @@
    "assuntos": [
     "Nota fiscal"
    ],
-   "resumo": "Notícia oficial (Portal da NFS-e) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
+   "resumo": "A nota fiscal de serviço nacional (NFS-e) ganha novas regras em 07/12/2026, já com ajustes para IBS e CBS. Os sistemas devem estar adaptados até 01/01/2027.",
    "destaque": false
   },
   {
@@ -521,7 +522,7 @@
    "assuntos": [
     "CBS e IBS"
    ],
-   "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "resumo": "Cooperativas têm até 15/12/2026 para escolher o regime específico de IBS e CBS para 2027. O prazo foi estendido por decisão judicial.",
    "destaque": false
   },
   {
@@ -547,7 +548,7 @@
    "assuntos": [
     "CBS e IBS"
    ],
-   "resumo": "Notícia oficial (Agência Câmara) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "resumo": "Uma proposta na Câmara quer permitir que estados e municípios deem créditos do IBS a empresas que patrocinam projetos culturais e esportivos. Ainda é o primeiro passo.",
    "destaque": false
   },
   {
@@ -560,7 +561,7 @@
    "assuntos": [
     "CBS e IBS"
    ],
-   "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "resumo": "Saiu a versão 1.4.0 do manual técnico da DeRE, a declaração de IBS e CBS de bancos, seguradoras e planos de saúde. Vários códigos mudaram e o plano de contas precisa ser revisado.",
    "destaque": false
   },
   {
@@ -573,7 +574,7 @@
    "assuntos": [
     "CBS e IBS"
    ],
-   "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "resumo": "O presidente do Comitê Gestor do IBS reforçou que o programa de conformidade de 2027 existe para dar segurança a quem quer cumprir as regras da Reforma.",
    "destaque": false
   },
   {
@@ -586,7 +587,7 @@
    "assuntos": [
     "CBS e IBS"
    ],
-   "resumo": "Notícia oficial (Receita Federal) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "resumo": "O governo ajustou o regulamento da CBS e do IBS: agora há regras para corrigir nota fiscal emitida com erro, além de regras mais claras sobre brindes, doações e pagamentos antecipados.",
    "destaque": false
   },
   {
@@ -638,7 +639,7 @@
    "assuntos": [
     "CBS e IBS"
    ],
-   "resumo": "Notícia oficial (Receita Federal) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "resumo": "Em 2027, quem errar de boa-fé por causa de uma dúvida real sobre IBS e CBS não leva multa nas obrigações acessórias. A participação no programa é automática.",
    "destaque": false
   },
   {
@@ -679,7 +680,7 @@
     "Nota fiscal",
     "CBS e IBS"
    ],
-   "resumo": "Atualização técnica da Receita Federal. Interessa a quem desenvolve ou mantém sistemas de emissão de nota.",
+   "resumo": "A Receita publicou a versão 1.7.3 da calculadora oficial de IBS e CBS para o regime regular, usada pelos sistemas para calcular os novos tributos.",
    "destaque": false
   },
   {
@@ -692,7 +693,7 @@
    "assuntos": [
     "Nota fiscal"
    ],
-   "resumo": "Notícia oficial (Portal da NFS-e) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
+   "resumo": "A segunda leva de mudanças da nota de serviço nacional (NFS-e) para a Reforma entrou em teste, com novos campos de IBS e CBS e regras para comércio exterior e eventos.",
    "destaque": false
   },
   {
@@ -706,7 +707,7 @@
     "Nota fiscal",
     "CBS e IBS"
    ],
-   "resumo": "Atualização técnica da Receita Federal. Interessa a quem desenvolve ou mantém sistemas de emissão de nota.",
+   "resumo": "A Receita publicou a versão 1.0.2 da calculadora oficial de IBS e CBS para empresas do Simples Nacional, usada como referência pelos sistemas.",
    "destaque": false
   },
   {
@@ -720,7 +721,7 @@
     "CBS e IBS",
     "Nota fiscal"
    ],
-   "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS e Nota fiscal. Abra a fonte para ler a íntegra.",
+   "resumo": "Receita, Comitê Gestor do IBS e Conselho Federal de Contabilidade vão orientar mais de 25 mil contadores sobre como destacar CBS e IBS nas notas fiscais.",
    "destaque": false
   },
   {
@@ -733,7 +734,7 @@
    "assuntos": [
     "CBS e IBS"
    ],
-   "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "resumo": "Receita e Comitê Gestor do IBS se reuniram para alinhar os próximos passos da Reforma e trabalhar juntos na gestão dos novos tributos.",
    "destaque": false
   },
   {
@@ -746,7 +747,7 @@
    "assuntos": [
     "Nota fiscal"
    ],
-   "resumo": "Notícia oficial (Portal da NFS-e) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
+   "resumo": "Governo e prefeituras testaram em Belo Horizonte novas funções da nota de serviço nacional para a Reforma, como notas de aluguel, condomínio e cessão de espaço.",
    "destaque": false
   },
   {
@@ -760,7 +761,7 @@
     "CBS e IBS",
     "Nota fiscal"
    ],
-   "resumo": "Notícia oficial (Portal da NFS-e) sobre CBS e IBS e Nota fiscal. Abra a fonte para ler a íntegra.",
+   "resumo": "O prazo para emitir nota de serviço com IBS e CBS em alguns casos novos foi adiado: agora começa entre 1º/01/2027 e 1º/03/2027, conforme o tipo de operação.",
    "destaque": false
   },
   {
@@ -774,7 +775,7 @@
     "CBS e IBS",
     "Pessoa física"
    ],
-   "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS e Pessoa física. Abra a fonte para ler a íntegra.",
+   "resumo": "O Comitê Gestor do IBS aprovou ajustes no regulamento do IBS e adiou prazos da DeRE, a declaração de setores com regime específico.",
    "destaque": false
   },
   {
@@ -787,7 +788,7 @@
    "assuntos": [
     "Nota fiscal"
    ],
-   "resumo": "Notícia oficial (Portal da NFS-e) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
+   "resumo": "No emissor nacional de nota de serviço, contadores e procuradores agora podem emitir em nome de clientes sem sair e entrar de novo no sistema.",
    "destaque": false
   },
   {
@@ -813,7 +814,7 @@
    "assuntos": [
     "Nota fiscal"
    ],
-   "resumo": "Notícia oficial (Portal da NFS-e) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
+   "resumo": "Desde 1º/11/2026, empresas do Simples Nacional (ME e EPP) emitem nota de serviço só pelo emissor nacional, mesmo que a prefeitura tenha sistema próprio.",
    "destaque": false
   },
   {
@@ -827,7 +828,7 @@
     "CBS e IBS",
     "Nota fiscal"
    ],
-   "resumo": "Notícia oficial (Portal da NFS-e) sobre CBS e IBS e Nota fiscal. Abra a fonte para ler a íntegra.",
+   "resumo": "Na nota de serviço nacional, deixar o grupo de IBS e CBS em branco não causa rejeição por enquanto. Mas, se preencher, tem de preencher tudo.",
    "destaque": false
   },
   {
@@ -840,7 +841,7 @@
    "assuntos": [
     "CBS e IBS"
    ],
-   "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "resumo": "A União vai financiar a montagem do Comitê Gestor do IBS, o órgão que vai administrar o novo imposto de estados e municípios. Foram liberados R$ 950 milhões para 2025 e 2026.",
    "destaque": false
   },
   {
@@ -854,7 +855,7 @@
     "Nota fiscal",
     "CBS e IBS"
    ],
-   "resumo": "Atualização técnica da Receita Federal. Interessa a quem desenvolve ou mantém sistemas de emissão de nota.",
+   "resumo": "A Receita publicou uma ferramenta gratuita que gera o DANFSe, a versão impressa da nota de serviço, já no modelo da Reforma. É uma versão de testes.",
    "destaque": false
   },
   {
@@ -880,7 +881,7 @@
    "assuntos": [
     "Nota fiscal"
    ],
-   "resumo": "Notícia oficial (Portal da NFS-e) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
+   "resumo": "A primeira leva de mudanças da nota de serviço nacional para a Reforma entrou em teste em outubro, com novos casos de emissão e campos de IBS e CBS reorganizados.",
    "destaque": false
   },
   {
@@ -894,7 +895,7 @@
     "Nota fiscal",
     "CBS e IBS"
    ],
-   "resumo": "Atualização técnica da Receita Federal. Interessa a quem desenvolve ou mantém sistemas de emissão de nota.",
+   "resumo": "A Receita publicou no GitHub um programa gratuito que gera o PDF da nota de serviço (DANFSe) a partir do arquivo XML. É para quem desenvolve sistemas.",
    "destaque": false
   },
   {
@@ -907,7 +908,7 @@
    "assuntos": [
     "Nota fiscal"
    ],
-   "resumo": "Notícia oficial (Portal da NFS-e) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
+   "resumo": "Governo e prefeituras testaram em Belo Horizonte novas funções da nota de serviço nacional, como a liberação do emissor nacional para empresas do Simples.",
    "destaque": false
   },
   {
@@ -921,7 +922,7 @@
     "CBS e IBS",
     "Nota fiscal"
    ],
-   "resumo": "Notícia oficial (Portal da NFS-e) sobre CBS e IBS e Nota fiscal. Abra a fonte para ler a íntegra.",
+   "resumo": "Foram aprovadas novas regras da nota de serviço nacional para a Reforma: endereço do cliente precisa bater com o cadastro, regras para comércio exterior, eventos e condomínios.",
    "destaque": false
   },
   {
