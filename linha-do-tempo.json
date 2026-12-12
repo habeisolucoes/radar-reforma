@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T22:44:15.771Z",
+ "atualizado": "2026-12-12T10:31:21.901Z",
  "aviso": "Linha do tempo de notícias oficiais que afetam empresários. Títulos e links das fontes; textos \"habeis\" e \"exp\" são explicações próprias da Hábeis Soluções, escritas com auxílio de IA a partir da fonte oficial. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -82,24 +82,14 @@
  ],
  "emAlta": [
   {
-   "tema": "CBS e IBS",
-   "q": "IBS",
-   "n": 8
-  },
-  {
    "tema": "Nota fiscal",
    "q": "nota",
-   "n": 7
+   "n": 5
   },
   {
-   "tema": "Alíquota da CBS",
-   "q": "CBS",
+   "tema": "CBS e IBS",
+   "q": "IBS",
    "n": 4
-  },
-  {
-   "tema": "Crédito para empresas",
-   "q": "crédito",
-   "n": 3
   },
   {
    "tema": "Produtor rural",
@@ -107,13 +97,23 @@
    "n": 3
   },
   {
-   "tema": "Simples Nacional",
-   "q": "Simples",
+   "tema": "Alíquota da CBS",
+   "q": "CBS",
+   "n": 2
+  },
+  {
+   "tema": "Dívidas e renegociação",
+   "q": "dívida",
+   "n": 2
+  },
+  {
+   "tema": "Crédito para empresas",
+   "q": "crédito",
    "n": 2
   }
  ],
  "fontes": {
-  "Receita Federal": "ok: 3 (reforma) / 5 (linha do tempo) de 45",
+  "Receita Federal": "ok: 3 (reforma) / 4 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "ok: 1 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
