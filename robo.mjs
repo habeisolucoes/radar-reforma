@@ -330,9 +330,9 @@ const FONTES = [
   ['CFC', () => rss('Conselho Federal de Contabilidade', 'https://cfc.org.br/feed/'), { dedicado: true }],
   ['ITI (certificado digital)', () => govbr('ITI', 'https://www.gov.br/iti/pt-br/assuntos/noticias/indice-de-noticias'), { dedicado: true, padrao: 'Certificado digital', mudanca: true }],
   ['Ministério da Justiça', () => govbr('Ministério da Justiça', 'https://www.gov.br/mj/pt-br/assuntos/noticias')],
-  // fontes somadas em 2026-12-12: decisões e pareceres que mudam regras para empresas (ex.: escala 6x1 no STF)
-  ['STF', () => rss('Supremo Tribunal Federal', 'https://noticias.stf.jus.br/feed/'), { estrito: true }],
-  ['PGR', () => rssOuLista('Procuradoria-Geral da República', 'https://www.mpf.mp.br/o-mpf/unidades/procuradoria-geral-da-republica-pgr/noticias/RSS', 'https://www.mpf.mp.br/o-mpf/unidades/procuradoria-geral-da-republica-pgr/noticias'), { estrito: true }],
+  // STF e PGR saíram em 2026-12-12: o STF recusa robôs (HTTP 403) e a PGR não tem RSS. A lista de notícias da PGR
+  // só sai pela API, que o robots.txt do MPF proíbe a robôs. Respeitamos os dois sites: as decisões e pareceres
+  // chegam pelos portais abaixo, com crédito ao veículo no texto ("Segundo o Metrópoles, ...").
   ['Agência Brasil (justiça)', () => rss('Agência Brasil', 'https://agenciabrasil.ebc.com.br/rss/justica/feed.xml'), { estrito: true }],
   // portais de notícias (não oficiais): entram só título, data, link e o nome do portal como crédito
   ['Contábeis', () => rss('Portal Contábeis', 'https://www.contabeis.com.br/rss/noticias/'), { portal: true }],
