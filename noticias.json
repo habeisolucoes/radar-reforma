@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T20:35:17.432Z",
+ "atualizado": "2026-12-12T20:46:32.698Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -39,7 +39,7 @@
   "PGR": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 8 (reforma) / 4 (linha do tempo) de 30",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 10 com erro, de 10 | Portal Contábeis: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais | Agência Brasil: Gemini HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"s"
+  "Redação (IA)": "[Gemini] ok: 8 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Banco Central: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais"
  },
  "total": 87,
  "itens": [
@@ -131,7 +131,7 @@
    "assuntos": [
     "CBS e IBS"
    ],
-   "resumo": "Notícia oficial (Receita Federal) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "resumo": "A Receita Federal disponibilizou novas interfaces de programação (APIs) voltadas para a apuração da Contribuição de Bens e Serviços (CBS). A ferramenta permite consultar dados fiscais e emitir guias de arrecadação diretamente por sistemas integrados. As novidades já podem ser acessadas nos ambientes de testes do órgão.",
    "destaque": false
   },
   {
@@ -157,7 +157,7 @@
    "assuntos": [
     "CBS e IBS"
    ],
-   "resumo": "Notícia oficial (Receita Federal) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "resumo": "A Receita Federal vai desativar o Ambiente Beta da Contribuição sobre Bens e Serviços (CBS) em 14 de dezembro de 2026. O objetivo é limpar bases e estruturar os sistemas para o início oficial da operação em janeiro de 2027. Os testes práticos continuam disponíveis no ambiente piloto.",
    "destaque": false
   },
   {
@@ -483,7 +483,7 @@
    "assuntos": [
     "Nota fiscal"
    ],
-   "resumo": "Notícia oficial (Ministério da Fazenda) sobre Nota fiscal. Abra a fonte para ler a íntegra.",
+   "resumo": "A Receita Federal publicou a Nota Técnica 2025.002 com regras mais flexíveis para a Nota Fiscal eletrônica (NF-e) na etapa inicial da Reforma Tributária do Consumo. O objetivo é permitir que empresas e sistemas de faturamento se adaptem aos novos campos sem o risco de rejeições indevidas. Validações fiscais mais rigorosas foram adiadas para fases posteriores da implantação.",
    "destaque": false
   },
   {
@@ -535,7 +535,7 @@
    "assuntos": [
     "CBS e IBS"
    ],
-   "resumo": "Notícia oficial (Comitê Gestor do IBS) sobre CBS e IBS. Abra a fonte para ler a íntegra.",
+   "resumo": "O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) abriram o recebimento de eventos mensais no ambiente de produção beta da DeRE a partir de 4 de dezembro de 2026. A liberação permite a transmissão dos dados referentes a novembro de 2026. O prazo para a primeira entrega vence em 15 de dezembro de 2026.",
    "destaque": false
   },
   {

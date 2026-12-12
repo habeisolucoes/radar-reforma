@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T20:35:17.423Z",
+ "atualizado": "2026-12-12T20:46:32.685Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -140,7 +140,7 @@
   "PGR": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 8 (reforma) / 4 (linha do tempo) de 30",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 10 com erro, de 10 | Portal Contábeis: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais | Agência Brasil: Gemini HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"s"
+  "Redação (IA)": "[Gemini] ok: 8 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Banco Central: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais"
  },
  "total": 89,
  "itens": [
@@ -184,7 +184,33 @@
    "editoria": "Escala 6x1",
    "tags": [
     "Escala 6x1"
-   ]
+   ],
+   "exp": {
+    "resumo": "O Ministério do Trabalho e Emprego (MTE) publicou a Portaria 2.184/2026 para ajustar a transição da escala 6x1 para o modelo 5x2. A norma proíbe a perda salarial de quem recebe por hora ou produção e permite negociar a compensação de folgas por acordo coletivo. As novas regras de jornada começam a valer em 16 de dezembro de 2026.",
+    "explicacao": [
+     "A nova portaria regulamenta a aplicação da Emenda Constitucional 141/2026, que cria a escala de cinco dias de trabalho por dois de descanso e reduz gradualmente o tempo máximo de serviço semanal. O objetivo da publicação é detalhar como os pagamentos e descansos devem funcionar na prática.",
+     "Para funcionários remunerados por hora, dia, tarefa ou peça, as empresas terão que recalcular o valor da unidade paga. Como a quantidade de horas semanais diminui, o valor unitário precisa subir para manter a mesma renda mensal que o empregado recebia antes.",
+     "O texto também autorizou empresas e sindicatos a negociarem formas alternativas de compensar folgas quando houver limitações técnicas ou operacionais que impeçam conceder os dois descansos na mesma semana. O mesmo vale para equipes alojadas longe de suas residências, com prazo de 180 dias para firmar esses acordos."
+    ],
+    "muda": [
+     "A jornada semanal máxima cai de 44 para 42 horas em 16 de dezembro de 2026, chegando a 40 horas em dezembro de 2027.",
+     "O valor pago por hora, dia ou peça precisa ser elevado para não reduzir o salário final do empregado.",
+     "A folga dupla semanal passa a poder ser compensada de outra forma, desde que aprovada em convenção ou acordo coletivo.",
+     "O cálculo do repouso semanal remunerado para trabalhadores avulsos sobe para 19,05% em dezembro de 2026 e para 20% em dezembro de 2027."
+    ],
+    "paraQuem": [
+     "Indústrias e fábricas com linhas de montagem",
+     "Empresas do comércio e do setor de serviços",
+     "Empresas de teleatendimento (call centers)",
+     "Negócios que contratam por hora, tarefa, peça ou trabalhadores avulsos"
+    ],
+    "quando": "Publicada em 11 de dezembro de 2026. A jornada de 42 horas começa em 16 de dezembro de 2026 e a de 40 horas em 16 de dezembro de 2027. O prazo para negociar compensações é de 180 dias a partir da vigência da emenda constitucional.",
+    "fazer": [
+     "Revisar o quadro de horários e as escalas para adequar a jornada ao teto de 42 horas semanais.",
+     "Recalcular com o contador os valores de horas e tarefas para garantir que os rendimentos mensais permaneçam iguais.",
+     "Verificar com o sindicato da categoria se há negociação coletiva aberta para compensação de dias de descanso."
+    ]
+   }
   },
   {
    "id": "20261211-liberadas-novas-apis-para-apuracao-de",
@@ -198,7 +224,30 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
+   ],
+   "exp": {
+    "resumo": "A Receita Federal disponibilizou novas interfaces de programação (APIs) voltadas para a apuração da Contribuição de Bens e Serviços (CBS). A ferramenta permite consultar dados fiscais e emitir guias de arrecadação diretamente por sistemas integrados. As novidades já podem ser acessadas nos ambientes de testes do órgão.",
+    "explicacao": [
+     "A Receita Federal liberou novos recursos tecnológicos para conexão direta com o sistema de apuração assistida da Contribuição de Bens e Serviços (CBS). Essas soluções permitem que softwares de gestão empresarial interajam diretamente com a base de dados do Fisco nos ambientes de produção restrita e produção beta.",
+     "Por meio dessa integração, os sistemas agora conseguem verificar débitos, créditos, pagamentos e recolhimentos efetuados na condição de adquirente. Além disso, foram adicionadas ferramentas para emitir o Documento de Arrecadação de Receitas Federais (DARF) tanto para o contribuinte quanto para retenções como adquirente.",
+     "A documentação técnica necessária para conectar os sistemas empresariais ao Fisco também foi atualizada, trazendo modificações específicas no formato exigido para a emissão das guias de arrecadação."
+    ],
+    "muda": [
+     "Sistemas de gestão e contabilidade já podem testar a emissão de guias de pagamento da nova CBS via integração direta.",
+     "Passa a ser possível consultar pendências, créditos acumulados e recolhimentos diretamente pelo software da empresa.",
+     "O modelo de dados enviado para gerar os documentos de arrecadação sofreu alterações técnicas e exige adequação dos sistemas."
+    ],
+    "paraQuem": [
+     "Empresas desenvolvedoras de softwares de gestão e ERP",
+     "Empresas sujeitas à apuração da nova CBS que utilizam sistemas integrados ao Fisco",
+     "Escritórios de contabilidade que automatizam rotinas fiscais"
+    ],
+    "quando": "Publicado e disponibilizado para testes em 11 de dezembro de 2026",
+    "fazer": [
+     "Avisar o setor de tecnologia ou o fornecedor do software de gestão sobre a atualização das documentações técnicas.",
+     "Verificar com a equipe contábil os testes de emissão de guias e consultas nos ambientes de homologação da Receita Federal."
+    ]
+   }
   },
   {
    "id": "20261211-reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera",
@@ -212,7 +261,29 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
+   ],
+   "exp": {
+    "resumo": "A Receita Federal vai desativar o Ambiente Beta da Contribuição sobre Bens e Serviços (CBS) em 14 de dezembro de 2026. O objetivo é limpar bases e estruturar os sistemas para o início oficial da operação em janeiro de 2027. Os testes práticos continuam disponíveis no ambiente piloto.",
+    "explicacao": [
+     "A Receita Federal determinou a interrupção do Ambiente de Produção Beta da CBS a partir de 14 de dezembro de 2026. Essa plataforma funcionava desde janeiro de 2026 para permitir que empresas, profissionais e desenvolvedores de tecnologia experimentassem as regras da Reforma Tributária do Consumo.",
+     "O desligamento busca zerar as bases de dados e organizar a infraestrutura que atenderá as empresas na operação definitiva a partir do começo de 2027. Para quem ainda necessita realizar simulações, o Ambiente de Produção Restrita (Piloto) permanecerá ativo em todo o país com simuladores, ferramentas de pagamento e APIs (interfaces de integração entre sistemas).",
+     "Durante o período, os documentos fiscais e as Declarações de Regimes Específicos (DeRE) que forem enviados continuarão sendo acolhidos pela base da Receita, mas as empresas não conseguirão visualizar as atualizações no ambiente Beta até a virada do ano."
+    ],
+    "muda": [
+     "O Ambiente Beta da CBS sai do ar para visualização e consulta pelas empresas até a virada de ano.",
+     "Os testes e validações de sistemas passam a ser feitos exclusivamente no Ambiente de Produção Restrita (Piloto).",
+     "A transmissão de documentos fiscais e da DeRE segue funcionando, mas sem retorno visual das atualizações no Beta."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes que estão testando suas integrações e processos para a CBS.",
+     "Empresas e desenvolvedores de softwares de gestão fiscal e emissão de notas."
+    ],
+    "quando": "Fechamento do ambiente Beta a partir de 14 de dezembro de 2026 e início da operação oficial previsto para janeiro de 2027.",
+    "fazer": [
+     "Direcionar os testes da sua empresa para o Ambiente de Produção Restrita (Piloto).",
+     "Consultar os responsáveis pelo software de gestão ou a contabilidade para garantir que os sistemas estejam prontos para o ambiente oficial em 2027."
+    ]
+   }
   },
   {
    "id": "20261211-bc-amplia-estatisticas-de-pagamentos-e-passa-a-incluir",
@@ -290,7 +361,28 @@
    "editoria": "Escala 6x1",
    "tags": [
     "Escala 6x1"
-   ]
+   ],
+   "exp": {
+    "resumo": "O STF (Supremo Tribunal Federal) agendou para a próxima segunda-feira (14) a conclusão do julgamento sobre a implementação da escala de trabalho 5x2 no Brasil. A decisão definitiva deve ser finalizada até terça-feira (15), véspera da entrada em vigor da nova jornada.",
+    "explicacao": [
+     "O presidente da corte, ministro Edson Fachin, marcou a votação no plenário virtual após a retirada de um pedido que havia paralisado a análise. Os magistrados têm das 9h de segunda-feira até as 23h55 de terça-feira para registrar os votos.",
+     "O relator do processo, ministro Flávio Dino, adiantou o julgamento de mérito para garantir estabilidade e segurança jurídica antes do início da nova escala, previsto para o dia 16 de dezembro. Antes da interrupção, o placar registrava quatro votos favoráveis ao posicionamento do relator.",
+     "A decisão provisória de Dino não aceitou o adiamento da nova escala pedido por entidades patronais, mas autorizou regras transitórias de um ano. Pelo texto, a jornada de 42 horas semanais pode ser dividida em até 8 horas e 24 minutos por dia trabalhado sem gerar horas extras, ponto contestado pela AGU (Advocacia-Geral da União)."
+    ],
+    "muda": [
+     "Possibilidade de dividir 42 horas semanais em cinco dias de até 8h24 sem acréscimo de hora extra durante o período de transição, caso mantido o entendimento do relator.",
+     "Confirmação do início da escala de trabalho 5x2 para o dia 16 de dezembro, com meta de atingir 40 horas semanais em dezembro de 2027.",
+     "Definição do modelo jurídico final da transição entre a jornada 6x1 e a 5x2 para orientar os contratos de trabalho."
+    ],
+    "paraQuem": [
+     "Empresas e empregadores de comércio, serviços, indústria e demais setores com funcionários em regime de escalas."
+    ],
+    "quando": "Julgamento entre 14 e 15 de dezembro de 2026; entrada em vigor da escala 5x2 em 16 de dezembro de 2026; transição para 40 horas até dezembro de 2027.",
+    "fazer": [
+     "Acompanhar o resultado da votação no STF até a noite de terça-feira (15) para checar o formato final validado.",
+     "Consultar a assessoria contábil ou jurídica para planejar a distribuição da escala dos colaboradores a partir de 16 de dezembro."
+    ]
+   }
   },
   {
    "id": "20261211-a-voz-de-milhoes-escreve-um-novo-capitulo-na",
@@ -304,7 +396,30 @@
    "editoria": "Escala 6x1",
    "tags": [
     "Escala 6x1"
-   ]
+   ],
+   "exp": {
+    "resumo": "Uma alteração na Constituição determinou o fim da escala de trabalho 6x1 no Brasil. A partir de 16 de dezembro de 2026, as empresas deverão adotar a jornada de cinco dias trabalhados por dois de folga, mantendo os salários atuais.",
+    "explicacao": [
+     "A nova diretriz constitucional oficializa o encerramento do regime em que se trabalha seis dias para descansar um. A mudança determina que os empregados passem a cumprir a escala 5x2, garantindo dois dias de repouso por semana sem qualquer desconto nas remunerações.",
+     "Além da alteração nos dias da semana, a medida inclui um cronograma gradual de redução de horas trabalhadas. Pelo calendário informado, a carga horária semanal descerá de 42 para 40 horas em dezembro de 2027.",
+     "Conforme apontado pelo Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (Sebrae), a adaptação das pequenas empresas exigirá reorganização interna e investimentos em processos mais eficientes, com apoio de ferramentas digitais e tecnologia para preservar a produtividade."
+    ],
+    "muda": [
+     "Substituição obrigatória da jornada 6x1 pelo modelo 5x2, com dois dias de descanso semanal.",
+     "Proibição de corte salarial diante da redução dos dias ou horas trabalhadas.",
+     "Redução programada da carga horária semanal para 40 horas a partir de dezembro de 2027."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes que operam na escala de seis dias de trabalho por um de folga",
+     "Micro e pequenos negócios de setores como comércio, serviços e panificação que funcionam em regime contínuo"
+    ],
+    "quando": "A escala 5x2 começa a valer em 16 de dezembro de 2026. A diminuição da jornada de 42 para 40 horas semanais passa a valer em dezembro de 2027.",
+    "fazer": [
+     "Mapear as escalas de trabalho atuais e planejar a distribuição dos turnos para o formato de cinco dias de serviço e dois de descanso.",
+     "Avaliar o uso de ferramentas de automação e melhorias operacionais para compensar a redução de horas da equipe.",
+     "Consultar o contador para adequar o planejamento de pessoal e os contratos de trabalho às novas exigências."
+    ]
+   }
   },
   {
    "id": "20261211-bioeconomia-80-produtos-brasileiros-chegam-a",
@@ -1565,7 +1680,30 @@
    "tags": [
     "Reforma Tributária",
     "Nota fiscal"
-   ]
+   ],
+   "exp": {
+    "resumo": "A Receita Federal publicou a Nota Técnica 2025.002 com regras mais flexíveis para a Nota Fiscal eletrônica (NF-e) na etapa inicial da Reforma Tributária do Consumo. O objetivo é permitir que empresas e sistemas de faturamento se adaptem aos novos campos sem o risco de rejeições indevidas. Validações fiscais mais rigorosas foram adiadas para fases posteriores da implantação.",
+    "explicacao": [
+     "A Secretaria da Receita Federal detalhou as diretrizes operacionais criadas para facilitar a transição rumo ao novo sistema tributário. O plano prioriza ajustes graduais, garantindo que os emissores de documentos fiscais consigam operar com estabilidade e custos menores de adaptação.",
+     "O órgão incluiu exceções para operações como notas de devolução, documentos de débito, notas de crédito e registros ligados a vendas realizadas antes do início da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS). Além disso, foram estabelecidas margens de tolerância para pequenas diferenças de cálculo e retiradas algumas exigências de conferência imediata.",
+     "Com essa flexibilização, contribuintes e criadores de programas de gestão podem preencher os novos campos exigidos pela reforma sem sofrer bloqueios automáticos no envio das notas. As checagens mais severas ficaram programadas para momentos posteriores do cronograma de transição."
+    ],
+    "muda": [
+     "Redução do risco de ter a NF-e rejeitada ao preencher os novos campos da reforma tributária.",
+     "Criação de margem de tolerância para pequenas divergências de cálculo em notas fiscais.",
+     "Regras e exceções facilitadas para emissão de devoluções, notas de crédito e notas de débito.",
+     "Mais prazo antes da cobrança das travas de sistema mais exigentes e automáticas."
+    ],
+    "paraQuem": [
+     "Empresas de comércio, indústria e serviços que emitem Nota Fiscal eletrônica (NF-e)",
+     "Desenvolvedores e fornecedores de sistemas de gestão e emissão fiscal"
+    ],
+    "quando": "Nota técnica divulgada em 4 de dezembro de 2026; as validações mais rigorosas foram adiadas para etapas posteriores, sem datas detalhadas na fonte",
+    "fazer": [
+     "Procurar o fornecedor do seu software de emissão para checar o cronograma de atualização das regras da Nota Técnica 2025.002.",
+     "Consultar o profissional de contabilidade para entender como preencher os novos campos da CBS e do IBS na fase de transição."
+    ]
+   }
   },
   {
    "id": "20261204-luiz-marinho-apresenta-mudancas-na-jornada-de-trabalho-a",
@@ -1617,7 +1755,33 @@
    "tags": [
     "Escala 6x1",
     "Trabalho e eSocial"
-   ]
+   ],
+   "exp": {
+    "resumo": "O Ministério do Trabalho e Emprego (MTE) publicou a Portaria MTE nº 2.141/26, que regulamenta a jornada e o repouso semanal em regimes especiais. A nova regra define condições de compensação para setores com leis próprias e organiza o descanso de quem trabalha longe da base contratual. As normas gerais já estão em vigor, enquanto o telemarketing terá um cronograma escalonado.",
+    "explicacao": [
+     "A nova portaria atende categorias profissionais com normas específicas de trabalho, como operadores de telemarketing, telefonistas, jornalistas, radialistas e mineradores de subsolo. O texto permite a compensação de jornadas por meio de acordo ou convenção coletiva, exigindo a média de dois dias de descanso semanal e a garantia de controle dos riscos.",
+     "Para empregados que atuam fora do domicílio ou da base por mais de sete dias seguidos, como motoristas rodoviários de longa distância e petroleiros, a norma autoriza adiar as folgas semanais. O descanso acumulado precisará ser usufruído imediatamente após a volta do trabalhador para sua base ou residência, sendo proibido transferir saldos de folga entre ciclos distintos de trabalho.",
+     "O documento também modificou o Anexo II da Norma Regulamentadora nº 17 (NR-17), que trata de ergonomia. A mudança estabelece uma transição gradual da carga horária para equipes de teleatendimento até chegar ao patamar máximo definitivo de 30 horas por semana."
+    ],
+    "muda": [
+     "Compensação de jornada em categorias especiais passa a exigir previsão expressa em convenção ou acordo coletivo.",
+     "Folgas de motoristas e outros trabalhadores em viagens longas podem ser acumuladas durante o ciclo, mas devem ser concedidas logo no retorno.",
+     "Jornada do teleatendimento terá limites intermediários de 36 horas e 34 horas semanais antes da fixação final em 30 horas.",
+     "Empresas com telemarketing precisarão revisar laudos ergonômicos e atualizar o Programa de Gerenciamento de Riscos (PGR)."
+    ],
+    "paraQuem": [
+     "Empresas com serviços de teleatendimento ou telemarketing",
+     "Transportadoras de passageiros ou cargas em viagens de longa distância",
+     "Empresas de mineração, navegação, petróleo e serviços aéreos auxiliares",
+     "Empregadores de categorias diferenciadas, como jornalistas, radialistas e artistas"
+    ],
+    "quando": "A publicação ocorreu em 3 de dezembro de 2026. A transição para teleatendimento inicia em 16 de dezembro de 2026, muda em 16 de dezembro de 2027 e entra na fase definitiva em 16 de dezembro de 2028.",
+    "fazer": [
+     "Consultar o sindicato da categoria ou a assessoria contábil para verificar a existência de acordo ou convenção coletiva aplicável.",
+     "Revisar os registros de ponto e a escala de viagens longas para assegurar a concessão imediata das folgas acumuladas.",
+     "Providenciar a revisão ergonômica e a adequação do Programa de Gerenciamento de Riscos (PGR) se mantiver operação de teleatendimento."
+    ]
+   }
   },
   {
    "id": "20261203-comissao-aprova-proposta-que-permite-usar-creditos-do-ibs",
@@ -1707,7 +1871,31 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
+   ],
+   "exp": {
+    "resumo": "O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) abriram o recebimento de eventos mensais no ambiente de produção beta da DeRE a partir de 4 de dezembro de 2026. A liberação permite a transmissão dos dados referentes a novembro de 2026. O prazo para a primeira entrega vence em 15 de dezembro de 2026.",
+    "explicacao": [
+     "A Declaração de Regimes Específicos (DeRE) é o sistema que reúne os dados para o cálculo do Imposto sobre Bens e Serviços (IBS), da Contribuição Social sobre Bens e Serviços (CBS) e, conforme a situação, do Imposto Seletivo. A obrigação alcança segmentos enquadrados em regras diferenciadas de tributação.",
+     "Com a abertura do sistema a partir das 9h de 4 de dezembro de 2026, os contribuintes já podem enviar arquivos mensais como o balancete, fechamento mensal e informações sobre aplicações financeiras e operações com títulos de dívida, além de receber os respectivos retornos.",
+     "Para a transmissão correta, é necessário utilizar o pacote técnico atualizado de arquivos XSD e preencher o identificador de ambiente com o código indicado para produção. O ambiente de testes continua ativo para validação prévia dos sistemas."
+    ],
+    "muda": [
+     "Início do envio prático das apurações mensais de regimes específicos pela DeRE na versão de produção beta.",
+     "Necessidade de configurar os sistemas emissores com o pacote de esquemas técnicos e código de ambiente definidos pelos órgãos oficiais.",
+     "Prazo fixado para envio das informações de novembro de 2026 até a metade de dezembro do mesmo ano."
+    ],
+    "paraQuem": [
+     "Empresas do setor de serviços financeiros",
+     "Operadoras de planos de assistência à saúde",
+     "Organizações que atuam com concursos de prognósticos"
+    ],
+    "quando": "Recebimento liberado em 4 de dezembro de 2026, às 9h; entrega da competência novembro/2026 até 15 de dezembro de 2026; novos leiautes e eventos a partir de janeiro e fevereiro de 2027.",
+    "fazer": [
+     "Alinhar com o setor contável e a equipe de tecnologia se o software emissor está atualizado com as versões dos esquemas XSD de produção.",
+     "Conferir os dados do período de novembro de 2026 para realizar a transmissão da DeRE dentro do prazo legal.",
+     "Aproveitar o ambiente de produção restrita para testar previamente os eventos transacionais que passam a ser exigidos em janeiro de 2027."
+    ]
+   }
   },
   {
    "id": "20261203-programa-de-conformidade-tem-como-principal-meta-trazer",
