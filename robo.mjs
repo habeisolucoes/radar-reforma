@@ -508,6 +508,7 @@ Regras obrigatórias:
 - Foco no impacto para empresas e empregadores. Sem opinião política, sem sensacionalismo.
 - Não dê recomendação tributária ou jurídica individual; quando couber, oriente a confirmar com o contador.
 - Não cite a Hábeis, não venda nada, não use emojis.
+- Efeito por produto: se a notícia tratar de alíquota, imposto, desconto ou isenção (CBS, IBS, Imposto Seletivo, cesta básica, regimes com redução), inclua em "muda" um item para cada produto ou setor que a fonte citar, começando pelo nome dele, por exemplo "Água mineral: passa a pagar a alíquota cheia, sem desconto." ou "Refrigerante: paga também o Imposto Seletivo.". Diga se paga mais, menos ou igual, só com o que está na fonte. Nesse caso "muda" pode ter até 6 itens. Nunca invente produto, setor ou percentual que a fonte não traz.
 - Se a notícia não afeta empresas, empregadores ou empreendedores (ex.: crime, evento, homenagem, assunto só de pessoa física, política sem efeito prático), responda relevante=false.
 
 Responda APENAS com um JSON válido, sem texto antes ou depois, neste formato:
@@ -673,7 +674,7 @@ async function linhaDoTempo(novos, status, resumos) {
       const ed2 = x.editoria ? { editoria: x.editoria, tags: [x.editoria] } : editoriaDe(x.titulo + ' ' + (x.texto || ''), { dedicado: true, padrao: 'Reforma Tributária' });
       habeis.push({
         titulo: x.titulo, data: x.data || (par && par.data) || ed.data, hora: x.hora || (par && par.hora) || '',
-        fonte: x.fonte || (par && par.fonte) || 'fonte oficial', credito: 'Fonte: ' + (x.fonte || (par && par.fonte) || 'fonte oficial'), link: x.link,
+        fonte: x.fonte || (par && par.fonte) || 'fonte oficial', tipo: x.tipo || (par && par.tipo) || 'oficial', credito: 'Fonte: ' + (x.fonte || (par && par.fonte) || 'fonte oficial'), link: x.link,
         editoria: ed2.editoria, tags: ed2.tags,
         habeis: true, texto: x.texto || '', paraQuem: x.paraQuem || [], edicao: ed.numero || null,
       });

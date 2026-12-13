@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07",
+ "atualizado": "2026-12-13",
  "sobre": "Jornal semanal da Reforma Tributária da Hábeis Soluções. Resumo próprio das notícias oficiais da semana: o que mudou e para quem. Informativo; não substitui o contador.",
  "edicoes": [
   {
@@ -9,6 +9,21 @@
    "manchete": "Semana decisiva: Senado vota a CBS, escala 6x1 acaba em 16/12 e Simples fecha prazo de desistência",
    "resumo": "A Comissão de Assuntos Econômicos do Senado analisa nesta terça (08/12) a alíquota da CBS de 2027, que precisa ser fixada até 15/12. Para quem tem funcionários, a jornada máxima cai para 42 horas em 16/12. E quem escolheu como pagar IBS e CBS no Simples tem até 20/12 para desistir.",
    "itens": [
+    {
+     "titulo": "Água mineral perde a isenção e paga 10,5% a partir de 2027",
+     "texto": "Segundo o ND+, a água mineral natural ficou fora da cesta básica e da lista de produtos com desconto na Reforma Tributária. Hoje ela não paga PIS, Cofins nem IPI. Em 2027 passa a pagar a alíquota cheia dos novos impostos: 10,4% de CBS e 0,1% de IBS, depois que o Senado aprovou a CBS de 10,5% em 9/12. A associação do setor (Abinam) diz que o produto vai ficar mais caro. Quanto chega ao preço depende dos créditos e do repasse de cada empresa: confirme com seu contador.",
+     "paraQuem": [
+      "Envasadoras e distribuidoras de água",
+      "Mercados, padarias e conveniências",
+      "Bares, restaurantes e lanchonetes"
+     ],
+     "fonte": "ND+",
+     "tipo": "portal",
+     "link": "https://ndmais.com.br/economia/agua-mineral-imposto-reforma-tributaria-governo-lula/",
+     "editoria": "Reforma Tributária",
+     "data": "2026-12-12",
+     "hora": "16:52"
+    },
     {
      "titulo": "PGR pede ao STF que adie a primeira etapa do fim da escala 6x1",
      "texto": "Segundo o Metrópoles, o procurador-geral da República, Paulo Gonet, enviou na noite de 11/12 um parecer ao ministro Flávio Dino pedindo que o STF adie a jornada de 42 horas e a segunda folga semanal, previstas para 16/12. A meta de 40 horas em dezembro de 2027 seria mantida. É um parecer, não uma decisão: até o STF julgar, a data de 16/12 continua valendo.",
@@ -21,7 +36,8 @@
      "link": "https://www.metropoles.com/colunas/manoela-alcantara/gonet-pede-ao-stf-adiamento-do-fim-da-escala-6x1-previsto-para-dezembro",
      "editoria": "Escala 6x1",
      "data": "2026-12-11",
-     "hora": "21:00"
+     "hora": "21:00",
+     "tipo": "portal"
     },
     {
      "titulo": "Alíquota da CBS de 2027 vai à votação na CAE nesta terça (08/12)",

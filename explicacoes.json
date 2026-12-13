@@ -2069,5 +2069,33 @@
   "autor": "ia",
   "ia": "Claude",
   "em": "2026-12-13"
+ },
+ "https://ndmais.com.br/economia/agua-mineral-imposto-reforma-tributaria-governo-lula/": {
+  "resumo": "Segundo o ND+, a água mineral natural vai pagar 10,5% de impostos sobre o consumo a partir de janeiro de 2027. Hoje ela é isenta de PIS, Cofins e IPI. A mudança vem da Reforma Tributária, que deixou o produto fora da cesta básica e sem desconto.",
+  "explicacao": [
+   "A Reforma Tributária troca PIS, Cofins e IPI pela CBS (imposto federal) e, aos poucos, ICMS e ISS pelo IBS (imposto de estados e municípios). Alguns produtos ganharam isenção (cesta básica) ou desconto de 30% ou 60%. A água mineral natural não entrou em nenhuma dessas listas.",
+   "Em 9/12 o Senado aprovou a alíquota de referência da CBS para 2027: 10,5%. Como o IBS começa com 0,1% em 2027 e 2028, a CBS desses dois anos fica em 10,4%. Somando, a água mineral paga 10,5%, a alíquota cheia.",
+   "A Abinam (Associação Brasileira da Indústria de Águas Minerais) disse ao ND+ que mais impostos deixam o produto mais caro e menos acessível, e que continua pedindo às autoridades um tratamento diferente para a água mineral.",
+   "O aumento no preço final não é, necessariamente, de 10,5%. Ele depende dos créditos que cada empresa vai aproveitar na compra e de quanto vai repassar ao cliente."
+  ],
+  "muda": [
+   "Água mineral natural: sai de imposto zero (PIS, Cofins e IPI) para a alíquota cheia de 10,5% (10,4% de CBS e 0,1% de IBS) em 2027.",
+   "Quem vende água (mercado, padaria, conveniência, distribuidora de galão) passa a destacar CBS e IBS na nota desse produto.",
+   "A compra de água mineral pode gerar crédito de CBS e IBS para quem está no regime normal, o que pode reduzir o efeito no preço.",
+   "A Abinam ainda tenta mudar o tratamento do produto. Até que haja nova lei, vale a alíquota cheia."
+  ],
+  "paraQuem": [
+   "Envasadoras e distribuidoras de água",
+   "Mercados, padarias e conveniências",
+   "Bares, restaurantes e lanchonetes",
+   "Contadores"
+  ],
+  "quando": "A partir de 1º/1/2027. Alíquota da CBS aprovada pelo Senado em 9/12/2026.",
+  "fazer": [
+   "Peça ao contador para conferir a classificação fiscal (NCM) da água que você vende e como fica a tributação dela em 2027.",
+   "Revise com o contador a formação de preço da água para janeiro, considerando os créditos que você terá.",
+   "Confira se o cadastro do produto no seu sistema estará com CBS e IBS corretos antes de 1º/1/2027."
+  ],
+  "autor": "habeis"
  }
 }

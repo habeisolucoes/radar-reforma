@@ -2,7 +2,7 @@ name: Robô de notícias para empresários (Reforma e linha do tempo)
 
 on:
   schedule:
-    - cron: '17 9,12,15,18,21 * * *'   # 06h17, 09h17, 12h17, 15h17 e 18h17 (Brasília)
+    - cron: '17 0,1,9-23 * * *'   # de hora em hora, das 06h17 às 22h17 (Brasília); repositório público: minutos grátis
   push:
     branches: [main]
     paths: ['jornal.json', 'resumos.json', 'explicacoes.json']   # nova edição do jornal entra na hora
