@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T19:29:59.683Z",
+ "atualizado": "2026-12-13T21:18:44.049Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -82,13 +82,13 @@
  ],
  "emAlta": [
   {
-   "tema": "CBS e IBS",
-   "q": "IBS",
-   "n": 7
-  },
-  {
    "tema": "Escala 6x1",
    "q": "6x1",
+   "n": 8
+  },
+  {
+   "tema": "CBS e IBS",
+   "q": "IBS",
    "n": 7
   },
   {
@@ -141,13 +141,88 @@
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 4 (reforma) / 5 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
-  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
+  "Metrópoles": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 0 com erro, de 0"
+  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 0 com erro, de 2"
  },
- "total": 93,
+ "total": 95,
  "itens": [
+  {
+   "id": "20261213-bares-e-restaurantes-projetam-alta-no-faturamento-no-fim-de",
+   "titulo": "Bares e restaurantes projetam alta no faturamento no fim de ano",
+   "data": "2026-12-13",
+   "hora": "17:48",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/bares-e-restaurantes-projetam-alta-no-faturamento-no-fim-de-ano/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "De acordo com a CNN Brasil, 74% dos bares e restaurantes brasileiros esperam registrar alta no faturamento durante as comemorações de encerramento do ano. O levantamento da Associação Brasileira de Bares e Restaurantes (Abrasel) destaca o Nordeste como o polo mais otimista, mas aponta apreensão com novas regras de jornada de trabalho.",
+    "explicacao": [
+     "A pesquisa indica que o período festivo, incluindo formaturas, confraternizações, Natal e Réveillon, é visto como essencial para reforçar o caixa. Na comparação com o ano anterior, 79% dos estabelecimentos acreditam em elevação na receita, sendo que 46% dos empresários projetam crescimento de até 10%, e 25% estimam ganhos entre 10% e 30%.",
+     "O otimismo é impulsionado por fatores como o pagamento do décimo terceiro salário, o aumento no Bolsa Família e o encerramento das bets. Por outro lado, 88% dos empregadores relatam dificuldades no processo de contratação, fazendo com que 62% das empresas optem apenas por manter o quadro atual de funcionários em vez de admitir novos colaboradores.",
+     "O setor também enfrenta o desafio de se adaptar ao fim da escala de trabalho 6x1 e à implementação do modelo 5x2. Segundo a Abrasel, o curto período de transição gera preocupação entre empresários, que temem precisar fechar as portas em dias com grande fluxo de clientes por falta de mão de obra adequada às novas regras."
+    ],
+    "muda": [
+     "Expectativa de alta nas vendas e no movimento para a maioria das empresas de alimentação fora do lar neste encerramento de ano.",
+     "Necessidade urgente de adequação da escala da equipe para a jornada 5x2 a partir do dia 16.",
+     "Operação com equipes enxutas em razão da escassez e da dificuldade para contratar novos trabalhadores."
+    ],
+    "paraQuem": [
+     "Donos de bares, restaurantes e lanchonetes",
+     "Empresas do setor de alimentação fora do lar"
+    ],
+    "quando": "Início da escala 5x2 marcado para a próxima quarta-feira (16); projeções válidas para as festas de fim de ano.",
+    "fazer": [
+     "Planejar antecipadamente as escalas e turnos de trabalho para atender ao aumento do movimento sem descumprir as regras de descanso.",
+     "Consultar a contabilidade para avaliar impactos trabalhistas e eventuais custos extras com horas da equipe."
+    ]
+   }
+  },
+  {
+   "id": "20261213-dino-antecipa-voto-e-defende-inicio-da-escala-5x2-em-16-de",
+   "titulo": "Dino antecipa voto e defende início da escala 5x2 em 16 de dezembro",
+   "data": "2026-12-13",
+   "hora": "17:18",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/colunas/manoela-alcantara/dino-antecipa-voto-e-defende-inicio-da-escala-5x2-em-16-de-dezembro",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Segundo o Metrópoles, o ministro Flávio Dino, do Supremo Tribunal Federal (STF), votou pela manutenção do início da escala de trabalho 5x2 a partir do dia 16 de dezembro. A manifestação do relator ocorreu após a Procuradoria-Geral da República (PGR) solicitar o adiamento das regras, apontando prazo insuficiente para a adequação das empresas.",
+    "explicacao": [
+     "O ministro Flávio Dino antecipou seu voto como relator das ações que tramitam no tribunal questionando os prazos e regras de transição da nova jornada de trabalho. A manifestação respondeu a um posicionamento recente da PGR, que considerou o período atual muito curto para que os empregadores façam os ajustes operacionais necessários.",
+     "No entendimento do relator, o cronograma original deve ser cumprido sem adiamentos, aplicando as diretrizes da emenda constitucional aprovada pelo Congresso Nacional e já regulamentada pelo governo federal.",
+     "O caso segue em análise na Suprema Corte, que avaliará em definitivo se o início da nova jornada se mantém para a data estipulada ou se haverá prorrogação dos prazos."
+    ],
+    "muda": [
+     "Jornada semanal: o limite máximo legal de trabalho cai de 44 para 42 horas por semana.",
+     "Folgas: os empregados passam a ter direito a dois dias de descanso semanal remunerado.",
+     "Prazo de vigência: se mantido o voto do relator, as alterações começam a valer em 16 de dezembro."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes com empregados contratados sob regime de 44 horas semanais",
+     "Micro e pequenas empresas que precisam reorganizar escalas de trabalho e turnos"
+    ],
+    "quando": "16 de dezembro (data defendida pelo voto do relator)",
+    "fazer": [
+     "Acompanhar o desfecho da votação no STF para confirmar se o início da escala será mantido ou adiado.",
+     "Avaliar previamente as escalas da equipe para simular a distribuição da carga de 42 horas com dois dias de descanso.",
+     "Consultar o contador ou setor jurídico para alinhar os procedimentos contratuais e de ponto."
+    ]
+   }
+  },
   {
    "id": "20261213-agu-rejeita-adiamento-e-pede-ao-stf-que-mantenha-regras",
    "titulo": "AGU rejeita adiamento e pede ao STF que mantenha regras para escala 5x2",
