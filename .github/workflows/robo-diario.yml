@@ -9,8 +9,7 @@ on:
   workflow_dispatch: {}
 
 permissions:
-  contents: write
-  models: read
+  contents: write   # só grava os JSON do próprio repositório (GitHub Models desligado desde 30/07/2026)
 
 concurrency:
   group: robo-diario
