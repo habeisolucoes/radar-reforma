@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T10:40:22.541Z",
+ "atualizado": "2026-12-13T11:19:08.817Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -144,7 +144,7 @@
   "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 4 com erro, de 5 | Banco Central: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais"
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 0 com erro, de 0"
  },
  "total": 91,
  "itens": [
@@ -1809,7 +1809,31 @@
     "Todas as empresas",
     "Contadores"
    ],
-   "edicao": 2
+   "edicao": 2,
+   "exp": {
+    "resumo": "A comissão de economia do Senado (CAE) analisou em 08/12 o cálculo do TCU para a CBS de 2027: 11,3%. O Senado tem até 15/12 para fixar o número; até lá, a alíquota final está pendente.",
+    "explicacao": [
+     "A CBS é o novo imposto federal sobre o consumo. Ela vai substituir o PIS e a Cofins. O TCU (tribunal que fiscaliza as contas da União) calculou a alíquota de referência da CBS para 2027: 11,3%.",
+     "Esse cálculo chegou ao Senado e entrou na pauta da CAE (Comissão de Assuntos Econômicos) para terça, 08/12, às 10h. O relator é o senador Eduardo Braga. O Senado precisa fixar a alíquota por resolução até 15/12. O TCU também calculou um redutor de 44,16% para compras feitas pelo governo."
+    ],
+    "muda": [
+     "Não, nada muda de imediato para ninguém: a votação na comissão é uma etapa, e a alíquota final ainda não está definida.",
+     "Quando o Senado fixar o número, ele vira a base da CBS cobrada a partir de 2027.",
+     "Esse percentual vai entrar nos preços, nas notas fiscais e nos sistemas de emissão a partir de 2027."
+    ],
+    "paraQuem": [
+     "Todas as empresas",
+     "Comércio",
+     "Prestadores de serviço",
+     "Contadores"
+    ],
+    "quando": "Reunião da CAE em 08/12/2026, às 10h. Prazo do Senado para fixar a alíquota: até 15/12/2026. A alíquota de 2027 ainda está pendente de decisão.",
+    "fazer": [
+     "Acompanhe a decisão do Senado até 15/12; o número final ainda não está definido.",
+     "Confirme com o seu contador como a CBS de 2027 vai afetar os seus preços.",
+     "Pergunte ao fornecedor do seu sistema quando a nova alíquota será configurada."
+    ]
+   }
   },
   {
    "id": "20261204-simples-nacional-376-mil-pedidos-aceitos-para",
@@ -1917,7 +1941,31 @@
    "paraQuem": [
     "Todas as empresas"
    ],
-   "edicao": 1
+   "edicao": 1,
+   "exp": {
+    "resumo": "O cálculo do TCU para a alíquota da CBS de 2027, de 11,3%, entrou na pauta do Senado. A decisão precisa sair até 15/12; o valor final ainda não está definido.",
+    "explicacao": [
+     "A CBS é o novo imposto federal sobre o consumo. Ela vai substituir o PIS e a Cofins. O TCU (tribunal que fiscaliza as contas da União) calculou a alíquota de referência da CBS para 2027: 11,3%.",
+     "Esse cálculo chegou ao Senado e entrou na pauta da CAE (Comissão de Assuntos Econômicos) para terça, 08/12, às 10h. O relator é o senador Eduardo Braga. O Senado precisa fixar a alíquota por resolução até 15/12. O TCU também calculou um redutor de 44,16% para compras feitas pelo governo."
+    ],
+    "muda": [
+     "Não, nada muda de imediato para ninguém: a votação na comissão é uma etapa, e a alíquota final ainda não está definida.",
+     "Quando o Senado fixar o número, ele vira a base da CBS cobrada a partir de 2027.",
+     "Esse percentual vai entrar nos preços, nas notas fiscais e nos sistemas de emissão a partir de 2027."
+    ],
+    "paraQuem": [
+     "Todas as empresas",
+     "Comércio",
+     "Prestadores de serviço",
+     "Contadores"
+    ],
+    "quando": "Reunião da CAE em 08/12/2026, às 10h. Prazo do Senado para fixar a alíquota: até 15/12/2026. A alíquota de 2027 ainda está pendente de decisão.",
+    "fazer": [
+     "Acompanhe a decisão do Senado até 15/12; o número final ainda não está definido.",
+     "Confirme com o seu contador como a CBS de 2027 vai afetar os seus preços.",
+     "Pergunte ao fornecedor do seu sistema quando a nova alíquota será configurada."
+    ]
+   }
   },
   {
    "id": "20261204-nota-de-servico-novas-regras-entram-em-producao-em",
