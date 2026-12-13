@@ -7,8 +7,8 @@
  * O que faz:
  *  - recebe as inscrições do site (habeis.net/noticias) e manda um e-mail de confirmação (LGPD);
  *  - confirma e cancela inscrições pelos links dos e-mails;
- *  - todo dia às ~20h30 lê a linha do tempo do robô de notícias e manda as novidades
- *    (no máximo 1 e-mail por dia, só quando há notícia nova).
+ *  - toda segunda às ~7h lê a linha do tempo do robô de notícias e manda o resumo da semana
+ *    (no máximo 1 e-mail por semana, só com notícia já explicada; desde 2026-12-13).
  *
  * Instalação: veja LEIA-ME.md nesta pasta. Nada de senha ou chave aqui dentro.
  */
@@ -19,8 +19,9 @@ const CFG = {
   REMETENTE: 'Hábeis Soluções',
   RESPONDER: 'contato@habeis.net',
   ABA: 'Inscritos',
-  MAX_ITENS: 8,          // notícias por e-mail (o resto fica no link "ver todas")
-  ESPERA_EXPLICACAO: 2,  // dias que uma notícia espera a explicação antes de ir sem ela
+  MAX_ITENS: 6,          // notícias por e-mail (o resto fica no link "ver todas")
+  DIAS: 7,               // janela do resumo semanal
+  HORA_AVISO: 18,        // aviso interno para a Hábeis: um por dia, na primeira rodada depois desta hora
   AVISO_PARA: 'contato@habeis.net',  // avisos internos de mudanças (só para a Hábeis, nunca para os inscritos)
   RASCUNHOS: 'https://habeisolucoes.github.io/radar-reforma/rascunhos.json'  // rascunhos do robô jornalista (se existir)
 };
@@ -41,8 +42,8 @@ const EDITORIAS = ['Reforma Tributária', 'Nota fiscal', 'MEI e Simples', 'Créd
 const COLUNAS = ['email', 'nome', 'temas', 'status', 'token', 'criadoEm', 'confirmadoEm', 'canceladoEm', 'ultimoEnvio', 'origem', 'frequencia', 'boasVindasEm', 'empresa'];
 const ABA_IMPORTAR = 'Importar clientes';
 const COLS_IMPORTAR = ['email', 'nome', 'empresa', 'resultado'];
-// frequencia: 'hora' = recebe a cada novidade (no máximo um e-mail por rodada do robô); 'diario' = só o resumo das 20h30.
-// Inscrição pelo site começa em 'hora'; cliente colado pela Hábeis começa em 'diario'. Vazio vale como 'diario'.
+// Desde 2026-12-13 todo mundo recebe só o resumo semanal (segunda de manhã). A coluna 'frequencia' ficou
+// por compatibilidade: 'hora' e 'diario' antigos valem como semanal.
 const RESERVA_EXTRA = 20; // e-mails guardados na cota para confirmações e boas-vindas
 
 // ---------------------------------------------------------------------------
@@ -53,7 +54,7 @@ function configurar() {
   ScriptApp.getProjectTriggers().forEach(t => {
     if (t.getHandlerFunction() === 'enviarNovidades') ScriptApp.deleteTrigger(t);
   });
-  ScriptApp.newTrigger('enviarNovidades').timeBased().everyDays(1).atHour(20).nearMinute(30)
+  ScriptApp.newTrigger('enviarNovidades').timeBased().onWeekDay(ScriptApp.WeekDay.MONDAY).atHour(7)
     .inTimezone('America/Sao_Paulo').create();
   ligarAvisos();
   // As notícias que já estão no ar contam como enviadas: o primeiro e-mail só traz as novas.
@@ -102,10 +103,10 @@ function doPost(e) {
         if (v[3] === 'ativo') return json_({ ok: true, ja: true }); // já inscrito: não muda nada
         token = v[4] || novoToken_();
         sh.getRange(linha, 1, 1, 6).setValues([[email, nome || v[1], temas, 'pendente', token, new Date()]]);
-        if (!v[9]) sh.getRange(linha, 10, 1, 2).setValues([['site', v[10] || 'hora']]);
+        if (!v[9]) sh.getRange(linha, 10, 1, 2).setValues([['site', 'semanal']]);
       } else {
         token = novoToken_();
-        sh.appendRow([email, nome, temas, 'pendente', token, new Date(), '', '', '', 'site', 'hora', '']);
+        sh.appendRow([email, nome, temas, 'pendente', token, new Date(), '', '', '', 'site', 'semanal', '']);
       }
       enviarConfirmacao_(email, nome, token);
     } finally {
@@ -137,13 +138,11 @@ function doGet(e) {
       sh.getRange(linha, 4).setValue('ativo');
       sh.getRange(linha, 7).setValue(new Date());
       sh.getRange(linha, 8).setValue('');
-      return pagina_('Inscrição confirmada!', 'Pronto. A partir de agora você recebe o Jornal Hábeis por e-mail a cada novidade que afeta empresas, explicada em linguagem simples. Prefere um só e-mail por dia? Use o link "Só o resumo diário" no rodapé de qualquer e-mail.');
+      return pagina_('Inscrição confirmada!', 'Pronto. Toda segunda de manhã você recebe o Jornal Hábeis: as mudanças da semana que afetam empresas, explicadas em linguagem simples. Um e-mail por semana, só quando houver novidade.');
     }
     if (acao === 'hora' || acao === 'diario') {
-      sh.getRange(linha, 11).setValue(acao);
-      return acao === 'hora'
-        ? pagina_('Pronto: você recebe na hora', 'A cada novidade que o robô publicar, você recebe um e-mail com tudo daquela rodada (algumas vezes por dia, só quando houver novidade). Prefere menos? Use o link "Só o resumo diário" de qualquer e-mail.')
-        : pagina_('Pronto: só o resumo diário', 'Você recebe no máximo um e-mail por dia, por volta das 20h30, só quando houver novidade. Quer saber antes? Use o link "Receber na hora" de qualquer e-mail.');
+      // links antigos de frequência: agora o envio é um só, semanal
+      return pagina_('Agora é um e-mail por semana', 'Para não encher sua caixa de entrada, o Jornal Hábeis passou a ser um resumo semanal, toda segunda de manhã, só quando houver novidade.');
     }
     if (acao === 'sair') {
       sh.getRange(linha, 4).setValue('cancelado');
@@ -157,7 +156,7 @@ function doGet(e) {
 }
 
 // ---------------------------------------------------------------------------
-// 4. Envio diário (gatilho criado pelo configurar)
+// 4. Envio semanal, segunda de manhã (gatilho criado pelo configurar)
 // ---------------------------------------------------------------------------
 function enviarNovidades() {
   const props = PropertiesService.getScriptProperties();
@@ -165,25 +164,25 @@ function enviarNovidades() {
   const ja = {};
   enviados.forEach(id => { ja[id] = true; });  // ids antigos (inteiros) ou códigos curtos
   const j = feed_();
-  const limite = Date.now() - CFG.ESPERA_EXPLICACAO * 864e5;
-  const novos = j.itens.filter(i => i.id && !ja[i.id] && !ja[h_(i.id)] && (i.exp || new Date(i.data + 'T12:00:00-03:00').getTime() < limite));
+  const desde = Utilities.formatDate(new Date(Date.now() - CFG.DIAS * 864e5), 'America/Sao_Paulo', 'yyyy-MM-dd');
+  // só notícias da semana, já explicadas no site; Reforma e as explicadas pela Hábeis vêm primeiro
+  const peso = (i) => (i.editoria === 'Reforma Tributária' ? 2 : 0) + (i.habeis ? 1 : 0);
+  const novos = j.itens.filter(i => i.id && !ja[i.id] && !ja[h_(i.id)] && i.exp && String(i.data) >= desde)
+    .sort((a, b) => peso(b) - peso(a) || String(b.data + (b.hora || '')).localeCompare(String(a.data + (a.hora || ''))));
   if (!novos.length) { console.log('Nada novo.'); return; }
 
   const sh = planilha_();
   const dados = sh.getDataRange().getValues();
-  const naHora = {};
-  JSON.parse(props.getProperty('entreguesHora') || '[]').forEach(x => { naHora[x] = true; });
   let cota = MailApp.getRemainingDailyQuota();
   let total = 0, semCota = 0;
   for (let k = 1; k < dados.length; k++) {
     const v = dados[k];
     if (v[3] !== 'ativo') continue;
     const temas = v[2] ? String(v[2]).split('|') : [];
-    const hora = v[10] === 'hora';
-    const meus = novos.filter(i => (!temas.length || temas.indexOf(i.editoria) >= 0 || (i.tags || []).some(t => temas.indexOf(t) >= 0)) && !(hora && naHora[h_(i.id)]));
+    const meus = novos.filter(i => !temas.length || temas.indexOf(i.editoria) >= 0 || (i.tags || []).some(t => temas.indexOf(t) >= 0));
     if (!meus.length) continue;
     if (cota < 2) { semCota++; continue; }
-    const m = montarEmail_(v[1], meus, v[4], { origem: v[9], freq: v[10] || 'diario' });
+    const m = montarEmail_(v[1], meus, v[4], { origem: v[9], prazos: j.prazos });
     try {
       MailApp.sendEmail(v[0], m.assunto, m.texto, { htmlBody: m.html, name: CFG.REMETENTE, replyTo: CFG.RESPONDER });
       sh.getRange(k + 1, 9).setValue(new Date());
@@ -253,12 +252,16 @@ function avisarMudancas() {
   const rascNovos = r.filter(x => !tinhaRasc[h_(x.id || x.link || '')]);
   boasVindasClientes();
   if (!novas.length && !explicadas.length && !edicaoNova && !rascNovos.length) { props.setProperty('aviso_estado', JSON.stringify(agora)); return; }
+  // um aviso por dia: acumula e manda na primeira rodada depois das 18h (se já mandou hoje, espera amanhã)
+  const hojeBr = Utilities.formatDate(new Date(), 'America/Sao_Paulo', 'yyyy-MM-dd');
+  const horaBr = Number(Utilities.formatDate(new Date(), 'America/Sao_Paulo', 'H'));
+  if (horaBr < CFG.HORA_AVISO || props.getProperty('aviso_dia') === hojeBr) return;
   if (MailApp.getRemainingDailyQuota() < 5) { console.log('Cota de e-mail baixa: aviso fica para a próxima hora.'); return; }
 
   const linha = (i) => '<li style="margin:0 0 8px"><a href="' + CFG.SITE + '/noticias?n=' + encodeURIComponent(i.id) + '" style="color:#0B0A10;font-weight:700;text-decoration:none">' + esc_(i.titulo) + '</a>' +
     '<br><span style="font-size:12.5px;color:#8A8496">' + esc_(i.editoria || '') + ' · ' + dataCurta_(i.data) + ' · ' + esc_(i.fonte || '') + ' · <a href="' + esc_(i.link) + '" style="color:#A625D6">fonte</a></span></li>';
   const bloco = (titulo, itens) => itens.length ? '<h3 style="margin:18px 0 8px;font-size:16px;color:#A625D6">' + titulo + ' (' + itens.length + ')</h3><ul style="margin:0;padding-left:18px;font-size:14.5px;line-height:1.45">' + itens.slice(0, 40).map(linha).join('') + '</ul>' + (itens.length > 40 ? '<p style="font-size:13px;color:#8A8496">… e mais ' + (itens.length - 40) + '.</p>' : '') : '';
-  let corpo = '<p style="margin:0;font-size:15px;color:#2A2533">Aviso interno do robô do Jornal Hábeis: isto entrou no site desde o último aviso.</p>';
+  let corpo = '<p style="margin:0;font-size:15px;color:#2A2533">Aviso interno do robô do Jornal Hábeis (um por dia): isto entrou no site desde o último aviso.</p>';
   let texto = 'Aviso interno do robô do Jornal Hábeis.\n\n';
   const partes = [];
   if (edicaoNova) {
@@ -281,40 +284,8 @@ function avisarMudancas() {
   const assunto = '[Aviso interno] Jornal Hábeis: ' + partes.join(', ');
   MailApp.sendEmail(CFG.AVISO_PARA, assunto, texto + rodapeTexto_(), { htmlBody: moldura_(corpo, ''), name: 'Robô do Jornal Hábeis' });
   props.setProperty('aviso_estado', JSON.stringify(agora));
+  props.setProperty('aviso_dia', hojeBr);
   console.log('Aviso enviado: ' + assunto);
-  enviarNaHora_(novas);
-}
-
-// Inscritos "na hora": um e-mail por rodada com as notícias novas, sem nunca comer a cota do resumo das 20h30.
-function enviarNaHora_(novas) {
-  if (!novas.length) return;
-  const props = PropertiesService.getScriptProperties();
-  const sh = planilha_();
-  const dados = sh.getDataRange().getValues();
-  const ativos = dados.slice(1).filter(v => v[3] === 'ativo');
-  const grupo = [];
-  ativos.forEach((v, k) => {
-    if (v[10] !== 'hora') return;
-    const temas = v[2] ? String(v[2]).split('|') : [];
-    const meus = novas.filter(i => !temas.length || temas.indexOf(i.editoria) >= 0 || (i.tags || []).some(t => temas.indexOf(t) >= 0));
-    if (meus.length) grupo.push({ v, meus });
-  });
-  if (!grupo.length) return;
-  // reserva: um envio do resumo para cada inscrito ativo + confirmações e boas-vindas
-  const reserva = ativos.length + RESERVA_EXTRA;
-  if (MailApp.getRemainingDailyQuota() - grupo.length < reserva) {
-    console.log('Cota apertada: ' + grupo.length + ' envios na hora ficam para o resumo das 20h30.');
-    return;
-  }
-  let total = 0;
-  grupo.forEach(g => {
-    const m = montarEmail_(g.v[1], g.meus, g.v[4], { origem: g.v[9], freq: 'hora' });
-    try { MailApp.sendEmail(g.v[0], m.assunto, m.texto, { htmlBody: m.html, name: CFG.REMETENTE, replyTo: CFG.RESPONDER }); total++; }
-    catch (err) { console.error('Falha na hora para ' + g.v[0] + ': ' + err); }
-  });
-  const ja = JSON.parse(props.getProperty('entreguesHora') || '[]');
-  props.setProperty('entreguesHora', JSON.stringify(ja.concat(novas.map(i => h_(i.id))).slice(-600)));
-  console.log('Na hora: ' + total + ' e-mails.');
 }
 
 // Clientes da Hábeis: a lista é colada na aba "Importar clientes" (email, nome, empresa).
@@ -372,12 +343,12 @@ function enviarBoasVindas_(email, nome, token, freq) {
   const corpo =
     '<p style="margin:0;font-size:16px;color:#0B0A10">' + (primeiro ? 'Olá, ' + esc_(primeiro) + '!' : 'Olá!') + '</p>' +
     '<p style="margin:10px 0 0;font-size:15px;line-height:1.6;color:#2A2533">Como cliente da <b>Hábeis Soluções</b>, você passa a receber o <b>Jornal Hábeis</b>: as mudanças oficiais que afetam empresas (impostos e Reforma Tributária, nota fiscal, MEI e Simples, trabalho e eSocial, Pix e mais), explicadas em linguagem simples, com o link da fonte oficial.</p>' +
-    '<p style="margin:12px 0 0;font-size:15px;line-height:1.6;color:#2A2533">' + (freq === 'hora' ? 'Você vai receber a cada novidade, só quando houver novidade.' : 'Você vai receber no máximo um e-mail por dia, por volta das 20h30, só quando houver novidade.') + ' É grátis e faz parte do nosso atendimento.</p>' +
+    '<p style="margin:12px 0 0;font-size:15px;line-height:1.6;color:#2A2533">' + 'Você vai receber um e-mail por semana, toda segunda de manhã, só quando houver novidade.' + ' É grátis e faz parte do nosso atendimento.</p>' +
     '<p style="margin:12px 0 0;font-size:15px;line-height:1.6;color:#2A2533">Não quer receber? É só clicar em <a href="' + sair + '" style="color:#A625D6;font-weight:700">Não quero receber</a>, a qualquer momento, e você sai na hora. Isso não muda nada no seu contrato nem no seu suporte.</p>';
   const texto = (primeiro ? 'Olá, ' + primeiro + '!' : 'Olá!') + '\n\nComo cliente da Hábeis Soluções, você passa a receber o Jornal Hábeis: mudanças oficiais que afetam empresas, explicadas em linguagem simples.\n' +
-    (freq === 'hora' ? 'Você vai receber a cada novidade.' : 'No máximo um e-mail por dia, por volta das 20h30, só quando houver novidade.') +
+    'Um e-mail por semana, toda segunda de manhã, só quando houver novidade.' +
     '\nPara não receber: ' + sair + '\n' + rodapeTexto_();
-  MailApp.sendEmail(email, 'Você vai receber o Jornal Hábeis', texto, { htmlBody: moldura_(corpo, sair, motivo_('cliente'), freqLinks_(token, freq)), name: CFG.REMETENTE, replyTo: CFG.RESPONDER });
+  MailApp.sendEmail(email, 'Você vai receber o Jornal Hábeis', texto, { htmlBody: moldura_(corpo, sair, motivo_('cliente'), 'Um e-mail por semana.'), name: CFG.REMETENTE, replyTo: CFG.RESPONDER });
 }
 
 // código curto de um id (cabe nas propriedades do script, que aceitam ~9 KB por valor)
@@ -393,14 +364,14 @@ function montarEmail_(nome, itens, token, op) {
   const resto = itens.length - lista.length;
   const primeiro = String(nome || '').split(' ')[0];
   const assunto = itens.length === 1
-    ? 'Jornal Hábeis: ' + corta_(itens[0].titulo, 90)
-    : 'Jornal Hábeis: ' + itens.length + ' novidades que afetam sua empresa';
+    ? 'Jornal Hábeis da semana: ' + corta_(itens[0].titulo, 80)
+    : 'Jornal Hábeis da semana: ' + corta_(itens[0].titulo, 70) + ' e mais';
   const sair = urlServico_() + '?acao=sair&t=' + token;
   const usados = {};
   const COR = {};
   ((feedCache_ && feedCache_.editorias) || []).forEach(e => { COR[e.id] = e.cor; });
 
-  let html = '', texto = (primeiro ? 'Olá, ' + primeiro + '!' : 'Olá!') + '\n\nSaiu novidade que pode afetar sua empresa. Explicamos em linguagem simples:\n\n';
+  let html = '', texto = (primeiro ? 'Olá, ' + primeiro + '!' : 'Olá!') + '\n\nO que mudou nesta semana e pode afetar sua empresa, explicado em linguagem simples:\n\n';
   lista.forEach(i => {
     const url = CFG.SITE + '/noticias?n=' + encodeURIComponent(i.id);
     const resumo = (i.exp && i.exp.resumo) || i.texto || '';
@@ -423,21 +394,29 @@ function montarEmail_(nome, itens, token, op) {
     html += '<tr><td style="padding:16px 0"><a href="' + CFG.SITE + '/noticias" style="font-size:14.5px;font-weight:700;color:#A625D6">Ver mais ' + resto + (resto === 1 ? ' notícia' : ' notícias') + ' no site →</a></td></tr>';
     texto += 'Mais ' + resto + ' no site: ' + CFG.SITE + '/noticias\n\n';
   }
+  const hojeP = Utilities.formatDate(new Date(), 'America/Sao_Paulo', 'yyyy-MM-dd');
+  const pz = (op.prazos || []).filter(x => String(x.data) >= hojeP).slice(0, 4);
+  if (pz.length) {
+    html += '<tr><td style="padding:18px 0 4px"><div style="background:#0B0A10;border-radius:12px;padding:14px 16px">' +
+      '<div style="font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#B3FA14">Próximos prazos</div>' +
+      pz.map(x => '<p style="margin:8px 0 0;font-size:14.5px;line-height:1.5;color:#E6E1EE"><b style="color:#B3FA14">' + dataCurta_(x.data).slice(0, 5) + '</b> · ' + esc_(x.texto) + '</p>').join('') + '</div></td></tr>';
+    texto += 'Próximos prazos:\n' + pz.map(x => dataCurta_(x.data).slice(0, 5) + ' · ' + x.texto).join('\n') + '\n\n';
+  }
   const dica = dicaDoDia_();
   if (dica) {
     html += '<tr><td style="padding:18px 0 4px"><div style="background:#F6FFE0;border:1px solid #D9F59A;border-radius:12px;padding:14px 16px">' +
-      '<div style="font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#4D7C0F">Dica do dia · ' + esc_(dica.tema) + '</div>' +
+      '<div style="font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#4D7C0F">Dica da semana · ' + esc_(dica.tema) + '</div>' +
       '<p style="margin:6px 0 0;font-size:15px;line-height:1.55;color:#1F2A0A">' + esc_(dica.texto) + '</p></div></td></tr>';
-    texto += 'Dica do dia (' + dica.tema + '): ' + dica.texto + '\n\n';
+    texto += 'Dica da semana (' + dica.tema + '): ' + dica.texto + '\n\n';
   }
   const corpo =
     '<p style="margin:0;font-size:16px;color:#0B0A10">' + (primeiro ? 'Olá, ' + esc_(primeiro) + '!' : 'Olá!') + '</p>' +
-    '<p style="margin:8px 0 0;font-size:15px;line-height:1.6;color:#2A2533">Saiu novidade que pode afetar sua empresa. Explicamos em linguagem simples:</p>' +
+    '<p style="margin:8px 0 0;font-size:15px;line-height:1.6;color:#2A2533">O que mudou nesta semana e pode afetar sua empresa, explicado em linguagem simples:</p>' +
     '<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin-top:6px">' + html + '</table>' +
     '<p style="margin:18px 0 0;font-size:12.5px;line-height:1.6;color:#8A8496">Conteúdo informativo, feito a partir de fontes oficiais com auxílio de inteligência artificial. Não é orientação tributária, trabalhista ou jurídica para o seu caso: antes de decidir, confirme com o seu contador.</p>';
   texto += 'Conteúdo informativo. Antes de decidir, confirme com o seu contador.\n\n' +
     'Você recebe este e-mail porque se inscreveu em habeis.net/noticias. Para sair: ' + sair + '\n' + rodapeTexto_();
-  return { assunto, html: moldura_(corpo, sair, motivo_(op.origem), freqLinks_(token, op.freq)), texto: texto.replace('Você recebe este e-mail porque se inscreveu em habeis.net/noticias.', motivo_(op.origem)) };
+  return { assunto, html: moldura_(corpo, sair, motivo_(op.origem), 'Um e-mail por semana.'), texto: texto.replace('Você recebe este e-mail porque se inscreveu em habeis.net/noticias.', motivo_(op.origem)) };
 }
 
 function motivo_(origem) {
@@ -446,20 +425,12 @@ function motivo_(origem) {
     : 'Você recebe este e-mail porque se inscreveu em habeis.net/noticias.';
 }
 
-function freqLinks_(token, freq) {
-  if (!token) return '';
-  const u = urlServico_() + '?t=' + token + '&acao=';
-  return freq === 'hora'
-    ? 'Você recebe a cada novidade. <a href="' + u + 'diario" style="color:#8A8496">Só o resumo diário</a>'
-    : 'Você recebe o resumo diário. <a href="' + u + 'hora" style="color:#8A8496">Receber na hora</a>';
-}
-
 function enviarConfirmacao_(email, nome, token) {
   const link = urlServico_() + '?acao=confirmar&t=' + token;
   const primeiro = String(nome || '').split(' ')[0];
   const corpo =
     '<p style="margin:0;font-size:16px;color:#0B0A10">' + (primeiro ? 'Olá, ' + esc_(primeiro) + '!' : 'Olá!') + '</p>' +
-    '<p style="margin:10px 0 0;font-size:15px;line-height:1.6;color:#2A2533">Recebemos o seu pedido para receber o <b>Jornal Hábeis</b> por e-mail: as mudanças que afetam empresas (impostos, nota fiscal, MEI e Simples, Pix, trabalho e mais), explicadas em linguagem simples. Você recebe a cada novidade, só quando houver novidade; se preferir, troca para um resumo por dia com um clique no rodapé.</p>' +
+    '<p style="margin:10px 0 0;font-size:15px;line-height:1.6;color:#2A2533">Recebemos o seu pedido para receber o <b>Jornal Hábeis</b> por e-mail: as mudanças que afetam empresas (impostos, nota fiscal, MEI e Simples, Pix, trabalho e mais), explicadas em linguagem simples. Um e-mail por semana, toda segunda de manhã, só quando houver novidade.</p>' +
     '<p style="margin:22px 0"><a href="' + link + '" style="display:inline-block;background:#A625D6;color:#FFFFFF;font-size:16px;font-weight:700;padding:14px 22px;border-radius:10px;text-decoration:none">Confirmar inscrição</a></p>' +
     '<p style="margin:0;font-size:13.5px;line-height:1.6;color:#5B5568">Se não foi você que pediu, é só ignorar este e-mail: sem a confirmação, você não recebe nada.</p>';
   const texto = 'Confirme sua inscrição no Jornal Hábeis: ' + link + '\n\nSe não foi você, ignore este e-mail.\n' + rodapeTexto_();

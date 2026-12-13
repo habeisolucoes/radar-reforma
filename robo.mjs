@@ -367,7 +367,7 @@ const MUDANCA = /\blei\b|aprova|prazo|regra|muda|\bnov[oa]s?\b|passa a|come[cç]
 // ruído comum
 // mídia repetida (Rádio e TV Senado): "Áudio: …", "Vídeo: …"
 const MIDIA = /^\s*[aá]udio\s*[:\-–]|^\s*v[ií]deo\s*[:\-–]|^\s*r[aá]dio senado\b|^\s*tv senado\b/i;
-const RUIDO = /apreen|contrabando|opera[cç][aã]o .{0,40}(pol[ií]cia|deflagra)|leil[aã]o|concurso p[uú]blico|\bpris[aã]o\b|homenage|sess[aã]o solene|equidade de g[eê]nero|visita t[eé]cnica|congresso de|palestra|webin[aá]rio|recebe (o |a )?(conselho|ministro|embaixador)|^ministr[oa] .{0,60} (recebe|visita|participa)/i;
+const RUIDO = /apreen|contrabando|opera[cç][aã]o .{0,40}(pol[ií]cia|deflagra)|leil[aã]o|concurso p[uú]blico|\bpris[aã]o\b|homenage|sess[aã]o (solene|especial)|exalta|parabeniza|anivers[aá]rio d[aoe]|equidade de g[eê]nero|visita t[eé]cnica|congresso de|palestra|webin[aá]rio|recebe (o |a )?(conselho|ministro|embaixador)|^ministr[oa] .{0,60} (recebe|visita|participa)/i;
 
 const E6X1 = EDITORIAS.find(e => e.id === 'Escala 6x1');
 
