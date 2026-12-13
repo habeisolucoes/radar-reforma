@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T21:18:44.049Z",
+ "atualizado": "2026-12-13T23:17:26.701Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,7 +84,7 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 8
+   "n": 9
   },
   {
    "tema": "CBS e IBS",
@@ -142,12 +142,48 @@
   "g1 Economia": "ok: 4 (reforma) / 5 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
-  "Metrópoles": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
+  "Metrópoles": "ok: 0 (reforma) / 2 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 0 com erro, de 2"
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 0 com erro, de 1"
  },
- "total": 95,
+ "total": 96,
  "itens": [
+  {
+   "id": "20261213-escala-5x2-em-voto-dino-mantem-obrigatoriedade-de-2-folgas",
+   "titulo": "Escala 5x2: em voto, Dino mantém obrigatoriedade de 2 folgas na semana",
+   "data": "2026-12-13",
+   "hora": "18:22",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/brasil/escala-5x2-em-voto-dino-mantem-obrigatoriedade-de-2-folgas-na-semana",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "Segundo o portal Metrópoles, o ministro Flávio Dino, do Supremo Tribunal Federal (STF), votou pela obrigatoriedade de concessão das duas folgas da escala 5x2 dentro da mesma semana de trabalho. O relator também rejeitou adiar o início das novas regras, mantendo a vigência para 16 de dezembro, conforme previsto na Emenda Constitucional nº 141/2026.",
+    "explicacao": [
+     "O posicionamento do magistrado diverge do decreto do governo federal e das diretrizes do Ministério do Trabalho e Emprego (MTE). A norma do Poder Executivo permitia que os negócios concedessem apenas uma folga em certas semanas, compensando o segundo descanso ao longo do mês por meio de convenção ou acordo coletivo, contanto que a média mensal fosse mantida e não ultrapassasse seis dias seguidos de trabalho.",
+     "No entendimento apresentado por Dino, o descanso semanal remunerado de dois dias deve ser usufruído na mesma semana, sendo um deles preferencialmente aos domingos. O relator indicou que compensações por negociação coletiva devem ser apenas excepcionais, sem retirar o direito integral do trabalhador às duas folgas semanais.",
+     "A manifestação ocorreu durante a análise de ações que contestam a aplicação do novo modelo de jornada. Na ocasião, o ministro também negou o pedido da Procuradoria-Geral da República (PGR) por mais prazo de adequação aos empregadores, alinhando-se à Advocacia-Geral da União (AGU) para manter o calendário original."
+    ],
+    "muda": [
+     "Distribuição de folgas: caso a posição do relator seja confirmada pela corte, os dois descansos da escala 5x2 terão de acontecer na mesma semana, limitando a flexibilidade de compensação ao longo do mês.",
+     "Acordos com sindicatos: a utilização de negociações coletivas para espaçar as folgas passa a ser tratada como exceção e não como regra geral de gestão de turnos.",
+     "Calendário de implantação: as empresas precisam manter a programação para cumprir a nova jornada a partir de 16 de dezembro, sem expectativa de prorrogação no voto do relator."
+    ],
+    "paraQuem": [
+     "Empresas e empregadores de todos os portes com funcionários em regime de escala",
+     "Negócios dos setores de comércio, serviços e indústria com funcionamento contínuo"
+    ],
+    "quando": "Início da nova escala fixado para 16 de dezembro de 2026, com voto apresentado no STF em 13 de dezembro de 2026.",
+    "fazer": [
+     "Mapear as escalas da equipe para assegurar que cada trabalhador usufrua de dois dias de descanso dentro da mesma semana de serviço.",
+     "Consultar a assessoria contábil ou jurídica para acompanhar a conclusão do julgamento no STF e verificar eventuais impactos nos acordos coletivos da categoria."
+    ]
+   }
+  },
   {
    "id": "20261213-bares-e-restaurantes-projetam-alta-no-faturamento-no-fim-de",
    "titulo": "Bares e restaurantes projetam alta no faturamento no fim de ano",
