@@ -1512,13 +1512,13 @@
   "falhas": 3
  },
  "https://www.bcb.gov.br/detalhenoticia/21356/nota": {
-  "falhas": 2
+  "falhas": 3
  },
  "https://www.contabeis.com.br/noticias/81720/anp-tera-acesso-a-notas-fiscais-de-empresas-reguladas/": {
-  "falhas": 2
+  "falhas": 3
  },
  "https://www.contabeis.com.br/noticias/81713/dere-aceita-novos-codigos-de-tributacao-da-tabela-11/": {
-  "falhas": 2
+  "falhas": 3
  },
  "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias": {
   "resumo": "O Ministério do Trabalho e Emprego (MTE) publicou a Portaria 2.184/2026 para ajustar a transição da escala 6x1 para o modelo 5x2. A norma proíbe a perda salarial de quem recebe por hora ou produção e permite negociar a compensação de folgas por acordo coletivo. As novas regras de jornada começam a valer em 16 de dezembro de 2026.",
@@ -1651,7 +1651,7 @@
   "em": "2026-12-12"
  },
  "https://www.bcb.gov.br/detalhenoticia/21344/nota": {
-  "falhas": 2
+  "falhas": 3
  },
  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria": {
   "resumo": "A Receita Federal publicou a Nota Técnica 2025.002 com regras mais flexíveis para a Nota Fiscal eletrônica (NF-e) na etapa inicial da Reforma Tributária do Consumo. O objetivo é permitir que empresas e sistemas de faturamento se adaptem aos novos campos sem o risco de rejeições indevidas. Validações fiscais mais rigorosas foram adiadas para fases posteriores da implantação.",
@@ -1990,5 +1990,30 @@
   "autor": "ia",
   "ia": "Gemini",
   "em": "2026-12-12"
+ },
+ "https://www.cnnbrasil.com.br/politica/5x2-dosimetria-caso-master-as-pautas-pendentes-no-stf-antes-do-recesso/": {
+  "resumo": "Segundo a CNN Brasil, o Supremo Tribunal Federal julgará entre os dias 14 e 15 de dezembro as ações que tratam da aplicação da escala de trabalho 5x2 e da redução da jornada para 42 horas semanais. O tema está pautado em plenário virtual antes do início do recesso do Judiciário e envolve divergências sobre os prazos de adequação para as empresas. Se o julgamento não for concluído até 16 de dezembro, continuará válida a decisão liminar que mantém o início da nova regra nessa data.",
+  "explicacao": [
+   "O plenário virtual da Corte foi convocado em sessão extraordinária para avaliar a implementação da nova jornada de trabalho, que reduz o limite semanal de 44 para 42 horas e prevê dois dias de descanso. A data prevista para o início dessas exigências é 16 de dezembro, conforme liminar concedida anteriormente pelo ministro Flávio Dino, que manteve o calendário legal mas flexibilizou aspectos pontuais de aplicação.",
+   "Entidades empresariais questionam os prazos na Justiça, afirmando que os diversos setores econômicos necessitam de mais tempo para reorganizar seus quadros e rotinas. Por outro lado, a Advocacia-Geral da União manifestou-se contra a suspensão ou adiamento das novas regras de escala.",
+   "O procurador-geral da República, Paulo Gonet, também solicitou ao tribunal a prorrogação do prazo para o início da redução da jornada, alegando que o período concedido de dois meses é insuficiente para a adaptação das empresas."
+  ],
+  "muda": [
+   "Possibilidade de manutenção ou alteração da data de 16 de dezembro para a jornada semanal de 42 horas.",
+   "Definição sobre a obrigatoriedade da concessão de dois dias de descanso semanal e transição para o modelo 5x2.",
+   "Eventual concessão de mais tempo para reorganização das escalas, dependendo do posicionamento dos ministros no julgamento."
+  ],
+  "paraQuem": [
+   "Empresas de todos os portes que contratam funcionários com jornada semanal superior a 42 horas",
+   "Comércio, serviços e indústrias que utilizam escalas de seis dias trabalhados por um de folga"
+  ],
+  "quando": "Julgamento no plenário virtual nos dias 14 e 15 de dezembro; vigência da liminar prevista para 16 de dezembro.",
+  "fazer": [
+   "Acompanhar o desfecho do julgamento no STF para saber se o prazo de 16 de dezembro será mantido ou adiado.",
+   "Consultar o contador ou a assessoria trabalhista para avaliar o impacto da escala de 42 horas e do repouso de dois dias no planejamento da equipe."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-13"
  }
 }

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T22:27:44.383Z",
+ "atualizado": "2026-12-13T10:40:22.541Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -121,7 +121,7 @@
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 12 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 16 (reforma) / 10 (linha do tempo) de 30",
-  "Receita no GitHub": "ok: 9 (reforma) / 9 (linha do tempo) de 9",
+  "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
   "Ministério da Fazenda": "ok: 4 (reforma) / 4 (linha do tempo) de 30",
   "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
@@ -139,15 +139,52 @@
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 8 (reforma) / 4 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "g1 Economia": "ok: 4 (reforma) / 7 (linha do tempo) de 100",
+  "g1 Economia": "ok: 4 (reforma) / 6 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 6 com erro, de 8 | Banco Central: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais"
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 4 com erro, de 5 | Banco Central: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais"
  },
- "total": 90,
+ "total": 91,
  "itens": [
+  {
+   "id": "20261213-52-dosimetria-caso-master-as-pautas-pendentes-no-stf-antes",
+   "titulo": "5×2, dosimetria, caso Master: as pautas pendentes no STF antes do recesso",
+   "data": "2026-12-13",
+   "hora": "03:30",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/politica/5x2-dosimetria-caso-master-as-pautas-pendentes-no-stf-antes-do-recesso/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Segundo a CNN Brasil, o Supremo Tribunal Federal julgará entre os dias 14 e 15 de dezembro as ações que tratam da aplicação da escala de trabalho 5x2 e da redução da jornada para 42 horas semanais. O tema está pautado em plenário virtual antes do início do recesso do Judiciário e envolve divergências sobre os prazos de adequação para as empresas. Se o julgamento não for concluído até 16 de dezembro, continuará válida a decisão liminar que mantém o início da nova regra nessa data.",
+    "explicacao": [
+     "O plenário virtual da Corte foi convocado em sessão extraordinária para avaliar a implementação da nova jornada de trabalho, que reduz o limite semanal de 44 para 42 horas e prevê dois dias de descanso. A data prevista para o início dessas exigências é 16 de dezembro, conforme liminar concedida anteriormente pelo ministro Flávio Dino, que manteve o calendário legal mas flexibilizou aspectos pontuais de aplicação.",
+     "Entidades empresariais questionam os prazos na Justiça, afirmando que os diversos setores econômicos necessitam de mais tempo para reorganizar seus quadros e rotinas. Por outro lado, a Advocacia-Geral da União manifestou-se contra a suspensão ou adiamento das novas regras de escala.",
+     "O procurador-geral da República, Paulo Gonet, também solicitou ao tribunal a prorrogação do prazo para o início da redução da jornada, alegando que o período concedido de dois meses é insuficiente para a adaptação das empresas."
+    ],
+    "muda": [
+     "Possibilidade de manutenção ou alteração da data de 16 de dezembro para a jornada semanal de 42 horas.",
+     "Definição sobre a obrigatoriedade da concessão de dois dias de descanso semanal e transição para o modelo 5x2.",
+     "Eventual concessão de mais tempo para reorganização das escalas, dependendo do posicionamento dos ministros no julgamento."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes que contratam funcionários com jornada semanal superior a 42 horas",
+     "Comércio, serviços e indústrias que utilizam escalas de seis dias trabalhados por um de folga"
+    ],
+    "quando": "Julgamento no plenário virtual nos dias 14 e 15 de dezembro; vigência da liminar prevista para 16 de dezembro.",
+    "fazer": [
+     "Acompanhar o desfecho do julgamento no STF para saber se o prazo de 16 de dezembro será mantido ou adiado.",
+     "Consultar o contador ou a assessoria trabalhista para avaliar o impacto da escala de 42 horas e do repouso de dois dias no planejamento da equipe."
+    ]
+   }
+  },
   {
    "id": "20261212-governo-envia-ao-stf-pedido-para-rejeitar-acao-que-adia-o",
    "titulo": "Governo envia ao STF pedido para rejeitar ação que adia o fim da 6×1",
@@ -3392,56 +3429,7 @@
    }
   }
  ],
- "pendentes": [
-  {
-   "titulo": "BC amplia estatísticas de pagamentos e passa a incluir operações via TED",
-   "data": "2026-12-11",
-   "hora": "15:00",
-   "fonte": "Banco Central",
-   "tipo": "oficial",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21356/nota",
-   "editoria": "Pix e pagamentos",
-   "tags": [
-    "Pix e pagamentos"
-   ]
-  },
-  {
-   "titulo": "ANP terá acesso a notas fiscais de empresas reguladas",
-   "data": "2026-12-11",
-   "hora": "11:30",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81720/anp-tera-acesso-a-notas-fiscais-de-empresas-reguladas/",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
-   ]
-  },
-  {
-   "titulo": "DeRE aceita novos códigos de tributação da Tabela 11",
-   "data": "2026-12-11",
-   "hora": "09:30",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81713/dere-aceita-novos-codigos-de-tributacao-da-tabela-11/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Banco Central decreta Liquidação Extrajudicial de Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda (SCMEPP) e de Sociedade de Crédito Direto (SCD)",
-   "data": "2026-12-04",
-   "hora": "08:17",
-   "fonte": "Banco Central",
-   "tipo": "oficial",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21344/nota",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples"
-   ]
-  }
- ],
+ "pendentes": [],
  "descartados": [],
  "apelidos": {
   "20261206-cooperativas-ganham-prazo-ate": "20261204-cooperativas-ganham-prazo-ate",
