@@ -2099,9 +2099,34 @@
   "autor": "habeis"
  },
  "https://www.contabeis.com.br/noticias/81706/escala-6x1-acaba-empresas-tem-prazo-para-se-adequar/": {
-  "falhas": 2
+  "falhas": 3
  },
  "https://www.contabeis.com.br/noticias/81605/guia-salarial-2027-melhores-salarios-devem-ir-para-especialistas-em-ia/": {
-  "falhas": 1
+  "falhas": 2
+ },
+ "https://www.metropoles.com/brasil/agu-rejeita-adiamento-e-pede-ao-stf-que-mantenha-regras-para-escala-5x2": {
+  "resumo": "De acordo com o Metrópoles, a Advocacia-Geral da União (AGU) pediu ao Supremo Tribunal Federal (STF) a manutenção do início da escala 5x2 previsto para 16 de dezembro. O governo rejeitou os pedidos de adiamento apresentados por entidades empresariais contra as regras de regulamentação. O tribunal analisa o caso em sessão virtual entre os dias 14 e 15 de dezembro.",
+  "explicacao": [
+   "A manifestação do governo defende a validade das normas editadas pelo Executivo para orientar a transição da jornada. Segundo a AGU, os decretos e portarias apenas detalham a Emenda Constitucional já promulgada, sem criar encargos extras, e adiar as regras geraria insegurança jurídica para empregadores e fiscais.",
+   "O novo modelo define a queda gradativa da carga semanal de 44 para 40 horas, mantendo o salário integral e garantindo dois dias de repouso remunerado por semana. O cronograma prevê corte para 42 horas semanais em 16 de dezembro de 2026 e o alcance de 40 horas em dezembro de 2027.",
+   "A posição do governo contrasta com o parecer da Procuradoria-Geral da República (PGR), que apoiou o adiamento da vigência. O STF definirá se o calendário oficial entra em vigor imediatamente ou se haverá prorrogação do prazo."
+  ],
+  "muda": [
+   "Carga horária: o limite semanal de trabalho passa de 44 para 42 horas na primeira etapa, sem redução dos vencimentos dos empregados.",
+   "Descanso semanal: a jornada padrão adota cinco dias trabalhados para dois dias de folga remunerada.",
+   "Regimes especiais: formatos alternativos como a escala 12x36 permanecem autorizados, desde que atendam à legislação e aos acordos coletivos."
+  ],
+  "paraQuem": [
+   "Empregadores de micro, pequeno e médio porte com trabalhadores com carteira assinada",
+   "Empresas dos setores de comércio, serviços e indústria que utilizam jornadas de 44 horas semanais"
+  ],
+  "quando": "Julgamento no STF em 14 e 15 de dezembro de 2026; início da jornada de 42 horas previsto para 16 de dezembro de 2026; jornada de 40 horas prevista para dezembro de 2027.",
+  "fazer": [
+   "Acompanhar o desfecho do julgamento no STF para confirmar se o prazo de 16 de dezembro será mantido ou adiado.",
+   "Consultar a contabilidade ou assessoria jurídica trabalhista para preparar a adaptação das escalas de trabalho da equipe."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-13"
  }
 }
