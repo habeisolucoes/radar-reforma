@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T11:19:08.817Z",
+ "atualizado": "2026-12-13T11:31:47.567Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,7 +84,7 @@
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 6
+   "n": 7
   },
   {
    "tema": "Escala 6x1",
@@ -104,12 +104,12 @@
   {
    "tema": "Alíquota da CBS",
    "q": "CBS",
-   "n": 2
+   "n": 3
   },
   {
-   "tema": "Dívidas e renegociação",
-   "q": "dívida",
-   "n": 2
+   "tema": "Crédito para empresas",
+   "q": "crédito",
+   "n": 3
   }
  ],
  "fontes": {
@@ -146,7 +146,7 @@
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 0 com erro, de 0"
  },
- "total": 91,
+ "total": 92,
  "itens": [
   {
    "id": "20261213-52-dosimetria-caso-master-as-pautas-pendentes-no-stf-antes",
@@ -182,6 +182,55 @@
     "fazer": [
      "Acompanhar o desfecho do julgamento no STF para saber se o prazo de 16 de dezembro será mantido ou adiado.",
      "Consultar o contador ou a assessoria trabalhista para avaliar o impacto da escala de 42 horas e do repouso de dois dias no planejamento da equipe."
+    ]
+   }
+  },
+  {
+   "id": "20261212-agua-mineral-perde-a-isencao-e-paga-105-a-partir-de",
+   "titulo": "Água mineral perde a isenção e paga 10,5% a partir de 2027",
+   "data": "2026-12-12",
+   "hora": "16:52",
+   "fonte": "ND+",
+   "tipo": "portal",
+   "credito": "Fonte: ND+",
+   "link": "https://ndmais.com.br/economia/agua-mineral-imposto-reforma-tributaria-governo-lula/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "habeis": true,
+   "texto": "Segundo o ND+, a água mineral natural ficou fora da cesta básica e da lista de produtos com desconto na Reforma Tributária. Hoje ela não paga PIS, Cofins nem IPI. Em 2027 passa a pagar a alíquota cheia dos novos impostos: 10,4% de CBS e 0,1% de IBS, depois que o Senado aprovou a CBS de 10,5% em 9/12. A associação do setor (Abinam) diz que o produto vai ficar mais caro. Quanto chega ao preço depende dos créditos e do repasse de cada empresa: confirme com seu contador.",
+   "paraQuem": [
+    "Envasadoras e distribuidoras de água",
+    "Mercados, padarias e conveniências",
+    "Bares, restaurantes e lanchonetes"
+   ],
+   "edicao": 2,
+   "exp": {
+    "resumo": "Segundo o ND+, a água mineral natural vai pagar 10,5% de impostos sobre o consumo a partir de janeiro de 2027. Hoje ela é isenta de PIS, Cofins e IPI. A mudança vem da Reforma Tributária, que deixou o produto fora da cesta básica e sem desconto.",
+    "explicacao": [
+     "A Reforma Tributária troca PIS, Cofins e IPI pela CBS (imposto federal) e, aos poucos, ICMS e ISS pelo IBS (imposto de estados e municípios). Alguns produtos ganharam isenção (cesta básica) ou desconto de 30% ou 60%. A água mineral natural não entrou em nenhuma dessas listas.",
+     "Em 9/12 o Senado aprovou a alíquota de referência da CBS para 2027: 10,5%. Como o IBS começa com 0,1% em 2027 e 2028, a CBS desses dois anos fica em 10,4%. Somando, a água mineral paga 10,5%, a alíquota cheia.",
+     "A Abinam (Associação Brasileira da Indústria de Águas Minerais) disse ao ND+ que mais impostos deixam o produto mais caro e menos acessível, e que continua pedindo às autoridades um tratamento diferente para a água mineral.",
+     "O aumento no preço final não é, necessariamente, de 10,5%. Ele depende dos créditos que cada empresa vai aproveitar na compra e de quanto vai repassar ao cliente."
+    ],
+    "muda": [
+     "Água mineral natural: sai de imposto zero (PIS, Cofins e IPI) para a alíquota cheia de 10,5% (10,4% de CBS e 0,1% de IBS) em 2027.",
+     "Quem vende água (mercado, padaria, conveniência, distribuidora de galão) passa a destacar CBS e IBS na nota desse produto.",
+     "A compra de água mineral pode gerar crédito de CBS e IBS para quem está no regime normal, o que pode reduzir o efeito no preço.",
+     "A Abinam ainda tenta mudar o tratamento do produto. Até que haja nova lei, vale a alíquota cheia."
+    ],
+    "paraQuem": [
+     "Envasadoras e distribuidoras de água",
+     "Mercados, padarias e conveniências",
+     "Bares, restaurantes e lanchonetes",
+     "Contadores"
+    ],
+    "quando": "A partir de 1º/1/2027. Alíquota da CBS aprovada pelo Senado em 9/12/2026.",
+    "fazer": [
+     "Peça ao contador para conferir a classificação fiscal (NCM) da água que você vende e como fica a tributação dela em 2027.",
+     "Revise com o contador a formação de preço da água para janeiro, considerando os créditos que você terá.",
+     "Confira se o cadastro do produto no seu sistema estará com CBS e IBS corretos antes de 1º/1/2027."
     ]
    }
   },
@@ -379,6 +428,7 @@
    "data": "2026-12-11",
    "hora": "21:00",
    "fonte": "Metrópoles",
+   "tipo": "portal",
    "credito": "Fonte: Metrópoles",
    "link": "https://www.metropoles.com/colunas/manoela-alcantara/gonet-pede-ao-stf-adiamento-do-fim-da-escala-6x1-previsto-para-dezembro",
    "editoria": "Escala 6x1",
@@ -1754,6 +1804,7 @@
    "data": "2026-12-06",
    "hora": "",
    "fonte": "Portal da NF-e / Receita Federal",
+   "tipo": "oficial",
    "credito": "Fonte: Portal da NF-e / Receita Federal",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
    "editoria": "Nota fiscal",
@@ -1797,6 +1848,7 @@
    "data": "2026-12-04",
    "hora": "",
    "fonte": "Agência Senado",
+   "tipo": "oficial",
    "credito": "Fonte: Agência Senado",
    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae",
    "editoria": "Reforma Tributária",
@@ -1841,6 +1893,7 @@
    "data": "2026-12-04",
    "hora": "",
    "fonte": "Agência Sebrae",
+   "tipo": "oficial",
    "credito": "Fonte: Agência Sebrae",
    "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-376-mil-pedidos-de-pequenos-negocios-pelo-simples-nacional-foram-aceitos/",
    "editoria": "Reforma Tributária",
@@ -1886,6 +1939,7 @@
    "data": "2026-12-04",
    "hora": "",
    "fonte": "Receita Federal",
+   "tipo": "oficial",
    "credito": "Fonte: Receita Federal",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
    "editoria": "Reforma Tributária",
@@ -1930,6 +1984,7 @@
    "data": "2026-12-04",
    "hora": "",
    "fonte": "Agência Senado",
+   "tipo": "oficial",
    "credito": "Fonte: Agência Senado",
    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae",
    "editoria": "Reforma Tributária",
@@ -1973,6 +2028,7 @@
    "data": "2026-12-04",
    "hora": "",
    "fonte": "Portal da NFS-e",
+   "tipo": "oficial",
    "credito": "Fonte: Portal da NFS-e",
    "link": "https://www.gov.br/nfse/pt-br/noticias/releases-1-2-e-3-da-nota-tecnica-009-entram-em-producao-em-07-de-dezembro",
    "editoria": "Nota fiscal",
@@ -2016,6 +2072,7 @@
    "data": "2026-12-04",
    "hora": "",
    "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
    "credito": "Fonte: Comitê Gestor do IBS",
    "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
    "editoria": "Reforma Tributária",
@@ -2205,6 +2262,7 @@
    "data": "2026-12-03",
    "hora": "",
    "fonte": "Agência Sebrae",
+   "tipo": "oficial",
    "credito": "Fonte: Agência Sebrae",
    "link": "https://agenciasebrae.com.br/economia-e-politica/congresso-aprova-pl-dos-mercados-digitais-marco-trara-mais-transparencia-e-equilibrio-para-pequenos-negocios/",
    "editoria": "MEI e Simples",
@@ -2355,6 +2413,7 @@
    "data": "2026-12-02",
    "hora": "17:32",
    "fonte": "Receita Federal",
+   "tipo": "oficial",
    "credito": "Fonte: Receita Federal",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
    "editoria": "Reforma Tributária",
@@ -2396,6 +2455,7 @@
    "data": "2026-12-02",
    "hora": "07:41",
    "fonte": "Receita Federal",
+   "tipo": "oficial",
    "credito": "Fonte: Receita Federal",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
    "editoria": "Reforma Tributária",
@@ -2538,6 +2598,7 @@
    "data": "2026-12-01",
    "hora": "",
    "fonte": "Receita Federal",
+   "tipo": "oficial",
    "credito": "Fonte: Receita Federal",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
    "editoria": "Agro",
@@ -2580,6 +2641,7 @@
    "data": "2026-11-27",
    "hora": "",
    "fonte": "eSocial",
+   "tipo": "oficial",
    "credito": "Fonte: eSocial",
    "link": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro",
    "editoria": "Escala 6x1",
