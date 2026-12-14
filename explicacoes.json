@@ -2237,7 +2237,7 @@
   "em": "2026-12-14"
  },
  "https://www.contabeis.com.br/noticias/81761/efd-icms-ipi-versao-3-2-5-atualiza-regras-de-escrituracao/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.metropoles.com/colunas/manoela-alcantara/stf-vota-inicio-da-escala-5x2-em-16-de-dezembro": {
   "falhas": 1
@@ -2269,6 +2269,18 @@
   "em": "2026-12-14"
  },
  "https://www.contabeis.com.br/noticias/81697/a-receita-vai-calcular-a-cbs-da-sua-empresa/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81769/nfc-e-quando-informar-cpf-cnpj-e-endereco/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81763/stf-julga-regras-da-nova-jornada-5x2/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81758/creditos-de-pis-cofins-poderao-quitar-cbs-em-2027/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81757/salario-minimo-2027-sera-de-r-1-743/": {
   "falhas": 1
  }
 }
