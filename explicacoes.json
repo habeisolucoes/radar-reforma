@@ -2353,5 +2353,61 @@
   "autor": "ia",
   "ia": "Gemini",
   "em": "2026-12-14"
+ },
+ "https://www.metropoles.com/colunas/andreza-matais/secretario-do-pt-ensina-como-denunciar-patrao-que-nao-cumprir-5x2": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81777/nota-do-produtor-rural-tera-regras-de-transicao-ate-2027-e-2028/": {
+  "resumo": "De acordo com o Portal Contábeis, a Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) definiram regras de transição para a emissão de notas fiscais por produtores rurais. As medidas autorizam a emissão consolidada de Nota Fiscal Eletrônica (NF-e) até o fim de 2027 e criam hipóteses específicas de dispensa documental e cadastral até dezembro de 2028.",
+  "explicacao": [
+   "A regulamentação publicada por meio do Ato Conjunto RFB/CGIBS número 12 de 2026 estabelece que os procedimentos dependem do que já estava autorizado na legislação de cada estado em 31 de outubro de 2026. Por isso, a mudança não significa uma liberação total e irrestrita da nota fiscal para todo o setor agropecuário.",
+   "Para a emissão consolidada de NF-e até 31 de dezembro de 2027, o produtor ou a empresa adquirente precisa emitir ao menos um documento mensal até o quinto dia do mês seguinte, sem misturar operações de cidades diferentes ou fornecedores distintos no mesmo documento.",
+   "Além disso, conforme o Ato Conjunto número 8 de 2026, os produtores pessoas físicas com receita bruta anual abaixo de 3,6 milhões de reais e transportadores autônomos que não optarem pelo regime regular do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS) não precisam de inscrição no CNPJ até o fim de 2028, podendo operar com o próprio CPF."
+  ],
+  "muda": [
+   "Emissão agrupada de NF-e: produtores e compradores podem reunir operações mensais em uma única nota até o quinto dia do mês seguinte, desde que o estado já autorizasse essa prática em outubro de 2026.",
+   "Dispensa de CNPJ para pessoa física: produtores rurais com faturamento anual de até R$ 3,6 milhões fora do regime regular de IBS e CBS continuam usando apenas o CPF até o encerramento de 2028.",
+   "Regras para notas de entrada: empresas compradoras continuam responsáveis por emitir a nota fiscal de entrada e registrar créditos presumidos nos estados onde o produtor já era dispensado da emissão própria."
+  ],
+  "paraQuem": [
+   "Produtores rurais pessoas físicas",
+   "Empresas do comércio, indústria e agroindústria que compram produção rural",
+   "Transportadores autônomos de carga"
+  ],
+  "quando": "Regras de emissão consolidada válidas até 31 de dezembro de 2027; dispensas de NF-e e dispensa de CNPJ válidas de 1º de janeiro de 2027 até 31 de dezembro de 2028.",
+  "fazer": [
+   "Consultar a contabilidade para checar se a legislação do seu estado permitia a emissão consolidada ou a dispensa de nota na data de corte de 31 de outubro de 2026.",
+   "Verificar o faturamento anual e a opção tributária de produtores rurais parceiros para adequar o cadastro entre CPF ou CNPJ nas operações de compra.",
+   "Ajustar os sistemas de faturamento e recepção de mercadorias para registrar adequadamente os créditos presumidos quando cabíveis."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-14"
+ },
+ "https://agenciasebrae.com.br/economia-e-politica/emissao-da-nfs-e-conheca-as-orientacoes-para-optantes-do-simples-nacional/": {
+  "resumo": "O Sebrae divulgou orientações práticas para auxiliar as empresas de serviços optantes pelo Simples Nacional no uso do Emissor Nacional da Nota Fiscal de Serviços Eletrônica (NFS-e). Desde 1º de novembro, esses negócios deixaram os sistemas das prefeituras e passaram a operar no portal unificado do governo federal.",
+  "explicacao": [
+   "A mudança afeta as micro e pequenas empresas do setor de serviços enquadradas no Simples Nacional, que agora utilizam a plataforma federal para emitir seus documentos fiscais. De acordo com o Sebrae, os Microempreendedores Individuais (MEIs) não foram incluídos nessa rodada, pois já utilizam o sistema nacional desde setembro de 2023.",
+   "A entidade esclareceu que as empresas no modelo tradicional de tributação não precisam preencher campos de IBS (Imposto sobre Bens e Serviços) e CBS (Contribuição sobre Bens e Serviços). Esses novos tributos criados pela Reforma Tributária só serão cobrados em janeiro de 2027 e apenas para os negócios que decidirem aderir ao regime híbrido de recolhimento.",
+   "Para preencher a nota, os empreendedores que não são MEI precisam escolher a opção de Emissão Completa dentro do portal nacional. O acesso pode ser feito com Certificado Digital ou por meio de conta gov.br com classificação prata ou ouro."
+  ],
+  "muda": [
+   "Fim dos portais municipais: a emissão de notas de serviço passou a ser centralizada exclusivamente no sistema digital do governo federal.",
+   "Dispensa de IBS e CBS: as empresas que mantêm a apuração integrada do Simples Nacional devem marcar que não desejam preencher os dados desses novos tributos.",
+   "Numeração automática da DPS: negócios que utilizam o emissor manual do portal devem deixar os campos de série e número em branco, já que a numeração é criada pelo próprio sistema."
+  ],
+  "paraQuem": [
+   "Micro e pequenas empresas prestadoras de serviços optantes pelo Simples Nacional (exceto MEIs)",
+   "Empreendedores que contratam ou prestam serviços com emissão direta de notas fiscais"
+  ],
+  "quando": "Uso da plataforma obrigatório desde 1º de novembro; dados de IBS e CBS para regime híbrido previstos para janeiro de 2027",
+  "fazer": [
+   "Acessar o endereço eletrônico do Emissor Nacional utilizando certificado digital ou conta gov.br de nível prata ou ouro.",
+   "Selecionar a alternativa de Emissão Completa e indicar a data exata da execução do serviço no campo de competência.",
+   "Buscar orientação com o contador de confiança para validar o preenchimento correto das informações fiscais e regras de apuração."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-14"
  }
 }

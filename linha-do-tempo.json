@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T18:43:01.216Z",
+ "atualizado": "2026-12-14T20:43:21.367Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -94,12 +94,12 @@
   {
    "tema": "Nota fiscal",
    "q": "nota",
-   "n": 4
+   "n": 5
   },
   {
    "tema": "Produtor rural",
    "q": "produtor",
-   "n": 4
+   "n": 5
   },
   {
    "tema": "Alíquota da CBS",
@@ -116,14 +116,14 @@
   "Receita Federal": "ok: 8 (reforma) / 9 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 13 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
-  "Portal da NFS-e": "ok: 16 (reforma) / 10 (linha do tempo) de 30",
+  "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
   "Ministério da Fazenda": "ok: 6 (reforma) / 3 (linha do tempo) de 30",
-  "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
+  "eSocial": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
@@ -137,17 +137,57 @@
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "Contábeis": "ok: 13 (reforma) / 12 (linha do tempo) de 30",
-  "Agência Brasil (últimas)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "g1 Economia": "ok: 2 (reforma) / 4 (linha do tempo) de 100",
-  "Poder360": "ok: 1 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
+  "Contábeis": "ok: 12 (reforma) / 9 (linha do tempo) de 30",
+  "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "g1 Economia": "ok: 2 (reforma) / 3 (linha do tempo) de 100",
+  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | Metrópoles: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Receita Federal: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | Metrópoles: The operation was aborted due to timeout | Agência Câmara: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Metrópoles: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 100,
+ "total": 102,
  "itens": [
+  {
+   "id": "20261214-nota-do-produtor-rural-tera-regras-de-transicao-ate-2027-e",
+   "titulo": "Nota do produtor rural terá regras de transição até 2027 e 2028",
+   "data": "2026-12-14",
+   "hora": "15:45",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81777/nota-do-produtor-rural-tera-regras-de-transicao-ate-2027-e-2028/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Nota fiscal",
+    "Agro"
+   ],
+   "exp": {
+    "resumo": "De acordo com o Portal Contábeis, a Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) definiram regras de transição para a emissão de notas fiscais por produtores rurais. As medidas autorizam a emissão consolidada de Nota Fiscal Eletrônica (NF-e) até o fim de 2027 e criam hipóteses específicas de dispensa documental e cadastral até dezembro de 2028.",
+    "explicacao": [
+     "A regulamentação publicada por meio do Ato Conjunto RFB/CGIBS número 12 de 2026 estabelece que os procedimentos dependem do que já estava autorizado na legislação de cada estado em 31 de outubro de 2026. Por isso, a mudança não significa uma liberação total e irrestrita da nota fiscal para todo o setor agropecuário.",
+     "Para a emissão consolidada de NF-e até 31 de dezembro de 2027, o produtor ou a empresa adquirente precisa emitir ao menos um documento mensal até o quinto dia do mês seguinte, sem misturar operações de cidades diferentes ou fornecedores distintos no mesmo documento.",
+     "Além disso, conforme o Ato Conjunto número 8 de 2026, os produtores pessoas físicas com receita bruta anual abaixo de 3,6 milhões de reais e transportadores autônomos que não optarem pelo regime regular do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS) não precisam de inscrição no CNPJ até o fim de 2028, podendo operar com o próprio CPF."
+    ],
+    "muda": [
+     "Emissão agrupada de NF-e: produtores e compradores podem reunir operações mensais em uma única nota até o quinto dia do mês seguinte, desde que o estado já autorizasse essa prática em outubro de 2026.",
+     "Dispensa de CNPJ para pessoa física: produtores rurais com faturamento anual de até R$ 3,6 milhões fora do regime regular de IBS e CBS continuam usando apenas o CPF até o encerramento de 2028.",
+     "Regras para notas de entrada: empresas compradoras continuam responsáveis por emitir a nota fiscal de entrada e registrar créditos presumidos nos estados onde o produtor já era dispensado da emissão própria."
+    ],
+    "paraQuem": [
+     "Produtores rurais pessoas físicas",
+     "Empresas do comércio, indústria e agroindústria que compram produção rural",
+     "Transportadores autônomos de carga"
+    ],
+    "quando": "Regras de emissão consolidada válidas até 31 de dezembro de 2027; dispensas de NF-e e dispensa de CNPJ válidas de 1º de janeiro de 2027 até 31 de dezembro de 2028.",
+    "fazer": [
+     "Consultar a contabilidade para checar se a legislação do seu estado permitia a emissão consolidada ou a dispensa de nota na data de corte de 31 de outubro de 2026.",
+     "Verificar o faturamento anual e a opção tributária de produtores rurais parceiros para adequar o cadastro entre CPF ou CNPJ nas operações de compra.",
+     "Ajustar os sistemas de faturamento e recepção de mercadorias para registrar adequadamente os créditos presumidos quando cabíveis."
+    ]
+   }
+  },
   {
    "id": "20261214-cnpj-tecnico-regras-e-impacto-em",
    "titulo": "CNPJ técnico: regras e impacto em 2027",
@@ -224,6 +264,44 @@
      "Levantar com o contador o volume exato de saldos credores acumulados de PIS/Pasep e Cofins.",
      "Garantir que a EFD-Contribuições de dezembro de 2026 esteja rigorosamente correta e conciliada.",
      "Avaliar junto à assessoria contábil a conveniência de compensar os créditos com a CBS via PUC ou pedir ressarcimento."
+    ]
+   }
+  },
+  {
+   "id": "20261214-emissao-da-nfse-conheca-as-orientacoes-para-optantes-do",
+   "titulo": "Emissão da NFS-e: conheça as orientações para optantes do Simples Nacional",
+   "data": "2026-12-14",
+   "hora": "09:46",
+   "fonte": "Agência Sebrae",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Sebrae",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/emissao-da-nfs-e-conheca-as-orientacoes-para-optantes-do-simples-nacional/",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal",
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "O Sebrae divulgou orientações práticas para auxiliar as empresas de serviços optantes pelo Simples Nacional no uso do Emissor Nacional da Nota Fiscal de Serviços Eletrônica (NFS-e). Desde 1º de novembro, esses negócios deixaram os sistemas das prefeituras e passaram a operar no portal unificado do governo federal.",
+    "explicacao": [
+     "A mudança afeta as micro e pequenas empresas do setor de serviços enquadradas no Simples Nacional, que agora utilizam a plataforma federal para emitir seus documentos fiscais. De acordo com o Sebrae, os Microempreendedores Individuais (MEIs) não foram incluídos nessa rodada, pois já utilizam o sistema nacional desde setembro de 2023.",
+     "A entidade esclareceu que as empresas no modelo tradicional de tributação não precisam preencher campos de IBS (Imposto sobre Bens e Serviços) e CBS (Contribuição sobre Bens e Serviços). Esses novos tributos criados pela Reforma Tributária só serão cobrados em janeiro de 2027 e apenas para os negócios que decidirem aderir ao regime híbrido de recolhimento.",
+     "Para preencher a nota, os empreendedores que não são MEI precisam escolher a opção de Emissão Completa dentro do portal nacional. O acesso pode ser feito com Certificado Digital ou por meio de conta gov.br com classificação prata ou ouro."
+    ],
+    "muda": [
+     "Fim dos portais municipais: a emissão de notas de serviço passou a ser centralizada exclusivamente no sistema digital do governo federal.",
+     "Dispensa de IBS e CBS: as empresas que mantêm a apuração integrada do Simples Nacional devem marcar que não desejam preencher os dados desses novos tributos.",
+     "Numeração automática da DPS: negócios que utilizam o emissor manual do portal devem deixar os campos de série e número em branco, já que a numeração é criada pelo próprio sistema."
+    ],
+    "paraQuem": [
+     "Micro e pequenas empresas prestadoras de serviços optantes pelo Simples Nacional (exceto MEIs)",
+     "Empreendedores que contratam ou prestam serviços com emissão direta de notas fiscais"
+    ],
+    "quando": "Uso da plataforma obrigatório desde 1º de novembro; dados de IBS e CBS para regime híbrido previstos para janeiro de 2027",
+    "fazer": [
+     "Acessar o endereço eletrônico do Emissor Nacional utilizando certificado digital ou conta gov.br de nível prata ou ouro.",
+     "Selecionar a alternativa de Emissão Completa e indicar a data exata da execução do serviço no campo de competência.",
+     "Buscar orientação com o contador de confiança para validar o preenchimento correto das informações fiscais e regras de apuração."
     ]
    }
   },
@@ -1854,42 +1932,6 @@
    }
   },
   {
-   "id": "20261208-releases-1-2-e-3-da-nota-tecnica-009-sao-disponibilizadas",
-   "titulo": "Releases 1, 2 e 3 da Nota Técnica 009 são disponibilizadas em Ambiente de Produção",
-   "data": "2026-12-08",
-   "hora": "",
-   "fonte": "Portal da NFS-e",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NFS-e",
-   "link": "https://www.gov.br/nfse/pt-br/noticias/releases-1-2-e-3-em-producao",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
-   ],
-   "exp": {
-    "resumo": "A plataforma nacional da NFS-e colocou em produção, em 8/12/2026, as atualizações da Nota Técnica 009. É uma mudança técnica para quem faz sistemas emissores.",
-    "explicacao": [
-     "A NFS-e é a nota fiscal de serviço. A plataforma nacional ativou três pacotes de mudanças técnicas (as releases 1, 2 e 3 da Nota Técnica 009), ligados às regras da reforma tributária.",
-     "Os novos endereços de envio aceitam só o novo layout (versão 1.02). Os endereços antigos continuam funcionando por enquanto. A data para desligá-los ainda não foi definida."
-    ],
-    "muda": [
-     "Não, para quem emite pelo emissor web nacional quase nada muda: a atualização é técnica.",
-     "Quem usa sistema próprio precisa que o fornecedor adapte o envio ao novo layout.",
-     "O layout antigo segue aceito por um período de transição."
-    ],
-    "paraQuem": [
-     "Prestadores de serviço",
-     "Desenvolvedores de sistemas",
-     "Prefeituras",
-     "Contadores"
-    ],
-    "quando": "Em produção desde 8/12/2026. Fim do layout antigo: ainda não definido.",
-    "fazer": [
-     "Se você emite NFS-e por sistema próprio, confirme com o fornecedor se ele já usa a versão 1.02."
-    ]
-   }
-  },
-  {
    "id": "20261208-receita-federal-reune-influenciadores-digitais-para",
    "titulo": "Receita Federal reúne influenciadores digitais para esclarecer a Reforma Tributária",
    "data": "2026-12-08",
@@ -1922,6 +1964,42 @@
     "fazer": [
      "Prefira informações de fontes oficiais e desconfie de boatos nas redes.",
      "Confirme com o seu contador o que muda para a sua empresa em 2027."
+    ]
+   }
+  },
+  {
+   "id": "20261208-releases-1-2-e-3-da-nota-tecnica-009-sao-disponibilizadas",
+   "titulo": "Releases 1, 2 e 3 da Nota Técnica 009 são disponibilizadas em Ambiente de Produção",
+   "data": "2026-12-08",
+   "hora": "",
+   "fonte": "Portal da NFS-e",
+   "tipo": "oficial",
+   "credito": "Fonte: Portal da NFS-e",
+   "link": "https://www.gov.br/nfse/pt-br/noticias/releases-1-2-e-3-em-producao",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ],
+   "exp": {
+    "resumo": "A plataforma nacional da NFS-e colocou em produção, em 8/12/2026, as atualizações da Nota Técnica 009. É uma mudança técnica para quem faz sistemas emissores.",
+    "explicacao": [
+     "A NFS-e é a nota fiscal de serviço. A plataforma nacional ativou três pacotes de mudanças técnicas (as releases 1, 2 e 3 da Nota Técnica 009), ligados às regras da reforma tributária.",
+     "Os novos endereços de envio aceitam só o novo layout (versão 1.02). Os endereços antigos continuam funcionando por enquanto. A data para desligá-los ainda não foi definida."
+    ],
+    "muda": [
+     "Não, para quem emite pelo emissor web nacional quase nada muda: a atualização é técnica.",
+     "Quem usa sistema próprio precisa que o fornecedor adapte o envio ao novo layout.",
+     "O layout antigo segue aceito por um período de transição."
+    ],
+    "paraQuem": [
+     "Prestadores de serviço",
+     "Desenvolvedores de sistemas",
+     "Prefeituras",
+     "Contadores"
+    ],
+    "quando": "Em produção desde 8/12/2026. Fim do layout antigo: ainda não definido.",
+    "fazer": [
+     "Se você emite NFS-e por sistema próprio, confirme com o fornecedor se ele já usa a versão 1.02."
     ]
    }
   },
@@ -2096,6 +2174,50 @@
     "quando": "Acordo assinado em 7/12/2026. Prazos de execução: ainda não definidos.",
     "fazer": [
      "Procure o sindicato rural ou o Senar da sua região se precisar de ajuda com o CAR."
+    ]
+   }
+  },
+  {
+   "id": "20261206-nota-de-servico-novas-regras-entram-em-producao-em",
+   "titulo": "Nota de serviço: novas regras entram em produção em 07/12",
+   "data": "2026-12-06",
+   "hora": "",
+   "fonte": "Portal da NFS-e",
+   "tipo": "oficial",
+   "credito": "Fonte: Portal da NFS-e",
+   "link": "https://www.gov.br/nfse/pt-br/noticias/releases-1-2-e-3-da-nota-tecnica-009-entram-em-producao-em-07-de-dezembro",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ],
+   "habeis": true,
+   "texto": "As três primeiras etapas da Nota Técnica 009 da NFS-e Nacional entram em produção. Quem presta serviço deve conferir com o fornecedor do sistema se a emissão já está atualizada.",
+   "paraQuem": [
+    "Prestadores de serviço",
+    "Fornecedores de sistema"
+   ],
+   "edicao": 1,
+   "exp": {
+    "resumo": "A nota fiscal de serviço nacional (NFS-e) ganha novas regras em 07/12/2026, já com ajustes para IBS e CBS. Os sistemas devem estar adaptados até 01/01/2027.",
+    "explicacao": [
+     "O comitê que cuida da NFS-e Nacional vai colocar em produção um pacote de mudanças da Nota Técnica 009: novos casos de emissão, ajustes para IBS e CBS, regras de validação melhores e novidades no emissor do governo.",
+     "Por um tempo, o formato antigo e o novo vão funcionar juntos, para dar prazo de adaptação. A data em que o formato antigo deixa de funcionar ainda será anunciada."
+    ],
+    "muda": [
+     "O emissor nacional, a consulta pública e o DANFSe (a versão impressa) mudam sozinhos para quem usa o site do governo.",
+     "Quem emite por sistema próprio precisa atualizar para o novo leiaute.",
+     "Recomendação oficial: estar adaptado até 01/01/2027."
+    ],
+    "paraQuem": [
+     "Prestadores de serviço",
+     "Prefeituras",
+     "Contadores",
+     "Empresas de sistemas"
+    ],
+    "quando": "Novas regras em produção em 07/12/2026; adaptação recomendada até 01/01/2027.",
+    "fazer": [
+     "Se você emite nota de serviço por um sistema, confirme com o fornecedor a data de atualização.",
+     "Se usa o emissor do governo, as mudanças aparecem sozinhas."
     ]
    }
   },
@@ -2320,50 +2442,6 @@
      "Acompanhe a decisão do Senado até 15/12; o número final ainda não está definido.",
      "Confirme com o seu contador como a CBS de 2027 vai afetar os seus preços.",
      "Pergunte ao fornecedor do seu sistema quando a nova alíquota será configurada."
-    ]
-   }
-  },
-  {
-   "id": "20261204-nota-de-servico-novas-regras-entram-em-producao-em",
-   "titulo": "Nota de serviço: novas regras entram em produção em 07/12",
-   "data": "2026-12-04",
-   "hora": "",
-   "fonte": "Portal da NFS-e",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NFS-e",
-   "link": "https://www.gov.br/nfse/pt-br/noticias/releases-1-2-e-3-da-nota-tecnica-009-entram-em-producao-em-07-de-dezembro",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
-   ],
-   "habeis": true,
-   "texto": "As três primeiras etapas da Nota Técnica 009 da NFS-e Nacional entram em produção. Quem presta serviço deve conferir com o fornecedor do sistema se a emissão já está atualizada.",
-   "paraQuem": [
-    "Prestadores de serviço",
-    "Fornecedores de sistema"
-   ],
-   "edicao": 1,
-   "exp": {
-    "resumo": "A nota fiscal de serviço nacional (NFS-e) ganha novas regras em 07/12/2026, já com ajustes para IBS e CBS. Os sistemas devem estar adaptados até 01/01/2027.",
-    "explicacao": [
-     "O comitê que cuida da NFS-e Nacional vai colocar em produção um pacote de mudanças da Nota Técnica 009: novos casos de emissão, ajustes para IBS e CBS, regras de validação melhores e novidades no emissor do governo.",
-     "Por um tempo, o formato antigo e o novo vão funcionar juntos, para dar prazo de adaptação. A data em que o formato antigo deixa de funcionar ainda será anunciada."
-    ],
-    "muda": [
-     "O emissor nacional, a consulta pública e o DANFSe (a versão impressa) mudam sozinhos para quem usa o site do governo.",
-     "Quem emite por sistema próprio precisa atualizar para o novo leiaute.",
-     "Recomendação oficial: estar adaptado até 01/01/2027."
-    ],
-    "paraQuem": [
-     "Prestadores de serviço",
-     "Prefeituras",
-     "Contadores",
-     "Empresas de sistemas"
-    ],
-    "quando": "Novas regras em produção em 07/12/2026; adaptação recomendada até 01/01/2027.",
-    "fazer": [
-     "Se você emite nota de serviço por um sistema, confirme com o fornecedor a data de atualização.",
-     "Se usa o emissor do governo, as mudanças aparecem sozinhas."
     ]
    }
   },
@@ -3842,6 +3920,30 @@
  ],
  "pendentes": [
   {
+   "titulo": "Secretário do PT ensina como denunciar patrão que não cumprir 5X2",
+   "data": "2026-12-14",
+   "hora": "17:21",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "link": "https://www.metropoles.com/colunas/andreza-matais/secretario-do-pt-ensina-como-denunciar-patrao-que-nao-cumprir-5x2",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ]
+  },
+  {
+   "titulo": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
+   "data": "2026-12-14",
+   "hora": "15:41",
+   "fonte": "Agência Câmara",
+   "tipo": "oficial",
+   "link": "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
    "titulo": "Preço do gás de cozinha subirá no DF; sindicato fala em \"adequação da 5x2\"",
    "data": "2026-12-14",
    "hora": "15:30",
@@ -3964,19 +4066,6 @@
    ]
   },
   {
-   "titulo": "Emissão da NFS-e: conheça as orientações para optantes do Simples Nacional",
-   "data": "2026-12-14",
-   "hora": "09:46",
-   "fonte": "Agência Sebrae",
-   "tipo": "oficial",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/emissao-da-nfs-e-conheca-as-orientacoes-para-optantes-do-simples-nacional/",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal",
-    "MEI e Simples"
-   ]
-  },
-  {
    "titulo": "EFD ICMS/IPI: versão 3.2.5 atualiza regras de escrituração",
    "data": "2026-12-14",
    "hora": "09:45",
@@ -4043,6 +4132,7 @@
   "https://www.metropoles.com/minas-gerais/cleitinho-critica-supersalario-de-r-425-mil-no-senado-e-defende-escala-5x2"
  ],
  "apelidos": {
+  "20261204-nota-de-servico-novas-regras-entram-em-producao-em": "20261206-nota-de-servico-novas-regras-entram-em-producao-em",
   "20261206-cooperativas-ganham-prazo-ate": "20261204-cooperativas-ganham-prazo-ate",
   "20261210-izalci-exalta-trabalha-dos-auditores-independentes-em": "20261210-izalci-exalta-trabalho-dos-auditores-independentes-em",
   "20261204-ambiente-de-producao-beta-da-dere-passa-a-receber-os": "20261204-bancos-planos-de-saude-e-loterias-comecam-a-enviar-a",
