@@ -2297,5 +2297,61 @@
  },
  "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos": {
   "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81773/cnpj-tecnico-regras-e-impacto-em-2027/": {
+  "resumo": "Segundo o Portal Contábeis, profissionais autônomos que exercem atividade econômica de forma habitual deverão utilizar o chamado CNPJ técnico a partir de 2027. O cadastro servirá para identificar a prestação de serviços e apurar a Contribuição sobre Bens e Serviços (CBS) e o Imposto sobre Bens e Serviços (IBS). A inscrição gratuita já está liberada pela Receita Federal pelo Portal de Serviços.",
+  "explicacao": [
+   "A denominação oficial da Receita Federal é CNPJ da Pessoa Física ou Pessoa Física com Atividade Econômica (PFAE). Essa inscrição é associada ao Cadastro de Pessoas Físicas (CPF) e à atividade exercida, mas não cria uma empresa, não tem contrato social e não transfere a pessoa para o Simples Nacional. O profissional continua sendo pessoa física, mantendo as exigências de Imposto de Renda da Pessoa Física (IRPF), contribuição ao Instituto Nacional do Seguro Social (INSS) e Imposto sobre Serviços (ISS).",
+   "A partir de 2027, a alíquota-padrão combinada será de 10,5%, sendo 10,4% de CBS e 0,1% de IBS antes do abatimento de eventuais créditos vinculados à atividade. Como a pessoa física não recolhia PIS e Cofins sobre honorários, a CBS representará uma tributação inédita para a maioria dos autônomos, obrigando à emissão de documento fiscal eletrônico e aumentando os custos administrativos.",
+   "A dispensa do cadastro atende apenas a nanoempreendedores, que são pessoas físicas com faturamento anual inferior a R$ 55 mil e cuja ocupação seja permitida ao Microempreendedor Individual (MEI). Profissões não autorizadas no MEI, como medicina e advocacia, não têm acesso a essa dispensa mesmo se faturarem abaixo do limite, ficando enquadradas no regime regular."
+  ],
+  "muda": [
+   "Regra geral de serviços autônomos: passa a recolher alíquota combinada de 10,5% de IBS e CBS, com possibilidade de aproveitamento de créditos sobre insumos documentados.",
+   "Profissões intelectuais fiscalizadas por conselho: recebem desconto de 30% sobre as alíquotas, resultando em carga nominal de 7,35% sobre os serviços vinculados à habilitação.",
+   "Serviços de saúde: recebem redução de 60% nas alíquotas do IBS e da CBS, com tributação nominal fixada em 4,20%.",
+   "Nanoempreendedores com ocupações permitidas ao MEI: ficam isentos da inscrição no CNPJ e da cobrança de IBS e CBS até 31 de dezembro de 2028, desde que mantenham receita inferior a R$ 55 mil ao ano."
+  ],
+  "paraQuem": [
+   "Profissionais autônomos e liberais que atuam por conta própria",
+   "Pessoas físicas que realizam operações com imóveis",
+   "Titulares de cartórios e serviços notariais",
+   "Empresas contratantes de serviços prestados por pessoas físicas"
+  ],
+  "quando": "O sistema de inscrição já está liberado pela Receita Federal; o cadastro e a cobrança passam a ser exigidos em 1º de janeiro de 2027, enquanto a dispensa para nanoempreendedores segue até 31 de dezembro de 2028.",
+  "fazer": [
+   "Consultar o contador para verificar se a sua ocupação permite o enquadramento como MEI ou nanoempreendedor, ou se exigirá o CNPJ da pessoa física.",
+   "Comparar os custos tributários entre recolher como autônomo no regime regular ou abrir uma pessoa jurídica formal, avaliando regimes como o Simples Nacional.",
+   "Revisar a formação de preços e os contratos com clientes para planejar o repasse ou a absorção dos novos tributos a partir de 2027."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-14"
+ },
+ "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs": {
+  "resumo": "A Receita Federal publicou regras que autorizam empresas a abater débitos da nova Contribuição sobre Bens e Serviços (CBS) usando saldos acumulados de PIS/Pasep e Cofins apurados até 31 de dezembro de 2026. A medida foi formalizada pela Instrução Normativa RFB nº 2.355/2026 e institui o chamado Pedido de Utilização de Créditos (PUC).",
+  "explicacao": [
+   "A nova regulamentação detalha como funcionará a transição tributária para quem acumulou créditos da não-cumulatividade das contribuições federais que serão extintas. O contribuinte poderá escolher entre quitar débitos próprios da futura CBS ou manter o pedido tradicional de ressarcimento e compensação com outros tributos, conforme permitido pela lei.",
+   "Para formalizar a escolha, a empresa precisará enviar o PUC por meio do programa PER/DCOMP (Pedido Eletrônico de Restituição, Ressarcimento ou Reembolso e Declaração de Compensação). O formulário buscará as informações diretamente dos saldos credores registrados na Escrituração Fiscal Digital das Contribuições (EFD-Contribuições) da competência de dezembro de 2026.",
+   "Depois que o Fisco deferir o pedido, a aplicação do crédito passa a ser automática no sistema de apuração assistida da CBS. Isso significa que o saldo será usado para liquidar as guias da CBS do mês em curso e de períodos posteriores sem a exigência de requisições adicionais a cada vencimento."
+  ],
+  "muda": [
+   "Compensação com a CBS: saldos credores de PIS e Cofins disponíveis até 31 de dezembro de 2026 poderão abater débitos da nova contribuição federal.",
+   "Criação do PUC: o aproveitamento exigirá envio prévio de solicitação eletrônica pelo programa PER/DCOMP, vinculada à EFD-Contribuições.",
+   "Desconto automático: após aprovação do Fisco, o montante aprovado será abatido de forma direta nas guias da apuração assistida da CBS.",
+   "Opção de ressarcimento mantida: valores que continuarem sob as regras antigas ainda poderão ser objeto de ressarcimento e compensação com outros tributos."
+  ],
+  "paraQuem": [
+   "Empresas sujeitas ao regime não cumulativo de PIS/Pasep e Cofins (como Lucro Real) com saldos credores acumulados",
+   "Futuros contribuintes da CBS que possuem créditos tributários remanescentes"
+  ],
+  "quando": "Publicada em 14 de dezembro de 2026, aplicando-se a saldos credores existentes em 31 de dezembro de 2026.",
+  "fazer": [
+   "Levantar com o contador o volume exato de saldos credores acumulados de PIS/Pasep e Cofins.",
+   "Garantir que a EFD-Contribuições de dezembro de 2026 esteja rigorosamente correta e conciliada.",
+   "Avaliar junto à assessoria contábil a conveniência de compensar os créditos com a CBS via PUC ou pedir ressarcimento."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-14"
  }
 }

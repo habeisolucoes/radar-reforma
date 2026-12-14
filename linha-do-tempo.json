@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T17:03:51.452Z",
+ "atualizado": "2026-12-14T18:43:01.216Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -89,7 +89,7 @@
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 8
+   "n": 9
   },
   {
    "tema": "Nota fiscal",
@@ -113,7 +113,7 @@
   }
  ],
  "fontes": {
-  "Receita Federal": "ok: 5 (reforma) / 6 (linha do tempo) de 45",
+  "Receita Federal": "ok: 8 (reforma) / 9 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
@@ -122,32 +122,111 @@
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 16 (reforma) / 10 (linha do tempo) de 30",
   "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
-  "Ministério da Fazenda": "ok: 5 (reforma) / 3 (linha do tempo) de 30",
+  "Ministério da Fazenda": "ok: 6 (reforma) / 3 (linha do tempo) de 30",
   "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "Agência Sebrae": "ok: 1 (reforma) / 5 (linha do tempo) de 10",
-  "Agência Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
+  "Agência Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
   "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "CFC": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
+  "CFC": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "Contábeis": "ok: 12 (reforma) / 11 (linha do tempo) de 30",
+  "Contábeis": "ok: 13 (reforma) / 12 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "g1 Economia": "ok: 3 (reforma) / 5 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "g1 Economia": "ok: 2 (reforma) / 4 (linha do tempo) de 100",
+  "Poder360": "ok: 1 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
-  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "Metrópoles": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 10 com erro, de 10 | CNN Brasil: The operation was aborted due to timeout | g1: The operation was aborted due to timeout | Agência Brasil: The operation was aborted due to timeout"
+  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | Metrópoles: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Receita Federal: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 98,
+ "total": 100,
  "itens": [
+  {
+   "id": "20261214-cnpj-tecnico-regras-e-impacto-em",
+   "titulo": "CNPJ técnico: regras e impacto em 2027",
+   "data": "2026-12-14",
+   "hora": "14:30",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81773/cnpj-tecnico-regras-e-impacto-em-2027/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "Segundo o Portal Contábeis, profissionais autônomos que exercem atividade econômica de forma habitual deverão utilizar o chamado CNPJ técnico a partir de 2027. O cadastro servirá para identificar a prestação de serviços e apurar a Contribuição sobre Bens e Serviços (CBS) e o Imposto sobre Bens e Serviços (IBS). A inscrição gratuita já está liberada pela Receita Federal pelo Portal de Serviços.",
+    "explicacao": [
+     "A denominação oficial da Receita Federal é CNPJ da Pessoa Física ou Pessoa Física com Atividade Econômica (PFAE). Essa inscrição é associada ao Cadastro de Pessoas Físicas (CPF) e à atividade exercida, mas não cria uma empresa, não tem contrato social e não transfere a pessoa para o Simples Nacional. O profissional continua sendo pessoa física, mantendo as exigências de Imposto de Renda da Pessoa Física (IRPF), contribuição ao Instituto Nacional do Seguro Social (INSS) e Imposto sobre Serviços (ISS).",
+     "A partir de 2027, a alíquota-padrão combinada será de 10,5%, sendo 10,4% de CBS e 0,1% de IBS antes do abatimento de eventuais créditos vinculados à atividade. Como a pessoa física não recolhia PIS e Cofins sobre honorários, a CBS representará uma tributação inédita para a maioria dos autônomos, obrigando à emissão de documento fiscal eletrônico e aumentando os custos administrativos.",
+     "A dispensa do cadastro atende apenas a nanoempreendedores, que são pessoas físicas com faturamento anual inferior a R$ 55 mil e cuja ocupação seja permitida ao Microempreendedor Individual (MEI). Profissões não autorizadas no MEI, como medicina e advocacia, não têm acesso a essa dispensa mesmo se faturarem abaixo do limite, ficando enquadradas no regime regular."
+    ],
+    "muda": [
+     "Regra geral de serviços autônomos: passa a recolher alíquota combinada de 10,5% de IBS e CBS, com possibilidade de aproveitamento de créditos sobre insumos documentados.",
+     "Profissões intelectuais fiscalizadas por conselho: recebem desconto de 30% sobre as alíquotas, resultando em carga nominal de 7,35% sobre os serviços vinculados à habilitação.",
+     "Serviços de saúde: recebem redução de 60% nas alíquotas do IBS e da CBS, com tributação nominal fixada em 4,20%.",
+     "Nanoempreendedores com ocupações permitidas ao MEI: ficam isentos da inscrição no CNPJ e da cobrança de IBS e CBS até 31 de dezembro de 2028, desde que mantenham receita inferior a R$ 55 mil ao ano."
+    ],
+    "paraQuem": [
+     "Profissionais autônomos e liberais que atuam por conta própria",
+     "Pessoas físicas que realizam operações com imóveis",
+     "Titulares de cartórios e serviços notariais",
+     "Empresas contratantes de serviços prestados por pessoas físicas"
+    ],
+    "quando": "O sistema de inscrição já está liberado pela Receita Federal; o cadastro e a cobrança passam a ser exigidos em 1º de janeiro de 2027, enquanto a dispensa para nanoempreendedores segue até 31 de dezembro de 2028.",
+    "fazer": [
+     "Consultar o contador para verificar se a sua ocupação permite o enquadramento como MEI ou nanoempreendedor, ou se exigirá o CNPJ da pessoa física.",
+     "Comparar os custos tributários entre recolher como autônomo no regime regular ou abrir uma pessoa jurídica formal, avaliando regimes como o Simples Nacional.",
+     "Revisar a formação de preços e os contratos com clientes para planejar o repasse ou a absorção dos novos tributos a partir de 2027."
+    ]
+   }
+  },
+  {
+   "id": "20261214-receita-federal-regulamenta-a-utilizacao-de-saldos-credores",
+   "titulo": "Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS",
+   "data": "2026-12-14",
+   "hora": "12:28",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "credito": "Fonte: Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "A Receita Federal publicou regras que autorizam empresas a abater débitos da nova Contribuição sobre Bens e Serviços (CBS) usando saldos acumulados de PIS/Pasep e Cofins apurados até 31 de dezembro de 2026. A medida foi formalizada pela Instrução Normativa RFB nº 2.355/2026 e institui o chamado Pedido de Utilização de Créditos (PUC).",
+    "explicacao": [
+     "A nova regulamentação detalha como funcionará a transição tributária para quem acumulou créditos da não-cumulatividade das contribuições federais que serão extintas. O contribuinte poderá escolher entre quitar débitos próprios da futura CBS ou manter o pedido tradicional de ressarcimento e compensação com outros tributos, conforme permitido pela lei.",
+     "Para formalizar a escolha, a empresa precisará enviar o PUC por meio do programa PER/DCOMP (Pedido Eletrônico de Restituição, Ressarcimento ou Reembolso e Declaração de Compensação). O formulário buscará as informações diretamente dos saldos credores registrados na Escrituração Fiscal Digital das Contribuições (EFD-Contribuições) da competência de dezembro de 2026.",
+     "Depois que o Fisco deferir o pedido, a aplicação do crédito passa a ser automática no sistema de apuração assistida da CBS. Isso significa que o saldo será usado para liquidar as guias da CBS do mês em curso e de períodos posteriores sem a exigência de requisições adicionais a cada vencimento."
+    ],
+    "muda": [
+     "Compensação com a CBS: saldos credores de PIS e Cofins disponíveis até 31 de dezembro de 2026 poderão abater débitos da nova contribuição federal.",
+     "Criação do PUC: o aproveitamento exigirá envio prévio de solicitação eletrônica pelo programa PER/DCOMP, vinculada à EFD-Contribuições.",
+     "Desconto automático: após aprovação do Fisco, o montante aprovado será abatido de forma direta nas guias da apuração assistida da CBS.",
+     "Opção de ressarcimento mantida: valores que continuarem sob as regras antigas ainda poderão ser objeto de ressarcimento e compensação com outros tributos."
+    ],
+    "paraQuem": [
+     "Empresas sujeitas ao regime não cumulativo de PIS/Pasep e Cofins (como Lucro Real) com saldos credores acumulados",
+     "Futuros contribuintes da CBS que possuem créditos tributários remanescentes"
+    ],
+    "quando": "Publicada em 14 de dezembro de 2026, aplicando-se a saldos credores existentes em 31 de dezembro de 2026.",
+    "fazer": [
+     "Levantar com o contador o volume exato de saldos credores acumulados de PIS/Pasep e Cofins.",
+     "Garantir que a EFD-Contribuições de dezembro de 2026 esteja rigorosamente correta e conciliada.",
+     "Avaliar junto à assessoria contábil a conveniência de compensar os créditos com a CBS via PUC ou pedir ressarcimento."
+    ]
+   }
+  },
   {
    "id": "20261214-receita-desativa-ambiente-beta-da-cbs-a-partir-de-hoje",
    "titulo": "Receita desativa Ambiente Beta da CBS a partir de hoje (14)",
@@ -3763,6 +3842,18 @@
  ],
  "pendentes": [
   {
+   "titulo": "Preço do gás de cozinha subirá no DF; sindicato fala em \"adequação da 5x2\"",
+   "data": "2026-12-14",
+   "hora": "15:30",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "link": "https://www.metropoles.com/distrito-federal/preco-do-gas-de-cozinha-subira-no-df-sindicato-fala-em-adequacao-da-5x2",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ]
+  },
+  {
    "titulo": "Prefeitos de MG cobram revisão do pacto federativo após reforma tributária",
    "data": "2026-12-14",
    "hora": "13:18",
@@ -3775,7 +3866,7 @@
    ]
   },
   {
-   "titulo": "Ações da Raízen sobem mais de 20% após empresa detalhar plano para renegociar dívida de R$ 61,4 bilhões",
+   "titulo": "Ações da Raízen disparam 20% após empresa detalhar renegociação de dívidas de R$ 61,4 bilhões",
    "data": "2026-12-14",
    "hora": "12:44",
    "fonte": "g1",
@@ -3810,6 +3901,18 @@
    "tags": [
     "Escala 6x1",
     "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Comunicado - Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)",
+   "data": "2026-12-14",
+   "hora": "10:41",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
    ]
   },
   {
@@ -3911,6 +4014,19 @@
    ]
   },
   {
+   "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
+   "data": "2026-12-14",
+   "hora": "08:34",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Nota fiscal"
+   ]
+  },
+  {
    "titulo": "A Receita vai calcular a CBS da sua empresa",
    "data": "2026-12-14",
    "hora": "08:30",
@@ -3920,19 +4036,6 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
-   "data": "2026-12-14",
-   "hora": "",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária",
-    "Nota fiscal"
    ]
   }
  ],
