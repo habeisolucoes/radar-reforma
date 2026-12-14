@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T00:19:58.240Z",
+ "atualizado": "2026-12-14T03:02:05.528Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,7 +84,7 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 9
+   "n": 10
   },
   {
    "tema": "CBS e IBS",
@@ -116,8 +116,8 @@
   "Receita Federal": "ok: 5 (reforma) / 6 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "ok: 1 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
+  "Agência Câmara": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Agência Câmara (últimas)": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 12 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 16 (reforma) / 10 (linha do tempo) de 30",
@@ -144,10 +144,47 @@
   "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 0 com erro, de 0"
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 0 com erro, de 1"
  },
- "total": 96,
+ "total": 97,
  "itens": [
+  {
+   "id": "20261213-n-2-do-mte-ve-respaldo-em-voto-de-dino-e-preve-unanimidade",
+   "titulo": "Nº 2 do MTE vê respaldo em voto de Dino e prevê unanimidade no STF pela 5x2",
+   "data": "2026-12-13",
+   "hora": "22:01",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/brasil/no-2-do-mte-ve-respaldo-em-voto-de-dino-e-preve-unanimidade-no-stf-pela-5x2",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "Segundo o portal Metrópoles, o Ministério do Trabalho e Emprego (MTE) prevê que o Supremo Tribunal Federal (STF) confirme a validade da escala 5x2 a partir de 16 de dezembro. A expectativa apoia-se no voto do relator, ministro Flávio Dino, que estabelece a redução da carga semanal para 42 horas.",
+    "explicacao": [
+     "O secretário-executivo do MTE, Chico Macena, afirmou que o voto do ministro relator respalda a extinção da escala 6x1. A pasta espera que o plenário do tribunal aprove a medida por maioria ou até unanimidade na votação prevista.",
+     "Em sua manifestação, o ministro Flávio Dino defendeu limitar a jornada em 42 horas por semana, acompanhada de dois dias de descanso remunerado. O magistrado avaliou os desafios práticos dos empregadores, mas considerou que esses entraves não justificam suspender ou adiar o novo modelo.",
+     "Caso não haja acordo ou convenção coletiva firmada até 15 de dezembro, o voto propõe que os empregados cumpram cinco dias de até 8 horas e 24 minutos, sem incidência de hora extra sobre os 24 minutos diários adicionais."
+    ],
+    "muda": [
+     "Carga horária semanal: o teto máximo de trabalho passa de 44 para 42 horas semanais.",
+     "Descanso semanal: os empregados passam a ter direito a dois dias de folga remunerada na semana.",
+     "Regra sem acordo coletivo: na falta de negociação sindical até 15 de dezembro, a jornada diária pode ser de até 8 horas e 24 minutos em 5 dias, sem hora extra para esse excedente."
+    ],
+    "paraQuem": [
+     "Empresas do comércio, serviços e indústria que utilizam a escala 6x1",
+     "Empregadores com funcionários sob o teto de 44 horas semanais",
+     "Micro, pequenas e médias empresas com quadro de funcionários regido pela CLT"
+    ],
+    "quando": "Prazo para acordos até 15 de dezembro e previsão de início da escala em 16 de dezembro",
+    "fazer": [
+     "Acompanhar a conclusão da votação no STF e as diretrizes detalhadas pelo MTE.",
+     "Avaliar com o contador ou assessoria jurídica os impactos nas escalas internas e a necessidade de convenção coletiva."
+    ]
+   }
+  },
   {
    "id": "20261213-escala-5x2-em-voto-dino-mantem-obrigatoriedade-de-2-folgas",
    "titulo": "Escala 5x2: em voto, Dino mantém obrigatoriedade de 2 folgas na semana",
