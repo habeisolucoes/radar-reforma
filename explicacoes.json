@@ -2235,5 +2235,40 @@
   "descartar": true,
   "por": "ia",
   "em": "2026-12-14"
+ },
+ "https://www.contabeis.com.br/noticias/81761/efd-icms-ipi-versao-3-2-5-atualiza-regras-de-escrituracao/": {
+  "falhas": 1
+ },
+ "https://www.metropoles.com/colunas/manoela-alcantara/stf-vota-inicio-da-escala-5x2-em-16-de-dezembro": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81755/receita-desativa-ambiente-beta-da-cbs-a-partir-de-hoje-14/": {
+  "resumo": "De acordo com o Portal Contábeis, a Receita Federal desativou nesta segunda-feira (14) o Ambiente de Produção Beta da CBS (Contribuição sobre Bens e Serviços). A medida foi tomada para ajustar os sistemas e limpar as bases de dados antes do início da operação oficial em 2027.",
+  "explicacao": [
+   "A ferramenta havia sido disponibilizada em janeiro de 2026 para permitir que empresas, profissionais de contabilidade e desenvolvedores de software pudessem simular as novas exigências da Reforma Tributária do Consumo. O encerramento ocorre para viabilizar a reestruturação técnica das plataformas do fisco.",
+   "Apesar do fechamento dessa plataforma específica, os testes práticos não foram interrompidos. A Receita Federal mantém aberto o Ambiente de Produção Restrita - Piloto, que continua com simulador, recursos de pagamento e interfaces técnicas de integração funcionando normalmente em todo o país.",
+   "Os envios de documentos fiscais e das DeRE (Declarações de Regimes Específicos) também continuam sendo recebidos pelos servidores. No entanto, os contribuintes não conseguirão visualizar novas atualizações nesses registros até a virada do ano."
+  ],
+  "muda": [
+   "O Ambiente Beta da CBS foi desativado e não recebe mais acessos para testes diretos.",
+   "Os testes de integração e emissão passam a ser feitos unicamente pelo Ambiente de Produção Restrita - Piloto.",
+   "Documentos fiscais e declarações continuam sendo recepcionados, mas as informações não serão visualizadas no ambiente até o ano seguinte."
+  ],
+  "paraQuem": [
+   "Empresas de todos os portes que testam rotinas da Reforma Tributária",
+   "Desenvolvedores de softwares fiscais e emissores de documentos",
+   "Escritórios de contabilidade e departamentos fiscais"
+  ],
+  "quando": "A partir de 14 de dezembro de 2026, com visualizações suspensas até a virada do ano e novos sistemas previstos para o início de 2027.",
+  "fazer": [
+   "Migrar eventuais testes pendentes para o Ambiente de Produção Restrita - Piloto disponibilizado pela Receita Federal.",
+   "Consultar o fornecedor do software de gestão ou emissor fiscal para verificar se as rotinas de adaptação à CBS foram direcionadas ao ambiente piloto correto."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-14"
+ },
+ "https://www.contabeis.com.br/noticias/81697/a-receita-vai-calcular-a-cbs-da-sua-empresa/": {
+  "falhas": 1
  }
 }
