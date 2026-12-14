@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T15:13:20.949Z",
+ "atualizado": "2026-12-14T17:03:51.452Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -122,7 +122,7 @@
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 16 (reforma) / 10 (linha do tempo) de 30",
   "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
-  "Ministério da Fazenda": "ok: 5 (reforma) / 4 (linha do tempo) de 30",
+  "Ministério da Fazenda": "ok: 5 (reforma) / 3 (linha do tempo) de 30",
   "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
@@ -139,12 +139,12 @@
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
   "Contábeis": "ok: 12 (reforma) / 11 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "g1 Economia": "ok: 3 (reforma) / 4 (linha do tempo) de 100",
+  "g1 Economia": "ok: 3 (reforma) / 5 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
+  "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 10 com erro, de 10 | Portal Contábeis: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais | Agência Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 10 com erro, de 10 | CNN Brasil: The operation was aborted due to timeout | g1: The operation was aborted due to timeout | Agência Brasil: The operation was aborted due to timeout"
  },
  "total": 98,
  "itens": [
@@ -2330,44 +2330,6 @@
    }
   },
   {
-   "id": "20261204-nota-tecnica-da-receita-amplia-flexibilidade-para",
-   "titulo": "Nota Técnica da Receita amplia flexibilidade para implementação da Reforma Tributária",
-   "data": "2026-12-04",
-   "hora": "",
-   "fonte": "Ministério da Fazenda",
-   "tipo": "oficial",
-   "credito": "Fonte: Ministério da Fazenda",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária",
-    "Nota fiscal"
-   ],
-   "exp": {
-    "resumo": "A Receita Federal publicou a Nota Técnica 2025.002 com regras mais flexíveis para a Nota Fiscal eletrônica (NF-e) na etapa inicial da Reforma Tributária do Consumo. O objetivo é permitir que empresas e sistemas de faturamento se adaptem aos novos campos sem o risco de rejeições indevidas. Validações fiscais mais rigorosas foram adiadas para fases posteriores da implantação.",
-    "explicacao": [
-     "A Secretaria da Receita Federal detalhou as diretrizes operacionais criadas para facilitar a transição rumo ao novo sistema tributário. O plano prioriza ajustes graduais, garantindo que os emissores de documentos fiscais consigam operar com estabilidade e custos menores de adaptação.",
-     "O órgão incluiu exceções para operações como notas de devolução, documentos de débito, notas de crédito e registros ligados a vendas realizadas antes do início da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS). Além disso, foram estabelecidas margens de tolerância para pequenas diferenças de cálculo e retiradas algumas exigências de conferência imediata.",
-     "Com essa flexibilização, contribuintes e criadores de programas de gestão podem preencher os novos campos exigidos pela reforma sem sofrer bloqueios automáticos no envio das notas. As checagens mais severas ficaram programadas para momentos posteriores do cronograma de transição."
-    ],
-    "muda": [
-     "Redução do risco de ter a NF-e rejeitada ao preencher os novos campos da reforma tributária.",
-     "Criação de margem de tolerância para pequenas divergências de cálculo em notas fiscais.",
-     "Regras e exceções facilitadas para emissão de devoluções, notas de crédito e notas de débito.",
-     "Mais prazo antes da cobrança das travas de sistema mais exigentes e automáticas."
-    ],
-    "paraQuem": [
-     "Empresas de comércio, indústria e serviços que emitem Nota Fiscal eletrônica (NF-e)",
-     "Desenvolvedores e fornecedores de sistemas de gestão e emissão fiscal"
-    ],
-    "quando": "Nota técnica divulgada em 4 de dezembro de 2026; as validações mais rigorosas foram adiadas para etapas posteriores, sem datas detalhadas na fonte",
-    "fazer": [
-     "Procurar o fornecedor do seu software de emissão para checar o cronograma de atualização das regras da Nota Técnica 2025.002.",
-     "Consultar o profissional de contabilidade para entender como preencher os novos campos da CBS e do IBS na fase de transição."
-    ]
-   }
-  },
-  {
    "id": "20261204-luiz-marinho-apresenta-mudancas-na-jornada-de-trabalho-a",
    "titulo": "Luiz Marinho apresenta mudanças na jornada de trabalho a representantes do empresariado francês",
    "data": "2026-12-04",
@@ -2442,6 +2404,44 @@
      "Consultar o sindicato da categoria ou a assessoria contábil para verificar a existência de acordo ou convenção coletiva aplicável.",
      "Revisar os registros de ponto e a escala de viagens longas para assegurar a concessão imediata das folgas acumuladas.",
      "Providenciar a revisão ergonômica e a adequação do Programa de Gerenciamento de Riscos (PGR) se mantiver operação de teleatendimento."
+    ]
+   }
+  },
+  {
+   "id": "20261204-nota-tecnica-da-receita-amplia-flexibilidade-para",
+   "titulo": "Nota Técnica da Receita amplia flexibilidade para implementação da Reforma Tributária",
+   "data": "2026-12-04",
+   "hora": "",
+   "fonte": "Ministério da Fazenda",
+   "tipo": "oficial",
+   "credito": "Fonte: Ministério da Fazenda",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Nota fiscal"
+   ],
+   "exp": {
+    "resumo": "A Receita Federal publicou a Nota Técnica 2025.002 com regras mais flexíveis para a Nota Fiscal eletrônica (NF-e) na etapa inicial da Reforma Tributária do Consumo. O objetivo é permitir que empresas e sistemas de faturamento se adaptem aos novos campos sem o risco de rejeições indevidas. Validações fiscais mais rigorosas foram adiadas para fases posteriores da implantação.",
+    "explicacao": [
+     "A Secretaria da Receita Federal detalhou as diretrizes operacionais criadas para facilitar a transição rumo ao novo sistema tributário. O plano prioriza ajustes graduais, garantindo que os emissores de documentos fiscais consigam operar com estabilidade e custos menores de adaptação.",
+     "O órgão incluiu exceções para operações como notas de devolução, documentos de débito, notas de crédito e registros ligados a vendas realizadas antes do início da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS). Além disso, foram estabelecidas margens de tolerância para pequenas diferenças de cálculo e retiradas algumas exigências de conferência imediata.",
+     "Com essa flexibilização, contribuintes e criadores de programas de gestão podem preencher os novos campos exigidos pela reforma sem sofrer bloqueios automáticos no envio das notas. As checagens mais severas ficaram programadas para momentos posteriores do cronograma de transição."
+    ],
+    "muda": [
+     "Redução do risco de ter a NF-e rejeitada ao preencher os novos campos da reforma tributária.",
+     "Criação de margem de tolerância para pequenas divergências de cálculo em notas fiscais.",
+     "Regras e exceções facilitadas para emissão de devoluções, notas de crédito e notas de débito.",
+     "Mais prazo antes da cobrança das travas de sistema mais exigentes e automáticas."
+    ],
+    "paraQuem": [
+     "Empresas de comércio, indústria e serviços que emitem Nota Fiscal eletrônica (NF-e)",
+     "Desenvolvedores e fornecedores de sistemas de gestão e emissão fiscal"
+    ],
+    "quando": "Nota técnica divulgada em 4 de dezembro de 2026; as validações mais rigorosas foram adiadas para etapas posteriores, sem datas detalhadas na fonte",
+    "fazer": [
+     "Procurar o fornecedor do seu software de emissão para checar o cronograma de atualização das regras da Nota Técnica 2025.002.",
+     "Consultar o profissional de contabilidade para entender como preencher os novos campos da CBS e do IBS na fase de transição."
     ]
    }
   },
@@ -3763,6 +3763,30 @@
  ],
  "pendentes": [
   {
+   "titulo": "Prefeitos de MG cobram revisão do pacto federativo após reforma tributária",
+   "data": "2026-12-14",
+   "hora": "13:18",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "link": "https://www.cnnbrasil.com.br/infra/prefeitos-de-mg-cobram-revisao-do-pacto-federativo-apos-reforma-tributaria/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Ações da Raízen sobem mais de 20% após empresa detalhar plano para renegociar dívida de R$ 61,4 bilhões",
+   "data": "2026-12-14",
+   "hora": "12:44",
+   "fonte": "g1",
+   "tipo": "portal",
+   "link": "https://g1.globo.com/economia/post/2026/12/14/raizen-divida-20.ghtml",
+   "editoria": "Crédito e dívidas",
+   "tags": [
+    "Crédito e dívidas"
+   ]
+  },
+  {
    "titulo": "NFC-e: quando informar CPF, CNPJ e endereço",
    "data": "2026-12-14",
    "hora": "12:00",
@@ -3789,12 +3813,12 @@
    ]
   },
   {
-   "titulo": "Dino vota favorável à manutenção do início da escala 5x2 nesta quarta",
+   "titulo": "Dino vota para manter início da escala 5x2 nesta quarta",
    "data": "2026-12-14",
    "hora": "10:20",
    "fonte": "Agência Brasil",
    "tipo": "oficial",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-vota-favoravel-manutencao-do-inicio-da-escala-5x2-nesta-quarta",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-vota-para%20manter-inicio-da-escala-5x2-nesta-quarta",
    "editoria": "Escala 6x1",
    "tags": [
     "Escala 6x1"

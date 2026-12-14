@@ -2272,15 +2272,30 @@
   "falhas": 1
  },
  "https://www.contabeis.com.br/noticias/81769/nfc-e-quando-informar-cpf-cnpj-e-endereco/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.contabeis.com.br/noticias/81763/stf-julga-regras-da-nova-jornada-5x2/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.contabeis.com.br/noticias/81758/creditos-de-pis-cofins-poderao-quitar-cbs-em-2027/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.contabeis.com.br/noticias/81757/salario-minimo-2027-sera-de-r-1-743/": {
+  "falhas": 1
+ },
+ "https://www.cnnbrasil.com.br/infra/prefeitos-de-mg-cobram-revisao-do-pacto-federativo-apos-reforma-tributaria/": {
+  "falhas": 1
+ },
+ "https://g1.globo.com/economia/post/2026/12/14/raizen-divida-20.ghtml": {
+  "falhas": 1
+ },
+ "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-vota-para%20manter-inicio-da-escala-5x2-nesta-quarta": {
+  "falhas": 1
+ },
+ "https://www.metropoles.com/colunas/matheus-leitao/jeito-mineiro-de-reginaldo-lopes-pode-ajudar-a-comunicacao-de-lula": {
+  "falhas": 1
+ },
+ "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos": {
   "falhas": 1
  }
 }
