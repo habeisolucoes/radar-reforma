@@ -2738,5 +2738,32 @@
  },
  "https://www.camara.leg.br/noticias/1328250-cancelado-debate-sobre-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms": {
   "falhas": 1
+ },
+ "https://www.camara.leg.br/noticias/1329039-comissao-debate-a-regulamentacao-da-reforma-tributaria": {
+  "resumo": "A Agência Câmara informou que a Comissão de Finanças e Tributação realiza audiência pública para discutir os impactos da regulamentação da reforma tributária com a Receita Federal. O debate analisa as projeções para a alíquota da Contribuição sobre Bens e Serviços (CBS) e as regras do Imposto Seletivo previstas para 2027.",
+  "explicacao": [
+   "O secretário da Receita Federal foi convidado a prestar esclarecimentos a deputados sobre os critérios econômicos e as bases técnicas adotadas na regulamentação dos novos tributos sobre o consumo.",
+   "O principal foco dos parlamentares é a alíquota de referência da CBS, calculada pelo Tribunal de Contas da União (TCU) em 11,3468% e arredondada para 11,3%. O objetivo é analisar se esse índice realmente preserva a neutralidade tributária ou se aumentará o peso dos impostos para setores econômicos e compradores.",
+   "Também estão em discussão os impactos do Imposto Seletivo, com atenção aos reflexos nos custos operacionais das empresas, na competitividade do mercado e na possível influência sobre a informalidade."
+  ],
+  "muda": [
+   "Alíquota da CBS em análise: a estimativa de 11,3% para 2027 está sendo revisada para verificar impactos diretos nos preços e na carga de bens e serviços.",
+   "Regulamentação do Imposto Seletivo: critérios de incidência continuam em discussão legislativa para medir custos de produção e competitividade das empresas.",
+   "Transparência nas projeções: o Congresso cobra a abertura de dados e cálculos usados pelo governo para definir o patamar de arrecadação da reforma."
+  ],
+  "paraQuem": [
+   "Empresas de comércio, indústria e serviços que serão submetidas à CBS e ao Imposto Seletivo"
+  ],
+  "quando": "Audiência pública realizada na quarta-feira (16), com foco na alíquota da CBS prevista para 2027.",
+  "fazer": [
+   "Acompanhar as audiências e decisões da regulamentação da reforma tributária no Congresso Nacional.",
+   "Conversar com o contador para entender as projeções da CBS e do Imposto Seletivo sobre o setor da sua empresa."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-15"
+ },
+ "https://www.metropoles.com/sao-paulo/erika-hilton-pede-investigacao-preventiva-de-sindicatos-por-escala-5x2": {
+  "falhas": 1
  }
 }
