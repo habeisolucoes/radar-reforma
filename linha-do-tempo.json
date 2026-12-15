@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T22:30:50.791Z",
+ "atualizado": "2026-12-15T00:30:42.459Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -82,24 +82,14 @@
  ],
  "emAlta": [
   {
+   "tema": "Escala 6x1",
+   "q": "6x1",
+   "n": 13
+  },
+  {
    "tema": "CBS e IBS",
    "q": "IBS",
    "n": 10
-  },
-  {
-   "tema": "Escala 6x1",
-   "q": "6x1",
-   "n": 10
-  },
-  {
-   "tema": "Nota fiscal",
-   "q": "nota",
-   "n": 5
-  },
-  {
-   "tema": "Produtor rural",
-   "q": "produtor",
-   "n": 5
   },
   {
    "tema": "Alíquota da CBS",
@@ -107,15 +97,25 @@
    "n": 3
   },
   {
+   "tema": "Nota fiscal",
+   "q": "nota",
+   "n": 3
+  },
+  {
    "tema": "Crédito para empresas",
    "q": "crédito",
+   "n": 3
+  },
+  {
+   "tema": "Produtor rural",
+   "q": "produtor",
    "n": 3
   }
  ],
  "fontes": {
   "Receita Federal": "ok: 8 (reforma) / 9 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Agência Senado": "ok: 0 (reforma) / 1 (linha do tempo) de 15",
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 13 (linha do tempo) de 20",
@@ -141,13 +141,51 @@
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 2 (reforma) / 3 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
+  "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | Agência Câmara: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Metrópoles: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 4 redigidas, 0 descartadas (não são de empresa), 6 com erro, de 10 | Agência Câmara: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Receita Federal: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 104,
+ "total": 108,
  "itens": [
+  {
+   "id": "20261214-nao-vamos-incorporar-o-nos-contra-eles-diz-cni-sobre",
+   "titulo": "Não vamos incorporar o nós contra eles, diz CNI sobre críticas de Lula",
+   "data": "2026-12-14",
+   "hora": "20:07",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/politica/nao-vamos-incorporar-o-nos-contra-eles-diz-cni-sobre-criticas-de-lula/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Segundo a CNN Brasil, a Confederação Nacional da Indústria (CNI) rebateu críticas do presidente Luiz Inácio Lula da Silva e manifestou preocupação com a transição imediata do fim da escala 6x1. O setor empresarial acionou o Supremo Tribunal Federal (STF) para questionar a aplicação das novas regras a partir de 16 de dezembro.",
+    "explicacao": [
+     "A manifestação da CNI ocorreu após declarações do presidente Lula em transmissão online, nas quais criticou empresários que entraram na Justiça do Trabalho contra o término da jornada 6x1. Em resposta, o presidente da entidade industrial, Ricardo Alban, afirmou que o setor não busca conflito entre capital e trabalho, mas sim segurança jurídica para cumprir a lei.",
+     "A principal preocupação dos empregadores envolve a complexidade de redistribuir 42 horas semanais em cinco dias úteis por meio de acordos coletivos em um prazo considerado curto, às vésperas das festas de fim de ano.",
+     "Para conter os impactos da mudança repentina, a CNI apresentou duas ações no STF. Em uma das frentes, a confederação contesta o início imediato da escala 5x2 previsto para meados de dezembro, processo que já contava com votos favoráveis no tribunal."
+    ],
+    "muda": [
+     "Prazo de adequação em debate: a exigência de início da nova jornada em 16 de dezembro está sendo discutida no STF.",
+     "Distribuição das horas de trabalho: empresas precisarão encontrar formas de distribuir 42 horas semanais em cinco dias úteis.",
+     "Negociação coletiva: ajustes na carga horária dependem de acordos coletivos, demandando alinhamento com representantes sindicais."
+    ],
+    "paraQuem": [
+     "Indústrias que utilizam jornadas contínuas ou escalas de seis dias",
+     "Empresas do comércio e serviços com quadro de funcionários em regime 6x1",
+     "Empregadores que precisarão renegociar escalas de trabalho via acordo coletivo"
+    ],
+    "quando": "16 de dezembro de 2026",
+    "fazer": [
+     "Acompanhar as decisões do Supremo Tribunal Federal sobre a validade e os prazos da nova jornada.",
+     "Consultar o departamento jurídico ou a assessoria contábil para avaliar a situação dos acordos coletivos da empresa."
+    ]
+   }
+  },
   {
    "id": "20261214-reforma-tributaria-exige-modernizacao-dos",
    "titulo": "Reforma Tributária exige modernização dos sistemas",
@@ -182,6 +220,80 @@
      "Verificar com os fornecedores de software se as ferramentas e sistemas de emissão de notas já possuem plano de atualização para a CBS.",
      "Revisar e padronizar cadastros de produtos, clientes e fornecedores para prevenir erros na futura apuração de tributos.",
      "Consultar o profissional de contabilidade para entender o cronograma e os impactos operacionais da transição no negócio."
+    ]
+   }
+  },
+  {
+   "id": "20261214-semana-de-42-horas-e-dois-dias-de-folga-comeca-a-valer",
+   "titulo": "Semana de 42 horas e dois dias de folga começa a valer nesta quarta-feira",
+   "data": "2026-12-14",
+   "hora": "17:51",
+   "fonte": "Agência Senado",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Senado",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/semana-de-42-horas-e-dois-dias-de-folga-comeca-a-valer-nesta-quarta-feira",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "A Agência Senado informou que a carga horária semanal máxima no país será reduzida de 44 para 42 horas a partir de quarta-feira (16), garantindo dois dias de repouso semanal remunerado sem diminuição de salário. A medida faz parte da Emenda Constitucional 141 e dá início à transição para a escala 5x2. O teto passará para 40 horas por semana em 16 de dezembro de 2027.",
+    "explicacao": [
+     "A alteração na Constituição alcança trabalhadores que atuavam no modelo 6x1 e profissionais que cumpriam 44 horas distribuídas na semana. A normatização foi detalhada pelo Poder Executivo por meio do Decreto 13.173 de 2026 e de portarias do Ministério do Trabalho e Emprego, definindo parâmetros para o cálculo da hora de serviço e a compensação de períodos.",
+     "De acordo com os critérios definidos, as duas folgas não necessitam ser seguidas, mas uma delas deve ocorrer prioritariamente aos domingos. Dispositivos previstos em convenções ou acordos coletivos que estejam em desacordo com o novo teto deixam de surtir efeito, mantendo-se vigentes apenas os pontos mais benéficos ao empregado.",
+     "Atividades com expedientes diferenciados, a exemplo de escalas de 12x36, precisarão compensar ou quitar como horas extras o tempo que exceder o teto semanal na apuração mensal. Paralelamente, o Supremo Tribunal Federal pautou o julgamento de ações relativas às etapas de transição da escala, sem debater o retorno do modelo 6x1."
+    ],
+    "muda": [
+     "Carga horária semanal: o limite passa de 44 para 42 horas, mantendo integralmente a remuneração dos empregados.",
+     "Descanso semanal: os trabalhadores têm assegurados dois dias de folga por semana, com preferência para o domingo em um deles.",
+     "Acordos coletivos: regras sindicais anteriores que prevejam limites superiores à nova jornada máxima constitucional perdem a eficácia.",
+     "Regime 12x36 e especiais: períodos trabalhados acima da média semanal estipulada demandam compensação ou quitação como hora extraordinária."
+    ],
+    "paraQuem": [
+     "Empresas e empregadores com funcionários em escalas 6x1 ou com jornadas de 44 horas semanais.",
+     "Negócios que operam com escalas especiais de serviço, como o formato 12x36."
+    ],
+    "quando": "Início da jornada de 42 horas em 16 de dezembro de 2026; redução para 40 horas semanais em 16 de dezembro de 2027.",
+    "fazer": [
+     "Ajustar as escalas operacionais e os sistemas de controle de ponto para não ultrapassar 42 horas semanais por funcionário.",
+     "Alinhar com a assessoria contábil ou jurídica a adequação dos contratos individuais e o reflexo sobre instrumentos coletivos de trabalho."
+    ]
+   }
+  },
+  {
+   "id": "20261214-secretario-do-pt-ensina-como-denunciar-patrao-que-nao",
+   "titulo": "Secretário do PT ensina como denunciar patrão que não cumprir 5X2",
+   "data": "2026-12-14",
+   "hora": "17:21",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/colunas/andreza-matais/secretario-do-pt-ensina-como-denunciar-patrao-que-nao-cumprir-5x2",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "Segundo o portal Metrópoles, o Supremo Tribunal Federal (STF) analisa se adia ou mantém o início da escala de trabalho 5x2, previsto para esta quarta-feira, 16 de dezembro. Enquanto os ministros votam, lideranças políticas já orientam trabalhadores sobre como fiscalizar e denunciar empresas que não cumprirem a nova jornada.",
+    "explicacao": [
+     "A adoção obrigatória do modelo de cinco dias de trabalho por dois de descanso remunerado está programada para começar nesta semana. Empresários pedem mais prazo para adaptação, pedido apoiado pela Procuradoria-Geral da República (PGR). No entanto, o julgamento no STF já tem votos favoráveis à manutenção da data imediata, com prazo final de deliberação até terça-feira, 15 de dezembro.",
+     "Paralelamente à decisão judicial, circulam orientações detalhadas aos empregados sobre como documentar possíveis infrações. As instruções incluem guardar escalas, espelhos de ponto, trocas de mensagens e holerites para acionar a fiscalização do Ministério do Trabalho e Emprego (MTE), o Ministério Público do Trabalho (MPT) ou sindicatos.",
+     "A matéria também destaca que a tentativa de tornar a segunda folga semanal não remunerada não avançou. Com isso, os empregadores continuam obrigados a conceder o descanso semanal remunerado sem cortes nos vencimentos dos colaboradores."
+    ],
+    "muda": [
+     "Jornada de trabalho: trabalhadores do regime tradicional passam a ter direito a dois dias de descanso remunerado na semana.",
+     "Risco de fiscalização e processos: canais de denúncia ao MTE e MPT estão sendo amplamente divulgados, incentivando funcionários a coletar registros de ponto e mensagens como provas.",
+     "Organização de escalas: a empresa precisa definir como manter o funcionamento operacional respeitando os dois dias de repouso sem gerar passivo trabalhista."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes que operam com empregados sob jornada tradicional de trabalho",
+     "Setores do comércio, serviços e indústria que utilizam jornadas acima de cinco dias por semana"
+    ],
+    "quando": "Julgamento no STF termina em 15 de dezembro de 2026; entrada em vigor da escala está prevista para 16 de dezembro de 2026, salvo decisão do STF em contrário.",
+    "fazer": [
+     "Acompanhar o resultado final da votação no STF até 15 de dezembro para confirmar se haverá adiamento.",
+     "Rever o planejamento de turnos, folgas e contratos de trabalho junto à assessoria jurídica ou ao contador para evitar infrações e autuações imediatas."
     ]
    }
   },
@@ -222,6 +334,41 @@
      "Consultar a contabilidade para checar se a legislação do seu estado permitia a emissão consolidada ou a dispensa de nota na data de corte de 31 de outubro de 2026.",
      "Verificar o faturamento anual e a opção tributária de produtores rurais parceiros para adequar o cadastro entre CPF ou CNPJ nas operações de compra.",
      "Ajustar os sistemas de faturamento e recepção de mercadorias para registrar adequadamente os créditos presumidos quando cabíveis."
+    ]
+   }
+  },
+  {
+   "id": "20261214-preco-do-gas-de-cozinha-subira-no-df-sindicato-fala-em",
+   "titulo": "Preço do gás de cozinha subirá no DF; sindicato fala em \"adequação da 5x2\"",
+   "data": "2026-12-14",
+   "hora": "15:30",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/distrito-federal/preco-do-gas-de-cozinha-subira-no-df-sindicato-fala-em-adequacao-da-5x2",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "Segundo o portal Metrópoles, o preço do botijão de gás de cozinha no Distrito Federal terá um aumento entre R$ 6 e R$ 9 a partir desta quarta-feira (16/12). As empresas distribuidoras comunicaram o repasse às revendedoras e transportadoras no início da semana.",
+    "explicacao": [
+     "Com a alteração repassada pelas distribuidoras engarrafadoras, o botijão de gás liquefeito de petróleo (GLP), que tinha custo médio de R$ 106,98 no Distrito Federal, passará a ser comercializado entre R$ 112,98 e R$ 115,98 para o consumidor.",
+     "Nos comunicados enviados ao setor, as companhias distribuidoras informaram que a alta decorre de adequações na jornada de trabalho para a escala 5x2, elevação nas despesas com logística e variações no custo de compra do produto."
+    ],
+    "muda": [
+     "Preço de compra: o botijão de GLP passa a custar entre R$ 112,98 e R$ 115,98 no Distrito Federal.",
+     "Custos de revenda: distribuidoras aumentam o valor de fornecimento cobrado de revendedoras e empresas de transporte.",
+     "Orçamento operacional: negócios que utilizam gás de forma intensiva terão acréscimo de até R$ 9 por botijão consumido."
+    ],
+    "paraQuem": [
+     "Revendedoras e transportadoras de gás no Distrito Federal",
+     "Empresas do DF que utilizam gás em suas operações diárias, como bares, lanchonetes e restaurantes"
+    ],
+    "quando": "A partir de quarta-feira, 16 de dezembro",
+    "fazer": [
+     "Atualizar as planilhas de custos para absorver o novo valor do botijão a partir do dia 16/12.",
+     "Avaliar a margem de contribuição de produtos que demandam gás no preparo para decidir sobre eventuais repasses de preço."
     ]
    }
   },
@@ -3998,18 +4145,6 @@
  ],
  "pendentes": [
   {
-   "titulo": "Secretário do PT ensina como denunciar patrão que não cumprir 5X2",
-   "data": "2026-12-14",
-   "hora": "17:21",
-   "fonte": "Metrópoles",
-   "tipo": "portal",
-   "link": "https://www.metropoles.com/colunas/andreza-matais/secretario-do-pt-ensina-como-denunciar-patrao-que-nao-cumprir-5x2",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1"
-   ]
-  },
-  {
    "titulo": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
    "data": "2026-12-14",
    "hora": "15:41",
@@ -4019,18 +4154,6 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Preço do gás de cozinha subirá no DF; sindicato fala em \"adequação da 5x2\"",
-   "data": "2026-12-14",
-   "hora": "15:30",
-   "fonte": "Metrópoles",
-   "tipo": "portal",
-   "link": "https://www.metropoles.com/distrito-federal/preco-do-gas-de-cozinha-subira-no-df-sindicato-fala-em-adequacao-da-5x2",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1"
    ]
   },
   {
