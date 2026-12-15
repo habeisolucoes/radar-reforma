@@ -2735,5 +2735,8 @@
  },
  "https://www.infomoney.com.br/mercados/itau-bba-rebaixa-natura-natu3-para-venda-e-corta-preco-alvo-de-r-10-para-r-380-desempenho-acoes/": {
   "falhas": 1
+ },
+ "https://www.camara.leg.br/noticias/1328250-cancelado-debate-sobre-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms": {
+  "falhas": 1
  }
 }
