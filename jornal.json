@@ -10,6 +10,21 @@
    "resumo": "A Comissão de Assuntos Econômicos do Senado analisa nesta terça (08/12) a alíquota da CBS de 2027, que precisa ser fixada até 15/12. Para quem tem funcionários, a jornada máxima cai para 42 horas em 16/12. E quem escolheu como pagar IBS e CBS no Simples tem até 20/12 para desistir.",
    "itens": [
     {
+     "titulo": "NF-e de venda não pode mais citar uma NFC-e: regra vale desde 14/12",
+     "texto": "Desde 14/12/2026, a SEFAZ rejeita a NF-e de venda que referencia (cita) uma NFC-e, um cupom do SAT ou uma NF-e com DANFE simplificado. Na prática: se o cliente quer nota com CNPJ, emita a NF-e já na hora da venda, e não depois, em cima da NFC-e. A NF-e de devolução e a complementar continuam liberadas. A regra está na Nota Técnica 2026.002 do Portal da NF-e. Em caso de dúvida, confirme com o seu contador.",
+     "paraQuem": [
+      "Comércio varejista",
+      "Quem emite NFC-e e NF-e",
+      "Contadores"
+     ],
+     "fonte": "Portal da NF-e",
+     "tipo": "oficial",
+     "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=m8aACnFLK/Y=",
+     "editoria": "Nota fiscal",
+     "data": "2026-12-15",
+     "hora": "10:00"
+    },
+    {
      "titulo": "Água mineral perde a isenção e paga 10,5% a partir de 2027",
      "texto": "Segundo o ND+, a água mineral natural ficou fora da cesta básica e da lista de produtos com desconto na Reforma Tributária. Hoje ela não paga PIS, Cofins nem IPI. Em 2027 passa a pagar a alíquota cheia dos novos impostos: 10,4% de CBS e 0,1% de IBS, depois que o Senado aprovou a CBS de 10,5% em 9/12. A associação do setor (Abinam) diz que o produto vai ficar mais caro. Quanto chega ao preço depende dos créditos e do repasse de cada empresa: confirme com seu contador.",
      "paraQuem": [

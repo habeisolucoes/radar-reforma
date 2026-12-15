@@ -2705,5 +2705,29 @@
  },
  "https://www.poder360.com.br/reforma-tributaria-2027/governo-define-correcao-pelo-ipca-de-valores-da-reforma-tributaria/": {
   "falhas": 1
+ },
+ "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=m8aACnFLK/Y=": {
+  "resumo": "Desde 14/12/2026, a SEFAZ rejeita a NF-e de venda que referencia uma NFC-e ou um cupom do SAT. Quem vendeu com NFC-e não pode mais emitir uma NF-e \"em cima\" dela.",
+  "explicacao": [
+   "A Nota Técnica 2026.002 (versão 1.11), publicada no Portal da NF-e, mudou as regras de validação da nota fiscal. Validação é a checagem automática que a SEFAZ faz antes de autorizar a nota.",
+   "Desde 14/12/2026, a NF-e de saída (uma venda, por exemplo) não pode referenciar uma NFC-e (modelo 65), um cupom do SAT (CF-e, modelo 59) nem uma NF-e emitida com DANFE simplificado tipo 2. Se referenciar, a nota é rejeitada (rejeição 679).",
+   "Também é rejeitada a NF-e com CFOP 5.929 ou 6.929 (lançamento de cupom fiscal) que referencia uma NFC-e (rejeição 375). A data era 05/10/2026 e foi adiada para 14/12/2026."
+  ],
+  "muda": [
+   "Sim, para quem vende com NFC-e e, às vezes, emite depois uma NF-e da mesma venda.",
+   "O caso mais comum: o cliente compra com NFC-e e depois pede a nota com CNPJ. A NF-e que cita a NFC-e agora é rejeitada.",
+   "Continuam liberadas: a NF-e de devolução e a NF-e complementar."
+  ],
+  "paraQuem": [
+   "Comércio varejista",
+   "Quem emite NFC-e e NF-e",
+   "Contadores"
+  ],
+  "quando": "Vale em produção desde 14/12/2026 (Nota Técnica 2026.002 v1.11, publicada em 01/10/2026).",
+  "fazer": [
+   "Na hora da venda, pergunte se o cliente quer nota com CNPJ. Se quiser, emita a NF-e desde o início.",
+   "Se aparecer a rejeição 375 ou 679, não tente de novo do mesmo jeito: confira o caso com o seu contador.",
+   "Converse com o contador sobre como atender quem já recebeu a NFC-e e pede outra nota."
+  ]
  }
 }
