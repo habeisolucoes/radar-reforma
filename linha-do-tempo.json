@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T16:55:29.108Z",
+ "atualizado": "2026-12-15T18:35:21.282Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -113,7 +113,7 @@
   }
  ],
  "fontes": {
-  "Receita Federal": "ok: 9 (reforma) / 10 (linha do tempo) de 45",
+  "Receita Federal": "ok: 10 (reforma) / 11 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
@@ -122,7 +122,7 @@
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
-  "Ministério da Fazenda": "ok: 6 (reforma) / 3 (linha do tempo) de 30",
+  "Ministério da Fazenda": "ok: 6 (reforma) / 2 (linha do tempo) de 30",
   "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
@@ -131,20 +131,20 @@
   "Agência Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 21",
   "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "CFC": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "Contábeis": "ok: 11 (reforma) / 9 (linha do tempo) de 30",
+  "Contábeis": "ok: 9 (reforma) / 7 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "g1 Economia": "ok: 1 (reforma) / 3 (linha do tempo) de 100",
+  "g1 Economia": "ok: 1 (reforma) / 4 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
-  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 4 com erro, de 10 | Agência Câmara: The operation was aborted due to timeout | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "CNN Brasil": "ok: 0 (reforma) / 2 (linha do tempo) de 60",
+  "Metrópoles": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
+  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 10 | Metrópoles: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | g1: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 113,
  "itens": [
@@ -4345,6 +4345,45 @@
  ],
  "pendentes": [
   {
+   "titulo": "Comissão aprova MP do Desenrola Brasil 3.0 com inclusão de MEIs",
+   "data": "2026-12-15",
+   "hora": "15:28",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "link": "https://www.metropoles.com/brasil/comissao-aprova-mp-do-desenrola-brasil-3-0-com-inclusao-de-meis",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples",
+    "Crédito e dívidas"
+   ]
+  },
+  {
+   "titulo": "CNI pede adiamento da escala 5×2 para evitar alta de preços no Natal",
+   "data": "2026-12-15",
+   "hora": "14:37",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cni-pede-adiamento-da-escala-5x2-para-evitar-alta-de-precos-no-natal/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Faltando menos de um dia para mudança na escala 6x1, quase metade dos acordos coletivos ainda não foi adaptada",
+   "data": "2026-12-15",
+   "hora": "14:08",
+   "fonte": "g1",
+   "tipo": "portal",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/faltando-menos-de-um-dia-para-mudanca-na-escala-6x1-quase-metade-dos-acordos-coletivos-ainda-nao-foi-adaptada.ghtml",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
    "titulo": "Cancelado debate sobre transição da reforma tributária e impacto na base de cálculo do ICMS",
    "data": "2026-12-15",
    "hora": "13:51",
@@ -4378,6 +4417,18 @@
    "editoria": "MEI e Simples",
    "tags": [
     "MEI e Simples"
+   ]
+  },
+  {
+   "titulo": "Receita Federal divulga documentação da nova API do PGDAS-D.",
+   "data": "2026-12-15",
+   "hora": "11:46",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
    ]
   },
   {
