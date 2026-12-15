@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T00:30:42.459Z",
+ "atualizado": "2026-12-15T03:01:08.239Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,12 +84,12 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 13
+   "n": 14
   },
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 10
+   "n": 11
   },
   {
    "tema": "Alíquota da CBS",
@@ -102,13 +102,13 @@
    "n": 3
   },
   {
-   "tema": "Crédito para empresas",
-   "q": "crédito",
+   "tema": "Dívidas e renegociação",
+   "q": "dívida",
    "n": 3
   },
   {
-   "tema": "Produtor rural",
-   "q": "produtor",
+   "tema": "Crédito para empresas",
+   "q": "crédito",
    "n": 3
   }
  ],
@@ -140,14 +140,53 @@
   "Contábeis": "ok: 12 (reforma) / 9 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 2 (reforma) / 3 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Poder360": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
-  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "Metrópoles": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 4 redigidas, 0 descartadas (não são de empresa), 6 com erro, de 10 | Agência Câmara: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Receita Federal: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 4 redigidas, 0 descartadas (não são de empresa), 6 com erro, de 10 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Câmara: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 108,
+ "total": 112,
  "itens": [
+  {
+   "id": "20261214-com-voto-de-gilmar-stf-tem-4-a-0-para-manter-inicio-da-5x2",
+   "titulo": "Com voto de Gilmar, STF tem 4 a 0 para manter início da 5x2 na 4ª (16/12)",
+   "data": "2026-12-14",
+   "hora": "22:34",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/brasil/com-voto-de-gilmar-stf-tem-4-a-0-para-manter-inicio-da-5x2-na-4a-16-12",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Segundo o Metrópoles, o Supremo Tribunal Federal (STF) atingiu o placar de 4 a 0 para manter o início da transição para a jornada 5x2 nesta quarta-feira (16/12). O julgamento ocorre no plenário virtual e deve ser concluído até a noite de terça-feira (15/12).",
+    "explicacao": [
+     "O voto mais recente foi do ministro Gilmar Mendes, que acompanhou o relator Flávio Dino e os ministros Alexandre de Moraes e Cármen Lúcia. A deliberação analisa a manutenção do cronograma da reforma aprovada pelo Congresso Nacional.",
+     "Ao votar, Gilmar Mendes ressaltou que determinadas profissões possuem regimes próprios de escala e descanso pela natureza de suas atividades. O magistrado apontou a necessidade de considerar essas particularidades para preservar atividades essenciais e a devida proteção ao trabalhador.",
+     "A legislação em discussão diminui a duração máxima do trabalho de 44 para 42 horas por semana a partir desta quarta-feira, fixando dois dias de descanso remunerado sem corte de salários. Uma nova redução está programada para dezembro de 2027, quando o teto passará a 40 horas semanais."
+    ],
+    "muda": [
+     "Jornada de trabalho: o limite máximo semanal passa de 44 para 42 horas a partir de 16/12.",
+     "Dias de descanso: os colaboradores passam a ter direito a dois dias de folga remunerada na semana.",
+     "Remuneração: fica vedada a redução de salário em função da diminuição da carga de trabalho.",
+     "Próxima etapa: em dezembro de 2027, o teto da jornada semanal será reduzido novamente, passando para 40 horas."
+    ],
+    "paraQuem": [
+     "Empresas e empregadores que mantêm equipes sob regime de 44 horas semanais.",
+     "Negócios de comércio, serviços e indústria que operam com escala 6x1."
+    ],
+    "quando": "Julgamento encerra em 15/12/2026; jornada de 42 horas entra em vigor em 16/12/2026; limite de 40 horas previsto para dezembro de 2027.",
+    "fazer": [
+     "Acompanhar a finalização do julgamento no STF para verificar o posicionamento definitivo da Corte.",
+     "Reorganizar as escalas de turno e folgas da equipe para cumprir o limite de 42 horas semanais.",
+     "Verificar com o contador ou assessoria trabalhista a correta adequação das folhas de ponto sem desconto salarial."
+    ]
+   }
+  },
   {
    "id": "20261214-nao-vamos-incorporar-o-nos-contra-eles-diz-cni-sobre",
    "titulo": "Não vamos incorporar o nós contra eles, diz CNI sobre críticas de Lula",
@@ -414,6 +453,43 @@
    }
   },
   {
+   "id": "20261214-acoes-da-raizen-disparam-20-apos-empresa-detalhar",
+   "titulo": "Ações da Raízen disparam 20% após empresa detalhar renegociação de dívidas de R$ 61,4 bilhões",
+   "data": "2026-12-14",
+   "hora": "12:44",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/economia/post/2026/12/14/raizen-divida-20.ghtml",
+   "editoria": "Crédito e dívidas",
+   "tags": [
+    "Crédito e dívidas"
+   ],
+   "exp": {
+    "resumo": "Segundo o g1, a Raízen detalhou as condições e os prazos dos novos títulos de dívida dentro de seu plano de recuperação extrajudicial de R$ 61,4 bilhões. O documento com as regras foi apresentado na sexta-feira (11 de dezembro) e alonga a maior parte dos pagamentos para o período entre 2032 e 2035.",
+    "explicacao": [
+     "A empresa do setor de açúcar, etanol e distribuição de combustíveis definiu como pretende pagar bancos e investidores após ter obtido a aprovação judicial de seu plano. A reestruturação financeira envolve debêntures, Certificados de Recebíveis do Agronegócio (CRA), papéis negociados fora do país e repactuações bancárias, com juros quitados a cada seis meses.",
+     "Além do adiamento dos vencimentos, a companhia realizou um aumento de capital de R$ 32,38 bilhões. A maior parcela desse montante veio da transformação de dívidas em ações, o que tornou antigos credores sócios do negócio. A Shell também fez um aporte de R$ 3,5 bilhões na operação.",
+     "A crise enfrentada pelo grupo decorre de pesados investimentos passados somados a juros elevados, quebras na colheita da cana-de-açúcar por problemas no clima e variações na cotação do açúcar. Para recompor o caixa, o grupo estuda vender fatias operacionais, incluindo a sua divisão de distribuição de combustíveis."
+    ],
+    "muda": [
+     "Rede de distribuição: a possível venda da área de distribuição de combustíveis pode levar a futuras mudanças na gestão comercial de postos parceiros.",
+     "Prazos estendidos: os débitos financeiros da companhia foram empurrados em sua maior parte para 2032 a 2035, aliviando a pressão imediata no fluxo de caixa da empresa.",
+     "Controle acionário: com a conversão de mais de R$ 28 bilhões em ações, parte expressiva da empresa passa para o controle de investidores e credores financeiros."
+    ],
+    "paraQuem": [
+     "Revendedores e proprietários de postos de combustíveis",
+     "Produtores rurais e fornecedores de cana-de-açúcar",
+     "Empresas de transporte de cargas e frotistas"
+    ],
+    "quando": "Condições apresentadas em 11 de dezembro de 2026, com novos títulos vencendo entre 2032 e 2035.",
+    "fazer": [
+     "Monitorar comunicados sobre eventuais mudanças societárias se o seu negócio opera como revendedor ou cliente direto da distribuidora.",
+     "Acompanhar o cronograma de compras e contratos comerciais vinculados ao grupo para antecipar qualquer impacto operacional."
+    ]
+   }
+  },
+  {
    "id": "20261214-receita-federal-regulamenta-a-utilizacao-de-saldos-credores",
    "titulo": "Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS",
    "data": "2026-12-14",
@@ -493,6 +569,44 @@
    }
   },
   {
+   "id": "20261214-salario-minimo-2027-sera-de-r",
+   "titulo": "Salário mínimo 2027 será de R$ 1.743",
+   "data": "2026-12-14",
+   "hora": "10:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81757/salario-minimo-2027-sera-de-r-1-743/",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Segundo o Portal Contábeis, o salário mínimo nacional subirá para R$ 1.743 a partir de 1º de janeiro de 2027. O reajuste nominal é de cerca de 7,5%, o que representa um acréscimo de R$ 122 frente ao piso anterior, após confirmação pelo Ministério do Planejamento e Orçamento.",
+    "explicacao": [
+     "A definição do novo patamar seguiu a regra legal que combina a reposição da inflação medida pelo Índice Nacional de Preços ao Consumidor (INPC), que acumulou 4,89% até novembro, com a variação do Produto Interno Bruto (PIB) de 2025, revisada para 2,5% pelo Instituto Brasileiro de Geografia e Estatística (IBGE).",
+     "O montante aprovado ficou R$ 2 acima da estimativa original descrita no Projeto de Lei Orçamentária Anual (PLOA). Essa diferença ocorreu porque a taxa de expansão da economia de 2025 foi revisada de 2,3% para 2,5% no começo do mês.",
+     "Para o setor produtivo, a atualização eleva diretamente os custos da folha salarial de funcionários que recebem o piso, além de reajustar o recolhimento previdenciário devido mensalmente pelos microempreendedores."
+    ],
+    "muda": [
+     "Piso da remuneração: trabalhadores contratados pelo valor mínimo nacional passam a receber R$ 1.743 a partir de janeiro de 2027.",
+     "Guia mensal do MEI: a cota do Instituto Nacional do Seguro Social (INSS) sobe para R$ 87,15, resultando em pagamento total de R$ 88,15 para comércio e indústria, R$ 92,15 para serviços e R$ 93,15 para atuação mista.",
+     "Abono salarial: o teto pago referente ao PIS/Pasep também alcança R$ 1.743, com limite de renda mensal fixado em R$ 2.874 para ter direito ao benefício."
+    ],
+    "paraQuem": [
+     "Microempreendedores individuais (MEIs)",
+     "Empresas de comércio, serviços, indústria e agro com funcionários que recebem o piso salarial",
+     "Empregadores que calculam rescisões e provisões com base no salário mínimo"
+    ],
+    "quando": "A partir de 1º de janeiro de 2027.",
+    "fazer": [
+     "Incluir o novo piso de R$ 1.743 no planejamento financeiro e nas provisões trabalhistas para 2027.",
+     "Revisar o fluxo de caixa para absorver o aumento das guias do Documento de Arrecadação do Simples Nacional (DAS) do MEI a partir do próximo ano.",
+     "Consultar o responsável pela contabilidade para conferir o cronograma de atualização dos sistemas de folha de pagamento."
+    ]
+   }
+  },
+  {
    "id": "20261214-emissao-da-nfse-conheca-as-orientacoes-para-optantes-do",
    "titulo": "Emissão da NFS-e: conheça as orientações para optantes do Simples Nacional",
    "data": "2026-12-14",
@@ -564,6 +678,43 @@
     "fazer": [
      "Migrar eventuais testes pendentes para o Ambiente de Produção Restrita - Piloto disponibilizado pela Receita Federal.",
      "Consultar o fornecedor do software de gestão ou emissor fiscal para verificar se as rotinas de adaptação à CBS foram direcionadas ao ambiente piloto correto."
+    ]
+   }
+  },
+  {
+   "id": "20261214-reforma-tributaria-receita-federal-e-comite-gestor-do-ibs",
+   "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
+   "data": "2026-12-14",
+   "hora": "08:34",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "credito": "Fonte: Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Nota fiscal"
+   ],
+   "exp": {
+    "resumo": "A Receita Federal informou que publicou, junto ao Comitê Gestor do IBS, o Ato Conjunto nº 12/2026 para consolidar as regras de 18 documentos fiscais eletrônicos no país. O texto regulamenta a emissão no âmbito da Reforma Tributária sem modificar alíquotas, bases de cálculo ou regimes de cobrança.",
+    "explicacao": [
+     "De acordo com a Receita Federal, o normativo reúne exigências relativas ao Imposto sobre Bens e Serviços (IBS) e à Contribuição sobre Bens e Serviços (CBS). A lista inclui modelos usados na rotina dos negócios, como a Nota Fiscal Eletrônica (NF-e), a Nota Fiscal de Consumidor Eletrônica (NFC-e), a Nota Fiscal de Serviços Eletrônica (NFS-e) e o Conhecimento de Transporte Eletrônico (CT-e).",
+     "A publicação define as situações de emissão, os responsáveis e os registros de eventos fiscais, como ajustes e confirmações de entrega. Esses dados servirão de base para a futura apuração assistida dos tributos, na qual o próprio sistema tributário disponibiliza o cálculo prévio aos contribuintes.",
+     "O fisco esclareceu que as empresas e fornecedores de software não precisam reiniciar os projetos de informática já em andamento. Além disso, foi fixada uma etapa de adaptação: para nove tipos de documentos, os novos prazos padronizados de cancelamento só produzirão efeitos a partir de 2028."
+    ],
+    "muda": [
+     "Regras unificadas: procedimentos para 18 modelos fiscais eletrônicos passam a seguir um regulamento único nacional, reduzindo diferenças regionais.",
+     "Prazos de cancelamento: regras e limites unificados para cancelar nove modelos de documentos só passam a vigorar a partir de 1º de janeiro de 2028.",
+     "Sistemas de gestão: o trabalho técnico e as integrações já realizados pelas empresas e desenvolvedores continuam aproveitados, sem descarte do histórico."
+    ],
+    "paraQuem": [
+     "Empresas de comércio, indústria, serviços e logística emissoras de documentos fiscais",
+     "Empresas desenvolvedoras de sistemas emissores e de gestão integrada"
+    ],
+    "quando": "Ato assinado em 9 de dezembro de 2026 e divulgado no dia 14. Prazos uniformizados de cancelamento para nove modelos começam em 1º de janeiro de 2028.",
+    "fazer": [
+     "Verificar com a empresa responsável pelo sistema de emissão fiscal se o cronograma de atualização contempla os 18 documentos regulamentados.",
+     "Alinhar com a contabilidade as rotinas de registro de eventos fiscais e cancelamento que serão adotadas nas operações do negócio."
     ]
    }
   },
@@ -4145,6 +4296,19 @@
  ],
  "pendentes": [
   {
+   "titulo": "Pode me ligar às 4h da manhã todos os dias, diz Skaf a Lula",
+   "data": "2026-12-14",
+   "hora": "22:27",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "link": "https://www.poder360.com.br/poder-economia/pode-me-ligar-as-4h-da-manha-todos-os-dias-diz-skaf-a-lula/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
    "titulo": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
    "data": "2026-12-14",
    "hora": "15:41",
@@ -4166,18 +4330,6 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Ações da Raízen disparam 20% após empresa detalhar renegociação de dívidas de R$ 61,4 bilhões",
-   "data": "2026-12-14",
-   "hora": "12:44",
-   "fonte": "g1",
-   "tipo": "portal",
-   "link": "https://g1.globo.com/economia/post/2026/12/14/raizen-divida-20.ghtml",
-   "editoria": "Crédito e dívidas",
-   "tags": [
-    "Crédito e dívidas"
    ]
   },
   {
@@ -4231,18 +4383,6 @@
    ]
   },
   {
-   "titulo": "Salário mínimo 2027 será de R$ 1.743",
-   "data": "2026-12-14",
-   "hora": "10:00",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81757/salario-minimo-2027-sera-de-r-1-743/",
-   "editoria": "Trabalho e eSocial",
-   "tags": [
-    "Trabalho e eSocial"
-   ]
-  },
-  {
    "titulo": "Sebrae promove quatro sessões sobre pequenos negócios no Encontro Nacional de Economia 2026",
    "data": "2026-12-14",
    "hora": "09:55",
@@ -4289,19 +4429,6 @@
    "editoria": "Escala 6x1",
    "tags": [
     "Escala 6x1"
-   ]
-  },
-  {
-   "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
-   "data": "2026-12-14",
-   "hora": "08:34",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária",
-    "Nota fiscal"
    ]
   },
   {
