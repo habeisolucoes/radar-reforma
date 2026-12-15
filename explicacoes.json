@@ -2662,5 +2662,45 @@
   "autor": "ia",
   "ia": "Gemini",
   "em": "2026-12-15"
+ },
+ "https://www.contabeis.com.br/noticias/81797/escala-6x1-stf-tem-4-votos-a-favor-da-transicao-ao-5x2/": {
+  "resumo": "Segundo o Portal Contábeis, o Supremo Tribunal Federal (STF) formou placar de 4 a 0 para manter o início da transição da jornada de trabalho do modelo 6x1 para o 5x2 a partir desta quarta-feira (16). O julgamento no plenário virtual analisa pedidos de entidades empresariais para adiar a mudança trazida pela Emenda Constitucional nº 141/2026.",
+  "explicacao": [
+   "O relator Flávio Dino votou contra o adiamento geral do cronograma e foi acompanhado pelos ministros Alexandre de Moraes, Cármen Lúcia e Gilmar Mendes. O julgamento analisa ações movidas pela Confederação Nacional do Comércio (CNC) e pela Confederação Nacional da Indústria (CNI), com prazo de votação até o fim desta terça-feira (15).",
+   "A Emenda Constitucional nº 141/2026 estabelece a redução da carga de trabalho sem corte salarial. A primeira etapa começa em 16 de dezembro de 2026, baixando o limite de 44 para 42 horas semanais com dois dias de descanso. O teto definitivo de 40 horas semanais está previsto para vigorar em dezembro de 2027.",
+   "Para orientar a aplicação prática, o relator propôs que a jornada da primeira fase seja fixada em 8 horas e 24 minutos por dia dividida em cinco dias, caso não haja acordo coletivo diferente. O voto também valida escalas especiais para setores de funcionamento contínuo e prevê regras para empresas terceirizadas que prestam serviços ao poder público."
+  ],
+  "muda": [
+   "Carga horária semanal: cai de 44 para 42 horas já a partir de 16 de dezembro de 2026, com garantia de dois dias de descanso e salários mantidos.",
+   "Jornada diária padrão: sem negociação coletiva específica, o expediente passa a ser de 8 horas e 24 minutos diários em cinco dias de trabalho.",
+   "Escalas contínuas: setores com operação ininterrupta podem adotar regimes especiais compatíveis com o formato 5x2 via negociação coletiva, assegurando dias inteiros de folga.",
+   "Contratos públicos: terceirizados ganham direito ao segundo dia de descanso de imediato, com prazo de 180 dias para o poder público avaliar pedidos de reequilíbrio financeiro das prestadoras."
+  ],
+  "paraQuem": [
+   "Empresas do comércio, serviços e indústria que utilizam a escala 6x1",
+   "Empregadores com regimes de trabalho contínuo ou escalas especiais",
+   "Empresas prestadoras de serviços terceirizados para a administração pública"
+  ],
+  "quando": "Votação do STF aberta até as 23h59 de 15 de dezembro de 2026; início da primeira fase em 16 de dezembro de 2026 (42 horas) e segunda fase em dezembro de 2027 (40 horas).",
+  "fazer": [
+   "Acompanhar o resultado final do julgamento no STF para confirmar a manutenção imediata dos prazos.",
+   "Revisar com o setor de recursos humanos e o contador as escalas de trabalho e o controle de ponto para adequar à carga de 42 horas semanais.",
+   "Verificar acordos ou convenções coletivas do seu setor para identificar regras específicas sobre turnos e compensação de jornada."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-15"
+ },
+ "https://www.infomoney.com.br/mercados/tenda-preve-vendas-liquidas-entre-r595-bi-e-r645-bi-em-2027/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81801/cbs-empresas-poderao-usar-creditos-de-pis-e-cofins/": {
+  "falhas": 1
+ },
+ "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms": {
+  "falhas": 1
+ },
+ "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml": {
+  "falhas": 1
  }
 }

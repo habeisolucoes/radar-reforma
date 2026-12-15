@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T03:01:08.239Z",
+ "atualizado": "2026-12-15T12:57:08.851Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,12 +84,12 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 14
+   "n": 15
   },
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 11
+   "n": 10
   },
   {
    "tema": "Alíquota da CBS",
@@ -113,9 +113,9 @@
   }
  ],
  "fontes": {
-  "Receita Federal": "ok: 8 (reforma) / 9 (linha do tempo) de 45",
+  "Receita Federal": "ok: 9 (reforma) / 10 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 0 (reforma) / 1 (linha do tempo) de 15",
+  "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 13 (linha do tempo) de 20",
@@ -137,17 +137,57 @@
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "Contábeis": "ok: 12 (reforma) / 9 (linha do tempo) de 30",
+  "Contábeis": "ok: 12 (reforma) / 10 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "g1 Economia": "ok: 2 (reforma) / 3 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
-  "Metrópoles": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 4 redigidas, 0 descartadas (não são de empresa), 6 com erro, de 10 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Câmara: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "g1 Economia": "ok: 1 (reforma) / 3 (linha do tempo) de 100",
+  "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
+  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "InfoMoney": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | InfoMoney: The operation was aborted due to timeout | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Portal Contábeis: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
  "total": 112,
  "itens": [
+  {
+   "id": "20261215-escala-6x1-stf-tem-4-votos-a-favor-da-transicao-ao",
+   "titulo": "Escala 6x1: STF tem 4 votos a favor da transição ao 5x2",
+   "data": "2026-12-15",
+   "hora": "09:45",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81797/escala-6x1-stf-tem-4-votos-a-favor-da-transicao-ao-5x2/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Segundo o Portal Contábeis, o Supremo Tribunal Federal (STF) formou placar de 4 a 0 para manter o início da transição da jornada de trabalho do modelo 6x1 para o 5x2 a partir desta quarta-feira (16). O julgamento no plenário virtual analisa pedidos de entidades empresariais para adiar a mudança trazida pela Emenda Constitucional nº 141/2026.",
+    "explicacao": [
+     "O relator Flávio Dino votou contra o adiamento geral do cronograma e foi acompanhado pelos ministros Alexandre de Moraes, Cármen Lúcia e Gilmar Mendes. O julgamento analisa ações movidas pela Confederação Nacional do Comércio (CNC) e pela Confederação Nacional da Indústria (CNI), com prazo de votação até o fim desta terça-feira (15).",
+     "A Emenda Constitucional nº 141/2026 estabelece a redução da carga de trabalho sem corte salarial. A primeira etapa começa em 16 de dezembro de 2026, baixando o limite de 44 para 42 horas semanais com dois dias de descanso. O teto definitivo de 40 horas semanais está previsto para vigorar em dezembro de 2027.",
+     "Para orientar a aplicação prática, o relator propôs que a jornada da primeira fase seja fixada em 8 horas e 24 minutos por dia dividida em cinco dias, caso não haja acordo coletivo diferente. O voto também valida escalas especiais para setores de funcionamento contínuo e prevê regras para empresas terceirizadas que prestam serviços ao poder público."
+    ],
+    "muda": [
+     "Carga horária semanal: cai de 44 para 42 horas já a partir de 16 de dezembro de 2026, com garantia de dois dias de descanso e salários mantidos.",
+     "Jornada diária padrão: sem negociação coletiva específica, o expediente passa a ser de 8 horas e 24 minutos diários em cinco dias de trabalho.",
+     "Escalas contínuas: setores com operação ininterrupta podem adotar regimes especiais compatíveis com o formato 5x2 via negociação coletiva, assegurando dias inteiros de folga.",
+     "Contratos públicos: terceirizados ganham direito ao segundo dia de descanso de imediato, com prazo de 180 dias para o poder público avaliar pedidos de reequilíbrio financeiro das prestadoras."
+    ],
+    "paraQuem": [
+     "Empresas do comércio, serviços e indústria que utilizam a escala 6x1",
+     "Empregadores com regimes de trabalho contínuo ou escalas especiais",
+     "Empresas prestadoras de serviços terceirizados para a administração pública"
+    ],
+    "quando": "Votação do STF aberta até as 23h59 de 15 de dezembro de 2026; início da primeira fase em 16 de dezembro de 2026 (42 horas) e segunda fase em dezembro de 2027 (40 horas).",
+    "fazer": [
+     "Acompanhar o resultado final do julgamento no STF para confirmar a manutenção imediata dos prazos.",
+     "Revisar com o setor de recursos humanos e o contador as escalas de trabalho e o controle de ponto para adequar à carga de 42 horas semanais.",
+     "Verificar acordos ou convenções coletivas do seu setor para identificar regras específicas sobre turnos e compensação de jornada."
+    ]
+   }
+  },
   {
    "id": "20261214-com-voto-de-gilmar-stf-tem-4-a-0-para-manter-inicio-da-5x2",
    "titulo": "Com voto de Gilmar, STF tem 4 a 0 para manter início da 5x2 na 4ª (16/12)",
@@ -678,43 +718,6 @@
     "fazer": [
      "Migrar eventuais testes pendentes para o Ambiente de Produção Restrita - Piloto disponibilizado pela Receita Federal.",
      "Consultar o fornecedor do software de gestão ou emissor fiscal para verificar se as rotinas de adaptação à CBS foram direcionadas ao ambiente piloto correto."
-    ]
-   }
-  },
-  {
-   "id": "20261214-reforma-tributaria-receita-federal-e-comite-gestor-do-ibs",
-   "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
-   "data": "2026-12-14",
-   "hora": "08:34",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "credito": "Fonte: Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária",
-    "Nota fiscal"
-   ],
-   "exp": {
-    "resumo": "A Receita Federal informou que publicou, junto ao Comitê Gestor do IBS, o Ato Conjunto nº 12/2026 para consolidar as regras de 18 documentos fiscais eletrônicos no país. O texto regulamenta a emissão no âmbito da Reforma Tributária sem modificar alíquotas, bases de cálculo ou regimes de cobrança.",
-    "explicacao": [
-     "De acordo com a Receita Federal, o normativo reúne exigências relativas ao Imposto sobre Bens e Serviços (IBS) e à Contribuição sobre Bens e Serviços (CBS). A lista inclui modelos usados na rotina dos negócios, como a Nota Fiscal Eletrônica (NF-e), a Nota Fiscal de Consumidor Eletrônica (NFC-e), a Nota Fiscal de Serviços Eletrônica (NFS-e) e o Conhecimento de Transporte Eletrônico (CT-e).",
-     "A publicação define as situações de emissão, os responsáveis e os registros de eventos fiscais, como ajustes e confirmações de entrega. Esses dados servirão de base para a futura apuração assistida dos tributos, na qual o próprio sistema tributário disponibiliza o cálculo prévio aos contribuintes.",
-     "O fisco esclareceu que as empresas e fornecedores de software não precisam reiniciar os projetos de informática já em andamento. Além disso, foi fixada uma etapa de adaptação: para nove tipos de documentos, os novos prazos padronizados de cancelamento só produzirão efeitos a partir de 2028."
-    ],
-    "muda": [
-     "Regras unificadas: procedimentos para 18 modelos fiscais eletrônicos passam a seguir um regulamento único nacional, reduzindo diferenças regionais.",
-     "Prazos de cancelamento: regras e limites unificados para cancelar nove modelos de documentos só passam a vigorar a partir de 1º de janeiro de 2028.",
-     "Sistemas de gestão: o trabalho técnico e as integrações já realizados pelas empresas e desenvolvedores continuam aproveitados, sem descarte do histórico."
-    ],
-    "paraQuem": [
-     "Empresas de comércio, indústria, serviços e logística emissoras de documentos fiscais",
-     "Empresas desenvolvedoras de sistemas emissores e de gestão integrada"
-    ],
-    "quando": "Ato assinado em 9 de dezembro de 2026 e divulgado no dia 14. Prazos uniformizados de cancelamento para nove modelos começam em 1º de janeiro de 2028.",
-    "fazer": [
-     "Verificar com a empresa responsável pelo sistema de emissão fiscal se o cronograma de atualização contempla os 18 documentos regulamentados.",
-     "Alinhar com a contabilidade as rotinas de registro de eventos fiscais e cancelamento que serão adotadas nas operações do negócio."
     ]
    }
   },
@@ -4296,6 +4299,93 @@
  ],
  "pendentes": [
   {
+   "titulo": "Tenda prevê vendas líquidas entre R$5,95 bi e R$6,45 bi em 2027",
+   "data": "2026-12-15",
+   "hora": "09:36",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "link": "https://www.infomoney.com.br/mercados/tenda-preve-vendas-liquidas-entre-r595-bi-e-r645-bi-em-2027/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Escala 6x1"
+   ]
+  },
+  {
+   "titulo": "Itaú BBA rebaixa Natura (NATU3) para venda e corta preço-alvo de R$ 10 para R$ 3,80",
+   "data": "2026-12-15",
+   "hora": "09:35",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "link": "https://www.infomoney.com.br/mercados/itau-bba-rebaixa-natura-natu3-para-venda-e-corta-preco-alvo-de-r-10-para-r-380-desempenho-acoes/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Reforma Tributária: ato reúne regras de 18 documentos fiscais",
+   "data": "2026-12-15",
+   "hora": "09:30",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81800/reforma-tributaria-ato-reune-regras-de-18-documentos-fiscais/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "CBS: empresas poderão usar créditos de PIS e Cofins",
+   "data": "2026-12-15",
+   "hora": "09:15",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81801/cbs-empresas-poderao-usar-creditos-de-pis-e-cofins/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
+   "data": "2026-12-15",
+   "hora": "08:52",
+   "fonte": "Agência Câmara",
+   "tipo": "oficial",
+   "link": "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Governo define correção pelo IPCA de valores da reforma tributária",
+   "data": "2026-12-15",
+   "hora": "08:10",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "link": "https://www.poder360.com.br/reforma-tributaria-2027/governo-define-correcao-pelo-ipca-de-valores-da-reforma-tributaria/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Julgamento no STF sobre prazo para implementação da escala 5x2 termina nesta terça-feira; placar é de 5x0 por início na quarta",
+   "data": "2026-12-15",
+   "hora": "00:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
    "titulo": "Pode me ligar às 4h da manhã todos os dias, diz Skaf a Lula",
    "data": "2026-12-14",
    "hora": "22:27",
@@ -4306,18 +4396,6 @@
    "tags": [
     "Escala 6x1",
     "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
-   "data": "2026-12-14",
-   "hora": "15:41",
-   "fonte": "Agência Câmara",
-   "tipo": "oficial",
-   "link": "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
    ]
   },
   {
@@ -4356,18 +4434,6 @@
    "tags": [
     "Escala 6x1",
     "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Dino vota para manter início da escala 5x2 nesta quarta",
-   "data": "2026-12-14",
-   "hora": "10:20",
-   "fonte": "Agência Brasil",
-   "tipo": "oficial",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-vota-para%20manter-inicio-da-escala-5x2-nesta-quarta",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1"
    ]
   },
   {
@@ -4442,6 +4508,19 @@
    "tags": [
     "Reforma Tributária"
    ]
+  },
+  {
+   "titulo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
+   "data": "2026-12-14",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
+   "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Nota fiscal"
+   ]
   }
  ],
  "descartados": [
@@ -4462,6 +4541,14 @@
   "20261209-audio-reforma-tributaria-vai-ao-plenario-cbs-de-105-a": "20261209-reforma-tributaria-senado-aprova-cbs-de-105-para"
  },
  "arquivo": {
+  "20261214-reforma-tributaria-receita-federal-e-comite-gestor-do-ibs": {
+   "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
+   "data": "2026-12-14",
+   "hora": "08:34",
+   "fonte": "Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+   "editoria": "Reforma Tributária"
+  },
   "20261212-como-pagar-prestadores-pj-nota-fiscal-impostos-e": {
    "titulo": "Como pagar prestadores PJ: nota fiscal, impostos e prazos",
    "data": "2026-12-12",
