@@ -2729,5 +2729,11 @@
    "Se aparecer a rejeição 375 ou 679, não tente de novo do mesmo jeito: confira o caso com o seu contador.",
    "Converse com o contador sobre como atender quem já recebeu a NFC-e e pede outra nota."
   ]
+ },
+ "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cni-preve-enfraquecimento-da-industria-da-transformacao-pelo-3o-ano-seguido/": {
+  "falhas": 1
+ },
+ "https://www.infomoney.com.br/mercados/itau-bba-rebaixa-natura-natu3-para-venda-e-corta-preco-alvo-de-r-10-para-r-380-desempenho-acoes/": {
+  "falhas": 1
  }
 }
