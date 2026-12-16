@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T13:15:38.643Z",
+ "atualizado": "2026-12-16T21:54:22.532Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,7 +84,7 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 18
+   "n": 22
   },
   {
    "tema": "CBS e IBS",
@@ -118,36 +118,224 @@
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
-  "Comitê Gestor do IBS": "ok: 20 (reforma) / 14 (linha do tempo) de 20",
+  "Comitê Gestor do IBS": "ok: 20 (reforma) / 15 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
-  "Ministério da Fazenda": "ok: 7 (reforma) / 2 (linha do tempo) de 30",
+  "Ministério da Fazenda": "ok: 8 (reforma) / 1 (linha do tempo) de 30",
   "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
-  "Agência Sebrae": "ok: 2 (reforma) / 6 (linha do tempo) de 10",
-  "Agência Brasil": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
+  "Agência Sebrae": "ok: 1 (reforma) / 5 (linha do tempo) de 10",
+  "Agência Brasil": "ok: 0 (reforma) / 4 (linha do tempo) de 10",
   "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
-  "Banco Central (notas)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 21",
+  "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
+  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 22",
   "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "CFC": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "Agência Brasil (justiça)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "Contábeis": "ok: 8 (reforma) / 6 (linha do tempo) de 30",
-  "Agência Brasil (últimas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "g1 Economia": "ok: 2 (reforma) / 11 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 2 (linha do tempo) de 60",
-  "Metrópoles": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
+  "Agência Brasil (justiça)": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
+  "Contábeis": "ok: 7 (reforma) / 7 (linha do tempo) de 30",
+  "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "g1 Economia": "ok: 2 (reforma) / 12 (linha do tempo) de 100",
+  "Poder360": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
+  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | g1: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | Portal Contábeis: texto da fonte curto demais | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Câmara: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 119,
+ "total": 123,
  "itens": [
+  {
+   "id": "20261216-incertezas-sobre-fim-da-61-podem-adiar-investimentos-diz",
+   "titulo": "Incertezas sobre fim da 6×1 podem adiar investimentos, diz CBIC",
+   "data": "2026-12-16",
+   "hora": "17:51",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/incertezas-sobre-fim-da-6x1-podem-adiar-investimentos-diz-cbic/",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "De acordo com a CNN Brasil, a transição da jornada 6x1 para a escala 5x2 gera apreensão no setor da construção civil devido a dúvidas regulatórias. Representantes do setor alertam que a falta de clareza nas regras pode levar ao adiamento de aportes financeiros a partir de janeiro.",
+    "explicacao": [
+     "A Câmara Brasileira da Indústria da Construção (CBIC) manifestou preocupação com a rapidez na aplicação do novo formato de trabalho e com pontos da regulamentação que continuam indefinidos. Um dos exemplos apontados é o critério para aplicar descontos no salário de funcionários em casos de faltas sem justificativa, comparado ao padrão anterior da Consolidação das Leis do Trabalho (CLT).",
+     "Para tentar mitigar as dúvidas dos empregadores, a entidade produziu um material de orientação e mantém conversas com a Justiça e com o Ministério do Trabalho. A velocidade das exigências é vista como o maior obstáculo, sobretudo pela falta de análises aprofundadas sobre o efeito prático em cada segmento econômico.",
+     "Projeções da própria entidade indicam que a adequação para a jornada de 40 horas semanais demandará 300 mil novos operários, em um momento de escassez de pessoal. O setor calcula que os custos de mão de obra subirão 10%, o que também pode desacelerar obras públicas de saneamento e a entrega de unidades habitacionais populares."
+    ],
+    "muda": [
+     "Custos de mão de obra: estimativa de elevação em cerca de 10% nas despesas operacionais.",
+     "Contratações adicionais: necessidade de ampliar equipes para suprir as horas não trabalhadas na nova escala.",
+     "Regras de faltas: indefinição sobre como proceder com descontos salariais em ausências não justificadas."
+    ],
+    "paraQuem": [
+     "Empresas e empreiteiras da construção civil",
+     "Construtoras participantes de programas habitacionais",
+     "Empresas executoras de obras de saneamento básico"
+    ],
+    "quando": "Efeitos e possíveis revisões de investimentos apontados a partir de janeiro",
+    "fazer": [
+     "Acompanhar as orientações e cartilhas divulgadas pelas entidades de classe do setor da construção.",
+     "Consultar o setor de recursos humanos ou o contador para verificar o enquadramento das faltas e escalas vigentes.",
+     "Reavaliar o cronograma de obras e o orçamento operacional prevendo a necessidade de mão de obra extra."
+    ]
+   }
+  },
+  {
+   "id": "20261216-fim-da-escala-6-x-1-leva-varejo-a-rever-horarios-e",
+   "titulo": "Fim da escala 6 X 1 leva varejo a rever horários e custos",
+   "data": "2026-12-16",
+   "hora": "15:21",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "credito": "Fonte: Poder360",
+   "link": "https://www.poder360.com.br/poder-economia/fim-da-escala-6-x-1-leva-varejo-a-rever-horarios-e-custos/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "Segundo o portal Poder360, a primeira fase do fim da jornada de trabalho 6x1 entrou em vigor nesta quarta-feira (16/12/2026), estabelecendo o limite máximo de 42 horas semanais sem redução de salário. O cronograma de transição foi mantido pelo Supremo Tribunal Federal (STF) após pedidos do setor de comércio para adiar a mudança.",
+    "explicacao": [
+     "A alteração nas regras trabalhistas decorre da Emenda Constitucional 141, aprovada pelo Congresso Nacional. Com a nova norma, o trabalhador passa a ter direito a dois dias de descanso semanal remunerado, sendo que um deles deve ser concedido preferencialmente aos domingos.",
+     "O STF autorizou que as empresas distribuam as 42 horas de trabalho em cinco dias na semana, com expediente de 8 horas e 24 minutos por dia, mesmo que não haja convenção coletiva aprovada. O tribunal concedeu 90 dias para empregadores e sindicatos renegociarem cláusulas de acordos coletivos, mas essa negociação não adia a aplicação das regras.",
+     "O levantamento aponta que o varejo tem reorganizado turnos, avaliado encurtar horários de funcionamento e estudado repasse de custos aos preços finais. Como os salários permanecem iguais para menos horas trabalhadas, o custo da hora do empregado subiu 4,8% nesta primeira fase."
+    ],
+    "muda": [
+     "Carga de trabalho máxima semanal cai de 44 para 42 horas sem corte no salário dos funcionários.",
+     "Descanso remunerado sobe para dois dias por semana, com um deles concedido preferencialmente aos domingos.",
+     "Empresas podem organizar turnos de 8 horas e 24 minutos diários em 5 dias de trabalho sem exigir acordo coletivo prévio.",
+     "Custo da hora trabalhada tem elevação imediata de 4,8% para quem cumpria 44 horas semanais."
+    ],
+    "paraQuem": [
+     "Empresas do comércio e varejo",
+     "Prestadores de serviços com atendimento aos finais de semana",
+     "Empregadores que utilizavam a escala de trabalho 6x1"
+    ],
+    "quando": "Primeira fase em vigor desde 16 de dezembro de 2026; prazo de 90 dias para renegociação coletiva; segunda etapa (40 horas semanais) em 16 de dezembro de 2027.",
+    "fazer": [
+     "Reorganizar as escalas de folga e os turnos da equipe para cumprir o limite de 42 horas semanais e os dois dias de descanso.",
+     "Calcular o impacto financeiro do aumento da hora trabalhada nos custos do negócio e ajustar os horários de atendimento, se necessário.",
+     "Consultar o contador ou assessoria trabalhista para formalizar a nova distribuição de horários e acompanhar as regras do sindicato da categoria."
+    ]
+   }
+  },
+  {
+   "id": "20261216-fim-da-escala-6x1-ministro-do-trabalho-diz-que-seria",
+   "titulo": "Fim da escala 6x1: ministro do Trabalho diz que seria 'mesquinharia' empresa reduzir vale alimentação ou refeição",
+   "data": "2026-12-16",
+   "hora": "11:06",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/16/fim-da-escala-6x1-ministro-do-trabalho-diz-que-seria-mesquinharia-empresa-reduzir-vale-alimentacao-ou-refeicao.ghtml",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Segundo o g1, o ministro do Trabalho, Luiz Marinho, declarou que as empresas não deveriam reduzir os valores de vale-alimentação ou vale-refeição com o fim da escala 6 por 1. A mudança na jornada entrou em vigor nesta quarta-feira (16).",
+    "explicacao": [
+     "O ministro do Trabalho se manifestou sobre a possibilidade de empregadores cortarem benefícios de alimentação após a redução dos dias trabalhados no mês. Marinho classificou a eventual diminuição dos valores como uma atitude inadequada.",
+     "De acordo com o ministro, o vale-alimentação tem finalidade mensal e não teria razão para ser alterado. No caso do vale-refeição, ele apontou que mudanças seriam discutíveis devido ao menor número de dias presenciais, mas isso exigiria rediscutir termos em acordos coletivos.",
+     "Marinho também lembrou que tais benefícios estão fixados em negociações trabalhistas anteriores e trazem deduções no Imposto de Renda para as próprias empresas, recomendando que os empregadores não façam alterações nas concessões atuais."
+    ],
+    "muda": [
+     "Vale-alimentação: o posicionamento oficial é de que o valor mensal não deve ser reduzido por conta da nova escala.",
+     "Vale-refeição: cortes proporcionais aos dias úteis só podem ocorrer se houver nova previsão em acordo coletivo.",
+     "Contratos e acordos coletivos: benefícios pactuados anteriormente continuam valendo e exigem renegociação formal para serem alterados."
+    ],
+    "paraQuem": [
+     "Empresas que utilizavam a escala de trabalho 6 por 1",
+     "Empregadores que concedem vale-alimentação ou vale-refeição a seus funcionários"
+    ],
+    "quando": "Em vigor a partir de 16 de dezembro de 2026",
+    "fazer": [
+     "Checar as regras e cláusulas do acordo ou convenção coletiva vigente antes de mexer nos benefícios da equipe.",
+     "Consultar o contador ou a assessoria jurídica trabalhista para avaliar as regras de dedução no Imposto de Renda relativas aos vales."
+    ]
+   }
+  },
+  {
+   "id": "20261216-5x2-ministerio-do-trabalho-diz-que-46-dos-acordos-estao",
+   "titulo": "5x2: ministério do Trabalho diz que 46% dos acordos estão fora das regras",
+   "data": "2026-12-16",
+   "hora": "11:05",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/brasil/5x2-ministerio-do-trabalho-diz-que-46-dos-acordos-estao-fora-das-regras",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Segundo o Metrópoles, um levantamento do Ministério do Trabalho e Emprego (MTE) apontou que 46,4% dos acordos e convenções coletivas vigentes no país não atendem às novas diretrizes de jornada. O diagnóstico foi divulgado após a entrada em vigor das regras que determinam o fim da escala 6x1, nesta quarta-feira (16/12).",
+    "explicacao": [
+     "O ministério analisou 37.405 instrumentos coletivos em vigor no Brasil. Desse montante, 17.365 apresentam cláusulas consideradas em desacordo com a Emenda Constitucional recém-implementada, enquanto 20.040 estão em conformidade.",
+     "Para apontar as inconformidades, a pasta avaliou pontos específicos dos contratos. Ficaram fora do padrão os documentos que trazem jornadas comuns acima de 42 horas semanais, escalas com apenas uma folga por semana (como 6x1 e 5x1) ou pisos salariais atrelados a regimes de 44 horas semanais ou 220 horas mensais.",
+     "Também foram apontadas irregularidades nas cláusulas que autorizam o cálculo de horas extras apenas após a 44ª hora semanal ou que fixam esse limite antigo como referência de jornada."
+    ],
+    "muda": [
+     "Escalas de trabalho: formatos com apenas um dia de descanso semanal, como 6x1 e 5x1, deixam de ser aceitos pelas novas diretrizes constitucionais.",
+     "Teto de horas semanais: previsões contratuais que fixam a jornada normal acima de 42 horas passam a ser consideradas incompatíveis.",
+     "Cálculo de hora extra: limites que previam pagamento adicional apenas após 44 horas semanais deixam de valer no modelo atual."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes com empregados contratados via CLT",
+     "Empregadores cujas categorias possuem acordos ou convenções coletivas ainda baseados no regime 6x1 ou em 44 horas semanais"
+    ],
+    "quando": "Regras vigentes a partir de 16 de dezembro de 2026",
+    "fazer": [
+     "Verificar com a contabilidade ou assessoria jurídica se a convenção coletiva da sua categoria já foi ajustada à nova emenda.",
+     "Revisar os turnos e a escala dos funcionários para garantir cumprimento do limite máximo de 42 horas semanais e das folgas obrigatórias."
+    ]
+   }
+  },
+  {
+   "id": "20261216-stf-conclui-julgamento-sobre-escala-5x2-com-flexibilizacao",
+   "titulo": "STF conclui julgamento sobre escala 5x2 com flexibilização de regra",
+   "data": "2026-12-16",
+   "hora": "10:29",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-conclui-julgamento-sobre-escala-5x2-com-flexibilizacao-de-regra",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "A Agência Brasil informou que o Supremo Tribunal Federal (STF) confirmou a vigência imediata da escala de trabalho 5x2 a partir desta quarta-feira (16). Por maioria de votos, o tribunal rejeitou adiar a medida e permitiu flexibilizar a distribuição da carga horária durante a fase de transição.",
+    "explicacao": [
+     "O julgamento no plenário virtual analisou ações apresentadas por confederações empresariais que pediam mais prazo para a adequação das empresas à Emenda Constitucional 141/2026. Prevaleceu o voto do relator, ministro Flávio Dino, estabelecendo que o novo formato entra em vigor sem novos adiamentos.",
+     "Para viabilizar a transição de um ano, em que a jornada semanal máxima fica estipulada em 42 horas antes de cair para 40 horas, a corte autorizou uma flexibilização. As empresas poderão diluir as duas horas semanais excedentes ao longo dos cinco dias de expediente, permitindo jornadas diárias de até 8 horas e 24 minutos sem o acréscimo de horas extras.",
+     "A decisão também encurtou de um ano para seis meses o período para reequilíbrio financeiro de contratos do setor privado com a administração pública. Além disso, o tribunal fez um apelo ao Congresso Nacional para criar regras específicas voltadas a pequenos e médios negócios."
+    ],
+    "muda": [
+     "Adoção da escala 5x2: as empresas devem adotar a rotina de cinco dias de trabalho por dois de descanso semanal.",
+     "Jornada diária na transição: passa a ser permitido estabelecer expediente diário de até 8 horas e 24 minutos nos cinco dias trabalhados, sem gerar pagamento de hora extra durante o primeiro ano de transição (42 horas semanais).",
+     "Contratos públicos: cai para seis meses o prazo para pedir a recomposição do equilíbrio econômico-financeiro em contratos de prestação de serviços com o setor público."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes com empregados contratados sob a jornada semanal padrão",
+     "Prestadores de serviços e fornecedores com contratos vigentes com o Poder Público"
+    ],
+    "quando": "Em vigor a partir de 16 de dezembro de 2026; prazo de transição para 42 horas semanais dura um ano.",
+    "fazer": [
+     "Ajustar as escalas e folhas de ponto para o limite de cinco dias trabalhados por semana com até dois dias de folga.",
+     "Verificar com a contabilidade a aplicação da jornada diária de até 8h24 para fechar as 42 horas semanais sem incidência de horas extras.",
+     "Solicitar a readequação dos custos de mão de obra em contratos administrativos com órgãos públicos dentro do novo limite de seis meses."
+    ]
+   }
+  },
   {
    "id": "20261216-fim-da-escala-61-pode-elevar-em-62-a-folha-de-pagamento-do",
    "titulo": "Fim da escala 6×1 pode elevar em 6,2% a folha de pagamento do agro, diz FGV",
@@ -221,46 +409,6 @@
      "Analisar a capacidade de pagamento e a real necessidade de crédito antes de contratar um financiamento.",
      "Procurar uma instituição financeira conveniada ou os canais oficiais do Sebrae para checar a disponibilidade do aval pelo Fampe.",
      "Consultar seu contador para alinhar o planejamento financeiro e avaliar o impacto das parcelas no fluxo de caixa."
-    ]
-   }
-  },
-  {
-   "id": "20261216-toffoli-nega-pedido-para-adiar-nova-etapa-da-reforma",
-   "titulo": "Toffoli nega pedido para adiar nova etapa da reforma tributária",
-   "data": "2026-12-16",
-   "hora": "08:35",
-   "fonte": "Metrópoles",
-   "tipo": "portal",
-   "credito": "Fonte: Metrópoles",
-   "link": "https://www.metropoles.com/colunas/manoela-alcantara/toffoli-nega-pedido-para-adiar-nova-etapa-da-reforma-tributaria",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "exp": {
-    "resumo": "Segundo o Metrópoles, o ministro Dias Toffoli, do Supremo Tribunal Federal (STF), negou a solicitação de entidades empresariais para postergar a nova etapa da reforma tributária. Com a decisão, continua mantido o início da cobrança da Contribuição sobre Bens e Serviços (CBS) para 1º de janeiro de 2027. O posicionamento individual ainda será submetido à análise dos outros ministros no plenário virtual.",
-    "explicacao": [
-     "Entidades ligadas à agricultura, comércio, transporte e serviços haviam ingressado com ações no STF pedindo o adiamento da transição. O grupo argumentava que falhas operacionais, carência de prazos para adaptação e lacunas na regulamentação poderiam travar créditos tributários e prejudicar o capital de giro das empresas.",
-     "Ao analisar o caso, o magistrado considerou que as preocupações apresentadas não justificam uma medida de urgência. Ele enfatizou que o novo formato foi debatido amplamente e que paralisar o processo traria desequilíbrio à substituição planejada pelo Congresso Nacional.",
-     "Para o exercício de 2027, o Senado estabeleceu a alíquota da CBS em 10,5%, valor que unifica e substitui o PIS e a Cofins. Em paralelo, a transição do Imposto sobre Bens e Serviços (IBS) terá percentuais de 0,05% para os estados e 0,05% para os municípios."
-    ],
-    "muda": [
-     "Cronograma mantido: o início oficial da nova fase de transição fiscal segue marcado para 1º de janeiro de 2027.",
-     "CBS: entra em vigor para substituir o PIS e a Cofins com uma cobrança de 10,5% no primeiro exercício.",
-     "IBS: passa a ser cobrado à proporção inicial de 0,05% estadual e 0,05% municipal.",
-     "Rotinas fiscais: as empresas precisarão manter o plano de ajuste para emissão de notas fiscais e aproveitamento de créditos com base nas diretrizes federais já em andamento."
-    ],
-    "paraQuem": [
-     "Empresas do comércio e serviços",
-     "Transportadores de cargas e passageiros",
-     "Produtores rurais e cooperativas do agronegócio",
-     "Indústrias em geral"
-    ],
-    "quando": "1º de janeiro de 2027",
-    "fazer": [
-     "Acompanhar com a assessoria contábil as publicações e testes operacionais dos órgãos fiscais para 2027.",
-     "Planejar a atualização de sistemas de faturamento e fluxo de caixa junto aos fornecedores de software.",
-     "Monitorar a validação do tema no plenário virtual do STF para eventuais alterações jurídicas."
     ]
    }
   },
@@ -4574,16 +4722,303 @@
  ],
  "pendentes": [
   {
-   "titulo": "Ministério do Trabalho diz que 46% das convenções e acordos coletivos estão incompatíveis com fim da escala 6x1",
+   "titulo": "Contratação PJ sazonal exige gestão organizada",
    "data": "2026-12-16",
-   "hora": "09:53",
-   "fonte": "g1",
+   "hora": "18:00",
+   "fonte": "Portal Contábeis",
    "tipo": "portal",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/16/ministerio-do-trabalho-diz-que-46percent-das-convencoes-e-acordos-coletivos-estao-incompativeis-com-fim-da-escala-6-por-1.ghtml",
+   "link": "https://www.contabeis.com.br/noticias/81831/contratacao-pj-sazonal-exige-gestao-organizada/",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "Escala 5 X 2 faz comércio cortar horário de funcionamento",
+   "data": "2026-12-16",
+   "hora": "18:00",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "link": "https://www.poder360.com.br/poder-economia/escala-5x2-faz-comercio-cortar-horario-de-funcionamento/",
    "editoria": "Escala 6x1",
    "tags": [
     "Escala 6x1",
     "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Secretário da Receita Federal diz que o governo vai ajudar quem não estiver preparado para reforma tributária",
+   "data": "2026-12-16",
+   "hora": "16:48",
+   "fonte": "Agência Câmara",
+   "tipo": "oficial",
+   "link": "https://www.camara.leg.br/noticias/1330418-secretario-da-receita-federal-diz-que-o-governo-vai-ajudar-quem-nao-estiver-preparado-para-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Toffoli marca para dia 17 o julgamento sobre cronograma da reforma tributária",
+   "data": "2026-12-16",
+   "hora": "16:48",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "link": "https://www.infomoney.com.br/politica/toffoli-marca-para-dia-17-o-julgamento-sobre-cronograma-da-reforma-tributaria/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Sebrae atinge nota recorde de imagem junto à sociedade brasileira em 2026",
+   "data": "2026-12-16",
+   "hora": "16:37",
+   "fonte": "Agência Sebrae",
+   "tipo": "oficial",
+   "link": "https://agenciasebrae.com.br/cultura-empreendedora/sebrae-atinge-nota-recorde-de-imagem-junto-a-sociedade-brasileira-em-2026/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ]
+  },
+  {
+   "titulo": "Luiz Marinho critica resistência empresarial à redução da jornada",
+   "data": "2026-12-16",
+   "hora": "14:49",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Escala 5x2 pressiona custos e operação de franquias",
+   "data": "2026-12-16",
+   "hora": "14:30",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81849/escala-5x2-pressiona-custos-e-operacao-de-franquias/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Domésticos: prazo para atualizar jornada no eSocial",
+   "data": "2026-12-16",
+   "hora": "14:15",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81850/domesticos-prazo-para-atualizar-jornada-no-esocial/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Empresas que anteciparam 5×2 testam modelos dinâmicos e recebem primeiros retornos",
+   "data": "2026-12-16",
+   "hora": "13:53",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "link": "https://www.infomoney.com.br/business/empresas-que-anteciparam-5x2-testam-modelos-dinamicos-e-recebem-primeiros-retornos/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Marinho rebate entidades e minimiza impacto da 5X2 no comércio: \"Chiadeira\"",
+   "data": "2026-12-16",
+   "hora": "12:13",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "link": "https://www.metropoles.com/brasil/marinho-rebate-entidades-e-minimiza-impacto-da-5x2-no-comercio-chiadeira",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "DeRE: o que significam os zeros no retorno do fechamento",
+   "data": "2026-12-16",
+   "hora": "12:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81847/dere-o-que-significam-os-zeros-no-retorno-do-fechamento/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Reforma tributária vira dor de cabeça para Localiza e saneamento, mas favorece Rumo",
+   "data": "2026-12-16",
+   "hora": "12:00",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "link": "https://www.infomoney.com.br/mercados/reforma-tributaria-vira-dor-de-cabeca-para-localiza-e-saneamento-mas-favorece-rumo/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Lulinha diz que Eustáquio pediu Pix e usou invasão para fins eleitorais",
+   "data": "2026-12-16",
+   "hora": "11:44",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "link": "https://www.metropoles.com/colunas/mirelle-pinheiro/lulinha-diz-que-eustaquio-pediu-pix-e-usou-invasao-para-fins-eleitorais",
+   "editoria": "Pix e pagamentos",
+   "tags": [
+    "Pix e pagamentos"
+   ]
+  },
+  {
+   "titulo": "Marinho avalia propor 3ª liberação de saldo retido do FGTS",
+   "data": "2026-12-16",
+   "hora": "11:41",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "link": "https://www.poder360.com.br/poder-governo/marinho-avalia-propor-3a-liberacao-de-saldo-retido-do-fgts/",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Marinho diz que empresas não devem reduzir vale-alimentação com escala 5x2",
+   "data": "2026-12-16",
+   "hora": "11:39",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "link": "https://www.metropoles.com/brasil/marinho-diz-que-empresas-nao-devem-reduzir-vale-alimentacao-com-escala-5x2",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ]
+  },
+  {
+   "titulo": "Duda celebra fim da escala 6x1: \"Não foi presente nem favor de ninguém\"",
+   "data": "2026-12-16",
+   "hora": "11:37",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "link": "https://www.metropoles.com/minas-gerais/duda-celebra-fim-da-escala-6x1-nao-foi-presente-nem-favor-de-ninguem",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Fenacon orienta negociação sobre jornada de trabalho 5x2",
+   "data": "2026-12-16",
+   "hora": "11:30",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81851/fenacon-orienta-negociacao-sobre-jornada-de-trabalho-5x2/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Redução da jornada deve gerar desemprego e rotatividade, diz economista",
+   "data": "2026-12-16",
+   "hora": "11:27",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/reducao-da-jornada-deve-gerar-desemprego-e-rotatividade-diz-economista/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Toffoli nega liminar para adiar implementação de reforma tributária",
+   "data": "2026-12-16",
+   "hora": "11:18",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Ministério do Trabalho lança site com orientações sobre o fim da escala 6x1",
+   "data": "2026-12-16",
+   "hora": "11:05",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "link": "https://www.metropoles.com/brasil/ministerio-trabalho-lanca-site-orientacoes-sobre-fim-escala-6x1",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "BC comunica ocorrência em entidade pública",
+   "data": "2026-12-16",
+   "hora": "11:02",
+   "fonte": "Banco Central",
+   "tipo": "oficial",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21362/nota",
+   "editoria": "Pix e pagamentos",
+   "tags": [
+    "Pix e pagamentos"
+   ]
+  },
+  {
+   "titulo": "Ao vivo: Câmara analisa aumentar faturamento do MEI para R$ 140 mil ao ano",
+   "data": "2026-12-16",
+   "hora": "11:00",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "link": "https://www.poder360.com.br/poder-congresso/ao-vivo-camara-analisa-aumentar-faturamento-do-mei-para-r-140-mil-ao-ano/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ]
+  },
+  {
+   "titulo": "Governo lança plataforma para orientar empresas e trabalhadores sobre transição da 6x1 para 5x2",
+   "data": "2026-12-16",
+   "hora": "10:33",
+   "fonte": "g1",
+   "tipo": "portal",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/governo-lanca-plataforma-para-orientar-transicao-da-6x1-para-5x2.ghtml",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Receita Federal migra serviços digitais do MEI e desativará aplicativo da categoria",
+   "data": "2026-12-16",
+   "hora": "10:15",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81841/receita-federal-migra-servicos-digitais-do-mei-e-desativara-aplicativo-da-categoria/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples",
+    "Pix e pagamentos"
    ]
   },
   {
@@ -4774,6 +5209,30 @@
    "tags": [
     "Escala 6x1",
     "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+   "data": "2026-12-16",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
+   "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Portal Tributação sobre o Consumo ficará indisponível até 31/12, mas acesso ao sistema de opção pelo regime regular permanece disponível",
+   "data": "2026-12-16",
+   "hora": "",
+   "fonte": "Ministério da Fazenda",
+   "tipo": "oficial",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/portal-tributacao-sobre-o-consumo-ficara-indisponivel-ate-31-12-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
    ]
   },
   {
@@ -5099,31 +5558,6 @@
    ]
   },
   {
-   "titulo": "STF conclui julgamento sobre a implementação da escala 5x2; transição para a nova jornada de trabalho começa nesta quarta",
-   "data": "2026-12-15",
-   "hora": "00:00",
-   "fonte": "g1",
-   "tipo": "portal",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
-   "data": "2026-12-15",
-   "hora": "",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
    "titulo": "Pode me ligar às 4h da manhã todos os dias, diz Skaf a Lula",
    "data": "2026-12-14",
    "hora": "22:27",
@@ -5277,8 +5711,10 @@
   "https://www.metropoles.com/minas-gerais/cleitinho-critica-supersalario-de-r-425-mil-no-senado-e-defende-escala-5x2"
  ],
  "apelidos": {
-  "20261215-comissao-debate-a-regulamentacao-da-reforma": "20261216-comissao-debate-a-regulamentacao-da-reforma",
   "20261206-cooperativas-ganham-prazo-ate": "20261204-cooperativas-ganham-prazo-ate",
+  "20261206-regulamento-da-cbs-e-do-ibs-e": "20261202-regulamento-da-cbs-e-do-ibs-e",
+  "20261206-boafe-reconhecida-na-transicao-de": "20261202-boafe-reconhecida-na-transicao-de",
+  "20261215-comissao-debate-a-regulamentacao-da-reforma": "20261216-comissao-debate-a-regulamentacao-da-reforma",
   "20261204-nota-de-servico-novas-regras-entram-em-producao-em": "20261206-nota-de-servico-novas-regras-entram-em-producao-em",
   "20261210-izalci-exalta-trabalha-dos-auditores-independentes-em": "20261210-izalci-exalta-trabalho-dos-auditores-independentes-em",
   "20261204-ambiente-de-producao-beta-da-dere-passa-a-receber-os": "20261204-bancos-planos-de-saude-e-loterias-comecam-a-enviar-a",
@@ -5292,6 +5728,14 @@
   "20261209-audio-reforma-tributaria-vai-ao-plenario-cbs-de-105-a": "20261209-reforma-tributaria-senado-aprova-cbs-de-105-para"
  },
  "arquivo": {
+  "20261216-toffoli-nega-pedido-para-adiar-nova-etapa-da-reforma": {
+   "titulo": "Toffoli nega pedido para adiar nova etapa da reforma tributária",
+   "data": "2026-12-16",
+   "hora": "08:35",
+   "fonte": "Metrópoles",
+   "link": "https://www.metropoles.com/colunas/manoela-alcantara/toffoli-nega-pedido-para-adiar-nova-etapa-da-reforma-tributaria",
+   "editoria": "Reforma Tributária"
+  },
   "20261214-reforma-tributaria-receita-federal-e-comite-gestor-do-ibs": {
    "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
    "data": "2026-12-14",
