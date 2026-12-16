@@ -3042,5 +3042,35 @@
  },
  "https://www.contabeis.com.br/noticias/81847/dere-o-que-significam-os-zeros-no-retorno-do-fechamento/": {
   "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81831/contratacao-pj-sazonal-exige-gestao-organizada/": {
+  "falhas": 1
+ },
+ "https://www.cnnbrasil.com.br/economia/money/macroeconomia/incertezas-sobre-fim-da-6x1-podem-adiar-investimentos-diz-cbic/": {
+  "resumo": "De acordo com a CNN Brasil, a transição da jornada 6x1 para a escala 5x2 gera apreensão no setor da construção civil devido a dúvidas regulatórias. Representantes do setor alertam que a falta de clareza nas regras pode levar ao adiamento de aportes financeiros a partir de janeiro.",
+  "explicacao": [
+   "A Câmara Brasileira da Indústria da Construção (CBIC) manifestou preocupação com a rapidez na aplicação do novo formato de trabalho e com pontos da regulamentação que continuam indefinidos. Um dos exemplos apontados é o critério para aplicar descontos no salário de funcionários em casos de faltas sem justificativa, comparado ao padrão anterior da Consolidação das Leis do Trabalho (CLT).",
+   "Para tentar mitigar as dúvidas dos empregadores, a entidade produziu um material de orientação e mantém conversas com a Justiça e com o Ministério do Trabalho. A velocidade das exigências é vista como o maior obstáculo, sobretudo pela falta de análises aprofundadas sobre o efeito prático em cada segmento econômico.",
+   "Projeções da própria entidade indicam que a adequação para a jornada de 40 horas semanais demandará 300 mil novos operários, em um momento de escassez de pessoal. O setor calcula que os custos de mão de obra subirão 10%, o que também pode desacelerar obras públicas de saneamento e a entrega de unidades habitacionais populares."
+  ],
+  "muda": [
+   "Custos de mão de obra: estimativa de elevação em cerca de 10% nas despesas operacionais.",
+   "Contratações adicionais: necessidade de ampliar equipes para suprir as horas não trabalhadas na nova escala.",
+   "Regras de faltas: indefinição sobre como proceder com descontos salariais em ausências não justificadas."
+  ],
+  "paraQuem": [
+   "Empresas e empreiteiras da construção civil",
+   "Construtoras participantes de programas habitacionais",
+   "Empresas executoras de obras de saneamento básico"
+  ],
+  "quando": "Efeitos e possíveis revisões de investimentos apontados a partir de janeiro",
+  "fazer": [
+   "Acompanhar as orientações e cartilhas divulgadas pelas entidades de classe do setor da construção.",
+   "Consultar o setor de recursos humanos ou o contador para verificar o enquadramento das faltas e escalas vigentes.",
+   "Reavaliar o cronograma de obras e o orçamento operacional prevendo a necessidade de mão de obra extra."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-16"
  }
 }
