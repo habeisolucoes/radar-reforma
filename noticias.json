@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T14:13:18.369Z",
+ "atualizado": "2026-12-16T15:03:31.019Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -35,17 +35,17 @@
   "CFC": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "Agência Brasil (justiça)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "Contábeis": "ok: 8 (reforma) / 4 (linha do tempo) de 30",
-  "Agência Brasil (últimas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
+  "Agência Brasil (justiça)": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
+  "Contábeis": "ok: 9 (reforma) / 5 (linha do tempo) de 30",
+  "Agência Brasil (últimas)": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
   "g1 Economia": "ok: 2 (reforma) / 13 (linha do tempo) de 100",
-  "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 2 (linha do tempo) de 60",
-  "Metrópoles": "ok: 1 (reforma) / 2 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 3 redigidas, 0 descartadas (não são de empresa), 7 com erro, de 10 | Metrópoles: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Banco Central: texto da fonte curto demais | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Poder360": "ok: 2 (reforma) / 3 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 0 (reforma) / 3 (linha do tempo) de 60",
+  "Metrópoles": "ok: 0 (reforma) / 3 (linha do tempo) de 20",
+  "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 6 com erro, de 10 | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Metrópoles: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 52,
+ "total": 51,
  "itens": [
   {
    "titulo": "Comissão debate a regulamentação da reforma tributária",
@@ -58,19 +58,6 @@
     "Reforma"
    ],
    "resumo": "A Agência Câmara informou que a Comissão de Finanças e Tributação realiza audiência pública para discutir os impactos da regulamentação da reforma tributária com a Receita Federal. O debate analisa as projeções para a alíquota da Contribuição sobre Bens e Serviços (CBS) e as regras do Imposto Seletivo previstas para 2027.",
-   "destaque": false
-  },
-  {
-   "titulo": "Toffoli nega pedido para adiar nova etapa da reforma tributária",
-   "data": "2026-12-16",
-   "fonte": "Metrópoles",
-   "tipo": "portal",
-   "credito": "Fonte: Metrópoles",
-   "link": "https://www.metropoles.com/colunas/manoela-alcantara/toffoli-nega-pedido-para-adiar-nova-etapa-da-reforma-tributaria",
-   "assuntos": [
-    "Reforma"
-   ],
-   "resumo": "Segundo o Metrópoles, o ministro Dias Toffoli, do Supremo Tribunal Federal (STF), negou a solicitação de entidades empresariais para postergar a nova etapa da reforma tributária. Com a decisão, continua mantido o início da cobrança da Contribuição sobre Bens e Serviços (CBS) para 1º de janeiro de 2027. O posicionamento individual ainda será submetido à análise dos outros ministros no plenário virtual.",
    "destaque": false
   },
   {
