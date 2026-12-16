@@ -2864,5 +2864,58 @@
   "autor": "ia",
   "ia": "Gemini",
   "em": "2026-12-16"
+ },
+ "https://www.cnnbrasil.com.br/agro/fim-da-escala-6x1-pode-elevar-em-62-a-folha-de-pagamento-do-agro-diz-fgv/": {
+  "resumo": "Segundo a CNN Brasil, o fim da jornada 6x1 pode elevar em 6,2% os custos com salários no agronegócio se os produtores contratarem para manter o ritmo atual. As projeções são do Centro de Agronegócio da Fundação Getulio Vargas (FGV Agro), que analisou a redução da carga semanal de 44 para 40 horas sem desconto na remuneração.",
+  "explicacao": [
+   "O estudo calcula que a mudança legal retiraria 12,5 milhões de horas de serviço por semana das fazendas e agroindústrias do país. Para cobrir essa diferença de expediente e manter o mesmo nível de entregas, o agronegócio precisaria criar o equivalente a 313,5 mil postos de trabalho formais.",
+   "Caso os empregadores decidam não abrir novas vagas, a consultoria projeta uma queda de 6,4% na produção agropecuária e de 5,7% no setor industrial ligado ao campo. O impacto é mais forte nas atividades rurais porque muitas rotinas não têm como parar, como o trato e a ordenha de animais, exigindo presença contínua.",
+   "Com base em levantamentos do Instituto Brasileiro de Geografia e Estatística (IBGE), a pesquisa identificou que 62% dos empregados formais do agronegócio ultrapassam as 40 horas semanais de trabalho. Para absorver a pressão financeira, o setor já avalia investir mais em mecanização, terceirizar processos e reorganizar as escalas de serviço."
+  ],
+  "muda": [
+   "Custo por hora trabalhada: a despesa deve avançar principalmente no arroz (8,7%), na criação de suínos (8,5%), no algodão (8,3%), em bovinos (7,8%) e na cana-de-açúcar (7,7%).",
+   "Demanda por contratação: para não perder produção, o setor precisará de 110,1 mil novos trabalhadores no campo e 203,4 mil nas indústrias de processamento.",
+   "Risco de queda produtiva: sem reforço no quadro de funcionários, a produção geral de grãos e rebanhos pode recuar mais de 6%.",
+   "Gestão do trabalho: empresas tendem a adotar bancos de horas para safras e rever os modelos de escalas e turnos."
+  ],
+  "paraQuem": [
+   "Produtores rurais e pecuaristas que mantêm empregados formais",
+   "Agroindústrias, cooperativas, usinas e frigoríficos"
+  ],
+  "quando": "Sem data definida na fonte",
+  "fazer": [
+   "Calcular o peso de uma eventual redução da jornada de 44 para 40 horas semanais sobre o custo atual da folha de pagamento.",
+   "Analisar a viabilidade de remanejar turnos, adotar banco de horas para períodos de colheita ou antecipar melhorias operacionais com automação."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-16"
+ },
+ "https://agenciasebrae.com.br/cultura-empreendedora/credito-garantido-pelo-sebrae-ultrapassa-r-18-bilhoes-em-quatro-anos/": {
+  "resumo": "A Agência Sebrae informou que o total de financiamentos liberados para micro e pequenas empresas com o aval da entidade superou R$ 18 bilhões no acumulado de quatro anos. O acesso aos recursos ocorre por meio de fundos garantidores, que viabilizam empréstimos bancários para negócios sem garantias próprias suficientes.",
+  "explicacao": [
+   "O Sebrae reforça que não concede financiamentos diretamente. O papel da entidade é fornecer garantias complementares em contratos firmados com bancos e cooperativas credenciados, contornando uma das principais barreiras enfrentadas pelos pequenos negócios na hora de tomar crédito.",
+   "A expansão das operações ocorreu por meio de parcerias com cooperativas de crédito (como Sicoob, Sicredi e Cresol), bancos de desenvolvimento regional, grandes bancos comerciais e instituições digitais. Foram desenvolvidos também instrumentos específicos, como o Fampe Mulheres, que assegura 100% de cobertura da operação nas instituições participantes.",
+   "Segundo a instituição, o crédito assistido funciona como alavanca para antecipar investimentos produtivos. Além do aval, são oferecidas consultorias e capacitações para orientar os empresários em temas de gestão e nas adaptações exigidas pela reforma tributária."
+  ],
+  "muda": [
+   "Garantia para empréstimos: empresas que não possuem bens suficientes para oferecer como garantia podem acessar crédito bancário com o aval do Sebrae via fundos como o Fampe.",
+   "Diversidade de canais: a solicitação da garantia pode ser feita por meio de bancos tradicionais, bancos digitais, agências de fomento e sistemas cooperativos conveniados.",
+   "Condições para empreendedoras: negócios liderados por mulheres contam com modalidade específica que cobre integralmente o valor da garantia exigida pela instituição financeira."
+  ],
+  "paraQuem": [
+   "Microempreendedores individuais (MEI)",
+   "Microempresas (ME)",
+   "Empresas de pequeno porte (EPP)"
+  ],
+  "quando": "Balanço divulgado em 16 de dezembro de 2026; mecanismos de garantia continuam disponíveis nas instituições parceiras",
+  "fazer": [
+   "Analisar a capacidade de pagamento e a real necessidade de crédito antes de contratar um financiamento.",
+   "Procurar uma instituição financeira conveniada ou os canais oficiais do Sebrae para checar a disponibilidade do aval pelo Fampe.",
+   "Consultar seu contador para alinhar o planejamento financeiro e avaliar o impacto das parcelas no fluxo de caixa."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-16"
  }
 }
