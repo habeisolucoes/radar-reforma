@@ -2663,6 +2663,49 @@
   "ia": "Gemini",
   "em": "2026-12-15"
  },
+ "https://www.contabeis.com.br/noticias/81797/escala-6x1-stf-tem-4-votos-a-favor-da-transicao-ao-5x2/": {
+  "resumo": "Segundo o Portal Contábeis, o Supremo Tribunal Federal (STF) formou placar de 4 a 0 para manter o início da transição da jornada de trabalho do modelo 6x1 para o 5x2 a partir desta quarta-feira (16). O julgamento no plenário virtual analisa pedidos de entidades empresariais para adiar a mudança trazida pela Emenda Constitucional nº 141/2026.",
+  "explicacao": [
+   "O relator Flávio Dino votou contra o adiamento geral do cronograma e foi acompanhado pelos ministros Alexandre de Moraes, Cármen Lúcia e Gilmar Mendes. O julgamento analisa ações movidas pela Confederação Nacional do Comércio (CNC) e pela Confederação Nacional da Indústria (CNI), com prazo de votação até o fim desta terça-feira (15).",
+   "A Emenda Constitucional nº 141/2026 estabelece a redução da carga de trabalho sem corte salarial. A primeira etapa começa em 16 de dezembro de 2026, baixando o limite de 44 para 42 horas semanais com dois dias de descanso. O teto definitivo de 40 horas semanais está previsto para vigorar em dezembro de 2027.",
+   "Para orientar a aplicação prática, o relator propôs que a jornada da primeira fase seja fixada em 8 horas e 24 minutos por dia dividida em cinco dias, caso não haja acordo coletivo diferente. O voto também valida escalas especiais para setores de funcionamento contínuo e prevê regras para empresas terceirizadas que prestam serviços ao poder público."
+  ],
+  "muda": [
+   "Carga horária semanal: cai de 44 para 42 horas já a partir de 16 de dezembro de 2026, com garantia de dois dias de descanso e salários mantidos.",
+   "Jornada diária padrão: sem negociação coletiva específica, o expediente passa a ser de 8 horas e 24 minutos diários em cinco dias de trabalho.",
+   "Escalas contínuas: setores com operação ininterrupta podem adotar regimes especiais compatíveis com o formato 5x2 via negociação coletiva, assegurando dias inteiros de folga.",
+   "Contratos públicos: terceirizados ganham direito ao segundo dia de descanso de imediato, com prazo de 180 dias para o poder público avaliar pedidos de reequilíbrio financeiro das prestadoras."
+  ],
+  "paraQuem": [
+   "Empresas do comércio, serviços e indústria que utilizam a escala 6x1",
+   "Empregadores com regimes de trabalho contínuo ou escalas especiais",
+   "Empresas prestadoras de serviços terceirizados para a administração pública"
+  ],
+  "quando": "Votação do STF aberta até as 23h59 de 15 de dezembro de 2026; início da primeira fase em 16 de dezembro de 2026 (42 horas) e segunda fase em dezembro de 2027 (40 horas).",
+  "fazer": [
+   "Acompanhar o resultado final do julgamento no STF para confirmar a manutenção imediata dos prazos.",
+   "Revisar com o setor de recursos humanos e o contador as escalas de trabalho e o controle de ponto para adequar à carga de 42 horas semanais.",
+   "Verificar acordos ou convenções coletivas do seu setor para identificar regras específicas sobre turnos e compensação de jornada."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-15"
+ },
+ "https://www.infomoney.com.br/mercados/tenda-preve-vendas-liquidas-entre-r595-bi-e-r645-bi-em-2027/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81801/cbs-empresas-poderao-usar-creditos-de-pis-e-cofins/": {
+  "falhas": 1
+ },
+ "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms": {
+  "falhas": 1
+ },
+ "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml": {
+  "falhas": 1
+ },
+ "https://www.poder360.com.br/reforma-tributaria-2027/governo-define-correcao-pelo-ipca-de-valores-da-reforma-tributaria/": {
+  "falhas": 1
+ },
  "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=m8aACnFLK/Y=": {
   "resumo": "Desde 14/12/2026, a SEFAZ rejeita a NF-e de venda que referencia uma NFC-e ou um cupom do SAT. Quem vendeu com NFC-e não pode mais emitir uma NF-e \"em cima\" dela.",
   "explicacao": [
@@ -2686,5 +2729,193 @@
    "Se aparecer a rejeição 375 ou 679, não tente de novo do mesmo jeito: confira o caso com o seu contador.",
    "Converse com o contador sobre como atender quem já recebeu a NFC-e e pede outra nota."
   ]
+ },
+ "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cni-preve-enfraquecimento-da-industria-da-transformacao-pelo-3o-ano-seguido/": {
+  "falhas": 1
+ },
+ "https://www.infomoney.com.br/mercados/itau-bba-rebaixa-natura-natu3-para-venda-e-corta-preco-alvo-de-r-10-para-r-380-desempenho-acoes/": {
+  "falhas": 1
+ },
+ "https://www.camara.leg.br/noticias/1328250-cancelado-debate-sobre-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms": {
+  "falhas": 1
+ },
+ "https://www.camara.leg.br/noticias/1329039-comissao-debate-a-regulamentacao-da-reforma-tributaria": {
+  "resumo": "A Agência Câmara informou que a Comissão de Finanças e Tributação realiza audiência pública para discutir os impactos da regulamentação da reforma tributária com a Receita Federal. O debate analisa as projeções para a alíquota da Contribuição sobre Bens e Serviços (CBS) e as regras do Imposto Seletivo previstas para 2027.",
+  "explicacao": [
+   "O secretário da Receita Federal foi convidado a prestar esclarecimentos a deputados sobre os critérios econômicos e as bases técnicas adotadas na regulamentação dos novos tributos sobre o consumo.",
+   "O principal foco dos parlamentares é a alíquota de referência da CBS, calculada pelo Tribunal de Contas da União (TCU) em 11,3468% e arredondada para 11,3%. O objetivo é analisar se esse índice realmente preserva a neutralidade tributária ou se aumentará o peso dos impostos para setores econômicos e compradores.",
+   "Também estão em discussão os impactos do Imposto Seletivo, com atenção aos reflexos nos custos operacionais das empresas, na competitividade do mercado e na possível influência sobre a informalidade."
+  ],
+  "muda": [
+   "Alíquota da CBS em análise: a estimativa de 11,3% para 2027 está sendo revisada para verificar impactos diretos nos preços e na carga de bens e serviços.",
+   "Regulamentação do Imposto Seletivo: critérios de incidência continuam em discussão legislativa para medir custos de produção e competitividade das empresas.",
+   "Transparência nas projeções: o Congresso cobra a abertura de dados e cálculos usados pelo governo para definir o patamar de arrecadação da reforma."
+  ],
+  "paraQuem": [
+   "Empresas de comércio, indústria e serviços que serão submetidas à CBS e ao Imposto Seletivo"
+  ],
+  "quando": "Audiência pública realizada na quarta-feira (16), com foco na alíquota da CBS prevista para 2027.",
+  "fazer": [
+   "Acompanhar as audiências e decisões da regulamentação da reforma tributária no Congresso Nacional.",
+   "Conversar com o contador para entender as projeções da CBS e do Imposto Seletivo sobre o setor da sua empresa."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-15"
+ },
+ "https://www.metropoles.com/sao-paulo/erika-hilton-pede-investigacao-preventiva-de-sindicatos-por-escala-5x2": {
+  "falhas": 1
+ },
+ "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira": {
+  "resumo": "A Agência Brasil informou que a escala de trabalho 5x2 entrou em vigor nesta quarta-feira, 16 de dezembro de 2026, reduzindo o limite de trabalho de 44 para 42 horas por semana sem redução de remuneração. O Supremo Tribunal Federal negou os pedidos de adiamento, mantendo o cronograma da Emenda Constitucional 141/2026.",
+  "explicacao": [
+   "Com a nova regra, os trabalhadores passam a ter direito a dois dias semanais de descanso remunerado, acabando com a escala 6x1 como regime padrão. O funcionamento aos fins de semana continua autorizado, inclusive em setores como comércio e restaurantes, desde que as folgas obrigatórias e os revezamentos aos domingos sejam devidamente programados.",
+   "Na primeira etapa da mudança, a jornada semanal máxima cai para 42 horas, permanecendo o limite diário padrão em até oito horas. Em 16 de dezembro de 2027, o teto semanal passará por uma segunda redução, caindo em definitivo para 40 horas semanais.",
+   "A legislação proíbe o corte nos salários dos empregados. Na prática, o divisor utilizado para encontrar o valor da hora trabalhada foi reduzido de 220 para 210, o que eleva a base de cálculo de horas extras. Para as novas exigências, a fiscalização trabalhista aplicará a regra de dupla visita com foco orientador durante os primeiros 90 dias."
+  ],
+  "muda": [
+   "Jornada semanal: o teto máximo de trabalho é reduzido de 44 para 42 horas semanais, exigindo dois dias de repouso remunerado na semana.",
+   "Cálculo da folha de pagamento: o divisor do salário-hora passa de 220 para 210, aumentando o custo unitário da hora trabalhada e das horas extras.",
+   "Organização de escalas: a empresa precisa replanejar os turnos para garantir cinco dias de atividade e dois descansos, contínuos ou alternados, respeitando a frequência mínima de folgas aos domingos.",
+   "Banco de horas e horas extras: o tempo excedente passa a ser apurado a partir da 42ª hora semanal, mantendo-se válidos os saldos de horas já acumulados."
+  ],
+  "paraQuem": [
+   "Empresas do comércio, serviços e indústria com trabalhadores regidos pela CLT",
+   "Empregadores rurais",
+   "Empregadores domésticos"
+  ],
+  "quando": "Vigência a partir de 16 de dezembro de 2026 para o teto de 42 horas e dois descansos; redução para 40 horas semanais em 16 de dezembro de 2027. Fiscalização com dupla visita válida pelos primeiros 90 dias.",
+  "fazer": [
+   "Reestruturar os quadros e horários dos funcionários para assegurar os dois dias de repouso sem ultrapassar as 42 horas semanais.",
+   "Ajustar os parâmetros de folha e o envio de informações contratuais atualizadas ao eSocial junto ao contador.",
+   "Consultar o sindicato da categoria e o escritório contábil sobre acordos coletivos para a distribuição diária dos minutos excedentes da jornada."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-16"
+ },
+ "https://www.infomoney.com.br/mercados/fim-da-6x1-quais-acoes-da-bolsa-sao-mais-afetadas-por-inicio-do-modelo-5x2/": {
+  "falhas": 1
+ },
+ "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/escala-5x2-duvidas.ghtml": {
+  "falhas": 1
+ },
+ "https://www.cnnbrasil.com.br/economia/money/macroeconomia/5x2-comeca-hoje-com-empresas-sem-tempo-para-adaptacao-e-custos-em-alta/": {
+  "falhas": 1
+ },
+ "https://www.metropoles.com/colunas/manoela-alcantara/toffoli-nega-pedido-para-adiar-nova-etapa-da-reforma-tributaria": {
+  "resumo": "Segundo o Metrópoles, o ministro Dias Toffoli, do Supremo Tribunal Federal (STF), negou a solicitação de entidades empresariais para postergar a nova etapa da reforma tributária. Com a decisão, continua mantido o início da cobrança da Contribuição sobre Bens e Serviços (CBS) para 1º de janeiro de 2027. O posicionamento individual ainda será submetido à análise dos outros ministros no plenário virtual.",
+  "explicacao": [
+   "Entidades ligadas à agricultura, comércio, transporte e serviços haviam ingressado com ações no STF pedindo o adiamento da transição. O grupo argumentava que falhas operacionais, carência de prazos para adaptação e lacunas na regulamentação poderiam travar créditos tributários e prejudicar o capital de giro das empresas.",
+   "Ao analisar o caso, o magistrado considerou que as preocupações apresentadas não justificam uma medida de urgência. Ele enfatizou que o novo formato foi debatido amplamente e que paralisar o processo traria desequilíbrio à substituição planejada pelo Congresso Nacional.",
+   "Para o exercício de 2027, o Senado estabeleceu a alíquota da CBS em 10,5%, valor que unifica e substitui o PIS e a Cofins. Em paralelo, a transição do Imposto sobre Bens e Serviços (IBS) terá percentuais de 0,05% para os estados e 0,05% para os municípios."
+  ],
+  "muda": [
+   "Cronograma mantido: o início oficial da nova fase de transição fiscal segue marcado para 1º de janeiro de 2027.",
+   "CBS: entra em vigor para substituir o PIS e a Cofins com uma cobrança de 10,5% no primeiro exercício.",
+   "IBS: passa a ser cobrado à proporção inicial de 0,05% estadual e 0,05% municipal.",
+   "Rotinas fiscais: as empresas precisarão manter o plano de ajuste para emissão de notas fiscais e aproveitamento de créditos com base nas diretrizes federais já em andamento."
+  ],
+  "paraQuem": [
+   "Empresas do comércio e serviços",
+   "Transportadores de cargas e passageiros",
+   "Produtores rurais e cooperativas do agronegócio",
+   "Indústrias em geral"
+  ],
+  "quando": "1º de janeiro de 2027",
+  "fazer": [
+   "Acompanhar com a assessoria contábil as publicações e testes operacionais dos órgãos fiscais para 2027.",
+   "Planejar a atualização de sistemas de faturamento e fluxo de caixa junto aos fornecedores de software.",
+   "Monitorar a validação do tema no plenário virtual do STF para eventuais alterações jurídicas."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-16"
+ },
+ "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/hora-extra-calculadora-5x2.ghtml": {
+  "falhas": 1
+ },
+ "https://g1.globo.com/empreendedorismo/noticia/2026/12/16/novas-contratacoes-mais-custos-e-funcionarios-mais-satisfeitos-as-experiencias-de-empresas-que-ja-adotaram-a-5x2.ghtml": {
+  "falhas": 1
+ },
+ "https://www.metropoles.com/colunas/manoela-alcantara/stf-placar-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira": {
+  "resumo": "Segundo o Metrópoles, o Supremo Tribunal Federal (STF) decidiu manter o início da escala de trabalho 5x2 a partir desta quarta-feira, 16 de dezembro. Por maioria de votos, a Corte confirmou a redução imediata da jornada semanal de 44 para 42 horas, com direito a dois dias de descanso e sem corte de salários.",
+  "explicacao": [
+   "A decisão do STF julgou ações que questionavam a Emenda Constitucional nº 141/2026 e sua regulamentação. O relator, ministro Flávio Dino, negou os pedidos de adiamento geral apresentados por entidades patronais, sustentando que os ganhos de produtividade e a modernização das últimas décadas justificam a transição sem novas prorrogações.",
+   "Para viabilizar a adaptação operacional, o tribunal autorizou as empresas a dividirem as 42 horas semanais em cinco dias de até 8 horas e 24 minutos. Nesses casos, os 24 minutos diários além da oitava hora não serão cobrados como horas extras, dispensando a necessidade de acordo ou convenção coletiva prévia para essa divisão específica.",
+   "Esse formato de compensação diária terá validade até 15 de dezembro de 2027. No dia 16 de dezembro de 2027, entrará em vigor a segunda etapa da reforma trabalhista, que diminuirá o teto semanal de trabalho para 40 horas."
+  ],
+  "muda": [
+   "Carga horária semanal: cai de 44 para 42 horas de trabalho, sem qualquer redução na remuneração dos empregados.",
+   "Turnos de trabalho: permite a divisão das 42 horas em cinco dias de até 8 horas e 24 minutos sem cobrança de horas extras sobre o excedente diário, mesmo sem convenção coletiva até o final de 2027.",
+   "Dois dias de descanso: empregados devem usufruir de duas folgas semanais remuneradas, sendo ao menos um dia preferencialmente aos domingos.",
+   "Regras para adiar folgas: usufruir dos descansos em período posterior só é permitido mediante negociação coletiva e exige a concessão de dias inteiros de compensação, não apenas horas."
+  ],
+  "paraQuem": [
+   "Empresas de todos os portes com empregados com carteira assinada",
+   "Comércio, indústria e serviços que utilizavam escalas de 44 horas semanais ou regime 6x1"
+  ],
+  "quando": "Início da jornada de 42 horas em 16 de dezembro de 2026; início da jornada de 40 horas em 16 de dezembro de 2027.",
+  "fazer": [
+   "Ajustar imediatamente os horários de entrada e saída dos funcionários para cumprir o limite semanal de 42 horas em cinco dias.",
+   "Organizar o sistema de controle de ponto e alinhar com a assessoria contábil para evitar passivos trabalhistas ou lançamentos indevidos de horas extras.",
+   "Consultar convenções ou acordos coletivos caso a empresa precise flexibilizar ou adiar os dias de repouso semanal."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-16"
+ },
+ "https://www.cnnbrasil.com.br/agro/fim-da-escala-6x1-pode-elevar-em-62-a-folha-de-pagamento-do-agro-diz-fgv/": {
+  "resumo": "Segundo a CNN Brasil, o fim da jornada 6x1 pode elevar em 6,2% os custos com salários no agronegócio se os produtores contratarem para manter o ritmo atual. As projeções são do Centro de Agronegócio da Fundação Getulio Vargas (FGV Agro), que analisou a redução da carga semanal de 44 para 40 horas sem desconto na remuneração.",
+  "explicacao": [
+   "O estudo calcula que a mudança legal retiraria 12,5 milhões de horas de serviço por semana das fazendas e agroindústrias do país. Para cobrir essa diferença de expediente e manter o mesmo nível de entregas, o agronegócio precisaria criar o equivalente a 313,5 mil postos de trabalho formais.",
+   "Caso os empregadores decidam não abrir novas vagas, a consultoria projeta uma queda de 6,4% na produção agropecuária e de 5,7% no setor industrial ligado ao campo. O impacto é mais forte nas atividades rurais porque muitas rotinas não têm como parar, como o trato e a ordenha de animais, exigindo presença contínua.",
+   "Com base em levantamentos do Instituto Brasileiro de Geografia e Estatística (IBGE), a pesquisa identificou que 62% dos empregados formais do agronegócio ultrapassam as 40 horas semanais de trabalho. Para absorver a pressão financeira, o setor já avalia investir mais em mecanização, terceirizar processos e reorganizar as escalas de serviço."
+  ],
+  "muda": [
+   "Custo por hora trabalhada: a despesa deve avançar principalmente no arroz (8,7%), na criação de suínos (8,5%), no algodão (8,3%), em bovinos (7,8%) e na cana-de-açúcar (7,7%).",
+   "Demanda por contratação: para não perder produção, o setor precisará de 110,1 mil novos trabalhadores no campo e 203,4 mil nas indústrias de processamento.",
+   "Risco de queda produtiva: sem reforço no quadro de funcionários, a produção geral de grãos e rebanhos pode recuar mais de 6%.",
+   "Gestão do trabalho: empresas tendem a adotar bancos de horas para safras e rever os modelos de escalas e turnos."
+  ],
+  "paraQuem": [
+   "Produtores rurais e pecuaristas que mantêm empregados formais",
+   "Agroindústrias, cooperativas, usinas e frigoríficos"
+  ],
+  "quando": "Sem data definida na fonte",
+  "fazer": [
+   "Calcular o peso de uma eventual redução da jornada de 44 para 40 horas semanais sobre o custo atual da folha de pagamento.",
+   "Analisar a viabilidade de remanejar turnos, adotar banco de horas para períodos de colheita ou antecipar melhorias operacionais com automação."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-16"
+ },
+ "https://agenciasebrae.com.br/cultura-empreendedora/credito-garantido-pelo-sebrae-ultrapassa-r-18-bilhoes-em-quatro-anos/": {
+  "resumo": "A Agência Sebrae informou que o total de financiamentos liberados para micro e pequenas empresas com o aval da entidade superou R$ 18 bilhões no acumulado de quatro anos. O acesso aos recursos ocorre por meio de fundos garantidores, que viabilizam empréstimos bancários para negócios sem garantias próprias suficientes.",
+  "explicacao": [
+   "O Sebrae reforça que não concede financiamentos diretamente. O papel da entidade é fornecer garantias complementares em contratos firmados com bancos e cooperativas credenciados, contornando uma das principais barreiras enfrentadas pelos pequenos negócios na hora de tomar crédito.",
+   "A expansão das operações ocorreu por meio de parcerias com cooperativas de crédito (como Sicoob, Sicredi e Cresol), bancos de desenvolvimento regional, grandes bancos comerciais e instituições digitais. Foram desenvolvidos também instrumentos específicos, como o Fampe Mulheres, que assegura 100% de cobertura da operação nas instituições participantes.",
+   "Segundo a instituição, o crédito assistido funciona como alavanca para antecipar investimentos produtivos. Além do aval, são oferecidas consultorias e capacitações para orientar os empresários em temas de gestão e nas adaptações exigidas pela reforma tributária."
+  ],
+  "muda": [
+   "Garantia para empréstimos: empresas que não possuem bens suficientes para oferecer como garantia podem acessar crédito bancário com o aval do Sebrae via fundos como o Fampe.",
+   "Diversidade de canais: a solicitação da garantia pode ser feita por meio de bancos tradicionais, bancos digitais, agências de fomento e sistemas cooperativos conveniados.",
+   "Condições para empreendedoras: negócios liderados por mulheres contam com modalidade específica que cobre integralmente o valor da garantia exigida pela instituição financeira."
+  ],
+  "paraQuem": [
+   "Microempreendedores individuais (MEI)",
+   "Microempresas (ME)",
+   "Empresas de pequeno porte (EPP)"
+  ],
+  "quando": "Balanço divulgado em 16 de dezembro de 2026; mecanismos de garantia continuam disponíveis nas instituições parceiras",
+  "fazer": [
+   "Analisar a capacidade de pagamento e a real necessidade de crédito antes de contratar um financiamento.",
+   "Procurar uma instituição financeira conveniada ou os canais oficiais do Sebrae para checar a disponibilidade do aval pelo Fampe.",
+   "Consultar seu contador para alinhar o planejamento financeiro e avaliar o impacto das parcelas no fluxo de caixa."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-16"
  }
 }

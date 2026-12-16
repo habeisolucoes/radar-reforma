@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T03:01:08.250Z",
+ "atualizado": "2026-12-16T13:15:38.654Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -14,39 +14,65 @@
  "fontes": {
   "Receita Federal": "ok: 8 (reforma) / 9 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 0 (reforma) / 1 (linha do tempo) de 15",
+  "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
-  "Comitê Gestor do IBS": "ok: 20 (reforma) / 13 (linha do tempo) de 20",
+  "Comitê Gestor do IBS": "ok: 20 (reforma) / 14 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
-  "Ministério da Fazenda": "ok: 6 (reforma) / 3 (linha do tempo) de 30",
-  "eSocial": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
+  "Ministério da Fazenda": "ok: 7 (reforma) / 2 (linha do tempo) de 30",
+  "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
-  "Ministério da Agricultura": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
-  "Agência Sebrae": "ok: 1 (reforma) / 5 (linha do tempo) de 10",
-  "Agência Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Ministério da Agricultura": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
+  "Agência Sebrae": "ok: 2 (reforma) / 6 (linha do tempo) de 10",
+  "Agência Brasil": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 21",
   "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "CFC": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "Agência Brasil (justiça)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "Contábeis": "ok: 12 (reforma) / 9 (linha do tempo) de 30",
-  "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "g1 Economia": "ok: 2 (reforma) / 3 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
+  "Agência Brasil (justiça)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
+  "Contábeis": "ok: 8 (reforma) / 6 (linha do tempo) de 30",
+  "Agência Brasil (últimas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
+  "g1 Economia": "ok: 2 (reforma) / 11 (linha do tempo) de 100",
+  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 0 (reforma) / 2 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 4 redigidas, 0 descartadas (não são de empresa), 6 com erro, de 10 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Câmara: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | g1: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 51,
  "itens": [
+  {
+   "titulo": "Comissão debate a regulamentação da reforma tributária",
+   "data": "2026-12-16",
+   "fonte": "Agência Câmara",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Câmara",
+   "link": "https://www.camara.leg.br/noticias/1329039-comissao-debate-a-regulamentacao-da-reforma-tributaria",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "A Agência Câmara informou que a Comissão de Finanças e Tributação realiza audiência pública para discutir os impactos da regulamentação da reforma tributária com a Receita Federal. O debate analisa as projeções para a alíquota da Contribuição sobre Bens e Serviços (CBS) e as regras do Imposto Seletivo previstas para 2027.",
+   "destaque": false
+  },
+  {
+   "titulo": "Toffoli nega pedido para adiar nova etapa da reforma tributária",
+   "data": "2026-12-16",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/colunas/manoela-alcantara/toffoli-nega-pedido-para-adiar-nova-etapa-da-reforma-tributaria",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "Segundo o Metrópoles, o ministro Dias Toffoli, do Supremo Tribunal Federal (STF), negou a solicitação de entidades empresariais para postergar a nova etapa da reforma tributária. Com a decisão, continua mantido o início da cobrança da Contribuição sobre Bens e Serviços (CBS) para 1º de janeiro de 2027. O posicionamento individual ainda será submetido à análise dos outros ministros no plenário virtual.",
+   "destaque": false
+  },
   {
    "titulo": "CNPJ técnico: regras e impacto em 2027",
    "data": "2026-12-14",
@@ -144,20 +170,6 @@
    "destaque": false
   },
   {
-   "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
-   "data": "2026-12-14",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "credito": "Fonte: Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
-   "assuntos": [
-    "CBS e IBS",
-    "Nota fiscal"
-   ],
-   "resumo": "A Receita Federal informou que publicou, junto ao Comitê Gestor do IBS, o Ato Conjunto nº 12/2026 para consolidar as regras de 18 documentos fiscais eletrônicos no país. O texto regulamenta a emissão no âmbito da Reforma Tributária sem modificar alíquotas, bases de cálculo ou regimes de cobrança.",
-   "destaque": false
-  },
-  {
    "titulo": "Reforma tributária pode encarecer serviços e pressionar inflação de 2027, diz economista",
    "data": "2026-12-12",
    "fonte": "g1",
@@ -168,19 +180,6 @@
     "Reforma"
    ],
    "resumo": "Segundo o g1, a reforma tributária pode provocar aumento nos preços do setor de serviços e pressionar a inflação em 2027. A mudança ocorrerá com a entrada em vigor dos novos tributos sobre o consumo, que devem transferir parte da carga fiscal da indústria para os serviços.",
-   "destaque": false
-  },
-  {
-   "titulo": "Liberadas novas APIs para Apuração de CBS",
-   "data": "2026-12-11",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "credito": "Fonte: Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/liberadas-novas-apis-para-apuracao-de-cbs",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "A Receita Federal disponibilizou novas interfaces de programação (APIs) voltadas para a apuração da Contribuição de Bens e Serviços (CBS). A ferramenta permite consultar dados fiscais e emitir guias de arrecadação diretamente por sistemas integrados. As novidades já podem ser acessadas nos ambientes de testes do órgão.",
    "destaque": false
   },
   {

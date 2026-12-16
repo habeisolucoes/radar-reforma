@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T03:01:08.239Z",
+ "atualizado": "2026-12-16T13:15:38.643Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,17 +84,17 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 14
+   "n": 18
   },
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 11
+   "n": 8
   },
   {
-   "tema": "Alíquota da CBS",
-   "q": "CBS",
-   "n": 3
+   "tema": "Crédito para empresas",
+   "q": "crédito",
+   "n": 4
   },
   {
    "tema": "Nota fiscal",
@@ -102,52 +102,367 @@
    "n": 3
   },
   {
-   "tema": "Dívidas e renegociação",
-   "q": "dívida",
-   "n": 3
+   "tema": "Alíquota da CBS",
+   "q": "CBS",
+   "n": 2
   },
   {
-   "tema": "Crédito para empresas",
-   "q": "crédito",
-   "n": 3
+   "tema": "Produtor rural",
+   "q": "produtor",
+   "n": 2
   }
  ],
  "fontes": {
   "Receita Federal": "ok: 8 (reforma) / 9 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 0 (reforma) / 1 (linha do tempo) de 15",
+  "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
-  "Comitê Gestor do IBS": "ok: 20 (reforma) / 13 (linha do tempo) de 20",
+  "Comitê Gestor do IBS": "ok: 20 (reforma) / 14 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
-  "Ministério da Fazenda": "ok: 6 (reforma) / 3 (linha do tempo) de 30",
-  "eSocial": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
+  "Ministério da Fazenda": "ok: 7 (reforma) / 2 (linha do tempo) de 30",
+  "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
-  "Ministério da Agricultura": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
-  "Agência Sebrae": "ok: 1 (reforma) / 5 (linha do tempo) de 10",
-  "Agência Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Ministério da Agricultura": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
+  "Agência Sebrae": "ok: 2 (reforma) / 6 (linha do tempo) de 10",
+  "Agência Brasil": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 21",
   "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "CFC": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "Agência Brasil (justiça)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "Contábeis": "ok: 12 (reforma) / 9 (linha do tempo) de 30",
-  "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "g1 Economia": "ok: 2 (reforma) / 3 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
+  "Agência Brasil (justiça)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
+  "Contábeis": "ok: 8 (reforma) / 6 (linha do tempo) de 30",
+  "Agência Brasil (últimas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
+  "g1 Economia": "ok: 2 (reforma) / 11 (linha do tempo) de 100",
+  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 0 (reforma) / 2 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 4 redigidas, 0 descartadas (não são de empresa), 6 com erro, de 10 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Câmara: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | g1: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 112,
+ "total": 119,
  "itens": [
+  {
+   "id": "20261216-fim-da-escala-61-pode-elevar-em-62-a-folha-de-pagamento-do",
+   "titulo": "Fim da escala 6×1 pode elevar em 6,2% a folha de pagamento do agro, diz FGV",
+   "data": "2026-12-16",
+   "hora": "09:56",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/agro/fim-da-escala-6x1-pode-elevar-em-62-a-folha-de-pagamento-do-agro-diz-fgv/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Segundo a CNN Brasil, o fim da jornada 6x1 pode elevar em 6,2% os custos com salários no agronegócio se os produtores contratarem para manter o ritmo atual. As projeções são do Centro de Agronegócio da Fundação Getulio Vargas (FGV Agro), que analisou a redução da carga semanal de 44 para 40 horas sem desconto na remuneração.",
+    "explicacao": [
+     "O estudo calcula que a mudança legal retiraria 12,5 milhões de horas de serviço por semana das fazendas e agroindústrias do país. Para cobrir essa diferença de expediente e manter o mesmo nível de entregas, o agronegócio precisaria criar o equivalente a 313,5 mil postos de trabalho formais.",
+     "Caso os empregadores decidam não abrir novas vagas, a consultoria projeta uma queda de 6,4% na produção agropecuária e de 5,7% no setor industrial ligado ao campo. O impacto é mais forte nas atividades rurais porque muitas rotinas não têm como parar, como o trato e a ordenha de animais, exigindo presença contínua.",
+     "Com base em levantamentos do Instituto Brasileiro de Geografia e Estatística (IBGE), a pesquisa identificou que 62% dos empregados formais do agronegócio ultrapassam as 40 horas semanais de trabalho. Para absorver a pressão financeira, o setor já avalia investir mais em mecanização, terceirizar processos e reorganizar as escalas de serviço."
+    ],
+    "muda": [
+     "Custo por hora trabalhada: a despesa deve avançar principalmente no arroz (8,7%), na criação de suínos (8,5%), no algodão (8,3%), em bovinos (7,8%) e na cana-de-açúcar (7,7%).",
+     "Demanda por contratação: para não perder produção, o setor precisará de 110,1 mil novos trabalhadores no campo e 203,4 mil nas indústrias de processamento.",
+     "Risco de queda produtiva: sem reforço no quadro de funcionários, a produção geral de grãos e rebanhos pode recuar mais de 6%.",
+     "Gestão do trabalho: empresas tendem a adotar bancos de horas para safras e rever os modelos de escalas e turnos."
+    ],
+    "paraQuem": [
+     "Produtores rurais e pecuaristas que mantêm empregados formais",
+     "Agroindústrias, cooperativas, usinas e frigoríficos"
+    ],
+    "quando": "Sem data definida na fonte",
+    "fazer": [
+     "Calcular o peso de uma eventual redução da jornada de 44 para 40 horas semanais sobre o custo atual da folha de pagamento.",
+     "Analisar a viabilidade de remanejar turnos, adotar banco de horas para períodos de colheita ou antecipar melhorias operacionais com automação."
+    ]
+   }
+  },
+  {
+   "id": "20261216-credito-garantido-pelo-sebrae-ultrapassa-r-18-bilhoes-em",
+   "titulo": "Crédito garantido pelo Sebrae ultrapassa R$ 18 bilhões em quatro anos",
+   "data": "2026-12-16",
+   "hora": "09:54",
+   "fonte": "Agência Sebrae",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Sebrae",
+   "link": "https://agenciasebrae.com.br/cultura-empreendedora/credito-garantido-pelo-sebrae-ultrapassa-r-18-bilhoes-em-quatro-anos/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "A Agência Sebrae informou que o total de financiamentos liberados para micro e pequenas empresas com o aval da entidade superou R$ 18 bilhões no acumulado de quatro anos. O acesso aos recursos ocorre por meio de fundos garantidores, que viabilizam empréstimos bancários para negócios sem garantias próprias suficientes.",
+    "explicacao": [
+     "O Sebrae reforça que não concede financiamentos diretamente. O papel da entidade é fornecer garantias complementares em contratos firmados com bancos e cooperativas credenciados, contornando uma das principais barreiras enfrentadas pelos pequenos negócios na hora de tomar crédito.",
+     "A expansão das operações ocorreu por meio de parcerias com cooperativas de crédito (como Sicoob, Sicredi e Cresol), bancos de desenvolvimento regional, grandes bancos comerciais e instituições digitais. Foram desenvolvidos também instrumentos específicos, como o Fampe Mulheres, que assegura 100% de cobertura da operação nas instituições participantes.",
+     "Segundo a instituição, o crédito assistido funciona como alavanca para antecipar investimentos produtivos. Além do aval, são oferecidas consultorias e capacitações para orientar os empresários em temas de gestão e nas adaptações exigidas pela reforma tributária."
+    ],
+    "muda": [
+     "Garantia para empréstimos: empresas que não possuem bens suficientes para oferecer como garantia podem acessar crédito bancário com o aval do Sebrae via fundos como o Fampe.",
+     "Diversidade de canais: a solicitação da garantia pode ser feita por meio de bancos tradicionais, bancos digitais, agências de fomento e sistemas cooperativos conveniados.",
+     "Condições para empreendedoras: negócios liderados por mulheres contam com modalidade específica que cobre integralmente o valor da garantia exigida pela instituição financeira."
+    ],
+    "paraQuem": [
+     "Microempreendedores individuais (MEI)",
+     "Microempresas (ME)",
+     "Empresas de pequeno porte (EPP)"
+    ],
+    "quando": "Balanço divulgado em 16 de dezembro de 2026; mecanismos de garantia continuam disponíveis nas instituições parceiras",
+    "fazer": [
+     "Analisar a capacidade de pagamento e a real necessidade de crédito antes de contratar um financiamento.",
+     "Procurar uma instituição financeira conveniada ou os canais oficiais do Sebrae para checar a disponibilidade do aval pelo Fampe.",
+     "Consultar seu contador para alinhar o planejamento financeiro e avaliar o impacto das parcelas no fluxo de caixa."
+    ]
+   }
+  },
+  {
+   "id": "20261216-toffoli-nega-pedido-para-adiar-nova-etapa-da-reforma",
+   "titulo": "Toffoli nega pedido para adiar nova etapa da reforma tributária",
+   "data": "2026-12-16",
+   "hora": "08:35",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/colunas/manoela-alcantara/toffoli-nega-pedido-para-adiar-nova-etapa-da-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Segundo o Metrópoles, o ministro Dias Toffoli, do Supremo Tribunal Federal (STF), negou a solicitação de entidades empresariais para postergar a nova etapa da reforma tributária. Com a decisão, continua mantido o início da cobrança da Contribuição sobre Bens e Serviços (CBS) para 1º de janeiro de 2027. O posicionamento individual ainda será submetido à análise dos outros ministros no plenário virtual.",
+    "explicacao": [
+     "Entidades ligadas à agricultura, comércio, transporte e serviços haviam ingressado com ações no STF pedindo o adiamento da transição. O grupo argumentava que falhas operacionais, carência de prazos para adaptação e lacunas na regulamentação poderiam travar créditos tributários e prejudicar o capital de giro das empresas.",
+     "Ao analisar o caso, o magistrado considerou que as preocupações apresentadas não justificam uma medida de urgência. Ele enfatizou que o novo formato foi debatido amplamente e que paralisar o processo traria desequilíbrio à substituição planejada pelo Congresso Nacional.",
+     "Para o exercício de 2027, o Senado estabeleceu a alíquota da CBS em 10,5%, valor que unifica e substitui o PIS e a Cofins. Em paralelo, a transição do Imposto sobre Bens e Serviços (IBS) terá percentuais de 0,05% para os estados e 0,05% para os municípios."
+    ],
+    "muda": [
+     "Cronograma mantido: o início oficial da nova fase de transição fiscal segue marcado para 1º de janeiro de 2027.",
+     "CBS: entra em vigor para substituir o PIS e a Cofins com uma cobrança de 10,5% no primeiro exercício.",
+     "IBS: passa a ser cobrado à proporção inicial de 0,05% estadual e 0,05% municipal.",
+     "Rotinas fiscais: as empresas precisarão manter o plano de ajuste para emissão de notas fiscais e aproveitamento de créditos com base nas diretrizes federais já em andamento."
+    ],
+    "paraQuem": [
+     "Empresas do comércio e serviços",
+     "Transportadores de cargas e passageiros",
+     "Produtores rurais e cooperativas do agronegócio",
+     "Indústrias em geral"
+    ],
+    "quando": "1º de janeiro de 2027",
+    "fazer": [
+     "Acompanhar com a assessoria contábil as publicações e testes operacionais dos órgãos fiscais para 2027.",
+     "Planejar a atualização de sistemas de faturamento e fluxo de caixa junto aos fornecedores de software.",
+     "Monitorar a validação do tema no plenário virtual do STF para eventuais alterações jurídicas."
+    ]
+   }
+  },
+  {
+   "id": "20261216-comissao-debate-a-regulamentacao-da-reforma",
+   "titulo": "Comissão debate a regulamentação da reforma tributária",
+   "data": "2026-12-16",
+   "hora": "08:22",
+   "fonte": "Agência Câmara",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Câmara",
+   "link": "https://www.camara.leg.br/noticias/1329039-comissao-debate-a-regulamentacao-da-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "A Agência Câmara informou que a Comissão de Finanças e Tributação realiza audiência pública para discutir os impactos da regulamentação da reforma tributária com a Receita Federal. O debate analisa as projeções para a alíquota da Contribuição sobre Bens e Serviços (CBS) e as regras do Imposto Seletivo previstas para 2027.",
+    "explicacao": [
+     "O secretário da Receita Federal foi convidado a prestar esclarecimentos a deputados sobre os critérios econômicos e as bases técnicas adotadas na regulamentação dos novos tributos sobre o consumo.",
+     "O principal foco dos parlamentares é a alíquota de referência da CBS, calculada pelo Tribunal de Contas da União (TCU) em 11,3468% e arredondada para 11,3%. O objetivo é analisar se esse índice realmente preserva a neutralidade tributária ou se aumentará o peso dos impostos para setores econômicos e compradores.",
+     "Também estão em discussão os impactos do Imposto Seletivo, com atenção aos reflexos nos custos operacionais das empresas, na competitividade do mercado e na possível influência sobre a informalidade."
+    ],
+    "muda": [
+     "Alíquota da CBS em análise: a estimativa de 11,3% para 2027 está sendo revisada para verificar impactos diretos nos preços e na carga de bens e serviços.",
+     "Regulamentação do Imposto Seletivo: critérios de incidência continuam em discussão legislativa para medir custos de produção e competitividade das empresas.",
+     "Transparência nas projeções: o Congresso cobra a abertura de dados e cálculos usados pelo governo para definir o patamar de arrecadação da reforma."
+    ],
+    "paraQuem": [
+     "Empresas de comércio, indústria e serviços que serão submetidas à CBS e ao Imposto Seletivo"
+    ],
+    "quando": "Audiência pública realizada na quarta-feira (16), com foco na alíquota da CBS prevista para 2027.",
+    "fazer": [
+     "Acompanhar as audiências e decisões da regulamentação da reforma tributária no Congresso Nacional.",
+     "Conversar com o contador para entender as projeções da CBS e do Imposto Seletivo sobre o setor da sua empresa."
+    ]
+   }
+  },
+  {
+   "id": "20261216-escala-5x2-veja-o-que-muda-a-partir-desta",
+   "titulo": "Escala 5x2: veja o que muda a partir desta quarta-feira",
+   "data": "2026-12-16",
+   "hora": "06:35",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "A Agência Brasil informou que a escala de trabalho 5x2 entrou em vigor nesta quarta-feira, 16 de dezembro de 2026, reduzindo o limite de trabalho de 44 para 42 horas por semana sem redução de remuneração. O Supremo Tribunal Federal negou os pedidos de adiamento, mantendo o cronograma da Emenda Constitucional 141/2026.",
+    "explicacao": [
+     "Com a nova regra, os trabalhadores passam a ter direito a dois dias semanais de descanso remunerado, acabando com a escala 6x1 como regime padrão. O funcionamento aos fins de semana continua autorizado, inclusive em setores como comércio e restaurantes, desde que as folgas obrigatórias e os revezamentos aos domingos sejam devidamente programados.",
+     "Na primeira etapa da mudança, a jornada semanal máxima cai para 42 horas, permanecendo o limite diário padrão em até oito horas. Em 16 de dezembro de 2027, o teto semanal passará por uma segunda redução, caindo em definitivo para 40 horas semanais.",
+     "A legislação proíbe o corte nos salários dos empregados. Na prática, o divisor utilizado para encontrar o valor da hora trabalhada foi reduzido de 220 para 210, o que eleva a base de cálculo de horas extras. Para as novas exigências, a fiscalização trabalhista aplicará a regra de dupla visita com foco orientador durante os primeiros 90 dias."
+    ],
+    "muda": [
+     "Jornada semanal: o teto máximo de trabalho é reduzido de 44 para 42 horas semanais, exigindo dois dias de repouso remunerado na semana.",
+     "Cálculo da folha de pagamento: o divisor do salário-hora passa de 220 para 210, aumentando o custo unitário da hora trabalhada e das horas extras.",
+     "Organização de escalas: a empresa precisa replanejar os turnos para garantir cinco dias de atividade e dois descansos, contínuos ou alternados, respeitando a frequência mínima de folgas aos domingos.",
+     "Banco de horas e horas extras: o tempo excedente passa a ser apurado a partir da 42ª hora semanal, mantendo-se válidos os saldos de horas já acumulados."
+    ],
+    "paraQuem": [
+     "Empresas do comércio, serviços e indústria com trabalhadores regidos pela CLT",
+     "Empregadores rurais",
+     "Empregadores domésticos"
+    ],
+    "quando": "Vigência a partir de 16 de dezembro de 2026 para o teto de 42 horas e dois descansos; redução para 40 horas semanais em 16 de dezembro de 2027. Fiscalização com dupla visita válida pelos primeiros 90 dias.",
+    "fazer": [
+     "Reestruturar os quadros e horários dos funcionários para assegurar os dois dias de repouso sem ultrapassar as 42 horas semanais.",
+     "Ajustar os parâmetros de folha e o envio de informações contratuais atualizadas ao eSocial junto ao contador.",
+     "Consultar o sindicato da categoria e o escritório contábil sobre acordos coletivos para a distribuição diária dos minutos excedentes da jornada."
+    ]
+   }
+  },
+  {
+   "id": "20261215-stf-conclui-julgamento-e-por-maioria-mantem-inicio-da-5x2",
+   "titulo": "STF conclui julgamento e, por maioria, mantém início da 5x2 nesta 4ª (16)",
+   "data": "2026-12-15",
+   "hora": "22:33",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/colunas/manoela-alcantara/stf-placar-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Segundo o Metrópoles, o Supremo Tribunal Federal (STF) decidiu manter o início da escala de trabalho 5x2 a partir desta quarta-feira, 16 de dezembro. Por maioria de votos, a Corte confirmou a redução imediata da jornada semanal de 44 para 42 horas, com direito a dois dias de descanso e sem corte de salários.",
+    "explicacao": [
+     "A decisão do STF julgou ações que questionavam a Emenda Constitucional nº 141/2026 e sua regulamentação. O relator, ministro Flávio Dino, negou os pedidos de adiamento geral apresentados por entidades patronais, sustentando que os ganhos de produtividade e a modernização das últimas décadas justificam a transição sem novas prorrogações.",
+     "Para viabilizar a adaptação operacional, o tribunal autorizou as empresas a dividirem as 42 horas semanais em cinco dias de até 8 horas e 24 minutos. Nesses casos, os 24 minutos diários além da oitava hora não serão cobrados como horas extras, dispensando a necessidade de acordo ou convenção coletiva prévia para essa divisão específica.",
+     "Esse formato de compensação diária terá validade até 15 de dezembro de 2027. No dia 16 de dezembro de 2027, entrará em vigor a segunda etapa da reforma trabalhista, que diminuirá o teto semanal de trabalho para 40 horas."
+    ],
+    "muda": [
+     "Carga horária semanal: cai de 44 para 42 horas de trabalho, sem qualquer redução na remuneração dos empregados.",
+     "Turnos de trabalho: permite a divisão das 42 horas em cinco dias de até 8 horas e 24 minutos sem cobrança de horas extras sobre o excedente diário, mesmo sem convenção coletiva até o final de 2027.",
+     "Dois dias de descanso: empregados devem usufruir de duas folgas semanais remuneradas, sendo ao menos um dia preferencialmente aos domingos.",
+     "Regras para adiar folgas: usufruir dos descansos em período posterior só é permitido mediante negociação coletiva e exige a concessão de dias inteiros de compensação, não apenas horas."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes com empregados com carteira assinada",
+     "Comércio, indústria e serviços que utilizavam escalas de 44 horas semanais ou regime 6x1"
+    ],
+    "quando": "Início da jornada de 42 horas em 16 de dezembro de 2026; início da jornada de 40 horas em 16 de dezembro de 2027.",
+    "fazer": [
+     "Ajustar imediatamente os horários de entrada e saída dos funcionários para cumprir o limite semanal de 42 horas em cinco dias.",
+     "Organizar o sistema de controle de ponto e alinhar com a assessoria contábil para evitar passivos trabalhistas ou lançamentos indevidos de horas extras.",
+     "Consultar convenções ou acordos coletivos caso a empresa precise flexibilizar ou adiar os dias de repouso semanal."
+    ]
+   }
+  },
+  {
+   "id": "20261215-nfe-de-venda-nao-pode-mais-citar-uma-nfce-regra-vale-desde",
+   "titulo": "NF-e de venda não pode mais citar uma NFC-e: regra vale desde 14/12",
+   "data": "2026-12-15",
+   "hora": "10:00",
+   "fonte": "Portal da NF-e",
+   "tipo": "oficial",
+   "credito": "Fonte: Portal da NF-e",
+   "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=m8aACnFLK/Y=",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ],
+   "habeis": true,
+   "texto": "Desde 14/12/2026, a SEFAZ rejeita a NF-e de venda que referencia (cita) uma NFC-e, um cupom do SAT ou uma NF-e com DANFE simplificado. Na prática: se o cliente quer nota com CNPJ, emita a NF-e já na hora da venda, e não depois, em cima da NFC-e. A NF-e de devolução e a complementar continuam liberadas. A regra está na Nota Técnica 2026.002 do Portal da NF-e. Em caso de dúvida, confirme com o seu contador.",
+   "paraQuem": [
+    "Comércio varejista",
+    "Quem emite NFC-e e NF-e",
+    "Contadores"
+   ],
+   "edicao": 2,
+   "exp": {
+    "resumo": "Desde 14/12/2026, a SEFAZ rejeita a NF-e de venda que referencia uma NFC-e ou um cupom do SAT. Quem vendeu com NFC-e não pode mais emitir uma NF-e \"em cima\" dela.",
+    "explicacao": [
+     "A Nota Técnica 2026.002 (versão 1.11), publicada no Portal da NF-e, mudou as regras de validação da nota fiscal. Validação é a checagem automática que a SEFAZ faz antes de autorizar a nota.",
+     "Desde 14/12/2026, a NF-e de saída (uma venda, por exemplo) não pode referenciar uma NFC-e (modelo 65), um cupom do SAT (CF-e, modelo 59) nem uma NF-e emitida com DANFE simplificado tipo 2. Se referenciar, a nota é rejeitada (rejeição 679).",
+     "Também é rejeitada a NF-e com CFOP 5.929 ou 6.929 (lançamento de cupom fiscal) que referencia uma NFC-e (rejeição 375). A data era 05/10/2026 e foi adiada para 14/12/2026."
+    ],
+    "muda": [
+     "Sim, para quem vende com NFC-e e, às vezes, emite depois uma NF-e da mesma venda.",
+     "O caso mais comum: o cliente compra com NFC-e e depois pede a nota com CNPJ. A NF-e que cita a NFC-e agora é rejeitada.",
+     "Continuam liberadas: a NF-e de devolução e a NF-e complementar."
+    ],
+    "paraQuem": [
+     "Comércio varejista",
+     "Quem emite NFC-e e NF-e",
+     "Contadores"
+    ],
+    "quando": "Vale em produção desde 14/12/2026 (Nota Técnica 2026.002 v1.11, publicada em 01/10/2026).",
+    "fazer": [
+     "Na hora da venda, pergunte se o cliente quer nota com CNPJ. Se quiser, emita a NF-e desde o início.",
+     "Se aparecer a rejeição 375 ou 679, não tente de novo do mesmo jeito: confira o caso com o seu contador.",
+     "Converse com o contador sobre como atender quem já recebeu a NFC-e e pede outra nota."
+    ]
+   }
+  },
+  {
+   "id": "20261215-escala-6x1-stf-tem-4-votos-a-favor-da-transicao-ao",
+   "titulo": "Escala 6x1: STF tem 4 votos a favor da transição ao 5x2",
+   "data": "2026-12-15",
+   "hora": "09:45",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81797/escala-6x1-stf-tem-4-votos-a-favor-da-transicao-ao-5x2/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Segundo o Portal Contábeis, o Supremo Tribunal Federal (STF) formou placar de 4 a 0 para manter o início da transição da jornada de trabalho do modelo 6x1 para o 5x2 a partir desta quarta-feira (16). O julgamento no plenário virtual analisa pedidos de entidades empresariais para adiar a mudança trazida pela Emenda Constitucional nº 141/2026.",
+    "explicacao": [
+     "O relator Flávio Dino votou contra o adiamento geral do cronograma e foi acompanhado pelos ministros Alexandre de Moraes, Cármen Lúcia e Gilmar Mendes. O julgamento analisa ações movidas pela Confederação Nacional do Comércio (CNC) e pela Confederação Nacional da Indústria (CNI), com prazo de votação até o fim desta terça-feira (15).",
+     "A Emenda Constitucional nº 141/2026 estabelece a redução da carga de trabalho sem corte salarial. A primeira etapa começa em 16 de dezembro de 2026, baixando o limite de 44 para 42 horas semanais com dois dias de descanso. O teto definitivo de 40 horas semanais está previsto para vigorar em dezembro de 2027.",
+     "Para orientar a aplicação prática, o relator propôs que a jornada da primeira fase seja fixada em 8 horas e 24 minutos por dia dividida em cinco dias, caso não haja acordo coletivo diferente. O voto também valida escalas especiais para setores de funcionamento contínuo e prevê regras para empresas terceirizadas que prestam serviços ao poder público."
+    ],
+    "muda": [
+     "Carga horária semanal: cai de 44 para 42 horas já a partir de 16 de dezembro de 2026, com garantia de dois dias de descanso e salários mantidos.",
+     "Jornada diária padrão: sem negociação coletiva específica, o expediente passa a ser de 8 horas e 24 minutos diários em cinco dias de trabalho.",
+     "Escalas contínuas: setores com operação ininterrupta podem adotar regimes especiais compatíveis com o formato 5x2 via negociação coletiva, assegurando dias inteiros de folga.",
+     "Contratos públicos: terceirizados ganham direito ao segundo dia de descanso de imediato, com prazo de 180 dias para o poder público avaliar pedidos de reequilíbrio financeiro das prestadoras."
+    ],
+    "paraQuem": [
+     "Empresas do comércio, serviços e indústria que utilizam a escala 6x1",
+     "Empregadores com regimes de trabalho contínuo ou escalas especiais",
+     "Empresas prestadoras de serviços terceirizados para a administração pública"
+    ],
+    "quando": "Votação do STF aberta até as 23h59 de 15 de dezembro de 2026; início da primeira fase em 16 de dezembro de 2026 (42 horas) e segunda fase em dezembro de 2027 (40 horas).",
+    "fazer": [
+     "Acompanhar o resultado final do julgamento no STF para confirmar a manutenção imediata dos prazos.",
+     "Revisar com o setor de recursos humanos e o contador as escalas de trabalho e o controle de ponto para adequar à carga de 42 horas semanais.",
+     "Verificar acordos ou convenções coletivas do seu setor para identificar regras específicas sobre turnos e compensação de jornada."
+    ]
+   }
+  },
   {
    "id": "20261214-com-voto-de-gilmar-stf-tem-4-a-0-para-manter-inicio-da-5x2",
    "titulo": "Com voto de Gilmar, STF tem 4 a 0 para manter início da 5x2 na 4ª (16/12)",
@@ -678,43 +993,6 @@
     "fazer": [
      "Migrar eventuais testes pendentes para o Ambiente de Produção Restrita - Piloto disponibilizado pela Receita Federal.",
      "Consultar o fornecedor do software de gestão ou emissor fiscal para verificar se as rotinas de adaptação à CBS foram direcionadas ao ambiente piloto correto."
-    ]
-   }
-  },
-  {
-   "id": "20261214-reforma-tributaria-receita-federal-e-comite-gestor-do-ibs",
-   "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
-   "data": "2026-12-14",
-   "hora": "08:34",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "credito": "Fonte: Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária",
-    "Nota fiscal"
-   ],
-   "exp": {
-    "resumo": "A Receita Federal informou que publicou, junto ao Comitê Gestor do IBS, o Ato Conjunto nº 12/2026 para consolidar as regras de 18 documentos fiscais eletrônicos no país. O texto regulamenta a emissão no âmbito da Reforma Tributária sem modificar alíquotas, bases de cálculo ou regimes de cobrança.",
-    "explicacao": [
-     "De acordo com a Receita Federal, o normativo reúne exigências relativas ao Imposto sobre Bens e Serviços (IBS) e à Contribuição sobre Bens e Serviços (CBS). A lista inclui modelos usados na rotina dos negócios, como a Nota Fiscal Eletrônica (NF-e), a Nota Fiscal de Consumidor Eletrônica (NFC-e), a Nota Fiscal de Serviços Eletrônica (NFS-e) e o Conhecimento de Transporte Eletrônico (CT-e).",
-     "A publicação define as situações de emissão, os responsáveis e os registros de eventos fiscais, como ajustes e confirmações de entrega. Esses dados servirão de base para a futura apuração assistida dos tributos, na qual o próprio sistema tributário disponibiliza o cálculo prévio aos contribuintes.",
-     "O fisco esclareceu que as empresas e fornecedores de software não precisam reiniciar os projetos de informática já em andamento. Além disso, foi fixada uma etapa de adaptação: para nove tipos de documentos, os novos prazos padronizados de cancelamento só produzirão efeitos a partir de 2028."
-    ],
-    "muda": [
-     "Regras unificadas: procedimentos para 18 modelos fiscais eletrônicos passam a seguir um regulamento único nacional, reduzindo diferenças regionais.",
-     "Prazos de cancelamento: regras e limites unificados para cancelar nove modelos de documentos só passam a vigorar a partir de 1º de janeiro de 2028.",
-     "Sistemas de gestão: o trabalho técnico e as integrações já realizados pelas empresas e desenvolvedores continuam aproveitados, sem descarte do histórico."
-    ],
-    "paraQuem": [
-     "Empresas de comércio, indústria, serviços e logística emissoras de documentos fiscais",
-     "Empresas desenvolvedoras de sistemas emissores e de gestão integrada"
-    ],
-    "quando": "Ato assinado em 9 de dezembro de 2026 e divulgado no dia 14. Prazos uniformizados de cancelamento para nove modelos começam em 1º de janeiro de 2028.",
-    "fazer": [
-     "Verificar com a empresa responsável pelo sistema de emissão fiscal se o cronograma de atualização contempla os 18 documentos regulamentados.",
-     "Alinhar com a contabilidade as rotinas de registro de eventos fiscais e cancelamento que serão adotadas nas operações do negócio."
     ]
    }
   },
@@ -4296,6 +4574,556 @@
  ],
  "pendentes": [
   {
+   "titulo": "Ministério do Trabalho diz que 46% das convenções e acordos coletivos estão incompatíveis com fim da escala 6x1",
+   "data": "2026-12-16",
+   "hora": "09:53",
+   "fonte": "g1",
+   "tipo": "portal",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/16/ministerio-do-trabalho-diz-que-46percent-das-convencoes-e-acordos-coletivos-estao-incompativeis-com-fim-da-escala-6-por-1.ghtml",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Espero que empresários compreendam necessidade, diz Lula sobre 5×2",
+   "data": "2026-12-16",
+   "hora": "09:41",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "link": "https://www.cnnbrasil.com.br/politica/espero-que-empresarios-compreendam-necessidade-diz-lula-sobre-5x2/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ]
+  },
+  {
+   "titulo": "Reforma Tributária: entenda a atualização das regras para o Simples Nacional",
+   "data": "2026-12-16",
+   "hora": "09:37",
+   "fonte": "Agência Sebrae",
+   "tipo": "oficial",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-entenda-a-atualizacao-das-regras-para-o-simples-nacional/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "MEI e Simples"
+   ]
+  },
+  {
+   "titulo": "Escala 5x2 começa a valer hoje (16): o que muda para empregadores",
+   "data": "2026-12-16",
+   "hora": "09:30",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81838/escala-5x2-comeca-a-valer-hoje-16-o-que-muda-para-empregadores/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "CNI critica decisão de STF para implementação imediata da escala 5x2",
+   "data": "2026-12-16",
+   "hora": "09:30",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "link": "https://www.metropoles.com/brasil/cni-critica-decisao-de-stf-para-implementacao-imediata-da-escala-5x2",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ]
+  },
+  {
+   "titulo": "Com fim da 6 X 1, EBC tira “Repórter Brasil” do ar aos sábados",
+   "data": "2026-12-16",
+   "hora": "08:12",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "link": "https://www.poder360.com.br/poder-midia/com-fim-da-6-x-1-ebc-tira-reporter-brasil-do-ar-aos-sabados/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Prefeitura prevê impacto de R$ 1 bilhão no sistema de ônibus com fim da 6x1",
+   "data": "2026-12-16",
+   "hora": "07:45",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "link": "https://www.metropoles.com/sao-paulo/prefeitura-preve-impacto-de-r-1-bilhao-no-sistema-de-onibus-com-fim-da-6x1",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ]
+  },
+  {
+   "titulo": "Ana Elisa celebra fim da escala 6x1: \"Vitória do povo trabalhador\"",
+   "data": "2026-12-16",
+   "hora": "07:10",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "link": "https://www.metropoles.com/minas-gerais/ana-elisa-celebra-fim-da-escala-6x1-vitoria-do-povo-trabalhador",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Fim da escala 6×1: quais ações podem ser as mais afetadas?",
+   "data": "2026-12-16",
+   "hora": "05:00",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "link": "https://www.infomoney.com.br/mercados/fim-da-6x1-quais-acoes-da-bolsa-sao-mais-afetadas-por-inicio-do-modelo-5x2/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Entenda o que muda com a escala 5x2, que passa a vigorar nesta 4ª (16/12)",
+   "data": "2026-12-16",
+   "hora": "04:30",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "link": "https://www.metropoles.com/brasil/entenda-o-que-muda-com-a-escala-5x2-que-passa-a-vigorar-nesta-4a-16-12",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ]
+  },
+  {
+   "titulo": "5×2 começa hoje com empresas sem tempo para adaptação e custos em alta",
+   "data": "2026-12-16",
+   "hora": "04:00",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/5x2-comeca-hoje-com-empresas-sem-tempo-para-adaptacao-e-custos-em-alta/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Escala 5x2: hora extra fica mais cara a partir desta quarta; calculadora do g1 mostra como fica",
+   "data": "2026-12-16",
+   "hora": "00:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/hora-extra-calculadora-5x2.ghtml",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Fim da escala 6x1 afeta quem trabalha de segunda a sexta; entenda",
+   "data": "2026-12-16",
+   "hora": "00:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-trabalha-de-segunda-a-sexta.ghtml",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Novas contratações, mais custos e funcionários mais satisfeitos: as experiências de empresas que já adotaram a 5x2",
+   "data": "2026-12-16",
+   "hora": "00:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/16/novas-contratacoes-mais-custos-e-funcionarios-mais-satisfeitos-as-experiencias-de-empresas-que-ja-adotaram-a-5x2.ghtml",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ]
+  },
+  {
+   "titulo": "Fim da escala 6x1: veja como denunciar empresas que descumprem a nova jornada",
+   "data": "2026-12-16",
+   "hora": "00:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-veja-como-denunciar.ghtml",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Escala 5x2 começa a valer nesta quarta; veja 12 perguntas e respostas sobre as novas regras",
+   "data": "2026-12-16",
+   "hora": "00:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/escala-5x2-duvidas.ghtml",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
+   "data": "2026-12-15",
+   "hora": "21:55",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ]
+  },
+  {
+   "titulo": "Câmara aprova MP do Desenrola 3.0 com R$ 15 bilhões para renegociar dívidas",
+   "data": "2026-12-15",
+   "hora": "21:31",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "link": "https://www.metropoles.com/brasil/camara-aprova-mp-do-desenrola-3-0-com-r-15-bilhoes-para-renegociar-dividas",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples",
+    "Crédito e dívidas"
+   ]
+  },
+  {
+   "titulo": "Sequestro relâmpago: criminoso captura empresário e exige R$ 95 mil via pix",
+   "data": "2026-12-15",
+   "hora": "21:16",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "link": "https://www.metropoles.com/distrito-federal/entorno/sequestro-relampago-criminoso-captura-empresario-e-exige-r-95-mil-via-pix",
+   "editoria": "Pix e pagamentos",
+   "tags": [
+    "Pix e pagamentos"
+   ]
+  },
+  {
+   "titulo": "5×2 entra em vigor com dúvidas e insegurança jurídica, diz CNI",
+   "data": "2026-12-15",
+   "hora": "19:40",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/5x2-entra-em-vigor-com-duvidas-e-inseguranca-juridica-diz-cni/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ]
+  },
+  {
+   "titulo": "Senado aprova divulgação de imagens de crimes no comércio; texto volta à Câmara",
+   "data": "2026-12-15",
+   "hora": "19:37",
+   "fonte": "Agência Senado",
+   "tipo": "oficial",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-aprova-divulgacao-de-imagens-de-crimes-no-comercio-texto-volta-a-camara",
+   "editoria": "Consumidor e dados",
+   "tags": [
+    "Consumidor e dados"
+   ]
+  },
+  {
+   "titulo": "Érika Hilton pede investigação preventiva de sindicatos por escala 5x2",
+   "data": "2026-12-15",
+   "hora": "18:59",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "link": "https://www.metropoles.com/sao-paulo/erika-hilton-pede-investigacao-preventiva-de-sindicatos-por-escala-5x2",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ]
+  },
+  {
+   "titulo": "Sul e Centro-Oeste concentram os desafios do agro com fim da escala 6×1",
+   "data": "2026-12-15",
+   "hora": "18:56",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "link": "https://www.cnnbrasil.com.br/agro/sul-e-centro-oeste-concentram-os-desafios-do-agro-com-fim-da-escala-6x1/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "A um dia da mudança, mais da metade de acordos prevê escala 5x2",
+   "data": "2026-12-15",
+   "hora": "18:38",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala-5x2",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ]
+  },
+  {
+   "titulo": "Itaú BBA rebaixa Natura (NATU3) para venda e corta preço-alvo em 62%; ação cai",
+   "data": "2026-12-15",
+   "hora": "18:21",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "link": "https://www.infomoney.com.br/mercados/itau-bba-rebaixa-natura-natu3-para-venda-e-corta-preco-alvo-de-r-10-para-r-380-desempenho-acoes/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Guia prático da escala 5×2: o que muda a partir de amanhã",
+   "data": "2026-12-15",
+   "hora": "17:59",
+   "fonte": "Agência Sebrae",
+   "tipo": "oficial",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/guia-pratico-da-escala-5x2-o-que-muda-a-partir-de-amanha/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Paim pede que empresas não recorram à Justiça contra o fim da escala 6x1",
+   "data": "2026-12-15",
+   "hora": "17:27",
+   "fonte": "Agência Senado",
+   "tipo": "oficial",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/paim-pede-que-empresas-nao-recorram-a-justica-contra-o-fim-da-escala-6x1",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "MPs sobre crédito habitacional e pequenos negócios perdem validade",
+   "data": "2026-12-15",
+   "hora": "17:10",
+   "fonte": "Agência Senado",
+   "tipo": "oficial",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/mps-sobre-credito-habitacional-e-pequenos-negocios-perdem-validade",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ]
+  },
+  {
+   "titulo": "Não caia em golpe! Pix MEI de até R$ 5 mil ainda não está liberado",
+   "data": "2026-12-15",
+   "hora": "17:02",
+   "fonte": "Agência Sebrae",
+   "tipo": "oficial",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/nao-caia-em-golpe-pix-mei-de-ate-r-5-mil-ainda-nao-esta-liberado/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples",
+    "Pix e pagamentos"
+   ]
+  },
+  {
+   "titulo": "Maioria do STF mantém para amanhã início da escala 5x2",
+   "data": "2026-12-15",
+   "hora": "16:47",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/maioria-do-stf-mantem-para-amanha-inicio-da-escala-5x2",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ]
+  },
+  {
+   "titulo": "Comissão aprova Desenrola 3.0 e inclui MEIs na renegociação de dívidas",
+   "data": "2026-12-15",
+   "hora": "16:36",
+   "fonte": "Agência Senado",
+   "tipo": "oficial",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/comissao-aprova-desenrola-3-0-e-inclui-meis-na-renegociacao-de-dividas",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples",
+    "Crédito e dívidas"
+   ]
+  },
+  {
+   "titulo": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro",
+   "data": "2026-12-15",
+   "hora": "16:07",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "MEI e Simples"
+   ]
+  },
+  {
+   "titulo": "CNI pede adiamento da escala 5×2 para evitar alta de preços no Natal",
+   "data": "2026-12-15",
+   "hora": "14:37",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cni-pede-adiamento-da-escala-5x2-para-evitar-alta-de-precos-no-natal/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Reforma tributária pode elevar custos e pressionar caixa do varejo, aponta JPMorgan",
+   "data": "2026-12-15",
+   "hora": "13:11",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "link": "https://www.infomoney.com.br/mercados/reforma-tributaria-pode-elevar-custos-e-pressionar-caixa-do-varejo-aponta-jpmorgan/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "MEI já pode se cadastrar no Contrata+Brasil pelo WhatsApp",
+   "data": "2026-12-15",
+   "hora": "12:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81802/mei-ja-pode-se-cadastrar-no-contrata-brasil-pelo-whatsapp/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ]
+  },
+  {
+   "titulo": "Receita Federal divulga documentação da nova API do PGDAS-D.",
+   "data": "2026-12-15",
+   "hora": "11:46",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "CNI prevê enfraquecimento da indústria da transformação pelo 3º ano seguido",
+   "data": "2026-12-15",
+   "hora": "11:46",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cni-preve-enfraquecimento-da-industria-da-transformacao-pelo-3o-ano-seguido/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ]
+  },
+  {
+   "titulo": "Receita regulamenta emissão da NFS-e e DPS por prestadores de serviço",
+   "data": "2026-12-15",
+   "hora": "11:30",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81803/receita-regulamenta-emissao-da-nfs-e-e-dps-por-prestadores-de-servico/",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "Tenda prevê vendas líquidas entre R$5,95 bi e R$6,45 bi em 2027",
+   "data": "2026-12-15",
+   "hora": "09:36",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "link": "https://www.infomoney.com.br/mercados/tenda-preve-vendas-liquidas-entre-r595-bi-e-r645-bi-em-2027/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Escala 6x1"
+   ]
+  },
+  {
+   "titulo": "Reforma Tributária: ato reúne regras de 18 documentos fiscais",
+   "data": "2026-12-15",
+   "hora": "09:30",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81800/reforma-tributaria-ato-reune-regras-de-18-documentos-fiscais/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "CBS: empresas poderão usar créditos de PIS e Cofins",
+   "data": "2026-12-15",
+   "hora": "09:15",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81801/cbs-empresas-poderao-usar-creditos-de-pis-e-cofins/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Governo define correção pelo IPCA de valores da reforma tributária",
+   "data": "2026-12-15",
+   "hora": "08:10",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "link": "https://www.poder360.com.br/reforma-tributaria-2027/governo-define-correcao-pelo-ipca-de-valores-da-reforma-tributaria/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "STF conclui julgamento sobre a implementação da escala 5x2; transição para a nova jornada de trabalho começa nesta quarta",
+   "data": "2026-12-15",
+   "hora": "00:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
+   "data": "2026-12-15",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
+   "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
    "titulo": "Pode me ligar às 4h da manhã todos os dias, diz Skaf a Lula",
    "data": "2026-12-14",
    "hora": "22:27",
@@ -4306,18 +5134,6 @@
    "tags": [
     "Escala 6x1",
     "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
-   "data": "2026-12-14",
-   "hora": "15:41",
-   "fonte": "Agência Câmara",
-   "tipo": "oficial",
-   "link": "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
    ]
   },
   {
@@ -4442,14 +5258,28 @@
    "tags": [
     "Reforma Tributária"
    ]
+  },
+  {
+   "titulo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
+   "data": "2026-12-14",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
+   "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Nota fiscal"
+   ]
   }
  ],
  "descartados": [
   "https://www.metropoles.com/minas-gerais/cleitinho-critica-supersalario-de-r-425-mil-no-senado-e-defende-escala-5x2"
  ],
  "apelidos": {
-  "20261204-nota-de-servico-novas-regras-entram-em-producao-em": "20261206-nota-de-servico-novas-regras-entram-em-producao-em",
+  "20261215-comissao-debate-a-regulamentacao-da-reforma": "20261216-comissao-debate-a-regulamentacao-da-reforma",
   "20261206-cooperativas-ganham-prazo-ate": "20261204-cooperativas-ganham-prazo-ate",
+  "20261204-nota-de-servico-novas-regras-entram-em-producao-em": "20261206-nota-de-servico-novas-regras-entram-em-producao-em",
   "20261210-izalci-exalta-trabalha-dos-auditores-independentes-em": "20261210-izalci-exalta-trabalho-dos-auditores-independentes-em",
   "20261204-ambiente-de-producao-beta-da-dere-passa-a-receber-os": "20261204-bancos-planos-de-saude-e-loterias-comecam-a-enviar-a",
   "20261204-novas-versoes-das-notas-tecnicas-da": "20261206-novas-versoes-das-notas-tecnicas-da",
@@ -4462,6 +5292,14 @@
   "20261209-audio-reforma-tributaria-vai-ao-plenario-cbs-de-105-a": "20261209-reforma-tributaria-senado-aprova-cbs-de-105-para"
  },
  "arquivo": {
+  "20261214-reforma-tributaria-receita-federal-e-comite-gestor-do-ibs": {
+   "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
+   "data": "2026-12-14",
+   "hora": "08:34",
+   "fonte": "Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+   "editoria": "Reforma Tributária"
+  },
   "20261212-como-pagar-prestadores-pj-nota-fiscal-impostos-e": {
    "titulo": "Como pagar prestadores PJ: nota fiscal, impostos e prazos",
    "data": "2026-12-12",
