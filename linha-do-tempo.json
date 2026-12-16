@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T15:57:22.298Z",
+ "atualizado": "2026-12-16T16:56:09.447Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -113,38 +113,38 @@
   }
  ],
  "fontes": {
-  "Receita Federal": "ok: 8 (reforma) / 9 (linha do tempo) de 45",
+  "Receita Federal": "erro: fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
-  "Comitê Gestor do IBS": "ok: 20 (reforma) / 14 (linha do tempo) de 20",
+  "Agência Senado": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Agência Câmara": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Agência Câmara (últimas)": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Comitê Gestor do IBS": "ok: 20 (reforma) / 15 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
-  "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
+  "Portal da NFS-e": "erro: fetch failed (ETIMEDOUT)",
   "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
-  "Ministério da Fazenda": "ok: 7 (reforma) / 2 (linha do tempo) de 30",
-  "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
-  "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
-  "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
-  "Ministério da Agricultura": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
+  "Ministério da Fazenda": "erro: fetch failed (ETIMEDOUT)",
+  "eSocial": "erro: fetch failed (ETIMEDOUT)",
+  "Ministério do Trabalho": "erro: fetch failed (ETIMEDOUT)",
+  "PGFN": "erro: fetch failed (ETIMEDOUT)",
+  "Ministério da Agricultura": "erro: fetch failed (ETIMEDOUT)",
   "Agência Sebrae": "ok: 2 (reforma) / 6 (linha do tempo) de 10",
   "Agência Brasil": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 21",
-  "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "INSS": "erro: fetch failed (ETIMEDOUT)",
+  "Previdência Social": "erro: fetch failed (ETIMEDOUT)",
   "CFC": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "ITI (certificado digital)": "erro: fetch failed (ETIMEDOUT)",
+  "Ministério da Justiça": "erro: fetch failed (ETIMEDOUT)",
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
   "Contábeis": "ok: 8 (reforma) / 6 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
-  "g1 Economia": "ok: 2 (reforma) / 13 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 3 (linha do tempo) de 60",
-  "Metrópoles": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 4 com erro, de 10 | Poder360: The operation was aborted due to timeout | Metrópoles: The operation was aborted due to timeout | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "g1 Economia": "ok: 2 (reforma) / 12 (linha do tempo) de 100",
+  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 0 (reforma) / 2 (linha do tempo) de 60",
+  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "InfoMoney": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 121,
  "itens": [
@@ -2903,6 +2903,90 @@
    }
   },
   {
+   "id": "20261206-regulamento-da-cbs-e-do-ibs-e",
+   "titulo": "Regulamento da CBS e do IBS é ajustado",
+   "data": "2026-12-06",
+   "hora": "",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "credito": "Fonte: Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "habeis": true,
+   "texto": "Ministério da Fazenda e Comitê Gestor do IBS atualizaram o regulamento: há regras para substituir nota emitida com erro, detalhes sobre quando a nota é obrigatória e preparação da apuração assistida. Não cria tributo nem aumenta carga.",
+   "paraQuem": [
+    "Todas as empresas",
+    "Contadores"
+   ],
+   "edicao": 1,
+   "exp": {
+    "resumo": "O governo ajustou o regulamento da CBS e do IBS: agora há regras para corrigir nota fiscal emitida com erro, além de regras mais claras sobre brindes, doações e pagamentos antecipados.",
+    "explicacao": [
+     "O Ministério da Fazenda e o Comitê Gestor do IBS publicaram mudanças no regulamento dos novos tributos (Decreto 13.194 e Resolução CGIBS 23, de 02/12/2026). O objetivo é diminuir dúvidas e brigas na Justiça.",
+     "A principal novidade é uma regra própria para substituir notas fiscais emitidas com erro, preservando o crédito de quem comprou. Também ficou mais claro quando a nota é obrigatória, quando pode ser dispensada e o que conta como falta de emissão."
+    ],
+    "muda": [
+     "Existe um caminho oficial para corrigir nota com erro sem perder o crédito do cliente.",
+     "Brindes, doações e valores recebidos adiantado têm tratamento mais claro na CBS.",
+     "As regras de emissão e dispensa de nota ficaram mais detalhadas."
+    ],
+    "paraQuem": [
+     "Empresas do regime regular",
+     "Comércio, indústria e serviços",
+     "Contadores"
+    ],
+    "quando": "Publicado em 02/12/2026, para a aplicação da CBS e do IBS a partir de 2027.",
+    "fazer": [
+     "Combine com o contador como a empresa vai tratar notas corrigidas e brindes em 2027."
+    ]
+   }
+  },
+  {
+   "id": "20261206-boafe-reconhecida-na-transicao-de",
+   "titulo": "Boa-fé reconhecida na transição de 2027",
+   "data": "2026-12-06",
+   "hora": "",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "credito": "Fonte: Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "habeis": true,
+   "texto": "Receita e Comitê Gestor anunciaram um programa de conformidade para 2027 que reconhece a boa-fé do contribuinte durante a adaptação às novas regras.",
+   "paraQuem": [
+    "Regime regular",
+    "Simples híbrido"
+   ],
+   "edicao": 1,
+   "exp": {
+    "resumo": "Em 2027, quem errar de boa-fé por causa de uma dúvida real sobre IBS e CBS não leva multa nas obrigações acessórias. A participação no programa é automática.",
+    "explicacao": [
+     "A Receita e o Comitê Gestor do IBS regulamentaram o Programa Nacional de Conformidade Tributária para 2027, o primeiro ano de cobrança dos novos tributos. Todas as empresas já participam, sem pedido; só sai quem declarar que não quer.",
+     "A proteção vale quando a dúvida é relevante, não havia regra nem orientação oficial, a interpretação tem fundamento técnico e não houve intenção de esconder nada. Se a regra oficial vier depois, o que foi feito antes continua valendo."
+    ],
+    "muda": [
+     "Avisos enviados pelo Fisco não são fiscalização: dá para se corrigir sem multa.",
+     "Para continuar no programa é preciso responder aos avisos e corrigir os erros no prazo.",
+     "Dúvidas podem ser registradas formalmente, inclusive por entidades do setor e pelo CFC."
+    ],
+    "paraQuem": [
+     "Todas as empresas que vão pagar IBS e CBS",
+     "Contadores"
+    ],
+    "quando": "Vale para 2027; publicado em 02/12/2026.",
+    "fazer": [
+     "Fique atento às mensagens da Receita e responda dentro do prazo.",
+     "Registre com o contador as decisões tomadas em pontos ainda sem regra."
+    ]
+   }
+  },
+  {
    "id": "20261206-nota-de-servico-novas-regras-entram-em-producao-em",
    "titulo": "Nota de serviço: novas regras entram em produção em 07/12",
    "data": "2026-12-06",
@@ -3508,90 +3592,6 @@
     "fazer": [
      "Se sua empresa não é desses setores, não há nada a fazer.",
      "Se for, peça ao contador para revisar o plano de contas antes do envio."
-    ]
-   }
-  },
-  {
-   "id": "20261202-regulamento-da-cbs-e-do-ibs-e",
-   "titulo": "Regulamento da CBS e do IBS é ajustado",
-   "data": "2026-12-02",
-   "hora": "17:32",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "credito": "Fonte: Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "habeis": true,
-   "texto": "Ministério da Fazenda e Comitê Gestor do IBS atualizaram o regulamento: há regras para substituir nota emitida com erro, detalhes sobre quando a nota é obrigatória e preparação da apuração assistida. Não cria tributo nem aumenta carga.",
-   "paraQuem": [
-    "Todas as empresas",
-    "Contadores"
-   ],
-   "edicao": 1,
-   "exp": {
-    "resumo": "O governo ajustou o regulamento da CBS e do IBS: agora há regras para corrigir nota fiscal emitida com erro, além de regras mais claras sobre brindes, doações e pagamentos antecipados.",
-    "explicacao": [
-     "O Ministério da Fazenda e o Comitê Gestor do IBS publicaram mudanças no regulamento dos novos tributos (Decreto 13.194 e Resolução CGIBS 23, de 02/12/2026). O objetivo é diminuir dúvidas e brigas na Justiça.",
-     "A principal novidade é uma regra própria para substituir notas fiscais emitidas com erro, preservando o crédito de quem comprou. Também ficou mais claro quando a nota é obrigatória, quando pode ser dispensada e o que conta como falta de emissão."
-    ],
-    "muda": [
-     "Existe um caminho oficial para corrigir nota com erro sem perder o crédito do cliente.",
-     "Brindes, doações e valores recebidos adiantado têm tratamento mais claro na CBS.",
-     "As regras de emissão e dispensa de nota ficaram mais detalhadas."
-    ],
-    "paraQuem": [
-     "Empresas do regime regular",
-     "Comércio, indústria e serviços",
-     "Contadores"
-    ],
-    "quando": "Publicado em 02/12/2026, para a aplicação da CBS e do IBS a partir de 2027.",
-    "fazer": [
-     "Combine com o contador como a empresa vai tratar notas corrigidas e brindes em 2027."
-    ]
-   }
-  },
-  {
-   "id": "20261202-boafe-reconhecida-na-transicao-de",
-   "titulo": "Boa-fé reconhecida na transição de 2027",
-   "data": "2026-12-02",
-   "hora": "07:41",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "credito": "Fonte: Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "habeis": true,
-   "texto": "Receita e Comitê Gestor anunciaram um programa de conformidade para 2027 que reconhece a boa-fé do contribuinte durante a adaptação às novas regras.",
-   "paraQuem": [
-    "Regime regular",
-    "Simples híbrido"
-   ],
-   "edicao": 1,
-   "exp": {
-    "resumo": "Em 2027, quem errar de boa-fé por causa de uma dúvida real sobre IBS e CBS não leva multa nas obrigações acessórias. A participação no programa é automática.",
-    "explicacao": [
-     "A Receita e o Comitê Gestor do IBS regulamentaram o Programa Nacional de Conformidade Tributária para 2027, o primeiro ano de cobrança dos novos tributos. Todas as empresas já participam, sem pedido; só sai quem declarar que não quer.",
-     "A proteção vale quando a dúvida é relevante, não havia regra nem orientação oficial, a interpretação tem fundamento técnico e não houve intenção de esconder nada. Se a regra oficial vier depois, o que foi feito antes continua valendo."
-    ],
-    "muda": [
-     "Avisos enviados pelo Fisco não são fiscalização: dá para se corrigir sem multa.",
-     "Para continuar no programa é preciso responder aos avisos e corrigir os erros no prazo.",
-     "Dúvidas podem ser registradas formalmente, inclusive por entidades do setor e pelo CFC."
-    ],
-    "paraQuem": [
-     "Todas as empresas que vão pagar IBS e CBS",
-     "Contadores"
-    ],
-    "quando": "Vale para 2027; publicado em 02/12/2026.",
-    "fazer": [
-     "Fique atento às mensagens da Receita e responda dentro do prazo.",
-     "Registre com o contador as decisões tomadas em pontos ainda sem regra."
     ]
    }
   },
@@ -4645,6 +4645,19 @@
  ],
  "pendentes": [
   {
+   "titulo": "Empresas que anteciparam 5×2 testam modelos dinâmicos e recebem primeiros retornos",
+   "data": "2026-12-16",
+   "hora": "13:53",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "link": "https://www.infomoney.com.br/business/empresas-que-anteciparam-5x2-testam-modelos-dinamicos-e-recebem-primeiros-retornos/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
    "titulo": "Luiz Marinho critica CNC e CNI por ações no STF sobre 6 X 1",
    "data": "2026-12-16",
    "hora": "12:13",
@@ -5032,6 +5045,18 @@
    "tags": [
     "Escala 6x1",
     "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+   "data": "2026-12-16",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
+   "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
    ]
   },
   {
@@ -5504,12 +5529,38 @@
     "Reforma Tributária",
     "Nota fiscal"
    ]
+  },
+  {
+   "titulo": "MF e CGIBS aperfeiçoam regulamentos da CBS e do IBS para ampliar segurança jurídica e facilitar avanço da reforma",
+   "data": "2026-12-02",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
+   "link": "https://www.cgibs.gov.br/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Programa de conformidade para 2027 reconhece boa-fé do contribuinte na transição da reforma tributária",
+   "data": "2026-12-02",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
+   "link": "https://www.cgibs.gov.br/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
   }
  ],
  "descartados": [
   "https://www.metropoles.com/minas-gerais/cleitinho-critica-supersalario-de-r-425-mil-no-senado-e-defende-escala-5x2"
  ],
  "apelidos": {
+  "20261202-regulamento-da-cbs-e-do-ibs-e": "20261206-regulamento-da-cbs-e-do-ibs-e",
+  "20261202-boafe-reconhecida-na-transicao-de": "20261206-boafe-reconhecida-na-transicao-de",
   "20261215-comissao-debate-a-regulamentacao-da-reforma": "20261216-comissao-debate-a-regulamentacao-da-reforma",
   "20261206-cooperativas-ganham-prazo-ate": "20261204-cooperativas-ganham-prazo-ate",
   "20261204-nota-de-servico-novas-regras-entram-em-producao-em": "20261206-nota-de-servico-novas-regras-entram-em-producao-em",

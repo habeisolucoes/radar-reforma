@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T15:57:22.308Z",
+ "atualizado": "2026-12-16T16:56:09.458Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -12,40 +12,40 @@
   "Pessoa física"
  ],
  "fontes": {
-  "Receita Federal": "ok: 8 (reforma) / 9 (linha do tempo) de 45",
+  "Receita Federal": "erro: fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
-  "Comitê Gestor do IBS": "ok: 20 (reforma) / 14 (linha do tempo) de 20",
+  "Agência Senado": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Agência Câmara": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Agência Câmara (últimas)": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Comitê Gestor do IBS": "ok: 20 (reforma) / 15 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
-  "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
+  "Portal da NFS-e": "erro: fetch failed (ETIMEDOUT)",
   "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
-  "Ministério da Fazenda": "ok: 7 (reforma) / 2 (linha do tempo) de 30",
-  "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
-  "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
-  "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
-  "Ministério da Agricultura": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
+  "Ministério da Fazenda": "erro: fetch failed (ETIMEDOUT)",
+  "eSocial": "erro: fetch failed (ETIMEDOUT)",
+  "Ministério do Trabalho": "erro: fetch failed (ETIMEDOUT)",
+  "PGFN": "erro: fetch failed (ETIMEDOUT)",
+  "Ministério da Agricultura": "erro: fetch failed (ETIMEDOUT)",
   "Agência Sebrae": "ok: 2 (reforma) / 6 (linha do tempo) de 10",
   "Agência Brasil": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 21",
-  "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "INSS": "erro: fetch failed (ETIMEDOUT)",
+  "Previdência Social": "erro: fetch failed (ETIMEDOUT)",
   "CFC": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "ITI (certificado digital)": "erro: fetch failed (ETIMEDOUT)",
+  "Ministério da Justiça": "erro: fetch failed (ETIMEDOUT)",
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
   "Contábeis": "ok: 8 (reforma) / 6 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
-  "g1 Economia": "ok: 2 (reforma) / 13 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 3 (linha do tempo) de 60",
-  "Metrópoles": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 4 com erro, de 10 | Poder360: The operation was aborted due to timeout | Metrópoles: The operation was aborted due to timeout | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "g1 Economia": "ok: 2 (reforma) / 12 (linha do tempo) de 100",
+  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 0 (reforma) / 2 (linha do tempo) de 60",
+  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "InfoMoney": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 51,
+ "total": 48,
  "itens": [
   {
    "titulo": "Comissão debate a regulamentação da reforma tributária",
@@ -154,20 +154,6 @@
     "Reforma"
    ],
    "resumo": "Segundo o Portal Contábeis, a chegada da Contribuição sobre Bens e Serviços (CBS) em 2027 vai exigir a reformulação dos sistemas de gestão das empresas. A nova etapa da Reforma Tributária trará uma fase de transição entre o regime atual e as novas regras, demandando tecnologia atualizada para apurar impostos.",
-   "destaque": false
-  },
-  {
-   "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
-   "data": "2026-12-14",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "credito": "Fonte: Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
-   "assuntos": [
-    "CBS e IBS",
-    "Nota fiscal"
-   ],
-   "resumo": "A Receita Federal informou que publicou, junto ao Comitê Gestor do IBS, o Ato Conjunto nº 12/2026 para consolidar as regras de 18 documentos fiscais eletrônicos no país. O texto regulamenta a emissão no âmbito da Reforma Tributária sem modificar alíquotas, bases de cálculo ou regimes de cobrança.",
    "destaque": false
   },
   {
@@ -468,32 +454,6 @@
     "CBS e IBS"
    ],
    "resumo": "O presidente do Comitê Gestor do IBS reforçou que o programa de conformidade de 2027 existe para dar segurança a quem quer cumprir as regras da Reforma.",
-   "destaque": false
-  },
-  {
-   "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária",
-   "data": "2026-12-02",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "credito": "Fonte: Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "O governo ajustou o regulamento da CBS e do IBS: agora há regras para corrigir nota fiscal emitida com erro, além de regras mais claras sobre brindes, doações e pagamentos antecipados.",
-   "destaque": false
-  },
-  {
-   "titulo": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
-   "data": "2026-12-02",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "credito": "Fonte: Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "Em 2027, quem errar de boa-fé por causa de uma dúvida real sobre IBS e CBS não leva multa nas obrigações acessórias. A participação no programa é automática.",
    "destaque": false
   },
   {
