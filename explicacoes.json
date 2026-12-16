@@ -2765,5 +2765,39 @@
  },
  "https://www.metropoles.com/sao-paulo/erika-hilton-pede-investigacao-preventiva-de-sindicatos-por-escala-5x2": {
   "falhas": 1
+ },
+ "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira": {
+  "resumo": "A Agência Brasil informou que a escala de trabalho 5x2 entrou em vigor nesta quarta-feira, 16 de dezembro de 2026, reduzindo o limite de trabalho de 44 para 42 horas por semana sem redução de remuneração. O Supremo Tribunal Federal negou os pedidos de adiamento, mantendo o cronograma da Emenda Constitucional 141/2026.",
+  "explicacao": [
+   "Com a nova regra, os trabalhadores passam a ter direito a dois dias semanais de descanso remunerado, acabando com a escala 6x1 como regime padrão. O funcionamento aos fins de semana continua autorizado, inclusive em setores como comércio e restaurantes, desde que as folgas obrigatórias e os revezamentos aos domingos sejam devidamente programados.",
+   "Na primeira etapa da mudança, a jornada semanal máxima cai para 42 horas, permanecendo o limite diário padrão em até oito horas. Em 16 de dezembro de 2027, o teto semanal passará por uma segunda redução, caindo em definitivo para 40 horas semanais.",
+   "A legislação proíbe o corte nos salários dos empregados. Na prática, o divisor utilizado para encontrar o valor da hora trabalhada foi reduzido de 220 para 210, o que eleva a base de cálculo de horas extras. Para as novas exigências, a fiscalização trabalhista aplicará a regra de dupla visita com foco orientador durante os primeiros 90 dias."
+  ],
+  "muda": [
+   "Jornada semanal: o teto máximo de trabalho é reduzido de 44 para 42 horas semanais, exigindo dois dias de repouso remunerado na semana.",
+   "Cálculo da folha de pagamento: o divisor do salário-hora passa de 220 para 210, aumentando o custo unitário da hora trabalhada e das horas extras.",
+   "Organização de escalas: a empresa precisa replanejar os turnos para garantir cinco dias de atividade e dois descansos, contínuos ou alternados, respeitando a frequência mínima de folgas aos domingos.",
+   "Banco de horas e horas extras: o tempo excedente passa a ser apurado a partir da 42ª hora semanal, mantendo-se válidos os saldos de horas já acumulados."
+  ],
+  "paraQuem": [
+   "Empresas do comércio, serviços e indústria com trabalhadores regidos pela CLT",
+   "Empregadores rurais",
+   "Empregadores domésticos"
+  ],
+  "quando": "Vigência a partir de 16 de dezembro de 2026 para o teto de 42 horas e dois descansos; redução para 40 horas semanais em 16 de dezembro de 2027. Fiscalização com dupla visita válida pelos primeiros 90 dias.",
+  "fazer": [
+   "Reestruturar os quadros e horários dos funcionários para assegurar os dois dias de repouso sem ultrapassar as 42 horas semanais.",
+   "Ajustar os parâmetros de folha e o envio de informações contratuais atualizadas ao eSocial junto ao contador.",
+   "Consultar o sindicato da categoria e o escritório contábil sobre acordos coletivos para a distribuição diária dos minutos excedentes da jornada."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-16"
+ },
+ "https://www.infomoney.com.br/mercados/fim-da-6x1-quais-acoes-da-bolsa-sao-mais-afetadas-por-inicio-do-modelo-5x2/": {
+  "falhas": 1
+ },
+ "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/escala-5x2-duvidas.ghtml": {
+  "falhas": 1
  }
 }
