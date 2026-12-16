@@ -3005,5 +3005,42 @@
  },
  "https://www.metropoles.com/brasil/marinho-rebate-entidades-e-minimiza-impacto-da-5x2-no-comercio-chiadeira": {
   "falhas": 1
+ },
+ "https://www.poder360.com.br/poder-economia/fim-da-escala-6-x-1-leva-varejo-a-rever-horarios-e-custos/": {
+  "resumo": "Segundo o portal Poder360, a primeira fase do fim da jornada de trabalho 6x1 entrou em vigor nesta quarta-feira (16/12/2026), estabelecendo o limite máximo de 42 horas semanais sem redução de salário. O cronograma de transição foi mantido pelo Supremo Tribunal Federal (STF) após pedidos do setor de comércio para adiar a mudança.",
+  "explicacao": [
+   "A alteração nas regras trabalhistas decorre da Emenda Constitucional 141, aprovada pelo Congresso Nacional. Com a nova norma, o trabalhador passa a ter direito a dois dias de descanso semanal remunerado, sendo que um deles deve ser concedido preferencialmente aos domingos.",
+   "O STF autorizou que as empresas distribuam as 42 horas de trabalho em cinco dias na semana, com expediente de 8 horas e 24 minutos por dia, mesmo que não haja convenção coletiva aprovada. O tribunal concedeu 90 dias para empregadores e sindicatos renegociarem cláusulas de acordos coletivos, mas essa negociação não adia a aplicação das regras.",
+   "O levantamento aponta que o varejo tem reorganizado turnos, avaliado encurtar horários de funcionamento e estudado repasse de custos aos preços finais. Como os salários permanecem iguais para menos horas trabalhadas, o custo da hora do empregado subiu 4,8% nesta primeira fase."
+  ],
+  "muda": [
+   "Carga de trabalho máxima semanal cai de 44 para 42 horas sem corte no salário dos funcionários.",
+   "Descanso remunerado sobe para dois dias por semana, com um deles concedido preferencialmente aos domingos.",
+   "Empresas podem organizar turnos de 8 horas e 24 minutos diários em 5 dias de trabalho sem exigir acordo coletivo prévio.",
+   "Custo da hora trabalhada tem elevação imediata de 4,8% para quem cumpria 44 horas semanais."
+  ],
+  "paraQuem": [
+   "Empresas do comércio e varejo",
+   "Prestadores de serviços com atendimento aos finais de semana",
+   "Empregadores que utilizavam a escala de trabalho 6x1"
+  ],
+  "quando": "Primeira fase em vigor desde 16 de dezembro de 2026; prazo de 90 dias para renegociação coletiva; segunda etapa (40 horas semanais) em 16 de dezembro de 2027.",
+  "fazer": [
+   "Reorganizar as escalas de folga e os turnos da equipe para cumprir o limite de 42 horas semanais e os dois dias de descanso.",
+   "Calcular o impacto financeiro do aumento da hora trabalhada nos custos do negócio e ajustar os horários de atendimento, se necessário.",
+   "Consultar o contador ou assessoria trabalhista para formalizar a nova distribuição de horários e acompanhar as regras do sindicato da categoria."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-16"
+ },
+ "https://www.contabeis.com.br/noticias/81849/escala-5x2-pressiona-custos-e-operacao-de-franquias/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81850/domesticos-prazo-para-atualizar-jornada-no-esocial/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81847/dere-o-que-significam-os-zeros-no-retorno-do-fechamento/": {
+  "falhas": 1
  }
 }

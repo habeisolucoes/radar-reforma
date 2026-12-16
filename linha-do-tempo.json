@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T18:58:47.212Z",
+ "atualizado": "2026-12-16T19:53:50.474Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,7 +84,7 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 21
+   "n": 22
   },
   {
    "tema": "CBS e IBS",
@@ -127,7 +127,7 @@
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
-  "Agência Sebrae": "ok: 2 (reforma) / 6 (linha do tempo) de 10",
+  "Agência Sebrae": "ok: 1 (reforma) / 6 (linha do tempo) de 10",
   "Agência Brasil": "ok: 0 (reforma) / 4 (linha do tempo) de 10",
   "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
@@ -136,18 +136,57 @@
   "CFC": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "Agência Brasil (justiça)": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
-  "Contábeis": "ok: 7 (reforma) / 6 (linha do tempo) de 30",
-  "Agência Brasil (últimas)": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
+  "Agência Brasil (justiça)": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
+  "Contábeis": "ok: 6 (reforma) / 6 (linha do tempo) de 30",
+  "Agência Brasil (últimas)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
   "g1 Economia": "ok: 2 (reforma) / 12 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
+  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 121,
+ "total": 122,
  "itens": [
+  {
+   "id": "20261216-fim-da-escala-6-x-1-leva-varejo-a-rever-horarios-e",
+   "titulo": "Fim da escala 6 X 1 leva varejo a rever horários e custos",
+   "data": "2026-12-16",
+   "hora": "15:21",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "credito": "Fonte: Poder360",
+   "link": "https://www.poder360.com.br/poder-economia/fim-da-escala-6-x-1-leva-varejo-a-rever-horarios-e-custos/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "Segundo o portal Poder360, a primeira fase do fim da jornada de trabalho 6x1 entrou em vigor nesta quarta-feira (16/12/2026), estabelecendo o limite máximo de 42 horas semanais sem redução de salário. O cronograma de transição foi mantido pelo Supremo Tribunal Federal (STF) após pedidos do setor de comércio para adiar a mudança.",
+    "explicacao": [
+     "A alteração nas regras trabalhistas decorre da Emenda Constitucional 141, aprovada pelo Congresso Nacional. Com a nova norma, o trabalhador passa a ter direito a dois dias de descanso semanal remunerado, sendo que um deles deve ser concedido preferencialmente aos domingos.",
+     "O STF autorizou que as empresas distribuam as 42 horas de trabalho em cinco dias na semana, com expediente de 8 horas e 24 minutos por dia, mesmo que não haja convenção coletiva aprovada. O tribunal concedeu 90 dias para empregadores e sindicatos renegociarem cláusulas de acordos coletivos, mas essa negociação não adia a aplicação das regras.",
+     "O levantamento aponta que o varejo tem reorganizado turnos, avaliado encurtar horários de funcionamento e estudado repasse de custos aos preços finais. Como os salários permanecem iguais para menos horas trabalhadas, o custo da hora do empregado subiu 4,8% nesta primeira fase."
+    ],
+    "muda": [
+     "Carga de trabalho máxima semanal cai de 44 para 42 horas sem corte no salário dos funcionários.",
+     "Descanso remunerado sobe para dois dias por semana, com um deles concedido preferencialmente aos domingos.",
+     "Empresas podem organizar turnos de 8 horas e 24 minutos diários em 5 dias de trabalho sem exigir acordo coletivo prévio.",
+     "Custo da hora trabalhada tem elevação imediata de 4,8% para quem cumpria 44 horas semanais."
+    ],
+    "paraQuem": [
+     "Empresas do comércio e varejo",
+     "Prestadores de serviços com atendimento aos finais de semana",
+     "Empregadores que utilizavam a escala de trabalho 6x1"
+    ],
+    "quando": "Primeira fase em vigor desde 16 de dezembro de 2026; prazo de 90 dias para renegociação coletiva; segunda etapa (40 horas semanais) em 16 de dezembro de 2027.",
+    "fazer": [
+     "Reorganizar as escalas de folga e os turnos da equipe para cumprir o limite de 42 horas semanais e os dois dias de descanso.",
+     "Calcular o impacto financeiro do aumento da hora trabalhada nos custos do negócio e ajustar os horários de atendimento, se necessário.",
+     "Consultar o contador ou assessoria trabalhista para formalizar a nova distribuição de horários e acompanhar as regras do sindicato da categoria."
+    ]
+   }
+  },
   {
    "id": "20261216-fim-da-escala-6x1-ministro-do-trabalho-diz-que-seria",
    "titulo": "Fim da escala 6x1: ministro do Trabalho diz que seria 'mesquinharia' empresa reduzir vale alimentação ou refeição",
@@ -4645,15 +4684,27 @@
  ],
  "pendentes": [
   {
-   "titulo": "Fim da escala 6 X 1 leva varejo a rever horários e custos",
+   "titulo": "Toffoli marca para dia 17 o julgamento sobre cronograma da reforma tributária",
    "data": "2026-12-16",
-   "hora": "15:21",
-   "fonte": "Poder360",
+   "hora": "16:48",
+   "fonte": "InfoMoney",
    "tipo": "portal",
-   "link": "https://www.poder360.com.br/poder-economia/fim-da-escala-6-x-1-leva-varejo-a-rever-horarios-e-custos/",
-   "editoria": "Escala 6x1",
+   "link": "https://www.infomoney.com.br/politica/toffoli-marca-para-dia-17-o-julgamento-sobre-cronograma-da-reforma-tributaria/",
+   "editoria": "Reforma Tributária",
    "tags": [
-    "Escala 6x1"
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Sebrae atinge nota recorde de imagem junto à sociedade brasileira em 2026",
+   "data": "2026-12-16",
+   "hora": "16:37",
+   "fonte": "Agência Sebrae",
+   "tipo": "oficial",
+   "link": "https://agenciasebrae.com.br/cultura-empreendedora/sebrae-atinge-nota-recorde-de-imagem-junto-a-sociedade-brasileira-em-2026/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
    ]
   },
   {
@@ -4795,18 +4846,6 @@
    ]
   },
   {
-   "titulo": "Toffoli mantém cronograma da reforma tributária",
-   "data": "2026-12-16",
-   "hora": "11:35",
-   "fonte": "Poder360",
-   "tipo": "portal",
-   "link": "https://www.poder360.com.br/poder-justica/toffoli-mantem-cronograma-da-reforma-tributaria/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
    "titulo": "Fenacon orienta negociação sobre jornada de trabalho 5x2",
    "data": "2026-12-16",
    "hora": "11:30",
@@ -4830,6 +4869,18 @@
    "tags": [
     "Escala 6x1",
     "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Toffoli nega liminar para adiar implementação de reforma tributária",
+   "data": "2026-12-16",
+   "hora": "11:18",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
    ]
   },
   {
