@@ -2802,5 +2802,67 @@
  },
  "https://www.cnnbrasil.com.br/economia/money/macroeconomia/5x2-comeca-hoje-com-empresas-sem-tempo-para-adaptacao-e-custos-em-alta/": {
   "falhas": 1
+ },
+ "https://www.metropoles.com/colunas/manoela-alcantara/toffoli-nega-pedido-para-adiar-nova-etapa-da-reforma-tributaria": {
+  "resumo": "Segundo o Metrópoles, o ministro Dias Toffoli, do Supremo Tribunal Federal (STF), negou a solicitação de entidades empresariais para postergar a nova etapa da reforma tributária. Com a decisão, continua mantido o início da cobrança da Contribuição sobre Bens e Serviços (CBS) para 1º de janeiro de 2027. O posicionamento individual ainda será submetido à análise dos outros ministros no plenário virtual.",
+  "explicacao": [
+   "Entidades ligadas à agricultura, comércio, transporte e serviços haviam ingressado com ações no STF pedindo o adiamento da transição. O grupo argumentava que falhas operacionais, carência de prazos para adaptação e lacunas na regulamentação poderiam travar créditos tributários e prejudicar o capital de giro das empresas.",
+   "Ao analisar o caso, o magistrado considerou que as preocupações apresentadas não justificam uma medida de urgência. Ele enfatizou que o novo formato foi debatido amplamente e que paralisar o processo traria desequilíbrio à substituição planejada pelo Congresso Nacional.",
+   "Para o exercício de 2027, o Senado estabeleceu a alíquota da CBS em 10,5%, valor que unifica e substitui o PIS e a Cofins. Em paralelo, a transição do Imposto sobre Bens e Serviços (IBS) terá percentuais de 0,05% para os estados e 0,05% para os municípios."
+  ],
+  "muda": [
+   "Cronograma mantido: o início oficial da nova fase de transição fiscal segue marcado para 1º de janeiro de 2027.",
+   "CBS: entra em vigor para substituir o PIS e a Cofins com uma cobrança de 10,5% no primeiro exercício.",
+   "IBS: passa a ser cobrado à proporção inicial de 0,05% estadual e 0,05% municipal.",
+   "Rotinas fiscais: as empresas precisarão manter o plano de ajuste para emissão de notas fiscais e aproveitamento de créditos com base nas diretrizes federais já em andamento."
+  ],
+  "paraQuem": [
+   "Empresas do comércio e serviços",
+   "Transportadores de cargas e passageiros",
+   "Produtores rurais e cooperativas do agronegócio",
+   "Indústrias em geral"
+  ],
+  "quando": "1º de janeiro de 2027",
+  "fazer": [
+   "Acompanhar com a assessoria contábil as publicações e testes operacionais dos órgãos fiscais para 2027.",
+   "Planejar a atualização de sistemas de faturamento e fluxo de caixa junto aos fornecedores de software.",
+   "Monitorar a validação do tema no plenário virtual do STF para eventuais alterações jurídicas."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-16"
+ },
+ "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/hora-extra-calculadora-5x2.ghtml": {
+  "falhas": 1
+ },
+ "https://g1.globo.com/empreendedorismo/noticia/2026/12/16/novas-contratacoes-mais-custos-e-funcionarios-mais-satisfeitos-as-experiencias-de-empresas-que-ja-adotaram-a-5x2.ghtml": {
+  "falhas": 1
+ },
+ "https://www.metropoles.com/colunas/manoela-alcantara/stf-placar-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira": {
+  "resumo": "Segundo o Metrópoles, o Supremo Tribunal Federal (STF) decidiu manter o início da escala de trabalho 5x2 a partir desta quarta-feira, 16 de dezembro. Por maioria de votos, a Corte confirmou a redução imediata da jornada semanal de 44 para 42 horas, com direito a dois dias de descanso e sem corte de salários.",
+  "explicacao": [
+   "A decisão do STF julgou ações que questionavam a Emenda Constitucional nº 141/2026 e sua regulamentação. O relator, ministro Flávio Dino, negou os pedidos de adiamento geral apresentados por entidades patronais, sustentando que os ganhos de produtividade e a modernização das últimas décadas justificam a transição sem novas prorrogações.",
+   "Para viabilizar a adaptação operacional, o tribunal autorizou as empresas a dividirem as 42 horas semanais em cinco dias de até 8 horas e 24 minutos. Nesses casos, os 24 minutos diários além da oitava hora não serão cobrados como horas extras, dispensando a necessidade de acordo ou convenção coletiva prévia para essa divisão específica.",
+   "Esse formato de compensação diária terá validade até 15 de dezembro de 2027. No dia 16 de dezembro de 2027, entrará em vigor a segunda etapa da reforma trabalhista, que diminuirá o teto semanal de trabalho para 40 horas."
+  ],
+  "muda": [
+   "Carga horária semanal: cai de 44 para 42 horas de trabalho, sem qualquer redução na remuneração dos empregados.",
+   "Turnos de trabalho: permite a divisão das 42 horas em cinco dias de até 8 horas e 24 minutos sem cobrança de horas extras sobre o excedente diário, mesmo sem convenção coletiva até o final de 2027.",
+   "Dois dias de descanso: empregados devem usufruir de duas folgas semanais remuneradas, sendo ao menos um dia preferencialmente aos domingos.",
+   "Regras para adiar folgas: usufruir dos descansos em período posterior só é permitido mediante negociação coletiva e exige a concessão de dias inteiros de compensação, não apenas horas."
+  ],
+  "paraQuem": [
+   "Empresas de todos os portes com empregados com carteira assinada",
+   "Comércio, indústria e serviços que utilizavam escalas de 44 horas semanais ou regime 6x1"
+  ],
+  "quando": "Início da jornada de 42 horas em 16 de dezembro de 2026; início da jornada de 40 horas em 16 de dezembro de 2027.",
+  "fazer": [
+   "Ajustar imediatamente os horários de entrada e saída dos funcionários para cumprir o limite semanal de 42 horas em cinco dias.",
+   "Organizar o sistema de controle de ponto e alinhar com a assessoria contábil para evitar passivos trabalhistas ou lançamentos indevidos de horas extras.",
+   "Consultar convenções ou acordos coletivos caso a empresa precise flexibilizar ou adiar os dias de repouso semanal."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-16"
  }
 }
