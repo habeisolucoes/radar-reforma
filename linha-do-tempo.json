@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T23:46:05.323Z",
+ "atualizado": "2026-12-17T01:17:13.078Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -89,21 +89,16 @@
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 8
+   "n": 6
   },
   {
    "tema": "Crédito para empresas",
    "q": "crédito",
-   "n": 4
+   "n": 3
   },
   {
    "tema": "Nota fiscal",
    "q": "nota",
-   "n": 3
-  },
-  {
-   "tema": "Alíquota da CBS",
-   "q": "CBS",
    "n": 2
   },
   {
@@ -113,9 +108,9 @@
   }
  ],
  "fontes": {
-  "Receita Federal": "ok: 8 (reforma) / 9 (linha do tempo) de 45",
+  "Receita Federal": "ok: 7 (reforma) / 8 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
+  "Agência Senado": "ok: 3 (reforma) / 2 (linha do tempo) de 15",
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 15 (linha do tempo) de 20",
@@ -140,11 +135,11 @@
   "Contábeis": "ok: 7 (reforma) / 7 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 2 (reforma) / 12 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 2 (linha do tempo) de 60",
+  "Poder360": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 0 (reforma) / 3 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Senado: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 123,
  "itens": [
@@ -2980,6 +2975,48 @@
    }
   },
   {
+   "id": "20261206-boafe-reconhecida-na-transicao-de",
+   "titulo": "Boa-fé reconhecida na transição de 2027",
+   "data": "2026-12-06",
+   "hora": "",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "credito": "Fonte: Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "habeis": true,
+   "texto": "Receita e Comitê Gestor anunciaram um programa de conformidade para 2027 que reconhece a boa-fé do contribuinte durante a adaptação às novas regras.",
+   "paraQuem": [
+    "Regime regular",
+    "Simples híbrido"
+   ],
+   "edicao": 1,
+   "exp": {
+    "resumo": "Em 2027, quem errar de boa-fé por causa de uma dúvida real sobre IBS e CBS não leva multa nas obrigações acessórias. A participação no programa é automática.",
+    "explicacao": [
+     "A Receita e o Comitê Gestor do IBS regulamentaram o Programa Nacional de Conformidade Tributária para 2027, o primeiro ano de cobrança dos novos tributos. Todas as empresas já participam, sem pedido; só sai quem declarar que não quer.",
+     "A proteção vale quando a dúvida é relevante, não havia regra nem orientação oficial, a interpretação tem fundamento técnico e não houve intenção de esconder nada. Se a regra oficial vier depois, o que foi feito antes continua valendo."
+    ],
+    "muda": [
+     "Avisos enviados pelo Fisco não são fiscalização: dá para se corrigir sem multa.",
+     "Para continuar no programa é preciso responder aos avisos e corrigir os erros no prazo.",
+     "Dúvidas podem ser registradas formalmente, inclusive por entidades do setor e pelo CFC."
+    ],
+    "paraQuem": [
+     "Todas as empresas que vão pagar IBS e CBS",
+     "Contadores"
+    ],
+    "quando": "Vale para 2027; publicado em 02/12/2026.",
+    "fazer": [
+     "Fique atento às mensagens da Receita e responda dentro do prazo.",
+     "Registre com o contador as decisões tomadas em pontos ainda sem regra."
+    ]
+   }
+  },
+  {
    "id": "20261206-nota-de-servico-novas-regras-entram-em-producao-em",
    "titulo": "Nota de serviço: novas regras entram em produção em 07/12",
    "data": "2026-12-06",
@@ -3627,48 +3664,6 @@
     "quando": "Publicado em 02/12/2026, para a aplicação da CBS e do IBS a partir de 2027.",
     "fazer": [
      "Combine com o contador como a empresa vai tratar notas corrigidas e brindes em 2027."
-    ]
-   }
-  },
-  {
-   "id": "20261202-boafe-reconhecida-na-transicao-de",
-   "titulo": "Boa-fé reconhecida na transição de 2027",
-   "data": "2026-12-02",
-   "hora": "07:41",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "credito": "Fonte: Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "habeis": true,
-   "texto": "Receita e Comitê Gestor anunciaram um programa de conformidade para 2027 que reconhece a boa-fé do contribuinte durante a adaptação às novas regras.",
-   "paraQuem": [
-    "Regime regular",
-    "Simples híbrido"
-   ],
-   "edicao": 1,
-   "exp": {
-    "resumo": "Em 2027, quem errar de boa-fé por causa de uma dúvida real sobre IBS e CBS não leva multa nas obrigações acessórias. A participação no programa é automática.",
-    "explicacao": [
-     "A Receita e o Comitê Gestor do IBS regulamentaram o Programa Nacional de Conformidade Tributária para 2027, o primeiro ano de cobrança dos novos tributos. Todas as empresas já participam, sem pedido; só sai quem declarar que não quer.",
-     "A proteção vale quando a dúvida é relevante, não havia regra nem orientação oficial, a interpretação tem fundamento técnico e não houve intenção de esconder nada. Se a regra oficial vier depois, o que foi feito antes continua valendo."
-    ],
-    "muda": [
-     "Avisos enviados pelo Fisco não são fiscalização: dá para se corrigir sem multa.",
-     "Para continuar no programa é preciso responder aos avisos e corrigir os erros no prazo.",
-     "Dúvidas podem ser registradas formalmente, inclusive por entidades do setor e pelo CFC."
-    ],
-    "paraQuem": [
-     "Todas as empresas que vão pagar IBS e CBS",
-     "Contadores"
-    ],
-    "quando": "Vale para 2027; publicado em 02/12/2026.",
-    "fazer": [
-     "Fique atento às mensagens da Receita e responda dentro do prazo.",
-     "Registre com o contador as decisões tomadas em pontos ainda sem regra."
     ]
    }
   },
@@ -4722,6 +4717,56 @@
  ],
  "pendentes": [
   {
+   "titulo": "Jornada de trabalho de jornalistas fica igual com 5 X 2, diz Marinho",
+   "data": "2026-12-16",
+   "hora": "22:08",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "link": "https://www.poder360.com.br/poder-midia/jornada-de-trabalho-de-jornalistas-fica-igual-com-5-x-2-diz-marinho/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Desenrola 3.0 é aprovado com inclusão de MEIs na renegociação de dívidas",
+   "data": "2026-12-16",
+   "hora": "22:04",
+   "fonte": "Agência Senado",
+   "tipo": "oficial",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/desenrola-3-0-e-aprovado-com-inclusao-de-meis-na-renegociacao-de-dividas",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples",
+    "Crédito e dívidas"
+   ]
+  },
+  {
+   "titulo": "Senado aprova projeto que impede aumento de tributos sobre filantrópicas",
+   "data": "2026-12-16",
+   "hora": "21:49",
+   "fonte": "Agência Senado",
+   "tipo": "oficial",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-projeto-que-impede-aumento-de-tributos-sobre-filantropicas",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Análise: escala 5×2 pode elevar custos do setor de serviços em até 6,6%",
+   "data": "2026-12-16",
+   "hora": "21:00",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/analise-escala-5x2-pode-elevar-custos-do-setor-de-servicos-em-ate-66/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ]
+  },
+  {
    "titulo": "Sem estimar custo, Tabata propõe Auxílio Menopausa e licença na CLT",
    "data": "2026-12-16",
    "hora": "19:37",
@@ -4816,6 +4861,31 @@
    "link": "https://agenciasebrae.com.br/cultura-empreendedora/sebrae-atinge-nota-recorde-de-imagem-junto-a-sociedade-brasileira-em-2026/",
    "editoria": "MEI e Simples",
    "tags": [
+    "MEI e Simples"
+   ]
+  },
+  {
+   "titulo": "Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro",
+   "data": "2026-12-16",
+   "hora": "16:08",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ]
+  },
+  {
+   "titulo": "Portal Tributação sobre o Consumo fica temporariamente indisponível, mas acesso ao sistema de opção pelo regime regular permanece disponível",
+   "data": "2026-12-16",
+   "hora": "14:49",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/portal-tributacao-sobre-o-consumo-fica-temporariamente-indisponivel-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
     "MEI e Simples"
    ]
   },
@@ -5059,6 +5129,18 @@
    ]
   },
   {
+   "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+   "data": "2026-12-16",
+   "hora": "09:47",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
    "titulo": "Espero que empresários compreendam necessidade, diz Lula sobre 5×2",
    "data": "2026-12-16",
    "hora": "09:41",
@@ -5249,30 +5331,6 @@
    ]
   },
   {
-   "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
-   "data": "2026-12-16",
-   "hora": "",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Portal Tributação sobre o Consumo ficará indisponível até 31/12, mas acesso ao sistema de opção pelo regime regular permanece disponível",
-   "data": "2026-12-16",
-   "hora": "",
-   "fonte": "Ministério da Fazenda",
-   "tipo": "oficial",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/portal-tributacao-sobre-o-consumo-ficara-indisponivel-ate-31-12-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
    "titulo": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
    "data": "2026-12-15",
    "hora": "21:55",
@@ -5443,19 +5501,6 @@
    "editoria": "Escala 6x1",
    "tags": [
     "Escala 6x1"
-   ]
-  },
-  {
-   "titulo": "Comissão aprova Desenrola 3.0 e inclui MEIs na renegociação de dívidas",
-   "data": "2026-12-15",
-   "hora": "16:36",
-   "fonte": "Agência Senado",
-   "tipo": "oficial",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/comissao-aprova-desenrola-3-0-e-inclui-meis-na-renegociacao-de-dividas",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples",
-    "Crédito e dívidas"
    ]
   },
   {
@@ -5742,15 +5787,27 @@
     "Reforma Tributária",
     "Nota fiscal"
    ]
+  },
+  {
+   "titulo": "Programa de conformidade para 2027 reconhece boa-fé do contribuinte na transição da reforma tributária",
+   "data": "2026-12-02",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
+   "link": "https://www.cgibs.gov.br/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
   }
  ],
  "descartados": [
   "https://www.metropoles.com/minas-gerais/cleitinho-critica-supersalario-de-r-425-mil-no-senado-e-defende-escala-5x2"
  ],
  "apelidos": {
+  "20261202-boafe-reconhecida-na-transicao-de": "20261206-boafe-reconhecida-na-transicao-de",
   "20261206-cooperativas-ganham-prazo-ate": "20261204-cooperativas-ganham-prazo-ate",
   "20261206-regulamento-da-cbs-e-do-ibs-e": "20261202-regulamento-da-cbs-e-do-ibs-e",
-  "20261206-boafe-reconhecida-na-transicao-de": "20261202-boafe-reconhecida-na-transicao-de",
   "20261215-comissao-debate-a-regulamentacao-da-reforma": "20261216-comissao-debate-a-regulamentacao-da-reforma",
   "20261204-nota-de-servico-novas-regras-entram-em-producao-em": "20261206-nota-de-servico-novas-regras-entram-em-producao-em",
   "20261210-izalci-exalta-trabalha-dos-auditores-independentes-em": "20261210-izalci-exalta-trabalho-dos-auditores-independentes-em",
