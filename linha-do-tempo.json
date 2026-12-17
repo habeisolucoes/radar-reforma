@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T13:17:43.033Z",
+ "atualizado": "2026-12-17T14:14:00.862Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -110,9 +110,9 @@
  "fontes": {
   "Receita Federal": "ok: 7 (reforma) / 8 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 1 (reforma) / 1 (linha do tempo) de 15",
+  "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 15 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
@@ -123,7 +123,7 @@
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
   "Agência Sebrae": "ok: 1 (reforma) / 4 (linha do tempo) de 10",
-  "Agência Brasil": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
+  "Agência Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
   "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
   "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 22",
@@ -132,14 +132,14 @@
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
-  "Contábeis": "ok: 9 (reforma) / 9 (linha do tempo) de 30",
+  "Contábeis": "ok: 7 (reforma) / 9 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 1 (reforma) / 12 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
-  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 3 redigidas, 1 descartadas (não são de empresa), 6 com erro, de 10 | Portal Contábeis: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais"
+  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
+  "Metrópoles": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
+  "InfoMoney": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 5 com erro, de 10 | InfoMoney: The operation was aborted due to timeout | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Metrópoles: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
  "total": 133,
  "itens": [
@@ -5095,6 +5095,67 @@
   }
  ],
  "pendentes": [
+  {
+   "titulo": "CNPJ técnico começa a ser exigido em 2027; SVN explica quem precisa se cadastrar",
+   "data": "2026-12-17",
+   "hora": "11:01",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "link": "https://www.infomoney.com.br/advisor/cnpj-tecnico-2027-quem-precisa-se-cadastrar/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Véspera de Natal é feriado? Veja o que diz a lei sobre a folga no dia 24",
+   "data": "2026-12-17",
+   "hora": "11:00",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "link": "https://www.infomoney.com.br/brasil/24-dezembro-e-feriado/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ]
+  },
+  {
+   "titulo": "Cartel de remédios: diretor de licitação pediu “forcinha” a empresário",
+   "data": "2026-12-17",
+   "hora": "10:48",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "link": "https://www.metropoles.com/colunas/rogerio-pagnan/cartel-de-remedios-diretor-de-licitacao-pediu-forcinha-a-empresario",
+   "editoria": "Pix e pagamentos",
+   "tags": [
+    "Pix e pagamentos"
+   ]
+  },
+  {
+   "titulo": "Fim da escala 6x1 também reduz jornada de quem faz 5x2",
+   "data": "2026-12-17",
+   "hora": "10:45",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81890/fim-da-escala-6x1-tambem-reduz-jornada-de-quem-faz-5x2/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Câmara pode retomar votação de projeto sobre registro digital de imóveis",
+   "data": "2026-12-17",
+   "hora": "10:12",
+   "fonte": "Agência Câmara",
+   "tipo": "oficial",
+   "link": "https://www.camara.leg.br/noticias/1330911-camara-pode-retomar-votacao-de-projeto-sobre-registro-digital-de-imoveis",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ]
+  },
   {
    "titulo": "Plataforma Fim da 6x1: sistema do governo reúne regras da nova jornada",
    "data": "2026-12-17",
