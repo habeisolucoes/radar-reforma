@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T02:04:47.378Z",
+ "atualizado": "2026-12-17T10:07:33.751Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,35 +84,35 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 22
+   "n": 24
   },
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 6
+   "n": 7
   },
   {
    "tema": "Crédito para empresas",
    "q": "crédito",
+   "n": 4
+  },
+  {
+   "tema": "Produtor rural",
+   "q": "produtor",
    "n": 3
   },
   {
    "tema": "Nota fiscal",
    "q": "nota",
    "n": 2
-  },
-  {
-   "tema": "Produtor rural",
-   "q": "produtor",
-   "n": 2
   }
  ],
  "fontes": {
   "Receita Federal": "ok: 7 (reforma) / 8 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 3 (reforma) / 2 (linha do tempo) de 15",
+  "Agência Senado": "ok: 1 (reforma) / 2 (linha do tempo) de 15",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
+  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 15 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
@@ -134,15 +134,204 @@
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
   "Contábeis": "ok: 7 (reforma) / 7 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "g1 Economia": "ok: 2 (reforma) / 12 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 3 (linha do tempo) de 60",
+  "g1 Economia": "ok: 1 (reforma) / 12 (linha do tempo) de 100",
+  "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 1 (reforma) / 2 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Senado: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "InfoMoney": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
+  "Redação (IA)": "[Gemini] ok: 5 redigidas, 0 descartadas (não são de empresa), 5 com erro, de 10 | Poder360: The operation was aborted due to timeout | Poder360: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Agência Senado: texto da fonte curto demais"
  },
- "total": 123,
+ "total": 128,
  "itens": [
+  {
+   "id": "20261217-fim-da-escala-61-encarece-hora-de-trabalho-e-pressiona",
+   "titulo": "Fim da escala 6×1 encarece hora de trabalho e pressiona empresas às vésperas do Natal",
+   "data": "2026-12-17",
+   "hora": "05:00",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "credito": "Fonte: InfoMoney",
+   "link": "https://www.infomoney.com.br/business/jornada-menor-eleva-custos-e-desafia-empresas-as-vesperas-do-natal/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "De acordo com o InfoMoney, começou a valer a primeira etapa da redução da jornada semanal de 44 para 42 horas, com direito a dois dias de descanso remunerado e sem corte de salários. A medida, confirmada pelo Supremo Tribunal Federal (STF), altera o cálculo das horas de trabalho e pressiona a rotina operacional das empresas.",
+    "explicacao": [
+     "A redução da carga semanal traz impacto financeiro imediato ao cálculo da folha. O divisor utilizado para calcular o valor da hora normal caiu de 220 para 210 horas por mês, gerando uma alta de 4,76% no custo da hora trabalhada e elevando os valores devidos para horas extras e adicional noturno.",
+     "Para as empresas sem acordo coletivo prévio firmado até 15 de dezembro de 2026, o STF autorizou organizar as 42 horas semanais em cinco dias de trabalho de até oito horas e 24 minutos diários, sem cobrança de adicional sobre os 24 minutos que ultrapassarem a oitava hora.",
+     "Apesar de a regra já estar em vigor, a fiscalização do trabalho terá caráter orientador nos primeiros 90 dias, aplicando a regra da dupla visita antes de emitir penalidades, período no qual convenções e acordos coletivos também deverão ser revisados."
+    ],
+    "muda": [
+     "Cálculo do salário-hora: o divisor mensal passa de 220 para 210 horas, encarecendo a hora comum em 4,76% e elevando adicionais e horas suplementares.",
+     "Escalas e turnos: os empregados passam a ter dois repousos remunerados semanais, exigindo que estabelecimentos com funcionamento diário organizem esquemas de revezamento.",
+     "Trabalho temporário: contratações temporárias, inclusive para as festas de fim de ano, precisam respeitar o novo limite de 42 horas e os dois dias de descanso."
+    ],
+    "paraQuem": [
+     "Empresas do comércio e serviços com atendimento ao público",
+     "Supermercados, restaurantes, hotéis, transportadoras e indústrias",
+     "Empregadores que contratam trabalhadores temporários",
+     "Empregadores domésticos"
+    ],
+    "quando": "Em vigor desde 16 de dezembro de 2026. Há prazo de 90 dias com fiscalização orientadora e revisão de instrumentos coletivos. O limite cairá para 40 horas semanais em dezembro de 2027.",
+    "fazer": [
+     "Atualizar os parâmetros do sistema de ponto e da folha de pagamento com o novo divisor de 210 horas.",
+     "Reestruturar escalas e turnos para assegurar a concessão de duas folgas semanais sem deixar a operação descoberta.",
+     "Consultar a assessoria contábil ou jurídica para alinhar a transição às exigências do sindicato da categoria."
+    ]
+   }
+  },
+  {
+   "id": "20261217-stf-comeca-a-julgar-hoje-pedidos-para-adiar-nova-fase-da",
+   "titulo": "STF começa a julgar hoje pedidos para adiar nova fase da reforma tributária",
+   "data": "2026-12-17",
+   "hora": "04:00",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/politica/stf-comeca-a-julgar-hoje-pedidos-para-adiar-nova-fase-da-reforma-tributaria/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "De acordo com a CNN Brasil, o Supremo Tribunal Federal (STF) começou a julgar pedidos de entidades empresariais para adiar a próxima fase da reforma tributária, marcada para 1º de janeiro de 2027. O relator, ministro Dias Toffoli, rejeitou as liminares, e a decisão agora passa pela análise dos demais ministros no plenário virtual.",
+    "explicacao": [
+     "O julgamento em sessão extraordinária foi motivado por ações apresentadas por entidades da agricultura, do comércio, de serviços e do transporte, como a CNA, a CNC e a CNT. Os setores defendem a prorrogação do regime atual de transição até que o governo federal esclareça e conclua as regulamentações pendentes.",
+     "Para os representantes dos empresários, a ausência de normas definitivas gera insegurança jurídica e prejudica o ambiente de negócios. As entidades afirmam ainda que adiar o novo sistema não geraria impacto fiscal para a União.",
+     "Ao negar a suspensão do cronograma, Toffoli destacou que as discussões regulatórias já ocorrem há quase três anos e considerou que não há elementos suficientes para paralisar o processo, embora tenha classificado as preocupações dos setores econômicos como legítimas."
+    ],
+    "muda": [
+     "Cronograma de transição: segue mantido para 1º de janeiro de 2027 enquanto o STF não concluir a votação colegiada.",
+     "PIS e Cofins: a nova etapa da reforma prevê a substituição dessas duas contribuições pela CBS (Contribuição sobre Bens e Serviços).",
+     "Alíquota da CBS: o Senado fixou a alíquota de referência da nova contribuição federal em 10,5% para o ano de 2027."
+    ],
+    "paraQuem": [
+     "Empresas do comércio, serviços, transportes e agronegócio",
+     "Empresas que atualmente recolhem PIS e Cofins"
+    ],
+    "quando": "Sessão virtual de julgamento entre 17 e 18 de dezembro de 2026; início da nova etapa da reforma previsto para 1º de janeiro de 2027.",
+    "fazer": [
+     "Acompanhar o desfecho do julgamento no plenário virtual do STF para saber se o calendário de 2027 será mantido ou alterado.",
+     "Conversar com o contador para verificar como a futura substituição do PIS e da Cofins pela CBS poderá afetar o planejamento tributário da empresa."
+    ]
+   }
+  },
+  {
+   "id": "20261217-projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda",
+   "titulo": "Projeto permite que produtor rural adie IBS e CBS na venda de produtos in natura",
+   "data": "2026-12-17",
+   "hora": "00:15",
+   "fonte": "Agência Senado",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Senado",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Agro"
+   ],
+   "exp": {
+    "resumo": "A Agência Senado informou que o Senado Federal aprovou proposta que possibilita aos produtores rurais adiar o recolhimento do IBS e da CBS na venda de mercadorias in natura para pessoas jurídicas. A medida transfere o pagamento dos tributos para o comprador na etapa posterior da cadeia produtiva. O texto ainda precisa passar pela votação da Câmara dos Deputados para começar a valer.",
+    "explicacao": [
+     "O Projeto de Lei Complementar (PLP) 342/2026 autoriza a aplicação do diferimento tributário nas negociações de produtos agropecuários, aquícolas, pesqueiros, florestais e de extrativismo vegetal in natura entre empresas. Esse mecanismo adia o momento da cobrança fiscal, impedindo que o produtor precise desembolsar os valores no fechamento da venda.",
+     "Pelo modelo aprovado, a quitação do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) fica sob responsabilidade de quem adquire o item, sendo recolhida quando a mercadoria for revendida ou tiver nova saída. O texto estabelece ainda que o produtor rural vendedor continuará com direito aos créditos tributários obtidos em suas compras operacionais.",
+     "A utilização dessa sistemática não altera a alíquota nem gera renúncia de arrecadação, visto que a tributação ocorre de forma integral no elo seguinte. O projeto também incluiu regras de proteção para que cooperativas do agronegócio não sofram perdas fiscais quando receberem a produção de seus cooperados."
+    ],
+    "muda": [
+     "Produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura: passam a ter permissão para diferimento de IBS e CBS nas negociações com pessoas jurídicas, transferindo o momento do pagamento.",
+     "Responsabilidade tributária: o comprador assume a obrigação de pagar o IBS e a CBS na saída subsequente, enquanto o produtor vendedor preserva seus créditos de insumos.",
+     "Rotina de faturamento: a empresa fornecedora poderá escolher se utiliza o benefício individualmente em cada venda, devendo registrar a opção na nota fiscal eletrônica.",
+     "Cooperativas agrícolas: preservam mecanismos operacionais para evitar prejuízos fiscais na entrada da produção dos associados."
+    ],
+    "paraQuem": [
+     "Produtores rurais (pessoas físicas e jurídicas)",
+     "Empresas dos setores aquícola, pesqueiro, florestal e extrativista vegetal",
+     "Indústrias e intermediários comerciais que adquirem mercadorias in natura",
+     "Cooperativas agropecuárias"
+    ],
+    "quando": "Sem data definida na fonte (o projeto ainda será analisado pela Câmara dos Deputados).",
+    "fazer": [
+     "Acompanhar a tramitação do PLP 342/2026 na Câmara dos Deputados.",
+     "Consultar a assessoria contábil para entender como o diferimento afetará o fluxo de caixa caso a proposta vire lei definitiva."
+    ]
+   }
+  },
+  {
+   "id": "20261217-cooperativas-poderao-usar-credito-rural-para-pequenas",
+   "titulo": "Cooperativas poderão usar crédito rural para pequenas usinas de energia solar",
+   "data": "2026-12-17",
+   "hora": "00:11",
+   "fonte": "Agência Senado",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Senado",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/cooperativas-poderao-usar-credito-rural-para-pequenas-usinas-de-energia-solar",
+   "editoria": "Agro",
+   "tags": [
+    "Agro"
+   ],
+   "exp": {
+    "resumo": "A Agência Senado informou que o Plenário do Senado aprovou projeto que autoriza cooperativas da agricultura familiar a utilizarem crédito rural na montagem de usinas solares. A proposta também libera até R$ 400 milhões do Fundo Garantidor de Operações para respaldar os empréstimos. Como sofreu modificações, o texto retorna para deliberação na Câmara dos Deputados.",
+    "explicacao": [
+     "O Projeto de Lei 1.707/2024 possibilita que cooperativas formadas por agricultores integrados ao Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) financiem estruturas de micro e minigeração de energia solar. O propósito central da medida é diminuir os custos com tarifas elétricas no campo por meio da geração compartilhada, aumentando a segurança operacional dos produtores.",
+     "Para viabilizar as contratações financeiras, a proposta aprovada insere essas entidades cooperativas entre as contempladas pelo Fundo Garantidor de Operações (FGO). O dispositivo autoriza a aplicação de até R$ 400 milhões do fundo para cobrir eventuais inadimplências, condicionado ao limite orçamentário do mecanismo e à análise bancária de risco.",
+     "O projeto também institui o Programa Nacional de Desenvolvimento de Sistemas Agroflorestais de Base Agroecológica e o Programa Nacional de Florestas Produtivas. Ambas as frentes buscam oferecer suporte técnico, linhas de financiamento, maquinários e facilitação para a venda da safra, além de pagamentos por preservação ambiental, dependendo de dotação no Orçamento federal."
+    ],
+    "muda": [
+     "Crédito para energia solar: cooperativas ligadas ao Pronaf ganham autorização para captar recursos rurais voltados a usinas próprias de geração.",
+     "Acesso a garantias bancárias: até R$ 400 milhões do FGO poderão respaldar os empréstimos das cooperativas, diminuindo a exigência de garantias próprias.",
+     "Programas de apoio produtivo: pequenos produtores e cooperativas poderão receber assistência técnica, equipamentos e estímulo financeiro para sistemas florestais sustentáveis."
+    ],
+    "paraQuem": [
+     "Cooperativas agropecuárias vinculadas ao Pronaf",
+     "Agricultores familiares e pequenos produtores rurais"
+    ],
+    "quando": "Aprovado no Senado em 16 de dezembro; o texto depende de votação na Câmara dos Deputados antes de entrar em vigor",
+    "fazer": [
+     "Acompanhar o andamento e a votação final do PL 1.707/2024 na Câmara dos Deputados.",
+     "Começar a avaliar as necessidades de consumo de energia da cooperativa para estruturar futuros projetos de geração própria."
+    ]
+   }
+  },
+  {
+   "id": "20261217-valerefeicao-alimentacao-e-transporte-vao-diminuir-com-a",
+   "titulo": "Vale-refeição, alimentação e transporte vão diminuir com a escala 5x2? Veja o que muda",
+   "data": "2026-12-17",
+   "hora": "00:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/17/vale-refeicao-alimentacao-e-transporte-5x2.ghtml",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "De acordo com o portal g1, a entrada em vigor da nova escala de trabalho 5x2 autoriza o ajuste em benefícios calculados por dia de presença, como vale-transporte e vale-refeição. Por outro lado, itens pagos com valor mensal fixo ou assegurados em convenções coletivas não podem sofrer redução unilateral pelo empregador.",
+    "explicacao": [
+     "A nova regra de trabalho que estabelece dois descansos semanais e reduz o teto da jornada de 44 para 42 horas semanais entrou em vigor sem permitir corte no salário-base. Com a redução dos dias trabalhados de seis para cinco na semana, surgiu a dúvida sobre a continuidade do custeio integral de transporte e refeição.",
+     "O reflexo na folha depende da natureza jurídica e da forma de apuração de cada item. O vale-transporte acompanha apenas a necessidade de deslocamento e pode ser reduzido proporcionalmente aos dias de folga extra. Já o vale-refeição pode ter o repasse mensal recalculado caso o contrato determine o pagamento estritamente por dia trabalhado, mantendo-se a diária inalterada.",
+     "A situação muda para o vale-alimentação e parcelas mensais fixas estipuladas em políticas internas ou acordos sindicais. Como esses valores têm caráter mensal de apoio à alimentação da família, uma diminuição arbitrária pode ferir o artigo 468 da Consolidação das Leis do Trabalho (CLT), que proíbe alterações contratuais prejudiciais ao empregado."
+    ],
+    "muda": [
+     "Vale-transporte: a empresa pode fornecer menos créditos no mês, cobrindo apenas as viagens necessárias para os novos dias de expediente.",
+     "Vale-refeição por diária: o total pago no mês pode cair devido ao menor número de dias em atividade, preservando o valor unitário da diária.",
+     "Vale-alimentação mensal: a quantia fixa global não pode sofrer corte apenas pela mudança de jornada, exceto se houver previsão em acordo.",
+     "Negociações coletivas: regras de benefícios fixadas por sindicatos continuam em vigor e demandam nova rodada de diálogo para serem modificadas."
+    ],
+    "paraQuem": [
+     "Empresas de comércio, serviços e indústria que migraram funcionários para a escala com dois dias de descanso semanal.",
+     "Empregadores que concedem vale-transporte, vale-refeição ou vale-alimentação por contrato ou política interna."
+    ],
+    "quando": "A jornada de até 42 horas semanais começou a valer em 16 de dezembro de 2026; a etapa seguinte, com limite de 40 horas semanais, está marcada para dezembro de 2027.",
+    "fazer": [
+     "Verificar no contrato de trabalho e nas normas internas se os vales são quitados por dia útil presencial ou em valor mensal fixo.",
+     "Consultar as cláusulas sociais da convenção coletiva da categoria para confirmar prazos e regras antes de aplicar qualquer desconto.",
+     "Ajustar a quantidade de recargas de transporte e refeição diária diretamente com o setor de departamento pessoal ou com o contador."
+    ]
+   }
+  },
   {
    "id": "20261216-incertezas-sobre-fim-da-61-podem-adiar-investimentos-diz",
    "titulo": "Incertezas sobre fim da 6×1 podem adiar investimentos, diz CBIC",
@@ -4716,6 +4905,18 @@
   }
  ],
  "pendentes": [
+  {
+   "titulo": "Plenário do STF: saiba quais ações estão na pauta desta 5ª feira",
+   "data": "2026-12-17",
+   "hora": "06:15",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "link": "https://www.poder360.com.br/poder-justica/plenario-do-stf-saiba-quais-acoes-estao-na-pauta-desta-5a-feira-16/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
   {
    "titulo": "Jornada de trabalho de jornalistas fica igual com 5 X 2, diz Marinho",
    "data": "2026-12-16",

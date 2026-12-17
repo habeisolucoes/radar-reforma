@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T02:04:47.391Z",
+ "atualizado": "2026-12-17T10:07:33.762Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -14,9 +14,9 @@
  "fontes": {
   "Receita Federal": "ok: 7 (reforma) / 8 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 3 (reforma) / 2 (linha do tempo) de 15",
+  "Agência Senado": "ok: 1 (reforma) / 2 (linha do tempo) de 15",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
+  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 15 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
@@ -38,15 +38,41 @@
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
   "Contábeis": "ok: 7 (reforma) / 7 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "g1 Economia": "ok: 2 (reforma) / 12 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 3 (linha do tempo) de 60",
+  "g1 Economia": "ok: 1 (reforma) / 12 (linha do tempo) de 100",
+  "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 1 (reforma) / 2 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Senado: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "InfoMoney": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
+  "Redação (IA)": "[Gemini] ok: 5 redigidas, 0 descartadas (não são de empresa), 5 com erro, de 10 | Poder360: The operation was aborted due to timeout | Poder360: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Agência Senado: texto da fonte curto demais"
  },
- "total": 48,
+ "total": 50,
  "itens": [
+  {
+   "titulo": "Projeto permite que produtor rural adie IBS e CBS na venda de produtos in natura",
+   "data": "2026-12-17",
+   "fonte": "Agência Senado",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Senado",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "A Agência Senado informou que o Senado Federal aprovou proposta que possibilita aos produtores rurais adiar o recolhimento do IBS e da CBS na venda de mercadorias in natura para pessoas jurídicas. A medida transfere o pagamento dos tributos para o comprador na etapa posterior da cadeia produtiva. O texto ainda precisa passar pela votação da Câmara dos Deputados para começar a valer.",
+   "destaque": false
+  },
+  {
+   "titulo": "STF começa a julgar hoje pedidos para adiar nova fase da reforma tributária",
+   "data": "2026-12-17",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/politica/stf-comeca-a-julgar-hoje-pedidos-para-adiar-nova-fase-da-reforma-tributaria/",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "De acordo com a CNN Brasil, o Supremo Tribunal Federal (STF) começou a julgar pedidos de entidades empresariais para adiar a próxima fase da reforma tributária, marcada para 1º de janeiro de 2027. O relator, ministro Dias Toffoli, rejeitou as liminares, e a decisão agora passa pela análise dos demais ministros no plenário virtual.",
+   "destaque": false
+  },
   {
    "titulo": "Comissão debate a regulamentação da reforma tributária",
    "data": "2026-12-16",
