@@ -3325,5 +3325,97 @@
  },
  "https://www.poder360.com.br/poder-governo/marinho-avalia-propor-3a-liberacao-de-saldo-retido-do-fgts/": {
   "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81889/plataforma-fim-da-6x1-sistema-do-governo-reune-regras-da-nova-jornada/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81882/imposto-seletivo-tera-regras-transitorias-em-fevereiro/": {
+  "falhas": 1
+ },
+ "https://www.poder360.com.br/poder-internacional/trabalhadores-protestam-contra-congelamento-de-salarios-na-volkswagen/": {
+  "descartar": true,
+  "por": "ia",
+  "em": "2026-12-17"
+ },
+ "https://www.contabeis.com.br/noticias/81877/simples-nacional-tera-credito-de-cbs-sobre-estoques-em-2027/": {
+  "falhas": 1
+ },
+ "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada": {
+  "resumo": "A Agência Brasil informou que entrou em vigor a nova regra que reduz o limite máximo da jornada semanal de 44 para 42 horas, adotando a escala de cinco dias de trabalho por dois de descanso, sem redução salarial. O Ministério do Trabalho e Emprego ressaltou que a obrigação é imediata e que as horas que passarem desse teto devem ser remuneradas como extras.",
+  "explicacao": [
+   "Segundo a Agência Brasil, o ministro do Trabalho e Emprego, Luiz Marinho, destacou que a diminuição da jornada máxima para 42 horas semanais já está valendo para os trabalhadores. Ele esclareceu que o prazo de 90 dias fixado pelo Supremo Tribunal Federal (STF) não posterga a vigência da lei, servindo apenas para sindicatos e empregadores rediscutirem contrapartidas de acordos coletivos antigos.",
+   "O ministro também apontou que os empregadores não podem cortar de forma unilateral benefícios garantidos em acordos coletivos, a exemplo do vale-refeição, devido à redução dos dias de trabalho. Foi pontuado ainda que o vale-alimentação não deve sofrer alterações por conta da nova rotina.",
+   "Para a fiscalização da nova jornada, os auditores-fiscais utilizarão o mecanismo da dupla visita com foco em orientar os negócios. O ministério alertou que demitir funcionários sob o regime da Consolidação das Leis do Trabalho (CLT) para recontratá-los como microempreendedores individuais (MEIs) configura fraude trabalhista sujeita a punições."
+  ],
+  "muda": [
+   "Jornada semanal máxima permitida cai de 44 para 42 horas na escala de 5 dias trabalhados por 2 de descanso, sem corte no salário.",
+   "Períodos de trabalho que excederem o limite de 42 horas na semana precisam ser pagos como horas extras.",
+   "Benefícios definidos por acordo coletivo, como vale-refeição e vale-alimentação, não podem ser diminuídos de forma unilateral.",
+   "Fiscalização do trabalho passa a utilizar procedimento de dupla visita para orientação das novas exigências."
+  ],
+  "paraQuem": [
+   "Empresas de todos os portes com funcionários contratados via CLT",
+   "Comércios, indústrias e prestadores de serviços que operavam no limite de 44 horas semanais"
+  ],
+  "quando": "Vigência imediata desde 16 de dezembro de 2026, com prazo de 90 dias do STF para renegociação de contrapartidas sindicais e nova redução para 40 horas semanais prevista para dezembro de 2027",
+  "fazer": [
+   "Ajustar as escalas dos funcionários para não ultrapassar 42 horas semanais ou programar o pagamento de horas extras.",
+   "Consultar o contador ou a assessoria trabalhista antes de alterar escalas e verificar as regras da convenção coletiva da categoria.",
+   "Acessar o portal de orientações do Ministério do Trabalho e Emprego para simular escalas adequadas ao setor do seu negócio."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://www.infomoney.com.br/business/empresas-que-anteciparam-5x2-testam-modelos-dinamicos-e-recebem-primeiros-retornos/": {
+  "resumo": "De acordo com o InfoMoney, o Supremo Tribunal Federal (STF) manteve para esta quarta-feira (16) o início obrigatório das regras de transição para o fim da jornada 6×1. A determinação judicial rejeitou o pedido de adiamento feito por representantes empresariais e estabelece a redução gradual da carga horária semanal.",
+  "explicacao": [
+   "Por um placar de 6 a 0, os ministros do STF decidiram manter o cronograma que diminui o limite de trabalho de 44 para 42 horas por semana. Essa fase inicial tem previsão de durar um ano dentro do cronograma de adequação.",
+   "Pela proposta do relator, ministro Flávio Dino, as 42 horas podem ser distribuídas em cinco dias com expediente de até 8 horas e 24 minutos. Uma decisão liminar do ministro autorizou que esse tempo diário complementar não gere pagamento de hora extra. Por outro lado, o Ministério do Trabalho e Emprego ressalta que escalas com mais de oito horas por dia continuam exigindo acordo ou convenção coletiva com os sindicatos.",
+   "Empresas do varejo e de serviços que já testavam o modelo 5×2 relataram ter adaptado os turnos analisando o fluxo de clientes e a demanda operacional, sem necessidade de novas contratações para cobrir a mudança."
+  ],
+  "muda": [
+   "Carga de trabalho semanal: o teto desce de 44 para 42 horas por semana durante a transição.",
+   "Formato das escalas: é permitida a divisão em cinco dias de trabalho de até 8 horas e 24 minutos.",
+   "Horas extras: liminar do STF dispensa o pagamento de adicional sobre os 24 minutos diários que excedem as oito horas normais.",
+   "Negociação coletiva: segundo o Ministério do Trabalho e Emprego, dias de trabalho acima de oito horas requerem previsão com sindicatos."
+  ],
+  "paraQuem": [
+   "Empresas que adotam a jornada 6×1 no comércio, serviços e outros setores",
+   "Empregadores que precisam reestruturar escalas de trabalho e folgas de funcionários"
+  ],
+  "quando": "Início da transição em 16 de dezembro de 2026, com término estabelecido para 15 de dezembro de 2027.",
+  "fazer": [
+   "Recalcular as escalas de funcionários para adequar a semana ao teto de 42 horas.",
+   "Verificar com o contador ou assessoria jurídica a necessidade de negociação coletiva para jornadas diárias acima de oito horas."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://www.metropoles.com/brasil/marinho-diz-que-empresas-nao-devem-reduzir-vale-alimentacao-com-escala-5x2": {
+  "resumo": "De acordo com o Metrópoles, o ministro do Trabalho e Emprego, Luiz Marinho, afirmou que as empresas não devem cortar benefícios como vale-alimentação e vale-transporte ao adotarem a escala de trabalho 5x2. A posição foi defendida em conversa com a imprensa nesta quarta-feira (16/12).",
+  "explicacao": [
+   "O titular da pasta avalia que a maioria dos empregadores manterá os auxílios atuais. O argumento central é que esses repasses já estão consolidados em acordos prévios, o que exigiria renegociar formalmente as cláusulas caso a empresa pretendesse alterá-los.",
+   "Para o vale-alimentação, o ministro sustentou que não existe motivo para desconto em função da redução de dias trabalhados na semana, pois o valor visa cobrir as compras mensais do funcionário.",
+   "No caso de eventuais ajustes específicos no vale-refeição, Marinho ressaltou que essas discussões devem ocorrer dentro do ambiente de negociação dos acordos coletivos."
+  ],
+  "muda": [
+   "Vale-alimentação: a orientação do ministério é não aplicar descontos na migração para 5x2, já que o benefício custeia despesas mensais.",
+   "Vale-refeição: revisões ou mudanças nos repasses devem ser tratadas em acordos coletivos.",
+   "Contratos vigentes: benefícios consolidados em termos anteriores demandam nova negociação de cláusulas para sofrer alterações."
+  ],
+  "paraQuem": [
+   "Empresas de todos os setores que utilizam ou pretendem implantar a jornada 5x2",
+   "Empregadores que fornecem vale-alimentação, refeição ou transporte a seus colaboradores"
+  ],
+  "quando": "Declaração realizada em 16 de dezembro; não há alteração legal imediata citada no texto",
+  "fazer": [
+   "Verificar os acordos e convenções coletivas da categoria antes de planejar qualquer corte ou ajuste em benefícios.",
+   "Consultar o setor de recursos humanos ou a contabilidade para avaliar a segurança jurídica na gestão dos auxílios durante mudanças de escala."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
  }
 }

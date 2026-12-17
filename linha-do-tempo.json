@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T11:55:43.799Z",
+ "atualizado": "2026-12-17T13:17:43.033Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,7 +84,7 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 25
+   "n": 27
   },
   {
    "tema": "CBS e IBS",
@@ -108,40 +108,40 @@
   }
  ],
  "fontes": {
-  "Receita Federal": "erro: fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)",
+  "Receita Federal": "ok: 7 (reforma) / 8 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-  "Agência Câmara": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-  "Agência Câmara (últimas)": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Agência Senado": "ok: 1 (reforma) / 1 (linha do tempo) de 15",
+  "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 15 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
-  "Portal da NFS-e": "erro: fetch failed (ETIMEDOUT)",
+  "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
-  "Ministério da Fazenda": "erro: fetch failed (ETIMEDOUT)",
-  "eSocial": "erro: fetch failed (ETIMEDOUT)",
-  "Ministério do Trabalho": "erro: fetch failed (ETIMEDOUT)",
-  "PGFN": "erro: fetch failed (ETIMEDOUT)",
-  "Ministério da Agricultura": "erro: fetch failed (ETIMEDOUT)",
-  "Agência Sebrae": "ok: 1 (reforma) / 5 (linha do tempo) de 10",
+  "Ministério da Fazenda": "ok: 8 (reforma) / 1 (linha do tempo) de 30",
+  "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
+  "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
+  "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
+  "Ministério da Agricultura": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
+  "Agência Sebrae": "ok: 1 (reforma) / 4 (linha do tempo) de 10",
   "Agência Brasil": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
   "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "INSS": "erro: fetch failed (ETIMEDOUT)",
-  "Previdência Social": "erro: fetch failed (ETIMEDOUT)",
+  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 22",
+  "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "CFC": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "ITI (certificado digital)": "erro: fetch failed (ETIMEDOUT)",
-  "Ministério da Justiça": "erro: fetch failed (ETIMEDOUT)",
+  "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
-  "Contábeis": "ok: 7 (reforma) / 7 (linha do tempo) de 30",
+  "Contábeis": "ok: 9 (reforma) / 9 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 1 (reforma) / 12 (linha do tempo) de 100",
-  "Poder360": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
+  "Poder360": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
   "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | Poder360: HTTP 403 | Agência Sebrae: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Receita Federal: fetch failed (ETIMEDOUT)"
+  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Redação (IA)": "[Gemini] ok: 3 redigidas, 1 descartadas (não são de empresa), 6 com erro, de 10 | Portal Contábeis: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais | Portal Contábeis: texto da fonte curto demais"
  },
- "total": 130,
+ "total": 133,
  "itens": [
   {
    "id": "20261217-senado-aprova-projeto-que-adia-cobranca-de-ibs-e-cbs-sobre",
@@ -483,6 +483,119 @@
      "Reorganizar as escalas de folga e os turnos da equipe para cumprir o limite de 42 horas semanais e os dois dias de descanso.",
      "Calcular o impacto financeiro do aumento da hora trabalhada nos custos do negócio e ajustar os horários de atendimento, se necessário.",
      "Consultar o contador ou assessoria trabalhista para formalizar a nova distribuição de horários e acompanhar as regras do sindicato da categoria."
+    ]
+   }
+  },
+  {
+   "id": "20261216-luiz-marinho-critica-resistencia-empresarial-a-reducao-da",
+   "titulo": "Luiz Marinho critica resistência empresarial à redução da jornada",
+   "data": "2026-12-16",
+   "hora": "14:49",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "A Agência Brasil informou que entrou em vigor a nova regra que reduz o limite máximo da jornada semanal de 44 para 42 horas, adotando a escala de cinco dias de trabalho por dois de descanso, sem redução salarial. O Ministério do Trabalho e Emprego ressaltou que a obrigação é imediata e que as horas que passarem desse teto devem ser remuneradas como extras.",
+    "explicacao": [
+     "Segundo a Agência Brasil, o ministro do Trabalho e Emprego, Luiz Marinho, destacou que a diminuição da jornada máxima para 42 horas semanais já está valendo para os trabalhadores. Ele esclareceu que o prazo de 90 dias fixado pelo Supremo Tribunal Federal (STF) não posterga a vigência da lei, servindo apenas para sindicatos e empregadores rediscutirem contrapartidas de acordos coletivos antigos.",
+     "O ministro também apontou que os empregadores não podem cortar de forma unilateral benefícios garantidos em acordos coletivos, a exemplo do vale-refeição, devido à redução dos dias de trabalho. Foi pontuado ainda que o vale-alimentação não deve sofrer alterações por conta da nova rotina.",
+     "Para a fiscalização da nova jornada, os auditores-fiscais utilizarão o mecanismo da dupla visita com foco em orientar os negócios. O ministério alertou que demitir funcionários sob o regime da Consolidação das Leis do Trabalho (CLT) para recontratá-los como microempreendedores individuais (MEIs) configura fraude trabalhista sujeita a punições."
+    ],
+    "muda": [
+     "Jornada semanal máxima permitida cai de 44 para 42 horas na escala de 5 dias trabalhados por 2 de descanso, sem corte no salário.",
+     "Períodos de trabalho que excederem o limite de 42 horas na semana precisam ser pagos como horas extras.",
+     "Benefícios definidos por acordo coletivo, como vale-refeição e vale-alimentação, não podem ser diminuídos de forma unilateral.",
+     "Fiscalização do trabalho passa a utilizar procedimento de dupla visita para orientação das novas exigências."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes com funcionários contratados via CLT",
+     "Comércios, indústrias e prestadores de serviços que operavam no limite de 44 horas semanais"
+    ],
+    "quando": "Vigência imediata desde 16 de dezembro de 2026, com prazo de 90 dias do STF para renegociação de contrapartidas sindicais e nova redução para 40 horas semanais prevista para dezembro de 2027",
+    "fazer": [
+     "Ajustar as escalas dos funcionários para não ultrapassar 42 horas semanais ou programar o pagamento de horas extras.",
+     "Consultar o contador ou a assessoria trabalhista antes de alterar escalas e verificar as regras da convenção coletiva da categoria.",
+     "Acessar o portal de orientações do Ministério do Trabalho e Emprego para simular escalas adequadas ao setor do seu negócio."
+    ]
+   }
+  },
+  {
+   "id": "20261216-empresas-que-anteciparam-52-testam-modelos-dinamicos-e",
+   "titulo": "Empresas que anteciparam 5×2 testam modelos dinâmicos e recebem primeiros retornos",
+   "data": "2026-12-16",
+   "hora": "13:53",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "credito": "Fonte: InfoMoney",
+   "link": "https://www.infomoney.com.br/business/empresas-que-anteciparam-5x2-testam-modelos-dinamicos-e-recebem-primeiros-retornos/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "De acordo com o InfoMoney, o Supremo Tribunal Federal (STF) manteve para esta quarta-feira (16) o início obrigatório das regras de transição para o fim da jornada 6×1. A determinação judicial rejeitou o pedido de adiamento feito por representantes empresariais e estabelece a redução gradual da carga horária semanal.",
+    "explicacao": [
+     "Por um placar de 6 a 0, os ministros do STF decidiram manter o cronograma que diminui o limite de trabalho de 44 para 42 horas por semana. Essa fase inicial tem previsão de durar um ano dentro do cronograma de adequação.",
+     "Pela proposta do relator, ministro Flávio Dino, as 42 horas podem ser distribuídas em cinco dias com expediente de até 8 horas e 24 minutos. Uma decisão liminar do ministro autorizou que esse tempo diário complementar não gere pagamento de hora extra. Por outro lado, o Ministério do Trabalho e Emprego ressalta que escalas com mais de oito horas por dia continuam exigindo acordo ou convenção coletiva com os sindicatos.",
+     "Empresas do varejo e de serviços que já testavam o modelo 5×2 relataram ter adaptado os turnos analisando o fluxo de clientes e a demanda operacional, sem necessidade de novas contratações para cobrir a mudança."
+    ],
+    "muda": [
+     "Carga de trabalho semanal: o teto desce de 44 para 42 horas por semana durante a transição.",
+     "Formato das escalas: é permitida a divisão em cinco dias de trabalho de até 8 horas e 24 minutos.",
+     "Horas extras: liminar do STF dispensa o pagamento de adicional sobre os 24 minutos diários que excedem as oito horas normais.",
+     "Negociação coletiva: segundo o Ministério do Trabalho e Emprego, dias de trabalho acima de oito horas requerem previsão com sindicatos."
+    ],
+    "paraQuem": [
+     "Empresas que adotam a jornada 6×1 no comércio, serviços e outros setores",
+     "Empregadores que precisam reestruturar escalas de trabalho e folgas de funcionários"
+    ],
+    "quando": "Início da transição em 16 de dezembro de 2026, com término estabelecido para 15 de dezembro de 2027.",
+    "fazer": [
+     "Recalcular as escalas de funcionários para adequar a semana ao teto de 42 horas.",
+     "Verificar com o contador ou assessoria jurídica a necessidade de negociação coletiva para jornadas diárias acima de oito horas."
+    ]
+   }
+  },
+  {
+   "id": "20261216-marinho-diz-que-empresas-nao-devem-reduzir-valealimentacao",
+   "titulo": "Marinho diz que empresas não devem reduzir vale-alimentação com escala 5x2",
+   "data": "2026-12-16",
+   "hora": "11:39",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/brasil/marinho-diz-que-empresas-nao-devem-reduzir-vale-alimentacao-com-escala-5x2",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "De acordo com o Metrópoles, o ministro do Trabalho e Emprego, Luiz Marinho, afirmou que as empresas não devem cortar benefícios como vale-alimentação e vale-transporte ao adotarem a escala de trabalho 5x2. A posição foi defendida em conversa com a imprensa nesta quarta-feira (16/12).",
+    "explicacao": [
+     "O titular da pasta avalia que a maioria dos empregadores manterá os auxílios atuais. O argumento central é que esses repasses já estão consolidados em acordos prévios, o que exigiria renegociar formalmente as cláusulas caso a empresa pretendesse alterá-los.",
+     "Para o vale-alimentação, o ministro sustentou que não existe motivo para desconto em função da redução de dias trabalhados na semana, pois o valor visa cobrir as compras mensais do funcionário.",
+     "No caso de eventuais ajustes específicos no vale-refeição, Marinho ressaltou que essas discussões devem ocorrer dentro do ambiente de negociação dos acordos coletivos."
+    ],
+    "muda": [
+     "Vale-alimentação: a orientação do ministério é não aplicar descontos na migração para 5x2, já que o benefício custeia despesas mensais.",
+     "Vale-refeição: revisões ou mudanças nos repasses devem ser tratadas em acordos coletivos.",
+     "Contratos vigentes: benefícios consolidados em termos anteriores demandam nova negociação de cláusulas para sofrer alterações."
+    ],
+    "paraQuem": [
+     "Empresas de todos os setores que utilizam ou pretendem implantar a jornada 5x2",
+     "Empregadores que fornecem vale-alimentação, refeição ou transporte a seus colaboradores"
+    ],
+    "quando": "Declaração realizada em 16 de dezembro; não há alteração legal imediata citada no texto",
+    "fazer": [
+     "Verificar os acordos e convenções coletivas da categoria antes de planejar qualquer corte ou ajuste em benefícios.",
+     "Consultar o setor de recursos humanos ou a contabilidade para avaliar a segurança jurídica na gestão dos auxílios durante mudanças de escala."
     ]
    }
   },
@@ -3241,48 +3354,6 @@
    }
   },
   {
-   "id": "20261206-regulamento-da-cbs-e-do-ibs-e",
-   "titulo": "Regulamento da CBS e do IBS é ajustado",
-   "data": "2026-12-06",
-   "hora": "",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "credito": "Fonte: Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "habeis": true,
-   "texto": "Ministério da Fazenda e Comitê Gestor do IBS atualizaram o regulamento: há regras para substituir nota emitida com erro, detalhes sobre quando a nota é obrigatória e preparação da apuração assistida. Não cria tributo nem aumenta carga.",
-   "paraQuem": [
-    "Todas as empresas",
-    "Contadores"
-   ],
-   "edicao": 1,
-   "exp": {
-    "resumo": "O governo ajustou o regulamento da CBS e do IBS: agora há regras para corrigir nota fiscal emitida com erro, além de regras mais claras sobre brindes, doações e pagamentos antecipados.",
-    "explicacao": [
-     "O Ministério da Fazenda e o Comitê Gestor do IBS publicaram mudanças no regulamento dos novos tributos (Decreto 13.194 e Resolução CGIBS 23, de 02/12/2026). O objetivo é diminuir dúvidas e brigas na Justiça.",
-     "A principal novidade é uma regra própria para substituir notas fiscais emitidas com erro, preservando o crédito de quem comprou. Também ficou mais claro quando a nota é obrigatória, quando pode ser dispensada e o que conta como falta de emissão."
-    ],
-    "muda": [
-     "Existe um caminho oficial para corrigir nota com erro sem perder o crédito do cliente.",
-     "Brindes, doações e valores recebidos adiantado têm tratamento mais claro na CBS.",
-     "As regras de emissão e dispensa de nota ficaram mais detalhadas."
-    ],
-    "paraQuem": [
-     "Empresas do regime regular",
-     "Comércio, indústria e serviços",
-     "Contadores"
-    ],
-    "quando": "Publicado em 02/12/2026, para a aplicação da CBS e do IBS a partir de 2027.",
-    "fazer": [
-     "Combine com o contador como a empresa vai tratar notas corrigidas e brindes em 2027."
-    ]
-   }
-  },
-  {
    "id": "20261206-boafe-reconhecida-na-transicao-de",
    "titulo": "Boa-fé reconhecida na transição de 2027",
    "data": "2026-12-06",
@@ -3930,6 +4001,48 @@
     "fazer": [
      "Se sua empresa não é desses setores, não há nada a fazer.",
      "Se for, peça ao contador para revisar o plano de contas antes do envio."
+    ]
+   }
+  },
+  {
+   "id": "20261202-regulamento-da-cbs-e-do-ibs-e",
+   "titulo": "Regulamento da CBS e do IBS é ajustado",
+   "data": "2026-12-02",
+   "hora": "17:32",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "credito": "Fonte: Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "habeis": true,
+   "texto": "Ministério da Fazenda e Comitê Gestor do IBS atualizaram o regulamento: há regras para substituir nota emitida com erro, detalhes sobre quando a nota é obrigatória e preparação da apuração assistida. Não cria tributo nem aumenta carga.",
+   "paraQuem": [
+    "Todas as empresas",
+    "Contadores"
+   ],
+   "edicao": 1,
+   "exp": {
+    "resumo": "O governo ajustou o regulamento da CBS e do IBS: agora há regras para corrigir nota fiscal emitida com erro, além de regras mais claras sobre brindes, doações e pagamentos antecipados.",
+    "explicacao": [
+     "O Ministério da Fazenda e o Comitê Gestor do IBS publicaram mudanças no regulamento dos novos tributos (Decreto 13.194 e Resolução CGIBS 23, de 02/12/2026). O objetivo é diminuir dúvidas e brigas na Justiça.",
+     "A principal novidade é uma regra própria para substituir notas fiscais emitidas com erro, preservando o crédito de quem comprou. Também ficou mais claro quando a nota é obrigatória, quando pode ser dispensada e o que conta como falta de emissão."
+    ],
+    "muda": [
+     "Existe um caminho oficial para corrigir nota com erro sem perder o crédito do cliente.",
+     "Brindes, doações e valores recebidos adiantado têm tratamento mais claro na CBS.",
+     "As regras de emissão e dispensa de nota ficaram mais detalhadas."
+    ],
+    "paraQuem": [
+     "Empresas do regime regular",
+     "Comércio, indústria e serviços",
+     "Contadores"
+    ],
+    "quando": "Publicado em 02/12/2026, para a aplicação da CBS e do IBS a partir de 2027.",
+    "fazer": [
+     "Combine com o contador como a empresa vai tratar notas corrigidas e brindes em 2027."
     ]
    }
   },
@@ -4983,6 +5096,44 @@
  ],
  "pendentes": [
   {
+   "titulo": "Plataforma Fim da 6x1: sistema do governo reúne regras da nova jornada",
+   "data": "2026-12-17",
+   "hora": "10:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81889/plataforma-fim-da-6x1-sistema-do-governo-reune-regras-da-nova-jornada/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Imposto Seletivo terá regras transitórias em fevereiro",
+   "data": "2026-12-17",
+   "hora": "09:45",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81882/imposto-seletivo-tera-regras-transitorias-em-fevereiro/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Simples Nacional terá crédito de CBS sobre estoques em 2027",
+   "data": "2026-12-17",
+   "hora": "09:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81877/simples-nacional-tera-credito-de-cbs-sobre-estoques-em-2027/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "MEI e Simples"
+   ]
+  },
+  {
    "titulo": "Plenário do STF: saiba quais ações estão na pauta desta 5ª feira",
    "data": "2026-12-17",
    "hora": "06:15",
@@ -5142,19 +5293,6 @@
    ]
   },
   {
-   "titulo": "Luiz Marinho critica resistência empresarial à redução da jornada",
-   "data": "2026-12-16",
-   "hora": "14:49",
-   "fonte": "Agência Brasil",
-   "tipo": "oficial",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
    "titulo": "Portal Tributação sobre o Consumo fica temporariamente indisponível, mas acesso ao sistema de opção pelo regime regular permanece disponível",
    "data": "2026-12-16",
    "hora": "14:49",
@@ -5187,19 +5325,6 @@
    "fonte": "Portal Contábeis",
    "tipo": "portal",
    "link": "https://www.contabeis.com.br/noticias/81850/domesticos-prazo-para-atualizar-jornada-no-esocial/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Empresas que anteciparam 5×2 testam modelos dinâmicos e recebem primeiros retornos",
-   "data": "2026-12-16",
-   "hora": "13:53",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/business/empresas-que-anteciparam-5x2-testam-modelos-dinamicos-e-recebem-primeiros-retornos/",
    "editoria": "Escala 6x1",
    "tags": [
     "Escala 6x1",
@@ -5265,18 +5390,6 @@
    "editoria": "Trabalho e eSocial",
    "tags": [
     "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Marinho diz que empresas não devem reduzir vale-alimentação com escala 5x2",
-   "data": "2026-12-16",
-   "hora": "11:39",
-   "fonte": "Metrópoles",
-   "tipo": "portal",
-   "link": "https://www.metropoles.com/brasil/marinho-diz-que-empresas-nao-devem-reduzir-vale-alimentacao-com-escala-5x2",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1"
    ]
   },
   {
@@ -6054,18 +6167,6 @@
    ]
   },
   {
-   "titulo": "MF e CGIBS aperfeiçoam regulamentos da CBS e do IBS para ampliar segurança jurídica e facilitar avanço da reforma",
-   "data": "2026-12-02",
-   "hora": "",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "link": "https://www.cgibs.gov.br/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
    "titulo": "Programa de conformidade para 2027 reconhece boa-fé do contribuinte na transição da reforma tributária",
    "data": "2026-12-02",
    "hora": "",
@@ -6079,11 +6180,12 @@
   }
  ],
  "descartados": [
-  "https://www.metropoles.com/minas-gerais/cleitinho-critica-supersalario-de-r-425-mil-no-senado-e-defende-escala-5x2"
+  "https://www.metropoles.com/minas-gerais/cleitinho-critica-supersalario-de-r-425-mil-no-senado-e-defende-escala-5x2",
+  "https://www.poder360.com.br/poder-internacional/trabalhadores-protestam-contra-congelamento-de-salarios-na-volkswagen/"
  ],
  "apelidos": {
+  "20261206-regulamento-da-cbs-e-do-ibs-e": "20261202-regulamento-da-cbs-e-do-ibs-e",
   "20261217-senado-aprova-adiar-cobranca-de-ibs-e-cbs-sobre-produtos-do": "20261217-senado-aprova-projeto-que-adia-cobranca-de-ibs-e-cbs-sobre",
-  "20261202-regulamento-da-cbs-e-do-ibs-e": "20261206-regulamento-da-cbs-e-do-ibs-e",
   "20261202-boafe-reconhecida-na-transicao-de": "20261206-boafe-reconhecida-na-transicao-de",
   "20261206-cooperativas-ganham-prazo-ate": "20261204-cooperativas-ganham-prazo-ate",
   "20261215-comissao-debate-a-regulamentacao-da-reforma": "20261216-comissao-debate-a-regulamentacao-da-reforma",
