@@ -3541,5 +3541,34 @@
   "autor": "ia",
   "ia": "Gemini",
   "em": "2026-12-17"
+ },
+ "https://www.infomoney.com.br/brasil/24-dezembro-e-feriado/": {
+  "resumo": "Segundo o InfoMoney, o dia 24 de dezembro não é feriado por lei, o que permite às empresas manterem o expediente regular de trabalho. Já o dia 25 de dezembro é feriado nacional obrigatório, exigindo folga ou pagamento em dobro para quem for escalado, salvo regras específicas de cada categoria.",
+  "explicacao": [
+   "A véspera de Natal costuma gerar dúvidas entre empregadores e trabalhadores, mas a legislação não estabelece descanso obrigatório para a data. Pontos facultativos decretados por órgãos públicos valem apenas para servidores e não se estendem automaticamente ao setor privado. Dessa forma, liberar os empregados mais cedo ou conceder folga no dia 24 é uma decisão exclusiva de cada empresa ou fruto de acordos coletivos.",
+   "Caso o negócio funcione normalmente no dia 24 e o colaborador falte sem apresentar justificativa legal, a empresa tem o direito de descontar o dia de trabalho, o valor referente ao descanso semanal remunerado e até a remuneração do feriado de Natal.",
+   "Para o dia 25, a folga é garantida por lei para a maioria das atividades com carteira assinada. O trabalho no comércio em feriados depende de permissão em convenção coletiva e normas municipais, enquanto setores com autorização permanente, como hotelaria e alimentação, precisam conceder folga compensatória em outro dia ou pagar a jornada trabalhada em dobro."
+  ],
+  "muda": [
+   "Expediente no dia 24: a empresa pode exigir trabalho normal, pois a data não é feriado oficial.",
+   "Faltas injustificadas na véspera: ausências sem motivo legal permitem o desconto do salário, do descanso remunerado e do feriado.",
+   "Trabalho no dia 25: quem atuar no feriado de Natal tem direito a folga em outra data ou a receber o pagamento em dobro, exceto na escala de 12 por 36 horas.",
+   "Comércio geral: a abertura no feriado exige previsão expressa em convenção coletiva e autorização da legislação da cidade."
+  ],
+  "paraQuem": [
+   "Empresas do comércio varejista e atacadista",
+   "Bares, restaurantes e hotéis",
+   "Empresas de serviços e indústrias com jornadas contínuas",
+   "Empregadores em geral que contratam sob regime da CLT"
+  ],
+  "quando": "Regras aplicáveis para os dias 24 e 25 de dezembro.",
+  "fazer": [
+   "Consultar a convenção coletiva do sindicato da categoria para verificar se há regras específicas sobre a véspera ou o feriado de Natal.",
+   "Comunicar a equipe com antecedência sobre o funcionamento, escalas e horários adotados no dia 24 de dezembro.",
+   "Organizar previamente as folgas compensatórias ou o pagamento dobrado com o setor contábil para os funcionários que trabalharem no dia 25."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
  }
 }
