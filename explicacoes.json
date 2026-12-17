@@ -3456,5 +3456,90 @@
  },
  "https://www.infomoney.com.br/mercados/reforma-tributaria-vira-dor-de-cabeca-para-localiza-e-saneamento-mas-favorece-rumo/": {
   "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81913/reforma-tributaria-exige-analise-de-contratos-publicos/": {
+  "falhas": 1
+ },
+ "https://agenciasebrae.com.br/economia-e-politica/prazo-para-cancelar-a-opcao-pelo-simples-nacional-ou-pelo-regime-regular-termina-no-domingo-20/": {
+  "resumo": "O Sebrae alertou que termina neste domingo (20) o prazo final para cancelar a opção entre o Simples Nacional e o regime regular para o pagamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS). O modelo definido entra em vigor em 1º de janeiro de 2027.",
+  "explicacao": [
+   "A definição estabelece como os pequenos negócios vão recolher os novos tributos criados pela Reforma Tributária a partir de janeiro de 2027. Quem optar pelo Simples Nacional tradicional pagará o IBS e a CBS incluídos diretamente no Documento de Arrecadação do Simples Nacional (DAS).",
+   "Já a empresa que preferir o regime regular, também chamado de híbrido, terá a apuração e a quitação do IBS e da CBS feitas de forma separada da guia única do Simples. A decisão tributária adotada agora terá vigência de seis meses.",
+   "Para quem desistir do enquadramento escolhido antes do início da vigência, o cancelamento da opção pelo regime regular deve ser realizado na plataforma gov.br, exigindo acesso nível prata ou ouro. No caso de desistência do Simples Nacional, o procedimento ocorre diretamente pelo Portal do Simples Nacional."
+  ],
+  "muda": [
+   "Forma de pagamento dos novos tributos: no Simples, IBS e CBS seguem unificados no DAS; no regime híbrido, a cobrança ocorre em guias individuais.",
+   "Duração da escolha: a alternativa selecionada permanece obrigatória por seis meses, com nova janela para mudança aberta a partir de março de 2027.",
+   "Locais de solicitação: o cancelamento do regime regular deve ser feito no portal gov.br, enquanto o cancelamento do Simples Nacional é solicitado no Portal do Simples Nacional."
+  ],
+  "paraQuem": [
+   "Microempresas (ME)",
+   "Empresas de Pequeno Porte (EPP)"
+  ],
+  "quando": "Prazo para cancelamento termina em 20 de dezembro de 2026; vigência a partir de 1º de janeiro de 2027; nova opção permitida a partir de 1º de março de 2027.",
+  "fazer": [
+   "Avaliar com o contador as margens do negócio e a utilização de insumos para identificar o regime mais vantajoso.",
+   "Acessar as ferramentas de simulação disponibilizadas pelo Sebrae antes de consolidar a escolha.",
+   "Formalizar o cancelamento nos sistemas oficiais (gov.br ou Portal do Simples Nacional) até o domingo (20), se não desejar manter a opção registrada."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://www.metropoles.com/colunas/mirelle-pinheiro/lulinha-diz-que-eustaquio-pediu-pix-e-usou-invasao-para-fins-eleitorais": {
+  "descartar": true,
+  "por": "ia",
+  "em": "2026-12-17"
+ },
+ "https://www.contabeis.com.br/noticias/81851/fenacon-orienta-negociacao-sobre-jornada-de-trabalho-5x2/": {
+  "falhas": 1
+ },
+ "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria": {
+  "resumo": "A Agência Brasil informou que o ministro Dias Toffoli, do Supremo Tribunal Federal (STF), negou o pedido de entidades empresariais para adiar a implementação da reforma tributária. Com a decisão provisória, a cobrança da Contribuição sobre Bens e Serviços (CBS) continua confirmada para 1º de janeiro. O caso ainda será submetido a julgamento no plenário virtual da Corte.",
+  "explicacao": [
+   "A solicitação de adiamento partiu de quatro entidades representativas dos setores de agricultura e pecuária (CNA), comércio e turismo (CNC), transportes (CNT) e serviços (CNS). As entidades pediam a prorrogação das regras atuais de transição por apontarem insegurança jurídica em pontos técnicos, como a divisão prévia de tributos (split payment) e as regras de créditos presumidos, além do curto prazo de 22 dias entre a fixação da alíquota da CBS pelo Senado e o início da vigência.",
+   "Ao analisar o caso, Toffoli considerou que a própria emenda constitucional da reforma já previa a dispensa do prazo de noventa dias para os novos tributos com bastante antecedência. O magistrado destacou que os órgãos públicos já adotaram a maior parte das providências necessárias e que suspender o início geraria um risco sistêmico maior do que manter a transição.",
+   "Com a determinação, a nova CBS entrará em vigor substituindo o PIS (Programa de Integração Social) e a Cofins (Contribuição para o Financiamento da Seguridade Social), que serão extintos. O cronograma para o novo Imposto sobre Bens e Serviços (IBS) também permanece inalterado para o começo de 2027."
+  ],
+  "muda": [
+   "CBS confirmada para 1º de janeiro: a nova contribuição passa a valer na data prevista, substituindo em definitivo a cobrança do PIS e da Cofins.",
+   "Cronograma do IBS mantido: a cobrança do Imposto sobre Bens e Serviços segue programada para começar no início de 2027.",
+   "Sem prazo extra para sistemas: as rotinas técnicas, como o modelo de créditos presumidos e a sistemática de split payment, continuam com os prazos oficiais de entrada em vigor mantidos."
+  ],
+  "paraQuem": [
+   "Empresas do comércio, serviços, transportes e agronegócio",
+   "Empresas e negócios atualmente sujeitos ao recolhimento de PIS e Cofins"
+  ],
+  "quando": "1º de janeiro para o início da CBS e início de 2027 para a cobrança do IBS, pendente de confirmação no plenário virtual extraordinário do STF.",
+  "fazer": [
+   "Manter a preparação de sistemas operacionais e fiscais para a virada de tributação em 1º de janeiro.",
+   "Confirmar com o contador como fica a apuração da empresa a partir do encerramento do PIS e da Cofins."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://www.metropoles.com/brasil/ministerio-trabalho-lanca-site-orientacoes-sobre-fim-escala-6x1": {
+  "resumo": "Segundo o Metrópoles, o Ministério do Trabalho e Emprego (MTE) lançou um portal para esclarecer regras sobre o fim da escala 6x1. A ferramenta digital visa orientar empresas e trabalhadores durante o período de adaptação às novas jornadas.",
+  "explicacao": [
+   "O Ministério do Trabalho e Emprego colocou no ar a página digital 'Fim da 6x1', voltada a responder dúvidas sobre a nova organização da jornada de trabalho. O canal reúne diretrizes tanto para empregadores quanto para profissionais contratados.",
+   "O ambiente virtual traz informações sobre a trajetória de redução das horas trabalhadas e compila as exigências legais ligadas à Emenda Constitucional nº 141/2026, servindo de base de consulta durante a fase de transição."
+  ],
+  "muda": [
+   "Canal de apoio governamental: empregadores têm uma plataforma oficial para sanar dúvidas sobre as mudanças na jornada.",
+   "Centralização de normas: o histórico e as diretrizes da Emenda Constitucional nº 141/2026 ficam disponíveis para consulta direta."
+  ],
+  "paraQuem": [
+   "Empresas que utilizam a escala de trabalho 6x1",
+   "Empregadores do comércio, serviços e indústria em fase de adaptação de escalas"
+  ],
+  "quando": "Plataforma disponibilizada em 16/12/2026",
+  "fazer": [
+   "Acessar a plataforma informativa do Ministério do Trabalho e Emprego para verificar as diretrizes oficiais.",
+   "Reunir-se com o contador ou a assessoria trabalhista para avaliar as exigências da Emenda Constitucional nº 141/2026."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
  }
 }
