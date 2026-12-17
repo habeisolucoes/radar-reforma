@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T10:07:33.751Z",
+ "atualizado": "2026-12-17T11:03:34.534Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,12 +84,12 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 24
+   "n": 25
   },
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 7
+   "n": 8
   },
   {
    "tema": "Crédito para empresas",
@@ -135,14 +135,52 @@
   "Contábeis": "ok: 7 (reforma) / 7 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 1 (reforma) / 12 (linha do tempo) de 100",
-  "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Poder360": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
   "CNN Brasil": "ok: 1 (reforma) / 2 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 5 redigidas, 0 descartadas (não são de empresa), 5 com erro, de 10 | Poder360: The operation was aborted due to timeout | Poder360: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Agência Senado: texto da fonte curto demais"
+  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | Poder360: The operation was aborted due to timeout | InfoMoney: The operation was aborted due to timeout | Poder360: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 128,
+ "total": 130,
  "itens": [
+  {
+   "id": "20261217-senado-aprova-adiar-cobranca-de-ibs-e-cbs-sobre-produtos-do",
+   "titulo": "Senado aprova adiar cobrança de IBS e CBS sobre produtos do agro",
+   "data": "2026-12-17",
+   "hora": "07:51",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "credito": "Fonte: Poder360",
+   "link": "https://www.poder360.com.br/poder-congresso/senado-aprova-adiar-cobranca-de-ibs-e-cbs-sobre-produtos-do-agro/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "De acordo com o Poder360, o Senado aprovou um projeto de lei complementar que permite aos produtores rurais adiar o recolhimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) na venda de produtos in natura para outras empresas. A proposta foi encaminhada para votação na Câmara dos Deputados.",
+    "explicacao": [
+     "A proposta autoriza o uso do diferimento tributário, mecanismo em que o pagamento dos impostos é transferido do momento da venda do produtor para a etapa seguinte da cadeia. Com isso, quem adquire a mercadoria assume a obrigação de recolher os tributos quando fizer a revenda ou der saída ao produto.",
+     "O texto aprovado estabelece que a mudança não diminui alíquotas nem bases de cálculo e não gera renúncia de receita, já que o valor devido permanece idêntico e será pago na sequência do ciclo comercial. O produtor rural vendedor também mantém o direito aos créditos tributários das aquisições vinculadas àquelas mercadorias.",
+     "Além disso, a relatoria incluiu regras para resguardar cooperativas agrícolas contra prejuízos, considerando que os cooperados costumam entregar a produção com alíquota zero e a venda posterior é realizada pela cooperativa sob tributação."
+    ],
+    "muda": [
+     "Produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura: passam a poder contar com o adiamento da cobrança do IBS e da CBS para a etapa comercial seguinte.",
+     "Transferência do recolhimento: a empresa compradora assume a responsabilidade de pagar os tributos quando der saída ao produto, sem alteração de valor final.",
+     "Nota fiscal eletrônica: a escolha pelo diferimento poderá ocorrer a cada operação e terá de ser indicada diretamente no documento fiscal.",
+     "Manutenção de créditos: o fornecedor do produto bruto continua com o direito aos créditos gerados em suas compras anteriores de insumos."
+    ],
+    "paraQuem": [
+     "Produtores rurais e extrativistas de produtos in natura",
+     "Empresas e indústrias compradoras de matérias-primas agropecuárias e florestais",
+     "Cooperativas agrícolas"
+    ],
+    "quando": "Aprovado no Senado em 16 de dezembro de 2026; a proposta segue para análise na Câmara dos Deputados e não tem data final para entrar em vigor definida na fonte.",
+    "fazer": [
+     "Monitorar o andamento da matéria na Câmara dos Deputados para verificar eventuais alterações no texto antes da sanção.",
+     "Conversar com o contador para entender os possíveis efeitos do diferimento no fluxo de caixa e nos processos de emissão de notas fiscais caso a lei seja aprovada."
+    ]
+   }
+  },
   {
    "id": "20261217-fim-da-escala-61-encarece-hora-de-trabalho-e-pressiona",
    "titulo": "Fim da escala 6×1 encarece hora de trabalho e pressiona empresas às vésperas do Natal",
@@ -329,6 +367,45 @@
      "Verificar no contrato de trabalho e nas normas internas se os vales são quitados por dia útil presencial ou em valor mensal fixo.",
      "Consultar as cláusulas sociais da convenção coletiva da categoria para confirmar prazos e regras antes de aplicar qualquer desconto.",
      "Ajustar a quantidade de recargas de transporte e refeição diária diretamente com o setor de departamento pessoal ou com o contador."
+    ]
+   }
+  },
+  {
+   "id": "20261216-jornada-de-trabalho-de-jornalistas-fica-igual-com-5-x-2-diz",
+   "titulo": "Jornada de trabalho de jornalistas fica igual com 5 X 2, diz Marinho",
+   "data": "2026-12-16",
+   "hora": "22:08",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "credito": "Fonte: Poder360",
+   "link": "https://www.poder360.com.br/poder-midia/jornada-de-trabalho-de-jornalistas-fica-igual-com-5-x-2-diz-marinho/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "De acordo com o Poder360, o Ministério do Trabalho e Emprego esclareceu que o fim da escala 6x1 não reduz a jornada semanal de jornalistas e outras categorias com jornadas especiais. O total de horas contratado por semana deve ser redistribuído em cinco dias de trabalho, garantindo dois dias de folga. O entendimento segue decisão do Supremo Tribunal Federal (STF) com a vigência da Emenda Constitucional 141.",
+    "explicacao": [
+     "A manifestação ocorreu após entidades do setor de comunicação consultarem o governo sobre como aplicar a nova escala de cinco dias de trabalho por dois de descanso (5x2). O Ministério do Trabalho informou que a nova legislação preserva a duração total da carga semanal e autoriza o empregador a redistribuir as horas já existentes nos cinco dias úteis.",
+     "Para profissionais que cumpriam 42 horas semanais em seis dias (sete horas diárias), a nova distribuição resulta em expedientes de 8 horas e 24 minutos ao longo de cinco dias. Nos casos em que a jornada semanal contratada era de 30 horas (cinco horas diárias em seis dias), o modelo passa a ser de 6 horas diárias em cinco dias.",
+     "Segundo a pasta e o entendimento do STF, a adequação da jornada pode ser aplicada pelas empresas de forma direta, sem a obrigação de firmar novo acordo ou convenção coletiva para essa redistribuição horária."
+    ],
+    "muda": [
+     "Divisão das 42 horas semanais: o trabalho passa a ser de 8 horas e 24 minutos por dia durante cinco dias por semana.",
+     "Divisão das 30 horas semanais: a carga diária é ajustada para 6 horas de trabalho em cinco dias na semana.",
+     "Adoção de duas folgas: a escala 6x1 é encerrada, garantindo dois dias de descanso semanal remunerado aos profissionais.",
+     "Ajuste sem negociação coletiva: o empregador pode aplicar a redistribuição direta dos horários sem depender de novo termo sindical."
+    ],
+    "paraQuem": [
+     "Empresas de comunicação (rádios, TVs, jornais, revistas e portais digitais)",
+     "Empregadores que possuem profissionais de jornalismo, radiodifusão e telemarketing em seu quadro"
+    ],
+    "quando": "Em vigor a partir de 16 de dezembro de 2026, com limite de 42 horas até 15 de dezembro de 2027 e redução para 40 horas semanais em dezembro de 2027.",
+    "fazer": [
+     "Verificar a carga horária semanal contratada dos profissionais da equipe sujeitos a jornadas regulamentadas.",
+     "Ajustar as escalas e o controle de ponto para distribuir a mesma soma semanal de horas em cinco dias úteis.",
+     "Consultar a assessoria contábil ou trabalhista para revisar os espelhos de ponto e o enquadramento dos contratos."
     ]
    }
   },
@@ -4915,19 +4992,6 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Jornada de trabalho de jornalistas fica igual com 5 X 2, diz Marinho",
-   "data": "2026-12-16",
-   "hora": "22:08",
-   "fonte": "Poder360",
-   "tipo": "portal",
-   "link": "https://www.poder360.com.br/poder-midia/jornada-de-trabalho-de-jornalistas-fica-igual-com-5-x-2-diz-marinho/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
    ]
   },
   {

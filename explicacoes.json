@@ -3220,5 +3220,71 @@
  },
  "https://www.cnnbrasil.com.br/economia/money/macroeconomia/analise-escala-5x2-pode-elevar-custos-do-setor-de-servicos-em-ate-66/": {
   "falhas": 1
+ },
+ "https://www.poder360.com.br/poder-congresso/senado-aprova-adiar-cobranca-de-ibs-e-cbs-sobre-produtos-do-agro/": {
+  "resumo": "De acordo com o Poder360, o Senado aprovou um projeto de lei complementar que permite aos produtores rurais adiar o recolhimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) na venda de produtos in natura para outras empresas. A proposta foi encaminhada para votação na Câmara dos Deputados.",
+  "explicacao": [
+   "A proposta autoriza o uso do diferimento tributário, mecanismo em que o pagamento dos impostos é transferido do momento da venda do produtor para a etapa seguinte da cadeia. Com isso, quem adquire a mercadoria assume a obrigação de recolher os tributos quando fizer a revenda ou der saída ao produto.",
+   "O texto aprovado estabelece que a mudança não diminui alíquotas nem bases de cálculo e não gera renúncia de receita, já que o valor devido permanece idêntico e será pago na sequência do ciclo comercial. O produtor rural vendedor também mantém o direito aos créditos tributários das aquisições vinculadas àquelas mercadorias.",
+   "Além disso, a relatoria incluiu regras para resguardar cooperativas agrícolas contra prejuízos, considerando que os cooperados costumam entregar a produção com alíquota zero e a venda posterior é realizada pela cooperativa sob tributação."
+  ],
+  "muda": [
+   "Produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura: passam a poder contar com o adiamento da cobrança do IBS e da CBS para a etapa comercial seguinte.",
+   "Transferência do recolhimento: a empresa compradora assume a responsabilidade de pagar os tributos quando der saída ao produto, sem alteração de valor final.",
+   "Nota fiscal eletrônica: a escolha pelo diferimento poderá ocorrer a cada operação e terá de ser indicada diretamente no documento fiscal.",
+   "Manutenção de créditos: o fornecedor do produto bruto continua com o direito aos créditos gerados em suas compras anteriores de insumos."
+  ],
+  "paraQuem": [
+   "Produtores rurais e extrativistas de produtos in natura",
+   "Empresas e indústrias compradoras de matérias-primas agropecuárias e florestais",
+   "Cooperativas agrícolas"
+  ],
+  "quando": "Aprovado no Senado em 16 de dezembro de 2026; a proposta segue para análise na Câmara dos Deputados e não tem data final para entrar em vigor definida na fonte.",
+  "fazer": [
+   "Monitorar o andamento da matéria na Câmara dos Deputados para verificar eventuais alterações no texto antes da sanção.",
+   "Conversar com o contador para entender os possíveis efeitos do diferimento no fluxo de caixa e nos processos de emissão de notas fiscais caso a lei seja aprovada."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://www.poder360.com.br/poder-midia/jornada-de-trabalho-de-jornalistas-fica-igual-com-5-x-2-diz-marinho/": {
+  "resumo": "De acordo com o Poder360, o Ministério do Trabalho e Emprego esclareceu que o fim da escala 6x1 não reduz a jornada semanal de jornalistas e outras categorias com jornadas especiais. O total de horas contratado por semana deve ser redistribuído em cinco dias de trabalho, garantindo dois dias de folga. O entendimento segue decisão do Supremo Tribunal Federal (STF) com a vigência da Emenda Constitucional 141.",
+  "explicacao": [
+   "A manifestação ocorreu após entidades do setor de comunicação consultarem o governo sobre como aplicar a nova escala de cinco dias de trabalho por dois de descanso (5x2). O Ministério do Trabalho informou que a nova legislação preserva a duração total da carga semanal e autoriza o empregador a redistribuir as horas já existentes nos cinco dias úteis.",
+   "Para profissionais que cumpriam 42 horas semanais em seis dias (sete horas diárias), a nova distribuição resulta em expedientes de 8 horas e 24 minutos ao longo de cinco dias. Nos casos em que a jornada semanal contratada era de 30 horas (cinco horas diárias em seis dias), o modelo passa a ser de 6 horas diárias em cinco dias.",
+   "Segundo a pasta e o entendimento do STF, a adequação da jornada pode ser aplicada pelas empresas de forma direta, sem a obrigação de firmar novo acordo ou convenção coletiva para essa redistribuição horária."
+  ],
+  "muda": [
+   "Divisão das 42 horas semanais: o trabalho passa a ser de 8 horas e 24 minutos por dia durante cinco dias por semana.",
+   "Divisão das 30 horas semanais: a carga diária é ajustada para 6 horas de trabalho em cinco dias na semana.",
+   "Adoção de duas folgas: a escala 6x1 é encerrada, garantindo dois dias de descanso semanal remunerado aos profissionais.",
+   "Ajuste sem negociação coletiva: o empregador pode aplicar a redistribuição direta dos horários sem depender de novo termo sindical."
+  ],
+  "paraQuem": [
+   "Empresas de comunicação (rádios, TVs, jornais, revistas e portais digitais)",
+   "Empregadores que possuem profissionais de jornalismo, radiodifusão e telemarketing em seu quadro"
+  ],
+  "quando": "Em vigor a partir de 16 de dezembro de 2026, com limite de 42 horas até 15 de dezembro de 2027 e redução para 40 horas semanais em dezembro de 2027.",
+  "fazer": [
+   "Verificar a carga horária semanal contratada dos profissionais da equipe sujeitos a jornadas regulamentadas.",
+   "Ajustar as escalas e o controle de ponto para distribuir a mesma soma semanal de horas em cinco dias úteis.",
+   "Consultar a assessoria contábil ou trabalhista para revisar os espelhos de ponto e o enquadramento dos contratos."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://www.poder360.com.br/poder-congresso/sem-estimar-custo-tabata-propoe-auxilio-menopausa-e-licenca-na-clt/": {
+  "falhas": 1
+ },
+ "https://www.infomoney.com.br/politica/cortar-vale-alimentacao-com-fim-da-escala-6x1-seria-mesquinharia-diz-marinho/": {
+  "falhas": 1
+ },
+ "https://www.camara.leg.br/noticias/1330418-secretario-da-receita-federal-diz-que-o-governo-vai-ajudar-quem-nao-estiver-preparado-para-reforma-tributaria": {
+  "falhas": 1
+ },
+ "https://www.infomoney.com.br/politica/toffoli-marca-para-dia-17-o-julgamento-sobre-cronograma-da-reforma-tributaria/": {
+  "falhas": 1
  }
 }

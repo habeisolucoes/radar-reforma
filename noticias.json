@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T10:07:33.762Z",
+ "atualizado": "2026-12-17T11:03:34.547Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -39,13 +39,13 @@
   "Contábeis": "ok: 7 (reforma) / 7 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 1 (reforma) / 12 (linha do tempo) de 100",
-  "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Poder360": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
   "CNN Brasil": "ok: 1 (reforma) / 2 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 5 redigidas, 0 descartadas (não são de empresa), 5 com erro, de 10 | Poder360: The operation was aborted due to timeout | Poder360: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Agência Senado: texto da fonte curto demais"
+  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | Poder360: The operation was aborted due to timeout | InfoMoney: The operation was aborted due to timeout | Poder360: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 50,
+ "total": 51,
  "itens": [
   {
    "titulo": "Projeto permite que produtor rural adie IBS e CBS na venda de produtos in natura",
@@ -58,6 +58,19 @@
     "CBS e IBS"
    ],
    "resumo": "A Agência Senado informou que o Senado Federal aprovou proposta que possibilita aos produtores rurais adiar o recolhimento do IBS e da CBS na venda de mercadorias in natura para pessoas jurídicas. A medida transfere o pagamento dos tributos para o comprador na etapa posterior da cadeia produtiva. O texto ainda precisa passar pela votação da Câmara dos Deputados para começar a valer.",
+   "destaque": false
+  },
+  {
+   "titulo": "Senado aprova adiar cobrança de IBS e CBS sobre produtos do agro",
+   "data": "2026-12-17",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "credito": "Fonte: Poder360",
+   "link": "https://www.poder360.com.br/poder-congresso/senado-aprova-adiar-cobranca-de-ibs-e-cbs-sobre-produtos-do-agro/",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "De acordo com o Poder360, o Senado aprovou um projeto de lei complementar que permite aos produtores rurais adiar o recolhimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) na venda de produtos in natura para outras empresas. A proposta foi encaminhada para votação na Câmara dos Deputados.",
    "destaque": false
   },
   {
