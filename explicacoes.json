@@ -3429,5 +3429,32 @@
  },
  "https://www.contabeis.com.br/noticias/81887/senado-aprova-direitos-para-trabalhadores-de-cozinhas-industriais/": {
   "falhas": 1
+ },
+ "https://www.metropoles.com/colunas/grande-angular/flavio-alerta-contra-6x1-critica-aprovacao-em-campanha-mas-votou-a-favor": {
+  "descartar": true,
+  "por": "ia",
+  "em": "2026-12-17"
+ },
+ "https://www.contabeis.com.br/noticias/81898/contratacao-de-mei-pode-gerar-nova-contribuicao-previdenciaria/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81888/escala-5x2-feriado-conta-como-folga-veja-as-regras/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81891/escala-5x2-pode-mudar-valores-de-vr-va-e-vt/": {
+  "falhas": 1
+ },
+ "https://www.metropoles.com/colunas/rogerio-pagnan/cartel-de-remedios-diretor-de-licitacao-pediu-forcinha-a-empresario": {
+  "descartar": true,
+  "por": "ia",
+  "em": "2026-12-17"
+ },
+ "https://agenciasebrae.com.br/cultura-empreendedora/sebrae-atinge-nota-recorde-de-imagem-junto-a-sociedade-brasileira-em-2026/": {
+  "descartar": true,
+  "por": "ia",
+  "em": "2026-12-17"
+ },
+ "https://www.infomoney.com.br/mercados/reforma-tributaria-vira-dor-de-cabeca-para-localiza-e-saneamento-mas-favorece-rumo/": {
+  "falhas": 1
  }
 }
