@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T14:14:00.862Z",
+ "atualizado": "2026-12-17T14:59:21.532Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -132,14 +132,14 @@
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
-  "Contábeis": "ok: 7 (reforma) / 9 (linha do tempo) de 30",
+  "Contábeis": "ok: 7 (reforma) / 10 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 1 (reforma) / 12 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
-  "Metrópoles": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
-  "InfoMoney": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 5 com erro, de 10 | InfoMoney: The operation was aborted due to timeout | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Metrópoles: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 133,
  "itens": [
@@ -5095,6 +5095,19 @@
   }
  ],
  "pendentes": [
+  {
+   "titulo": "Escala 5x2 pode mudar valores de VR, VA e VT?",
+   "data": "2026-12-17",
+   "hora": "11:30",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81891/escala-5x2-pode-mudar-valores-de-vr-va-e-vt/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
   {
    "titulo": "CNPJ técnico começa a ser exigido em 2027; SVN explica quem precisa se cadastrar",
    "data": "2026-12-17",
