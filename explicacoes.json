@@ -3286,5 +3286,44 @@
  },
  "https://www.infomoney.com.br/politica/toffoli-marca-para-dia-17-o-julgamento-sobre-cronograma-da-reforma-tributaria/": {
   "falhas": 1
+ },
+ "https://www.infomoney.com.br/politica/senado-aprova-projeto-que-adia-cobranca-de-ibs-e-cbs-sobre-produtos-agropecuarios/": {
+  "resumo": "Segundo o portal InfoMoney, o Senado aprovou um projeto de lei complementar que autoriza o adiamento do pagamento do IBS e da CBS na venda de produtos agropecuários in natura. O texto transfere a cobrança para a fase seguinte da cadeia e ainda precisa de aprovação na Câmara dos Deputados para começar a valer.",
+  "explicacao": [
+   "O Projeto de Lei Complementar 342/2026 cria o mecanismo de diferimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS). Com isso, empresas e produtores que vendem matérias-primas do campo podem optar por não pagar os novos tributos de imediato nas transações entre contribuintes do regime regular.",
+   "A proposta prevê que o fornecedor não perderá o direito aos créditos fiscais das compras de insumos e serviços usados na produção ao escolher essa postergação. O objetivo apontado é evitar que o caixa do produtor seja pressionado antes do recebimento da venda ou da devolução dos créditos.",
+   "Além do adiamento, foram incluídas regras para cooperativas. O texto autoriza o repasse de créditos mensais acumulados pelos associados para a cooperativa e define regras de dedução e isenção tributária sobre despesas e aplicações financeiras no Imposto de Renda da Pessoa Jurídica (IRPJ) e na Contribuição Social sobre o Lucro Líquido (CSLL)."
+  ],
+  "muda": [
+   "Produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura: o imposto final não fica menor nem maior, mas o pagamento do IBS e da CBS poderá ser repassado para a etapa seguinte da cadeia produtiva.",
+   "Emissão de documentos fiscais: a decisão de adiar o tributo pode ser tomada em cada venda, devendo ser informada diretamente na nota fiscal eletrônica.",
+   "Aproveitamento de créditos: quem vende mercadorias com cobrança postergada preserva integralmente os créditos tributários gerados na aquisição de insumos.",
+   "Cooperativas: permissão para transferir saldo credor de cooperados e regras específicas para dedução de custos financeiros na base de cálculo de tributos federais."
+  ],
+  "paraQuem": [
+   "Produtores rurais e empresas dos segmentos pesqueiro, aquícola e extrativista",
+   "Cooperativas agropecuárias e de crédito",
+   "Indústrias e intermediários que adquirem insumos agropecuários no regime regular"
+  ],
+  "quando": "Sem data definida na fonte (a proposta segue para votação na Câmara dos Deputados)",
+  "fazer": [
+   "Acompanhar o andamento do projeto durante a tramitação na Câmara dos Deputados.",
+   "Conversar com o contador da empresa para analisar se o mecanismo de diferimento trará vantagens para a gestão do fluxo de caixa quando for regulamentado."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://www.poder360.com.br/poder-economia/escala-5x2-faz-comercio-cortar-horario-de-funcionamento/": {
+  "falhas": 1
+ },
+ "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro": {
+  "falhas": 1
+ },
+ "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/portal-tributacao-sobre-o-consumo-fica-temporariamente-indisponivel-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel": {
+  "falhas": 1
+ },
+ "https://www.poder360.com.br/poder-governo/marinho-avalia-propor-3a-liberacao-de-saldo-retido-do-fgts/": {
+  "falhas": 1
  }
 }
