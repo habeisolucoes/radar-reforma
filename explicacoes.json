@@ -3848,5 +3848,37 @@
  },
  "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/governo-lanca-plataforma-para-orientar-transicao-da-6x1-para-5x2.ghtml": {
   "falhas": 1
+ },
+ "https://www.metropoles.com/brasil/entenda-o-que-muda-com-a-escala-5x2-que-passa-a-vigorar-nesta-4a-16-12": {
+  "falhas": 1
+ },
+ "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-trabalha-de-segunda-a-sexta.ghtml": {
+  "resumo": "Segundo o g1, entrou em vigor a transição da escala 6x1 para o modelo 5x2, que garante dois dias de descanso semanal remunerado aos trabalhadores. As novas diretrizes reduzem o teto da jornada para 42 horas semanais a partir de 16 de dezembro de 2026 e preveem corte para 40 horas no fim de 2027, sem redução salarial.",
+  "explicacao": [
+   "A mudança estabelece o fim do regime de seis dias de trabalho para um de folga, transferindo os profissionais para a escala de cinco dias trabalhados. Quem já operava em regime de segunda a sexta-feira também é afetado pela redução das horas diárias, caso cumpra jornadas superiores aos novos limites.",
+   "A divisão dos dias livres não obriga que o repouso aconteça no sábado e no domingo, nem exige que as duas folgas sejam consecutivas. A exigência legal é conceder dois períodos de 24 horas ininterruptas de descanso durante a semana, dando flexibilidade para setores com funcionamento ininterrupto, como comércio e serviços.",
+   "A legislação proíbe o corte de vencimentos ou desrespeito aos pisos salariais da categoria em razão das horas a menos. Com o limite de 42 horas semanais dividido igualmente em cinco dias, o expediente diário passa a ser de 8 horas e 24 minutos nesta fase inicial."
+  ],
+  "muda": [
+   "Jornada semanal máxima: o limite cai para 42 horas a partir de 16 de dezembro de 2026 e passa para 40 horas semanais em 16 de dezembro de 2027.",
+   "Dois períodos de folga: o empregador deve conceder dois descansos semanais remunerados de 24 horas consecutivas, que podem ser em dias separados e durante a semana.",
+   "Preservação dos salários: a remuneração e os pisos sindicais não podem ser reduzidos com o ajuste da carga de trabalho.",
+   "Ajuste para quem já folgava dois dias: jornadas diárias de 8 horas e 48 minutos caem para 8 horas e 24 minutos, mas quem já cumpre 40 horas semanais não tem direito a terceiro dia de folga."
+  ],
+  "paraQuem": [
+   "Empresas do comércio, serviços, indústria e demais setores que empregam sob o regime da CLT."
+  ],
+  "quando": "16 de dezembro de 2026 (início das 42 horas semanais) e 16 de dezembro de 2027 (redução para 40 horas semanais).",
+  "fazer": [
+   "Reorganizar as escalas de turnos e atualizar o controle de ponto dos colaboradores para não exceder o limite semanal de 42 horas.",
+   "Verificar os acordos e convenções coletivas do setor para planejar a distribuição dos dois dias de descanso semanal.",
+   "Consultar o responsável pelo departamento pessoal ou contador para alinhar os novos horários contratuais sem gerar horas extras indevidas."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-18"
+ },
+ "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-aprova-divulgacao-de-imagens-de-crimes-no-comercio-texto-volta-a-camara": {
+  "falhas": 1
  }
 }

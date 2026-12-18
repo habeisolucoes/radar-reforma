@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T15:00:07.431Z",
+ "atualizado": "2026-12-18T15:54:32.553Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,7 +84,7 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 31
+   "n": 32
   },
   {
    "tema": "CBS e IBS",
@@ -116,8 +116,8 @@
   "Receita Federal": "ok: 8 (reforma) / 9 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Câmara": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-  "Agência Câmara (últimas)": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 15 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
@@ -141,12 +141,12 @@
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 2 (reforma) / 11 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
+  "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 10 | g1: The operation was aborted due to timeout | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Metrópoles: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Metrópoles: The operation was aborted due to timeout | g1: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 147,
+ "total": 148,
  "itens": [
   {
    "id": "20261218-stf-forma-maioria-para-manter-inicio-da-reforma-tributaria",
@@ -1376,6 +1376,44 @@
      "Reestruturar os quadros e horários dos funcionários para assegurar os dois dias de repouso sem ultrapassar as 42 horas semanais.",
      "Ajustar os parâmetros de folha e o envio de informações contratuais atualizadas ao eSocial junto ao contador.",
      "Consultar o sindicato da categoria e o escritório contábil sobre acordos coletivos para a distribuição diária dos minutos excedentes da jornada."
+    ]
+   }
+  },
+  {
+   "id": "20261216-fim-da-escala-6x1-afeta-quem-trabalha-de-segunda-a-sexta",
+   "titulo": "Fim da escala 6x1 afeta quem trabalha de segunda a sexta; entenda",
+   "data": "2026-12-16",
+   "hora": "00:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-trabalha-de-segunda-a-sexta.ghtml",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Segundo o g1, entrou em vigor a transição da escala 6x1 para o modelo 5x2, que garante dois dias de descanso semanal remunerado aos trabalhadores. As novas diretrizes reduzem o teto da jornada para 42 horas semanais a partir de 16 de dezembro de 2026 e preveem corte para 40 horas no fim de 2027, sem redução salarial.",
+    "explicacao": [
+     "A mudança estabelece o fim do regime de seis dias de trabalho para um de folga, transferindo os profissionais para a escala de cinco dias trabalhados. Quem já operava em regime de segunda a sexta-feira também é afetado pela redução das horas diárias, caso cumpra jornadas superiores aos novos limites.",
+     "A divisão dos dias livres não obriga que o repouso aconteça no sábado e no domingo, nem exige que as duas folgas sejam consecutivas. A exigência legal é conceder dois períodos de 24 horas ininterruptas de descanso durante a semana, dando flexibilidade para setores com funcionamento ininterrupto, como comércio e serviços.",
+     "A legislação proíbe o corte de vencimentos ou desrespeito aos pisos salariais da categoria em razão das horas a menos. Com o limite de 42 horas semanais dividido igualmente em cinco dias, o expediente diário passa a ser de 8 horas e 24 minutos nesta fase inicial."
+    ],
+    "muda": [
+     "Jornada semanal máxima: o limite cai para 42 horas a partir de 16 de dezembro de 2026 e passa para 40 horas semanais em 16 de dezembro de 2027.",
+     "Dois períodos de folga: o empregador deve conceder dois descansos semanais remunerados de 24 horas consecutivas, que podem ser em dias separados e durante a semana.",
+     "Preservação dos salários: a remuneração e os pisos sindicais não podem ser reduzidos com o ajuste da carga de trabalho.",
+     "Ajuste para quem já folgava dois dias: jornadas diárias de 8 horas e 48 minutos caem para 8 horas e 24 minutos, mas quem já cumpre 40 horas semanais não tem direito a terceiro dia de folga."
+    ],
+    "paraQuem": [
+     "Empresas do comércio, serviços, indústria e demais setores que empregam sob o regime da CLT."
+    ],
+    "quando": "16 de dezembro de 2026 (início das 42 horas semanais) e 16 de dezembro de 2027 (redução para 40 horas semanais).",
+    "fazer": [
+     "Reorganizar as escalas de turnos e atualizar o controle de ponto dos colaboradores para não exceder o limite semanal de 42 horas.",
+     "Verificar os acordos e convenções coletivas do setor para planejar a distribuição dos dois dias de descanso semanal.",
+     "Consultar o responsável pelo departamento pessoal ou contador para alinhar os novos horários contratuais sem gerar horas extras indevidas."
     ]
    }
   },
@@ -6171,19 +6209,6 @@
    "fonte": "g1",
    "tipo": "portal",
    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/hora-extra-calculadora-5x2.ghtml",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Fim da escala 6x1 afeta quem trabalha de segunda a sexta; entenda",
-   "data": "2026-12-16",
-   "hora": "00:00",
-   "fonte": "g1",
-   "tipo": "portal",
-   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-trabalha-de-segunda-a-sexta.ghtml",
    "editoria": "Escala 6x1",
    "tags": [
     "Escala 6x1",
