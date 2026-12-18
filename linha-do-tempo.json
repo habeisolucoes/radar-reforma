@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T14:06:33.314Z",
+ "atualizado": "2026-12-18T15:00:07.431Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -113,38 +113,38 @@
   }
  ],
  "fontes": {
-  "Receita Federal": "erro: fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)",
+  "Receita Federal": "ok: 8 (reforma) / 9 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
   "Agência Câmara (últimas)": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 15 (linha do tempo) de 20",
-  "Portal da NF-e": "erro: The operation was aborted due to timeout",
-  "Portal da NFS-e": "erro: fetch failed (ETIMEDOUT)",
+  "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
+  "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
-  "Ministério da Fazenda": "erro: fetch failed (ETIMEDOUT)",
-  "eSocial": "erro: fetch failed (ETIMEDOUT)",
-  "Ministério do Trabalho": "erro: fetch failed (ETIMEDOUT)",
-  "PGFN": "erro: fetch failed (ETIMEDOUT)",
-  "Ministério da Agricultura": "erro: fetch failed (ETIMEDOUT)",
+  "Ministério da Fazenda": "ok: 8 (reforma) / 1 (linha do tempo) de 30",
+  "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
+  "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
+  "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
+  "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
   "Agência Sebrae": "ok: 3 (reforma) / 2 (linha do tempo) de 10",
   "Agência Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "INSS": "erro: fetch failed (ETIMEDOUT)",
-  "Previdência Social": "erro: fetch failed (ETIMEDOUT)",
+  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 22",
+  "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "CFC": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "ITI (certificado digital)": "erro: fetch failed (ETIMEDOUT)",
-  "Ministério da Justiça": "erro: fetch failed (ETIMEDOUT)",
+  "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Contábeis": "ok: 3 (reforma) / 7 (linha do tempo) de 30",
+  "Contábeis": "ok: 4 (reforma) / 6 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 2 (reforma) / 11 (linha do tempo) de 100",
-  "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 4 com erro, de 10 | Portal Contábeis: texto da fonte curto demais | Poder360: The operation was aborted due to timeout | g1: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 10 | g1: The operation was aborted due to timeout | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Metrópoles: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 147,
  "itens": [
@@ -3772,40 +3772,6 @@
    }
   },
   {
-   "id": "20261207-mte-orienta-trabalhadores-e-empregadores-de-tupancireta",
-   "titulo": "MTE orienta trabalhadores e empregadores de Tupanciretã sobre medidas de apoio após tempestade",
-   "data": "2026-12-07",
-   "hora": "",
-   "fonte": "Ministério do Trabalho e Emprego",
-   "tipo": "oficial",
-   "credito": "Fonte: Ministério do Trabalho e Emprego",
-   "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/mte-orienta-trabalhadores-e-empregadores-de-tupancireta-sobre-medidas-de-apoio-apos-tempestade",
-   "editoria": "Trabalho e eSocial",
-   "tags": [
-    "Trabalho e eSocial"
-   ],
-   "exp": {
-    "resumo": "O Ministério do Trabalho orientou Tupanciretã (RS), atingida por tempestade em 20/11, sobre o saque do FGTS por calamidade e outras ajudas. Vale só para quem é desse município.",
-    "explicacao": [
-     "A tempestade de 20/11 destruiu grande parte de Tupanciretã, no Rio Grande do Sul. O MTE (Ministério do Trabalho e Emprego) se reuniu com a prefeitura e o governo gaúcho para explicar as ajudas disponíveis.",
-     "Trabalhadores da cidade podem pedir o Saque Calamidade do FGTS pelo aplicativo, até 19/02/2027, com teto de R$ 6.220 por conta. Empresas podem, com acordo com o sindicato, suspender contratos por até cinco meses, e o trabalhador recebe uma bolsa parecida com o seguro-desemprego."
-    ],
-    "muda": [
-     "Sim, só para trabalhadores e empresas de Tupanciretã (RS): há saque do FGTS e bolsa para contratos suspensos.",
-     "Para quem é de outros municípios, nada muda."
-    ],
-    "paraQuem": [
-     "Empregadores de Tupanciretã (RS)",
-     "Trabalhadores de Tupanciretã (RS)"
-    ],
-    "quando": "Saque Calamidade do FGTS aberto até 19/02/2027.",
-    "fazer": [
-     "Se você é de Tupanciretã, confira as regras no aplicativo do FGTS.",
-     "Empresas da cidade: confirmem com o contador e o sindicato antes de suspender contratos."
-    ]
-   }
-  },
-  {
    "id": "20261207-nota-tecnica-2026011-v100-eventos",
    "titulo": "Nota Técnica 2026.011 v1.00 - Eventos RTC",
    "data": "2026-12-07",
@@ -3836,6 +3802,40 @@
     "quando": "Publicada em 7/12/2026. Prazos de implantação: ainda não informados na listagem.",
     "fazer": [
      "Pergunte ao fornecedor do seu sistema se ele está acompanhando as notas técnicas da reforma."
+    ]
+   }
+  },
+  {
+   "id": "20261207-mte-orienta-trabalhadores-e-empregadores-de-tupancireta",
+   "titulo": "MTE orienta trabalhadores e empregadores de Tupanciretã sobre medidas de apoio após tempestade",
+   "data": "2026-12-07",
+   "hora": "",
+   "fonte": "Ministério do Trabalho e Emprego",
+   "tipo": "oficial",
+   "credito": "Fonte: Ministério do Trabalho e Emprego",
+   "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/mte-orienta-trabalhadores-e-empregadores-de-tupancireta-sobre-medidas-de-apoio-apos-tempestade",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "O Ministério do Trabalho orientou Tupanciretã (RS), atingida por tempestade em 20/11, sobre o saque do FGTS por calamidade e outras ajudas. Vale só para quem é desse município.",
+    "explicacao": [
+     "A tempestade de 20/11 destruiu grande parte de Tupanciretã, no Rio Grande do Sul. O MTE (Ministério do Trabalho e Emprego) se reuniu com a prefeitura e o governo gaúcho para explicar as ajudas disponíveis.",
+     "Trabalhadores da cidade podem pedir o Saque Calamidade do FGTS pelo aplicativo, até 19/02/2027, com teto de R$ 6.220 por conta. Empresas podem, com acordo com o sindicato, suspender contratos por até cinco meses, e o trabalhador recebe uma bolsa parecida com o seguro-desemprego."
+    ],
+    "muda": [
+     "Sim, só para trabalhadores e empresas de Tupanciretã (RS): há saque do FGTS e bolsa para contratos suspensos.",
+     "Para quem é de outros municípios, nada muda."
+    ],
+    "paraQuem": [
+     "Empregadores de Tupanciretã (RS)",
+     "Trabalhadores de Tupanciretã (RS)"
+    ],
+    "quando": "Saque Calamidade do FGTS aberto até 19/02/2027.",
+    "fazer": [
+     "Se você é de Tupanciretã, confira as regras no aplicativo do FGTS.",
+     "Empresas da cidade: confirmem com o contador e o sindicato antes de suspender contratos."
     ]
    }
   },
