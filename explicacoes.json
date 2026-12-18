@@ -3915,5 +3915,37 @@
  },
  "https://www.metropoles.com/brasil/camara-aprova-mp-do-desenrola-3-0-com-r-15-bilhoes-para-renegociar-dividas": {
   "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/": {
+  "falhas": 1
+ },
+ "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados": {
+  "resumo": "A Agência Brasil informou que a Emenda Constitucional nº 141 entra em vigor nesta quarta-feira, 16 de dezembro de 2026, instituindo a escala 5x2 para todas as categorias profissionais. O Supremo Tribunal Federal (STF) formou maioria para manter a data de início da regra, que assegura dois dias de descanso semanal e extingue o modelo 6x1.",
+  "explicacao": [
+   "A mudança tem origem na Emenda Constitucional nº 141, promulgada pelo Congresso Nacional em 16 de outubro de 2026. O texto determinou um prazo de 60 dias para que todas as categorias trabalhistas passassem a ter dois dias de descanso por semana, marcando o encerramento da jornada com apenas uma folga semanal.",
+   "O tema foi a julgamento em sessão extraordinária do plenário virtual do STF. Prevaleceu o voto do relator, ministro Flávio Dino, seguido pela maioria dos ministros para não adiar a vigência da nova escala. O relator apontou que a carga de trabalho no país é elevada e defendeu a aplicação imediata, embora tenha flexibilizado certas regras para a transição de um ano entre os regimes 6x1 e 5x2.",
+   "Com a decisão e o fim do prazo constitucional, órgãos e empresas públicas, a exemplo da Empresa Brasil de Comunicação (EBC), começaram a publicar procedimentos internos para aplicar os dois dias de descanso desde o primeiro dia de vigência, enquanto se constroem acordos coletivos ou normas definitivas."
+  ],
+  "muda": [
+   "Descanso semanal ampliado: trabalhadores de todas as categorias passam a ter direito a dois dias de folga na semana.",
+   "Fim da escala 6x1: jornadas passam para a escala 5x2, exigindo reestruturação dos quadros de horários e turnos de serviço.",
+   "Período de adaptação: aplicação de regras de flexibilização definidas pelo STF ao longo da transição de um ano entre as escalas."
+  ],
+  "paraQuem": [
+   "Empresas de todos os setores com empregados contratados",
+   "Empregadores que utilizavam a escala de trabalho 6x1"
+  ],
+  "quando": "A nova escala entra em vigor em 16 de dezembro de 2026, com regras de transição válidas por um ano.",
+  "fazer": [
+   "Reorganizar as escalas de serviço da equipe para garantir os dois dias de descanso semanal a partir de 16 de dezembro.",
+   "Acompanhar os desdobramentos de eventuais convenções ou acordos coletivos da respectiva categoria sobre a nova escala.",
+   "Consultar o responsável pelo departamento pessoal ou contador para ajustar os contratos e turnos às diretrizes do período de transição."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-18"
+ },
+ "https://www12.senado.leg.br/noticias/materias/2026/12/15/paim-pede-que-empresas-nao-recorram-a-justica-contra-o-fim-da-escala-6x1": {
+  "falhas": 1
  }
 }

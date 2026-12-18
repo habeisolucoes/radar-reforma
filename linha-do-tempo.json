@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T17:47:16.028Z",
+ "atualizado": "2026-12-18T19:03:49.163Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,7 +84,7 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 32
+   "n": 33
   },
   {
    "tema": "CBS e IBS",
@@ -131,22 +131,22 @@
   "Agência Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 22",
+  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 23",
   "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "CFC": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Contábeis": "ok: 5 (reforma) / 4 (linha do tempo) de 30",
+  "Contábeis": "ok: 6 (reforma) / 4 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 2 (reforma) / 11 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Ministério da Fazenda: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | g1: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | Portal Contábeis: texto da fonte curto demais | Ministério da Fazenda: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | g1: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 148,
+ "total": 149,
  "itens": [
   {
    "id": "20261218-stf-forma-maioria-para-manter-inicio-da-reforma-tributaria",
@@ -1458,6 +1458,43 @@
      "Ajustar imediatamente os horários de entrada e saída dos funcionários para cumprir o limite semanal de 42 horas em cinco dias.",
      "Organizar o sistema de controle de ponto e alinhar com a assessoria contábil para evitar passivos trabalhistas ou lançamentos indevidos de horas extras.",
      "Consultar convenções ou acordos coletivos caso a empresa precise flexibilizar ou adiar os dias de repouso semanal."
+    ]
+   }
+  },
+  {
+   "id": "20261215-ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os",
+   "titulo": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
+   "data": "2026-12-15",
+   "hora": "21:55",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "A Agência Brasil informou que a Emenda Constitucional nº 141 entra em vigor nesta quarta-feira, 16 de dezembro de 2026, instituindo a escala 5x2 para todas as categorias profissionais. O Supremo Tribunal Federal (STF) formou maioria para manter a data de início da regra, que assegura dois dias de descanso semanal e extingue o modelo 6x1.",
+    "explicacao": [
+     "A mudança tem origem na Emenda Constitucional nº 141, promulgada pelo Congresso Nacional em 16 de outubro de 2026. O texto determinou um prazo de 60 dias para que todas as categorias trabalhistas passassem a ter dois dias de descanso por semana, marcando o encerramento da jornada com apenas uma folga semanal.",
+     "O tema foi a julgamento em sessão extraordinária do plenário virtual do STF. Prevaleceu o voto do relator, ministro Flávio Dino, seguido pela maioria dos ministros para não adiar a vigência da nova escala. O relator apontou que a carga de trabalho no país é elevada e defendeu a aplicação imediata, embora tenha flexibilizado certas regras para a transição de um ano entre os regimes 6x1 e 5x2.",
+     "Com a decisão e o fim do prazo constitucional, órgãos e empresas públicas, a exemplo da Empresa Brasil de Comunicação (EBC), começaram a publicar procedimentos internos para aplicar os dois dias de descanso desde o primeiro dia de vigência, enquanto se constroem acordos coletivos ou normas definitivas."
+    ],
+    "muda": [
+     "Descanso semanal ampliado: trabalhadores de todas as categorias passam a ter direito a dois dias de folga na semana.",
+     "Fim da escala 6x1: jornadas passam para a escala 5x2, exigindo reestruturação dos quadros de horários e turnos de serviço.",
+     "Período de adaptação: aplicação de regras de flexibilização definidas pelo STF ao longo da transição de um ano entre as escalas."
+    ],
+    "paraQuem": [
+     "Empresas de todos os setores com empregados contratados",
+     "Empregadores que utilizavam a escala de trabalho 6x1"
+    ],
+    "quando": "A nova escala entra em vigor em 16 de dezembro de 2026, com regras de transição válidas por um ano.",
+    "fazer": [
+     "Reorganizar as escalas de serviço da equipe para garantir os dois dias de descanso semanal a partir de 16 de dezembro.",
+     "Acompanhar os desdobramentos de eventuais convenções ou acordos coletivos da respectiva categoria sobre a nova escala.",
+     "Consultar o responsável pelo departamento pessoal ou contador para ajustar os contratos e turnos às diretrizes do período de transição."
     ]
    }
   },
@@ -5658,6 +5695,18 @@
  ],
  "pendentes": [
   {
+   "titulo": "Drawback dispensa habilitação extra para IBS e CBS até 2027",
+   "data": "2026-12-18",
+   "hora": "15:30",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
    "titulo": "CNC reafirma preocupação com prazos da reforma tributária",
    "data": "2026-12-18",
    "hora": "12:55",
@@ -6267,18 +6316,6 @@
    "tags": [
     "Escala 6x1",
     "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
-   "data": "2026-12-15",
-   "hora": "21:55",
-   "fonte": "Agência Brasil",
-   "tipo": "oficial",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1"
    ]
   },
   {
