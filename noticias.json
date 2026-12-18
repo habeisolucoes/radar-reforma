@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T23:46:18.103Z",
+ "atualizado": "2026-12-18T01:16:12.474Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -12,7 +12,7 @@
   "Pessoa física"
  ],
  "fontes": {
-  "Receita Federal": "ok: 7 (reforma) / 8 (linha do tempo) de 45",
+  "Receita Federal": "ok: 8 (reforma) / 9 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
@@ -26,7 +26,7 @@
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "Agência Sebrae": "ok: 3 (reforma) / 5 (linha do tempo) de 10",
+  "Agência Sebrae": "ok: 2 (reforma) / 4 (linha do tempo) de 10",
   "Agência Brasil": "ok: 1 (reforma) / 0 (linha do tempo) de 10",
   "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
@@ -42,10 +42,10 @@
   "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Câmara: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 52,
+ "total": 51,
  "itens": [
   {
    "titulo": "Prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular termina no domingo (20)",
@@ -493,19 +493,6 @@
     "CBS e IBS"
    ],
    "resumo": "O presidente do Comitê Gestor do IBS reforçou que o programa de conformidade de 2027 existe para dar segurança a quem quer cumprir as regras da Reforma.",
-   "destaque": false
-  },
-  {
-   "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária",
-   "data": "2026-12-02",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "credito": "Fonte: Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "O governo ajustou o regulamento da CBS e do IBS: agora há regras para corrigir nota fiscal emitida com erro, além de regras mais claras sobre brindes, doações e pagamentos antecipados.",
    "destaque": false
   },
   {
