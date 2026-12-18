@@ -3683,5 +3683,39 @@
   "autor": "ia",
   "ia": "Gemini",
   "em": "2026-12-18"
+ },
+ "https://www.cnnbrasil.com.br/politica/espero-que-empresarios-compreendam-necessidade-diz-lula-sobre-5x2/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81838/escala-5x2-comeca-a-valer-hoje-16-o-que-muda-para-empregadores/": {
+  "falhas": 1
+ },
+ "https://www.poder360.com.br/poder-midia/com-fim-da-6-x-1-ebc-tira-reporter-brasil-do-ar-aos-sabados/": {
+  "falhas": 1
+ },
+ "https://www.metropoles.com/sao-paulo/prefeitura-preve-impacto-de-r-1-bilhao-no-sistema-de-onibus-com-fim-da-6x1": {
+  "resumo": "De acordo com o Metrópoles, a Prefeitura de São Paulo estima que a troca da escala 6x1 pela jornada 5x2 pode elevar a tarifa de ônibus de R$ 5,30 para R$ 6,34 na capital. O estudo, conduzido pela Secretaria Municipal de Mobilidade Urbana e Transporte (SMT) e pela SPTrans, aponta um aumento de R$ 1 bilhão por ano nas despesas operacionais do sistema. Se os custos forem repassados de forma integral à população, o reajuste no bilhete chegará a 19,6%.",
+  "explicacao": [
+   "O levantamento da SMT e da SPTrans avaliou as consequências financeiras da mudança no regime de trabalho dos motoristas e funcionários das linhas municipais paulistanas.",
+   "Segundo o relatório, a transição para a jornada 5x2 demandaria R$ 1 bilhão adicional anualmente para manter a circulação dos coletivos na cidade.",
+   "Caso a administração municipal decida transferir essa conta inteiramente aos usuários, o valor da passagem sofreria uma correção imediata de quase 20%."
+  ],
+  "muda": [
+   "Tarifa de ônibus em São Paulo: pode subir dos atuais R$ 5,30 para R$ 6,34 se o impacto for totalmente repassado.",
+   "Custo com vale-transporte: aumento potencial de 19,6% no gasto com transporte público municipal pago aos empregados.",
+   "Custo operacional do transporte: despesas do sistema paulistano podem subir R$ 1 bilhão ao ano."
+  ],
+  "paraQuem": [
+   "Empresas estabelecidas na cidade de São Paulo",
+   "Empregadores que fornecem vale-transporte para funcionários que utilizam os ônibus da SPTrans"
+  ],
+  "quando": "Sem data definida na fonte",
+  "fazer": [
+   "Acompanhar a tramitação das discussões sobre a escala de trabalho e seus desdobramentos nas tarifas públicas.",
+   "Calcular a representatividade do vale-transporte nos custos mensais da empresa para prever possíveis reajustes operacionais."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-18"
  }
 }

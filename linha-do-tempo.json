@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T10:06:05.718Z",
+ "atualizado": "2026-12-18T11:03:05.482Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,7 +84,7 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 28
+   "n": 29
   },
   {
    "tema": "CBS e IBS",
@@ -117,7 +117,7 @@
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
+  "Agência Câmara (últimas)": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 15 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
@@ -141,12 +141,12 @@
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 2 (reforma) / 12 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
+  "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 4 redigidas, 0 descartadas (não são de empresa), 6 com erro, de 10 | InfoMoney: The operation was aborted due to timeout | Poder360: The operation was aborted due to timeout | CNN Brasil: The operation was aborted due to timeout"
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Poder360: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 141,
+ "total": 142,
  "itens": [
   {
    "id": "20261217-receita-federal-esclarece-regras-cadastrais-para-produtores",
@@ -1122,6 +1122,42 @@
     "fazer": [
      "Acompanhar as audiências e decisões da regulamentação da reforma tributária no Congresso Nacional.",
      "Conversar com o contador para entender as projeções da CBS e do Imposto Seletivo sobre o setor da sua empresa."
+    ]
+   }
+  },
+  {
+   "id": "20261216-prefeitura-preve-impacto-de-r-1-bilhao-no-sistema-de-onibus",
+   "titulo": "Prefeitura prevê impacto de R$ 1 bilhão no sistema de ônibus com fim da 6x1",
+   "data": "2026-12-16",
+   "hora": "07:45",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/sao-paulo/prefeitura-preve-impacto-de-r-1-bilhao-no-sistema-de-onibus-com-fim-da-6x1",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "De acordo com o Metrópoles, a Prefeitura de São Paulo estima que a troca da escala 6x1 pela jornada 5x2 pode elevar a tarifa de ônibus de R$ 5,30 para R$ 6,34 na capital. O estudo, conduzido pela Secretaria Municipal de Mobilidade Urbana e Transporte (SMT) e pela SPTrans, aponta um aumento de R$ 1 bilhão por ano nas despesas operacionais do sistema. Se os custos forem repassados de forma integral à população, o reajuste no bilhete chegará a 19,6%.",
+    "explicacao": [
+     "O levantamento da SMT e da SPTrans avaliou as consequências financeiras da mudança no regime de trabalho dos motoristas e funcionários das linhas municipais paulistanas.",
+     "Segundo o relatório, a transição para a jornada 5x2 demandaria R$ 1 bilhão adicional anualmente para manter a circulação dos coletivos na cidade.",
+     "Caso a administração municipal decida transferir essa conta inteiramente aos usuários, o valor da passagem sofreria uma correção imediata de quase 20%."
+    ],
+    "muda": [
+     "Tarifa de ônibus em São Paulo: pode subir dos atuais R$ 5,30 para R$ 6,34 se o impacto for totalmente repassado.",
+     "Custo com vale-transporte: aumento potencial de 19,6% no gasto com transporte público municipal pago aos empregados.",
+     "Custo operacional do transporte: despesas do sistema paulistano podem subir R$ 1 bilhão ao ano."
+    ],
+    "paraQuem": [
+     "Empresas estabelecidas na cidade de São Paulo",
+     "Empregadores que fornecem vale-transporte para funcionários que utilizam os ônibus da SPTrans"
+    ],
+    "quando": "Sem data definida na fonte",
+    "fazer": [
+     "Acompanhar a tramitação das discussões sobre a escala de trabalho e seus desdobramentos nas tarifas públicas.",
+     "Calcular a representatividade do vale-transporte nos custos mensais da empresa para prever possíveis reajustes operacionais."
     ]
    }
   },
@@ -5400,12 +5436,12 @@
  ],
  "pendentes": [
   {
-   "titulo": "STF forma maioria para manter início da reforma tributária em 1º de janeiro",
-   "data": "2026-12-17",
-   "hora": "22:01",
-   "fonte": "InfoMoney",
+   "titulo": "STF forma maioria para manter início da reforma tributária em 1° de janeiro",
+   "data": "2026-12-18",
+   "hora": "06:50",
+   "fonte": "CNN Brasil",
    "tipo": "portal",
-   "link": "https://www.infomoney.com.br/politica/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1o-de-janeiro/",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1-de-janeiro/",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
@@ -5934,18 +5970,6 @@
    "tags": [
     "Escala 6x1",
     "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Prefeitura prevê impacto de R$ 1 bilhão no sistema de ônibus com fim da 6x1",
-   "data": "2026-12-16",
-   "hora": "07:45",
-   "fonte": "Metrópoles",
-   "tipo": "portal",
-   "link": "https://www.metropoles.com/sao-paulo/prefeitura-preve-impacto-de-r-1-bilhao-no-sistema-de-onibus-com-fim-da-6x1",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1"
    ]
   },
   {
