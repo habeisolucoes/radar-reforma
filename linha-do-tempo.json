@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T15:54:32.553Z",
+ "atualizado": "2026-12-18T16:56:24.733Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -97,14 +97,14 @@
    "n": 4
   },
   {
-   "tema": "Crédito para empresas",
-   "q": "crédito",
+   "tema": "Simples Nacional",
+   "q": "Simples",
    "n": 3
   },
   {
-   "tema": "Simples Nacional",
-   "q": "Simples",
-   "n": 2
+   "tema": "Crédito para empresas",
+   "q": "crédito",
+   "n": 3
   },
   {
    "tema": "MEI",
@@ -113,40 +113,40 @@
   }
  ],
  "fontes": {
-  "Receita Federal": "ok: 8 (reforma) / 9 (linha do tempo) de 45",
+  "Receita Federal": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT); fetch failed (UND_ERR_CONNECT_TIMEOUT); fetch failed (UND_ERR_CONNECT_TIMEOUT)",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "Agência Senado": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Agência Câmara": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Agência Câmara (últimas)": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 15 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
-  "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
+  "Portal da NFS-e": "erro: fetch failed (ETIMEDOUT)",
   "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
-  "Ministério da Fazenda": "ok: 8 (reforma) / 1 (linha do tempo) de 30",
-  "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
-  "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
-  "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
-  "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
+  "Ministério da Fazenda": "erro: fetch failed (ETIMEDOUT)",
+  "eSocial": "erro: fetch failed (ETIMEDOUT)",
+  "Ministério do Trabalho": "erro: fetch failed (ETIMEDOUT)",
+  "PGFN": "erro: fetch failed (ETIMEDOUT)",
+  "Ministério da Agricultura": "erro: fetch failed (ETIMEDOUT)",
   "Agência Sebrae": "ok: 3 (reforma) / 2 (linha do tempo) de 10",
   "Agência Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
-  "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 22",
-  "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "Banco Central": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
+  "Banco Central (notas)": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
+  "INSS": "erro: fetch failed (ETIMEDOUT)",
+  "Previdência Social": "erro: fetch failed (ETIMEDOUT)",
   "CFC": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "ITI (certificado digital)": "erro: fetch failed (ETIMEDOUT)",
+  "Ministério da Justiça": "erro: fetch failed (ETIMEDOUT)",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Contábeis": "ok: 4 (reforma) / 6 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 2 (reforma) / 11 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Metrópoles: The operation was aborted due to timeout | g1: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | Poder360: The operation was aborted due to timeout | g1: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 148,
+ "total": 149,
  "itens": [
   {
    "id": "20261218-stf-forma-maioria-para-manter-inicio-da-reforma-tributaria",
@@ -1194,6 +1194,47 @@
     "fazer": [
      "Planejar o fluxo de caixa de 2027 junto à contabilidade, avaliando se vale a pena quitar o saldo integral de uma vez ou usar o parcelamento em valor estimado e definitivo.",
      "Acompanhar as ferramentas de apuração assistida que serão disponibilizadas pela Receita Federal e pelo Comitê Gestor, cujo uso se tornará obrigatório quando liberadas."
+    ]
+   }
+  },
+  {
+   "id": "20261216-reforma-tributaria-entenda-a-atualizacao-das-regras-para-o",
+   "titulo": "Reforma Tributária: entenda a atualização das regras para o Simples Nacional",
+   "data": "2026-12-16",
+   "hora": "09:37",
+   "fonte": "Agência Sebrae",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Sebrae",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-entenda-a-atualizacao-das-regras-para-o-simples-nacional/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "A Agência Sebrae informou que o Comitê Gestor do Simples Nacional (CGSN) publicou a Resolução nº 196/2026 para adaptar o regime à Reforma Tributária. As novas regras disciplinam a cobrança da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS). As exigências entram em vigor a partir de 1º de janeiro de 2027.",
+    "explicacao": [
+     "O Comitê Gestor do Simples Nacional atualizou as normas de apuração e declaração para incluir os novos tributos criados pela Reforma Tributária. Embora os pequenos negócios continuem recolhendo seus tributos pela guia unificada, o sistema passará a incorporar o modelo da CBS e do IBS no período de transição previsto até 2033.",
+     "Entre as mudanças detalhadas pela entidade, quem adotou o regime de caixa em 2026 terá que antecipar e consolidar na base de dezembro de 2026 todas as vendas a receber e parcelas futuras. Quando esses valores forem recebidos em 2027, não pagarão imposto novamente, mas cancelamentos precisarão ser ajustados na apuração original.",
+     "As normas também afetam empresas que entrarem no Simples em 2027 vindas de outros modelos. Esses contribuintes precisarão validar no sistema o histórico de receitas e salários entre dezembro de 2025 e novembro de 2026. Além disso, clientes de empresas do Simples que operam no regime regular de CBS e IBS poderão aproveitar créditos com base na alíquota destacada na nota, mediante o pagamento da guia.",
+     "O texto também prevê o abatimento de valores retidos por antecipação de débitos ou split payment direto no sistema, e exige a identificação separada de receitas obtidas em contratos com a administração pública."
+    ],
+    "muda": [
+     "Regime de caixa: vendas realizadas até dezembro de 2026 e ainda não quitadas devem ser incluídas na base de cálculo de dezembro de 2026.",
+     "Destaque e crédito fiscal: notas fiscais para clientes do regime regular de IBS e CBS devem destacar a alíquota da faixa para permitir apropriação de crédito após a quitação do documento de arrecadação.",
+     "Retenções e split payment: quantias retidas podem ser deduzidas diretamente no PGDAS-D, mantendo o total original como confissão de dívida.",
+     "Vendas ao poder público: empresas que prestam serviços ou vendem para órgãos públicos precisam segregar essas receitas na declaração para repasse dos impostos."
+    ],
+    "paraQuem": [
+     "Microempresas (ME) e empresas de pequeno porte (EPP) optantes pelo Simples Nacional",
+     "Empresas que planejam migrar do Lucro Presumido ou Lucro Real para o Simples Nacional em 2027",
+     "Empresas do Simples que vendem para pessoas jurídicas do regime normal ou prestam serviços ao setor público"
+    ],
+    "quando": "Novas regras valem a partir de 1º de janeiro de 2027; prazo da Defis relativo a 2026 vai de 1º de janeiro a 31 de março de 2027; transição geral até 2033.",
+    "fazer": [
+     "Alinhar com o profissional de contabilidade a conferência dos recebíveis de 2026 caso a empresa use o regime de caixa.",
+     "Verificar a emissão de notas fiscais para garantir o correto destaque das alíquotas de IBS e CBS nas vendas para pessoas jurídicas.",
+     "Acompanhar o cadastro e preenchimento dos históricos de receita no PGDAS-D em caso de migração recente para o regime unificado."
     ]
    }
   },
@@ -5653,6 +5694,18 @@
  ],
  "pendentes": [
   {
+   "titulo": "CNC reafirma preocupação com prazos da reforma tributária",
+   "data": "2026-12-18",
+   "hora": "12:55",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "link": "https://www.poder360.com.br/reforma-tributaria-2027/cnc-reafirma-preocupacao-com-prazos-da-reforma-tributaria/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
    "titulo": "Escala 5x2: como calcular VR, VA e VT na primeira recarga",
    "data": "2026-12-18",
    "hora": "10:30",
@@ -6123,19 +6176,6 @@
    "editoria": "Escala 6x1",
    "tags": [
     "Escala 6x1"
-   ]
-  },
-  {
-   "titulo": "Reforma Tributária: entenda a atualização das regras para o Simples Nacional",
-   "data": "2026-12-16",
-   "hora": "09:37",
-   "fonte": "Agência Sebrae",
-   "tipo": "oficial",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-entenda-a-atualizacao-das-regras-para-o-simples-nacional/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária",
-    "MEI e Simples"
    ]
   },
   {

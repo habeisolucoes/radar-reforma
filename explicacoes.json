@@ -3880,5 +3880,40 @@
  },
  "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-aprova-divulgacao-de-imagens-de-crimes-no-comercio-texto-volta-a-camara": {
   "falhas": 1
+ },
+ "https://www.poder360.com.br/reforma-tributaria-2027/cnc-reafirma-preocupacao-com-prazos-da-reforma-tributaria/": {
+  "falhas": 1
+ },
+ "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-entenda-a-atualizacao-das-regras-para-o-simples-nacional/": {
+  "resumo": "A Agência Sebrae informou que o Comitê Gestor do Simples Nacional (CGSN) publicou a Resolução nº 196/2026 para adaptar o regime à Reforma Tributária. As novas regras disciplinam a cobrança da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS). As exigências entram em vigor a partir de 1º de janeiro de 2027.",
+  "explicacao": [
+   "O Comitê Gestor do Simples Nacional atualizou as normas de apuração e declaração para incluir os novos tributos criados pela Reforma Tributária. Embora os pequenos negócios continuem recolhendo seus tributos pela guia unificada, o sistema passará a incorporar o modelo da CBS e do IBS no período de transição previsto até 2033.",
+   "Entre as mudanças detalhadas pela entidade, quem adotou o regime de caixa em 2026 terá que antecipar e consolidar na base de dezembro de 2026 todas as vendas a receber e parcelas futuras. Quando esses valores forem recebidos em 2027, não pagarão imposto novamente, mas cancelamentos precisarão ser ajustados na apuração original.",
+   "As normas também afetam empresas que entrarem no Simples em 2027 vindas de outros modelos. Esses contribuintes precisarão validar no sistema o histórico de receitas e salários entre dezembro de 2025 e novembro de 2026. Além disso, clientes de empresas do Simples que operam no regime regular de CBS e IBS poderão aproveitar créditos com base na alíquota destacada na nota, mediante o pagamento da guia.",
+   "O texto também prevê o abatimento de valores retidos por antecipação de débitos ou split payment direto no sistema, e exige a identificação separada de receitas obtidas em contratos com a administração pública."
+  ],
+  "muda": [
+   "Regime de caixa: vendas realizadas até dezembro de 2026 e ainda não quitadas devem ser incluídas na base de cálculo de dezembro de 2026.",
+   "Destaque e crédito fiscal: notas fiscais para clientes do regime regular de IBS e CBS devem destacar a alíquota da faixa para permitir apropriação de crédito após a quitação do documento de arrecadação.",
+   "Retenções e split payment: quantias retidas podem ser deduzidas diretamente no PGDAS-D, mantendo o total original como confissão de dívida.",
+   "Vendas ao poder público: empresas que prestam serviços ou vendem para órgãos públicos precisam segregar essas receitas na declaração para repasse dos impostos."
+  ],
+  "paraQuem": [
+   "Microempresas (ME) e empresas de pequeno porte (EPP) optantes pelo Simples Nacional",
+   "Empresas que planejam migrar do Lucro Presumido ou Lucro Real para o Simples Nacional em 2027",
+   "Empresas do Simples que vendem para pessoas jurídicas do regime normal ou prestam serviços ao setor público"
+  ],
+  "quando": "Novas regras valem a partir de 1º de janeiro de 2027; prazo da Defis relativo a 2026 vai de 1º de janeiro a 31 de março de 2027; transição geral até 2033.",
+  "fazer": [
+   "Alinhar com o profissional de contabilidade a conferência dos recebíveis de 2026 caso a empresa use o regime de caixa.",
+   "Verificar a emissão de notas fiscais para garantir o correto destaque das alíquotas de IBS e CBS nas vendas para pessoas jurídicas.",
+   "Acompanhar o cadastro e preenchimento dos históricos de receita no PGDAS-D em caso de migração recente para o regime unificado."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-18"
+ },
+ "https://www.metropoles.com/brasil/camara-aprova-mp-do-desenrola-3-0-com-r-15-bilhoes-para-renegociar-dividas": {
+  "falhas": 1
  }
 }

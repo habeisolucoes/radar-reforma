@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T15:54:32.564Z",
+ "atualizado": "2026-12-18T16:56:24.742Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -12,40 +12,40 @@
   "Pessoa física"
  ],
  "fontes": {
-  "Receita Federal": "ok: 8 (reforma) / 9 (linha do tempo) de 45",
+  "Receita Federal": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT); fetch failed (UND_ERR_CONNECT_TIMEOUT); fetch failed (UND_ERR_CONNECT_TIMEOUT)",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "Agência Senado": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Agência Câmara": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Agência Câmara (últimas)": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 15 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
-  "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
+  "Portal da NFS-e": "erro: fetch failed (ETIMEDOUT)",
   "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
-  "Ministério da Fazenda": "ok: 8 (reforma) / 1 (linha do tempo) de 30",
-  "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
-  "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
-  "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
-  "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
+  "Ministério da Fazenda": "erro: fetch failed (ETIMEDOUT)",
+  "eSocial": "erro: fetch failed (ETIMEDOUT)",
+  "Ministério do Trabalho": "erro: fetch failed (ETIMEDOUT)",
+  "PGFN": "erro: fetch failed (ETIMEDOUT)",
+  "Ministério da Agricultura": "erro: fetch failed (ETIMEDOUT)",
   "Agência Sebrae": "ok: 3 (reforma) / 2 (linha do tempo) de 10",
   "Agência Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
-  "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 22",
-  "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "Banco Central": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
+  "Banco Central (notas)": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
+  "INSS": "erro: fetch failed (ETIMEDOUT)",
+  "Previdência Social": "erro: fetch failed (ETIMEDOUT)",
   "CFC": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "ITI (certificado digital)": "erro: fetch failed (ETIMEDOUT)",
+  "Ministério da Justiça": "erro: fetch failed (ETIMEDOUT)",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Contábeis": "ok: 4 (reforma) / 6 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 2 (reforma) / 11 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Metrópoles: The operation was aborted due to timeout | g1: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | Poder360: The operation was aborted due to timeout | g1: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 56,
+ "total": 55,
  "itens": [
   {
    "titulo": "STF forma maioria para manter início da reforma tributária em 1° de janeiro",
@@ -164,19 +164,6 @@
     "Reforma"
    ],
    "resumo": "A Agência Câmara informou que a Comissão de Finanças e Tributação realiza audiência pública para discutir os impactos da regulamentação da reforma tributária com a Receita Federal. O debate analisa as projeções para a alíquota da Contribuição sobre Bens e Serviços (CBS) e as regras do Imposto Seletivo previstas para 2027.",
-   "destaque": false
-  },
-  {
-   "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
-   "data": "2026-12-16",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "credito": "Fonte: Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) criaram um regime transitório que amplia o prazo para o pagamento do saldo definitivo da CBS e do IBS. A medida abrange os períodos de apuração de janeiro a outubro de 2027 e foi instituída pelo Ato Conjunto RFB/CGIBS nº 15. A regra busca dar mais fôlego para as empresas adaptarem sistemas e conferirem créditos no primeiro ano dos novos tributos.",
    "destaque": false
   },
   {
