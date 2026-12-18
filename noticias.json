@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T21:54:22.546Z",
+ "atualizado": "2026-12-18T11:03:05.494Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -15,8 +15,8 @@
   "Receita Federal": "ok: 8 (reforma) / 9 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
+  "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Agência Câmara (últimas)": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 15 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
@@ -25,9 +25,9 @@
   "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
-  "Ministério da Agricultura": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
-  "Agência Sebrae": "ok: 1 (reforma) / 5 (linha do tempo) de 10",
-  "Agência Brasil": "ok: 0 (reforma) / 4 (linha do tempo) de 10",
+  "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
+  "Agência Sebrae": "ok: 2 (reforma) / 4 (linha do tempo) de 10",
+  "Agência Brasil": "ok: 1 (reforma) / 0 (linha do tempo) de 10",
   "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
   "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 22",
@@ -35,18 +35,111 @@
   "CFC": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "Agência Brasil (justiça)": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
-  "Contábeis": "ok: 7 (reforma) / 7 (linha do tempo) de 30",
+  "Agência Brasil (justiça)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Contábeis": "ok: 7 (reforma) / 10 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 2 (reforma) / 12 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
+  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | Portal Contábeis: texto da fonte curto demais | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Câmara: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Poder360: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 51,
+ "total": 55,
  "itens": [
+  {
+   "titulo": "Câmara pode retomar votação de projeto sobre registro digital de imóveis",
+   "data": "2026-12-17",
+   "fonte": "Agência Câmara",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Câmara",
+   "link": "https://www.camara.leg.br/noticias/1330911-camara-pode-retomar-votacao-de-projeto-sobre-registro-digital-de-imoveis",
+   "assuntos": [
+    "MEI",
+    "Pessoa física"
+   ],
+   "resumo": "A Câmara dos Deputados colocou em pauta a proposta que eleva o teto de faturamento do MEI para R$ 130 mil ao ano e permite admitir até dois colaboradores. A Agência Câmara informou que a pauta de votações também reúne projetos sobre registro digital de imóveis e regras para inteligência artificial.",
+   "destaque": false
+  },
+  {
+   "titulo": "Prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular termina no domingo (20)",
+   "data": "2026-12-17",
+   "fonte": "Agência Sebrae",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Sebrae",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/prazo-para-cancelar-a-opcao-pelo-simples-nacional-ou-pelo-regime-regular-termina-no-domingo-20/",
+   "assuntos": [
+    "CBS e IBS",
+    "Simples Nacional"
+   ],
+   "resumo": "O Sebrae alertou que termina neste domingo (20) o prazo final para cancelar a opção entre o Simples Nacional e o regime regular para o pagamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS). O modelo definido entra em vigor em 1º de janeiro de 2027.",
+   "destaque": false
+  },
+  {
+   "titulo": "Projeto permite que produtor rural adie IBS e CBS na venda de produtos in natura",
+   "data": "2026-12-17",
+   "fonte": "Agência Senado",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Senado",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "A Agência Senado informou que o Senado Federal aprovou proposta que possibilita aos produtores rurais adiar o recolhimento do IBS e da CBS na venda de mercadorias in natura para pessoas jurídicas. A medida transfere o pagamento dos tributos para o comprador na etapa posterior da cadeia produtiva. O texto ainda precisa passar pela votação da Câmara dos Deputados para começar a valer.",
+   "destaque": false
+  },
+  {
+   "titulo": "Receita Federal amplia lista de benefícios tributários da Dirbi",
+   "data": "2026-12-17",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "credito": "Fonte: Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "A Receita Federal informou que incluiu 38 novos benefícios tributários na Dirbi (Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária) e adicionou a CBS (Contribuição sobre Bens e Serviços) à lista de tributos abrangidos. A nova exigência começa a valer a partir da apuração de janeiro de 2027.",
+   "destaque": false
+  },
+  {
+   "titulo": "Receita Federal esclarece regras cadastrais para produtores rurais de São Paulo e Alagoas",
+   "data": "2026-12-17",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "credito": "Fonte: Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-esclarece-regras-cadastrais-para-produtores-rurais-de-sao-paulo-e-alagoas",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "A Receita Federal informou que produtores rurais pessoas físicas de São Paulo e Alagoas já inscritos no CNPJ não precisam atualizar seus dados cadastrais. O esclarecimento foi feito após a expansão para todo o Brasil do serviço de cadastro nacional para a categoria, voltado aos contribuintes do IBS e da CBS.",
+   "destaque": false
+  },
+  {
+   "titulo": "Senado aprova adiar cobrança de IBS e CBS sobre produtos do agro",
+   "data": "2026-12-17",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "credito": "Fonte: Poder360",
+   "link": "https://www.poder360.com.br/poder-congresso/senado-aprova-adiar-cobranca-de-ibs-e-cbs-sobre-produtos-do-agro/",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "De acordo com o Poder360, o Senado aprovou um projeto de lei complementar que permite aos produtores rurais adiar o recolhimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) na venda de produtos in natura para outras empresas. A proposta foi encaminhada para votação na Câmara dos Deputados.",
+   "destaque": false
+  },
+  {
+   "titulo": "STF começa a julgar hoje pedidos para adiar nova fase da reforma tributária",
+   "data": "2026-12-17",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/politica/stf-comeca-a-julgar-hoje-pedidos-para-adiar-nova-fase-da-reforma-tributaria/",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "De acordo com a CNN Brasil, o Supremo Tribunal Federal (STF) começou a julgar pedidos de entidades empresariais para adiar a próxima fase da reforma tributária, marcada para 1º de janeiro de 2027. O relator, ministro Dias Toffoli, rejeitou as liminares, e a decisão agora passa pela análise dos demais ministros no plenário virtual.",
+   "destaque": false
+  },
   {
    "titulo": "Comissão debate a regulamentação da reforma tributária",
    "data": "2026-12-16",
@@ -58,6 +151,19 @@
     "Reforma"
    ],
    "resumo": "A Agência Câmara informou que a Comissão de Finanças e Tributação realiza audiência pública para discutir os impactos da regulamentação da reforma tributária com a Receita Federal. O debate analisa as projeções para a alíquota da Contribuição sobre Bens e Serviços (CBS) e as regras do Imposto Seletivo previstas para 2027.",
+   "destaque": false
+  },
+  {
+   "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+   "data": "2026-12-16",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "credito": "Fonte: Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) criaram um regime transitório que amplia o prazo para o pagamento do saldo definitivo da CBS e do IBS. A medida abrange os períodos de apuração de janeiro a outubro de 2027 e foi instituída pelo Ato Conjunto RFB/CGIBS nº 15. A regra busca dar mais fôlego para as empresas adaptarem sistemas e conferirem créditos no primeiro ano dos novos tributos.",
    "destaque": false
   },
   {
@@ -73,20 +179,6 @@
     "MEI"
    ],
    "resumo": "Segundo o Portal Contábeis, profissionais autônomos que exercem atividade econômica de forma habitual deverão utilizar o chamado CNPJ técnico a partir de 2027. O cadastro servirá para identificar a prestação de serviços e apurar a Contribuição sobre Bens e Serviços (CBS) e o Imposto sobre Bens e Serviços (IBS). A inscrição gratuita já está liberada pela Receita Federal pelo Portal de Serviços.",
-   "destaque": false
-  },
-  {
-   "titulo": "Comunicado - Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)",
-   "data": "2026-12-14",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "credito": "Fonte: Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
-   "assuntos": [
-    "CBS e IBS",
-    "Cashback"
-   ],
-   "resumo": "A Receita Federal publicou orientações operacionais para a aplicação do Cashback Desconto da CBS em serviços domiciliares essenciais. As empresas fornecedoras de energia elétrica, água, esgoto, gás e telecomunicações deverão adaptar sistemas para conceder o abatimento direto em fatura a partir de 1º de janeiro de 2027.",
    "destaque": false
   },
   {
@@ -154,20 +246,6 @@
     "Reforma"
    ],
    "resumo": "Segundo o Portal Contábeis, a chegada da Contribuição sobre Bens e Serviços (CBS) em 2027 vai exigir a reformulação dos sistemas de gestão das empresas. A nova etapa da Reforma Tributária trará uma fase de transição entre o regime atual e as novas regras, demandando tecnologia atualizada para apurar impostos.",
-   "destaque": false
-  },
-  {
-   "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
-   "data": "2026-12-14",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "credito": "Fonte: Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
-   "assuntos": [
-    "CBS e IBS",
-    "Nota fiscal"
-   ],
-   "resumo": "A Receita Federal informou que publicou, junto ao Comitê Gestor do IBS, o Ato Conjunto nº 12/2026 para consolidar as regras de 18 documentos fiscais eletrônicos no país. O texto regulamenta a emissão no âmbito da Reforma Tributária sem modificar alíquotas, bases de cálculo ou regimes de cobrança.",
    "destaque": false
   },
   {
@@ -468,32 +546,6 @@
     "CBS e IBS"
    ],
    "resumo": "O presidente do Comitê Gestor do IBS reforçou que o programa de conformidade de 2027 existe para dar segurança a quem quer cumprir as regras da Reforma.",
-   "destaque": false
-  },
-  {
-   "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária",
-   "data": "2026-12-02",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "credito": "Fonte: Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "O governo ajustou o regulamento da CBS e do IBS: agora há regras para corrigir nota fiscal emitida com erro, além de regras mais claras sobre brindes, doações e pagamentos antecipados.",
-   "destaque": false
-  },
-  {
-   "titulo": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
-   "data": "2026-12-02",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "credito": "Fonte: Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
-   "assuntos": [
-    "CBS e IBS"
-   ],
-   "resumo": "Em 2027, quem errar de boa-fé por causa de uma dúvida real sobre IBS e CBS não leva multa nas obrigações acessórias. A participação no programa é automática.",
    "destaque": false
   },
   {

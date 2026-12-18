@@ -3072,5 +3072,650 @@
   "autor": "ia",
   "ia": "Gemini",
   "em": "2026-12-16"
+ },
+ "https://www.cnnbrasil.com.br/economia/money/macroeconomia/5x2-cenario-e-de-instabilidade-para-empresarios-diz-fecomerciosp/": {
+  "falhas": 1
+ },
+ "https://www.poder360.com.br/poder-justica/plenario-do-stf-saiba-quais-acoes-estao-na-pauta-desta-5a-feira-16/": {
+  "falhas": 1
+ },
+ "https://www.infomoney.com.br/business/jornada-menor-eleva-custos-e-desafia-empresas-as-vesperas-do-natal/": {
+  "resumo": "De acordo com o InfoMoney, começou a valer a primeira etapa da redução da jornada semanal de 44 para 42 horas, com direito a dois dias de descanso remunerado e sem corte de salários. A medida, confirmada pelo Supremo Tribunal Federal (STF), altera o cálculo das horas de trabalho e pressiona a rotina operacional das empresas.",
+  "explicacao": [
+   "A redução da carga semanal traz impacto financeiro imediato ao cálculo da folha. O divisor utilizado para calcular o valor da hora normal caiu de 220 para 210 horas por mês, gerando uma alta de 4,76% no custo da hora trabalhada e elevando os valores devidos para horas extras e adicional noturno.",
+   "Para as empresas sem acordo coletivo prévio firmado até 15 de dezembro de 2026, o STF autorizou organizar as 42 horas semanais em cinco dias de trabalho de até oito horas e 24 minutos diários, sem cobrança de adicional sobre os 24 minutos que ultrapassarem a oitava hora.",
+   "Apesar de a regra já estar em vigor, a fiscalização do trabalho terá caráter orientador nos primeiros 90 dias, aplicando a regra da dupla visita antes de emitir penalidades, período no qual convenções e acordos coletivos também deverão ser revisados."
+  ],
+  "muda": [
+   "Cálculo do salário-hora: o divisor mensal passa de 220 para 210 horas, encarecendo a hora comum em 4,76% e elevando adicionais e horas suplementares.",
+   "Escalas e turnos: os empregados passam a ter dois repousos remunerados semanais, exigindo que estabelecimentos com funcionamento diário organizem esquemas de revezamento.",
+   "Trabalho temporário: contratações temporárias, inclusive para as festas de fim de ano, precisam respeitar o novo limite de 42 horas e os dois dias de descanso."
+  ],
+  "paraQuem": [
+   "Empresas do comércio e serviços com atendimento ao público",
+   "Supermercados, restaurantes, hotéis, transportadoras e indústrias",
+   "Empregadores que contratam trabalhadores temporários",
+   "Empregadores domésticos"
+  ],
+  "quando": "Em vigor desde 16 de dezembro de 2026. Há prazo de 90 dias com fiscalização orientadora e revisão de instrumentos coletivos. O limite cairá para 40 horas semanais em dezembro de 2027.",
+  "fazer": [
+   "Atualizar os parâmetros do sistema de ponto e da folha de pagamento com o novo divisor de 210 horas.",
+   "Reestruturar escalas e turnos para assegurar a concessão de duas folgas semanais sem deixar a operação descoberta.",
+   "Consultar a assessoria contábil ou jurídica para alinhar a transição às exigências do sindicato da categoria."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://www.cnnbrasil.com.br/politica/stf-comeca-a-julgar-hoje-pedidos-para-adiar-nova-fase-da-reforma-tributaria/": {
+  "resumo": "De acordo com a CNN Brasil, o Supremo Tribunal Federal (STF) começou a julgar pedidos de entidades empresariais para adiar a próxima fase da reforma tributária, marcada para 1º de janeiro de 2027. O relator, ministro Dias Toffoli, rejeitou as liminares, e a decisão agora passa pela análise dos demais ministros no plenário virtual.",
+  "explicacao": [
+   "O julgamento em sessão extraordinária foi motivado por ações apresentadas por entidades da agricultura, do comércio, de serviços e do transporte, como a CNA, a CNC e a CNT. Os setores defendem a prorrogação do regime atual de transição até que o governo federal esclareça e conclua as regulamentações pendentes.",
+   "Para os representantes dos empresários, a ausência de normas definitivas gera insegurança jurídica e prejudica o ambiente de negócios. As entidades afirmam ainda que adiar o novo sistema não geraria impacto fiscal para a União.",
+   "Ao negar a suspensão do cronograma, Toffoli destacou que as discussões regulatórias já ocorrem há quase três anos e considerou que não há elementos suficientes para paralisar o processo, embora tenha classificado as preocupações dos setores econômicos como legítimas."
+  ],
+  "muda": [
+   "Cronograma de transição: segue mantido para 1º de janeiro de 2027 enquanto o STF não concluir a votação colegiada.",
+   "PIS e Cofins: a nova etapa da reforma prevê a substituição dessas duas contribuições pela CBS (Contribuição sobre Bens e Serviços).",
+   "Alíquota da CBS: o Senado fixou a alíquota de referência da nova contribuição federal em 10,5% para o ano de 2027."
+  ],
+  "paraQuem": [
+   "Empresas do comércio, serviços, transportes e agronegócio",
+   "Empresas que atualmente recolhem PIS e Cofins"
+  ],
+  "quando": "Sessão virtual de julgamento entre 17 e 18 de dezembro de 2026; início da nova etapa da reforma previsto para 1º de janeiro de 2027.",
+  "fazer": [
+   "Acompanhar o desfecho do julgamento no plenário virtual do STF para saber se o calendário de 2027 será mantido ou alterado.",
+   "Conversar com o contador para verificar como a futura substituição do PIS e da Cofins pela CBS poderá afetar o planejamento tributário da empresa."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura": {
+  "resumo": "A Agência Senado informou que o Senado Federal aprovou proposta que possibilita aos produtores rurais adiar o recolhimento do IBS e da CBS na venda de mercadorias in natura para pessoas jurídicas. A medida transfere o pagamento dos tributos para o comprador na etapa posterior da cadeia produtiva. O texto ainda precisa passar pela votação da Câmara dos Deputados para começar a valer.",
+  "explicacao": [
+   "O Projeto de Lei Complementar (PLP) 342/2026 autoriza a aplicação do diferimento tributário nas negociações de produtos agropecuários, aquícolas, pesqueiros, florestais e de extrativismo vegetal in natura entre empresas. Esse mecanismo adia o momento da cobrança fiscal, impedindo que o produtor precise desembolsar os valores no fechamento da venda.",
+   "Pelo modelo aprovado, a quitação do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) fica sob responsabilidade de quem adquire o item, sendo recolhida quando a mercadoria for revendida ou tiver nova saída. O texto estabelece ainda que o produtor rural vendedor continuará com direito aos créditos tributários obtidos em suas compras operacionais.",
+   "A utilização dessa sistemática não altera a alíquota nem gera renúncia de arrecadação, visto que a tributação ocorre de forma integral no elo seguinte. O projeto também incluiu regras de proteção para que cooperativas do agronegócio não sofram perdas fiscais quando receberem a produção de seus cooperados."
+  ],
+  "muda": [
+   "Produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura: passam a ter permissão para diferimento de IBS e CBS nas negociações com pessoas jurídicas, transferindo o momento do pagamento.",
+   "Responsabilidade tributária: o comprador assume a obrigação de pagar o IBS e a CBS na saída subsequente, enquanto o produtor vendedor preserva seus créditos de insumos.",
+   "Rotina de faturamento: a empresa fornecedora poderá escolher se utiliza o benefício individualmente em cada venda, devendo registrar a opção na nota fiscal eletrônica.",
+   "Cooperativas agrícolas: preservam mecanismos operacionais para evitar prejuízos fiscais na entrada da produção dos associados."
+  ],
+  "paraQuem": [
+   "Produtores rurais (pessoas físicas e jurídicas)",
+   "Empresas dos setores aquícola, pesqueiro, florestal e extrativista vegetal",
+   "Indústrias e intermediários comerciais que adquirem mercadorias in natura",
+   "Cooperativas agropecuárias"
+  ],
+  "quando": "Sem data definida na fonte (o projeto ainda será analisado pela Câmara dos Deputados).",
+  "fazer": [
+   "Acompanhar a tramitação do PLP 342/2026 na Câmara dos Deputados.",
+   "Consultar a assessoria contábil para entender como o diferimento afetará o fluxo de caixa caso a proposta vire lei definitiva."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://www12.senado.leg.br/noticias/materias/2026/12/17/cooperativas-poderao-usar-credito-rural-para-pequenas-usinas-de-energia-solar": {
+  "resumo": "A Agência Senado informou que o Plenário do Senado aprovou projeto que autoriza cooperativas da agricultura familiar a utilizarem crédito rural na montagem de usinas solares. A proposta também libera até R$ 400 milhões do Fundo Garantidor de Operações para respaldar os empréstimos. Como sofreu modificações, o texto retorna para deliberação na Câmara dos Deputados.",
+  "explicacao": [
+   "O Projeto de Lei 1.707/2024 possibilita que cooperativas formadas por agricultores integrados ao Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) financiem estruturas de micro e minigeração de energia solar. O propósito central da medida é diminuir os custos com tarifas elétricas no campo por meio da geração compartilhada, aumentando a segurança operacional dos produtores.",
+   "Para viabilizar as contratações financeiras, a proposta aprovada insere essas entidades cooperativas entre as contempladas pelo Fundo Garantidor de Operações (FGO). O dispositivo autoriza a aplicação de até R$ 400 milhões do fundo para cobrir eventuais inadimplências, condicionado ao limite orçamentário do mecanismo e à análise bancária de risco.",
+   "O projeto também institui o Programa Nacional de Desenvolvimento de Sistemas Agroflorestais de Base Agroecológica e o Programa Nacional de Florestas Produtivas. Ambas as frentes buscam oferecer suporte técnico, linhas de financiamento, maquinários e facilitação para a venda da safra, além de pagamentos por preservação ambiental, dependendo de dotação no Orçamento federal."
+  ],
+  "muda": [
+   "Crédito para energia solar: cooperativas ligadas ao Pronaf ganham autorização para captar recursos rurais voltados a usinas próprias de geração.",
+   "Acesso a garantias bancárias: até R$ 400 milhões do FGO poderão respaldar os empréstimos das cooperativas, diminuindo a exigência de garantias próprias.",
+   "Programas de apoio produtivo: pequenos produtores e cooperativas poderão receber assistência técnica, equipamentos e estímulo financeiro para sistemas florestais sustentáveis."
+  ],
+  "paraQuem": [
+   "Cooperativas agropecuárias vinculadas ao Pronaf",
+   "Agricultores familiares e pequenos produtores rurais"
+  ],
+  "quando": "Aprovado no Senado em 16 de dezembro; o texto depende de votação na Câmara dos Deputados antes de entrar em vigor",
+  "fazer": [
+   "Acompanhar o andamento e a votação final do PL 1.707/2024 na Câmara dos Deputados.",
+   "Começar a avaliar as necessidades de consumo de energia da cooperativa para estruturar futuros projetos de geração própria."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/17/vale-refeicao-alimentacao-e-transporte-5x2.ghtml": {
+  "resumo": "De acordo com o portal g1, a entrada em vigor da nova escala de trabalho 5x2 autoriza o ajuste em benefícios calculados por dia de presença, como vale-transporte e vale-refeição. Por outro lado, itens pagos com valor mensal fixo ou assegurados em convenções coletivas não podem sofrer redução unilateral pelo empregador.",
+  "explicacao": [
+   "A nova regra de trabalho que estabelece dois descansos semanais e reduz o teto da jornada de 44 para 42 horas semanais entrou em vigor sem permitir corte no salário-base. Com a redução dos dias trabalhados de seis para cinco na semana, surgiu a dúvida sobre a continuidade do custeio integral de transporte e refeição.",
+   "O reflexo na folha depende da natureza jurídica e da forma de apuração de cada item. O vale-transporte acompanha apenas a necessidade de deslocamento e pode ser reduzido proporcionalmente aos dias de folga extra. Já o vale-refeição pode ter o repasse mensal recalculado caso o contrato determine o pagamento estritamente por dia trabalhado, mantendo-se a diária inalterada.",
+   "A situação muda para o vale-alimentação e parcelas mensais fixas estipuladas em políticas internas ou acordos sindicais. Como esses valores têm caráter mensal de apoio à alimentação da família, uma diminuição arbitrária pode ferir o artigo 468 da Consolidação das Leis do Trabalho (CLT), que proíbe alterações contratuais prejudiciais ao empregado."
+  ],
+  "muda": [
+   "Vale-transporte: a empresa pode fornecer menos créditos no mês, cobrindo apenas as viagens necessárias para os novos dias de expediente.",
+   "Vale-refeição por diária: o total pago no mês pode cair devido ao menor número de dias em atividade, preservando o valor unitário da diária.",
+   "Vale-alimentação mensal: a quantia fixa global não pode sofrer corte apenas pela mudança de jornada, exceto se houver previsão em acordo.",
+   "Negociações coletivas: regras de benefícios fixadas por sindicatos continuam em vigor e demandam nova rodada de diálogo para serem modificadas."
+  ],
+  "paraQuem": [
+   "Empresas de comércio, serviços e indústria que migraram funcionários para a escala com dois dias de descanso semanal.",
+   "Empregadores que concedem vale-transporte, vale-refeição ou vale-alimentação por contrato ou política interna."
+  ],
+  "quando": "A jornada de até 42 horas semanais começou a valer em 16 de dezembro de 2026; a etapa seguinte, com limite de 40 horas semanais, está marcada para dezembro de 2027.",
+  "fazer": [
+   "Verificar no contrato de trabalho e nas normas internas se os vales são quitados por dia útil presencial ou em valor mensal fixo.",
+   "Consultar as cláusulas sociais da convenção coletiva da categoria para confirmar prazos e regras antes de aplicar qualquer desconto.",
+   "Ajustar a quantidade de recargas de transporte e refeição diária diretamente com o setor de departamento pessoal ou com o contador."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://www12.senado.leg.br/noticias/materias/2026/12/16/desenrola-3-0-e-aprovado-com-inclusao-de-meis-na-renegociacao-de-dividas": {
+  "falhas": 1
+ },
+ "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-projeto-que-impede-aumento-de-tributos-sobre-filantropicas": {
+  "falhas": 1
+ },
+ "https://www.cnnbrasil.com.br/economia/money/macroeconomia/analise-escala-5x2-pode-elevar-custos-do-setor-de-servicos-em-ate-66/": {
+  "falhas": 1
+ },
+ "https://www.poder360.com.br/poder-congresso/senado-aprova-adiar-cobranca-de-ibs-e-cbs-sobre-produtos-do-agro/": {
+  "resumo": "De acordo com o Poder360, o Senado aprovou um projeto de lei complementar que permite aos produtores rurais adiar o recolhimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) na venda de produtos in natura para outras empresas. A proposta foi encaminhada para votação na Câmara dos Deputados.",
+  "explicacao": [
+   "A proposta autoriza o uso do diferimento tributário, mecanismo em que o pagamento dos impostos é transferido do momento da venda do produtor para a etapa seguinte da cadeia. Com isso, quem adquire a mercadoria assume a obrigação de recolher os tributos quando fizer a revenda ou der saída ao produto.",
+   "O texto aprovado estabelece que a mudança não diminui alíquotas nem bases de cálculo e não gera renúncia de receita, já que o valor devido permanece idêntico e será pago na sequência do ciclo comercial. O produtor rural vendedor também mantém o direito aos créditos tributários das aquisições vinculadas àquelas mercadorias.",
+   "Além disso, a relatoria incluiu regras para resguardar cooperativas agrícolas contra prejuízos, considerando que os cooperados costumam entregar a produção com alíquota zero e a venda posterior é realizada pela cooperativa sob tributação."
+  ],
+  "muda": [
+   "Produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura: passam a poder contar com o adiamento da cobrança do IBS e da CBS para a etapa comercial seguinte.",
+   "Transferência do recolhimento: a empresa compradora assume a responsabilidade de pagar os tributos quando der saída ao produto, sem alteração de valor final.",
+   "Nota fiscal eletrônica: a escolha pelo diferimento poderá ocorrer a cada operação e terá de ser indicada diretamente no documento fiscal.",
+   "Manutenção de créditos: o fornecedor do produto bruto continua com o direito aos créditos gerados em suas compras anteriores de insumos."
+  ],
+  "paraQuem": [
+   "Produtores rurais e extrativistas de produtos in natura",
+   "Empresas e indústrias compradoras de matérias-primas agropecuárias e florestais",
+   "Cooperativas agrícolas"
+  ],
+  "quando": "Aprovado no Senado em 16 de dezembro de 2026; a proposta segue para análise na Câmara dos Deputados e não tem data final para entrar em vigor definida na fonte.",
+  "fazer": [
+   "Monitorar o andamento da matéria na Câmara dos Deputados para verificar eventuais alterações no texto antes da sanção.",
+   "Conversar com o contador para entender os possíveis efeitos do diferimento no fluxo de caixa e nos processos de emissão de notas fiscais caso a lei seja aprovada."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://www.poder360.com.br/poder-midia/jornada-de-trabalho-de-jornalistas-fica-igual-com-5-x-2-diz-marinho/": {
+  "resumo": "De acordo com o Poder360, o Ministério do Trabalho e Emprego esclareceu que o fim da escala 6x1 não reduz a jornada semanal de jornalistas e outras categorias com jornadas especiais. O total de horas contratado por semana deve ser redistribuído em cinco dias de trabalho, garantindo dois dias de folga. O entendimento segue decisão do Supremo Tribunal Federal (STF) com a vigência da Emenda Constitucional 141.",
+  "explicacao": [
+   "A manifestação ocorreu após entidades do setor de comunicação consultarem o governo sobre como aplicar a nova escala de cinco dias de trabalho por dois de descanso (5x2). O Ministério do Trabalho informou que a nova legislação preserva a duração total da carga semanal e autoriza o empregador a redistribuir as horas já existentes nos cinco dias úteis.",
+   "Para profissionais que cumpriam 42 horas semanais em seis dias (sete horas diárias), a nova distribuição resulta em expedientes de 8 horas e 24 minutos ao longo de cinco dias. Nos casos em que a jornada semanal contratada era de 30 horas (cinco horas diárias em seis dias), o modelo passa a ser de 6 horas diárias em cinco dias.",
+   "Segundo a pasta e o entendimento do STF, a adequação da jornada pode ser aplicada pelas empresas de forma direta, sem a obrigação de firmar novo acordo ou convenção coletiva para essa redistribuição horária."
+  ],
+  "muda": [
+   "Divisão das 42 horas semanais: o trabalho passa a ser de 8 horas e 24 minutos por dia durante cinco dias por semana.",
+   "Divisão das 30 horas semanais: a carga diária é ajustada para 6 horas de trabalho em cinco dias na semana.",
+   "Adoção de duas folgas: a escala 6x1 é encerrada, garantindo dois dias de descanso semanal remunerado aos profissionais.",
+   "Ajuste sem negociação coletiva: o empregador pode aplicar a redistribuição direta dos horários sem depender de novo termo sindical."
+  ],
+  "paraQuem": [
+   "Empresas de comunicação (rádios, TVs, jornais, revistas e portais digitais)",
+   "Empregadores que possuem profissionais de jornalismo, radiodifusão e telemarketing em seu quadro"
+  ],
+  "quando": "Em vigor a partir de 16 de dezembro de 2026, com limite de 42 horas até 15 de dezembro de 2027 e redução para 40 horas semanais em dezembro de 2027.",
+  "fazer": [
+   "Verificar a carga horária semanal contratada dos profissionais da equipe sujeitos a jornadas regulamentadas.",
+   "Ajustar as escalas e o controle de ponto para distribuir a mesma soma semanal de horas em cinco dias úteis.",
+   "Consultar a assessoria contábil ou trabalhista para revisar os espelhos de ponto e o enquadramento dos contratos."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://www.poder360.com.br/poder-congresso/sem-estimar-custo-tabata-propoe-auxilio-menopausa-e-licenca-na-clt/": {
+  "falhas": 1
+ },
+ "https://www.infomoney.com.br/politica/cortar-vale-alimentacao-com-fim-da-escala-6x1-seria-mesquinharia-diz-marinho/": {
+  "falhas": 1
+ },
+ "https://www.camara.leg.br/noticias/1330418-secretario-da-receita-federal-diz-que-o-governo-vai-ajudar-quem-nao-estiver-preparado-para-reforma-tributaria": {
+  "falhas": 1
+ },
+ "https://www.infomoney.com.br/politica/toffoli-marca-para-dia-17-o-julgamento-sobre-cronograma-da-reforma-tributaria/": {
+  "falhas": 1
+ },
+ "https://www.infomoney.com.br/politica/senado-aprova-projeto-que-adia-cobranca-de-ibs-e-cbs-sobre-produtos-agropecuarios/": {
+  "resumo": "Segundo o portal InfoMoney, o Senado aprovou um projeto de lei complementar que autoriza o adiamento do pagamento do IBS e da CBS na venda de produtos agropecuários in natura. O texto transfere a cobrança para a fase seguinte da cadeia e ainda precisa de aprovação na Câmara dos Deputados para começar a valer.",
+  "explicacao": [
+   "O Projeto de Lei Complementar 342/2026 cria o mecanismo de diferimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS). Com isso, empresas e produtores que vendem matérias-primas do campo podem optar por não pagar os novos tributos de imediato nas transações entre contribuintes do regime regular.",
+   "A proposta prevê que o fornecedor não perderá o direito aos créditos fiscais das compras de insumos e serviços usados na produção ao escolher essa postergação. O objetivo apontado é evitar que o caixa do produtor seja pressionado antes do recebimento da venda ou da devolução dos créditos.",
+   "Além do adiamento, foram incluídas regras para cooperativas. O texto autoriza o repasse de créditos mensais acumulados pelos associados para a cooperativa e define regras de dedução e isenção tributária sobre despesas e aplicações financeiras no Imposto de Renda da Pessoa Jurídica (IRPJ) e na Contribuição Social sobre o Lucro Líquido (CSLL)."
+  ],
+  "muda": [
+   "Produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura: o imposto final não fica menor nem maior, mas o pagamento do IBS e da CBS poderá ser repassado para a etapa seguinte da cadeia produtiva.",
+   "Emissão de documentos fiscais: a decisão de adiar o tributo pode ser tomada em cada venda, devendo ser informada diretamente na nota fiscal eletrônica.",
+   "Aproveitamento de créditos: quem vende mercadorias com cobrança postergada preserva integralmente os créditos tributários gerados na aquisição de insumos.",
+   "Cooperativas: permissão para transferir saldo credor de cooperados e regras específicas para dedução de custos financeiros na base de cálculo de tributos federais."
+  ],
+  "paraQuem": [
+   "Produtores rurais e empresas dos segmentos pesqueiro, aquícola e extrativista",
+   "Cooperativas agropecuárias e de crédito",
+   "Indústrias e intermediários que adquirem insumos agropecuários no regime regular"
+  ],
+  "quando": "Sem data definida na fonte (a proposta segue para votação na Câmara dos Deputados)",
+  "fazer": [
+   "Acompanhar o andamento do projeto durante a tramitação na Câmara dos Deputados.",
+   "Conversar com o contador da empresa para analisar se o mecanismo de diferimento trará vantagens para a gestão do fluxo de caixa quando for regulamentado."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://www.poder360.com.br/poder-economia/escala-5x2-faz-comercio-cortar-horario-de-funcionamento/": {
+  "falhas": 1
+ },
+ "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro": {
+  "falhas": 1
+ },
+ "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/portal-tributacao-sobre-o-consumo-fica-temporariamente-indisponivel-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel": {
+  "falhas": 1
+ },
+ "https://www.poder360.com.br/poder-governo/marinho-avalia-propor-3a-liberacao-de-saldo-retido-do-fgts/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81889/plataforma-fim-da-6x1-sistema-do-governo-reune-regras-da-nova-jornada/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81882/imposto-seletivo-tera-regras-transitorias-em-fevereiro/": {
+  "falhas": 1
+ },
+ "https://www.poder360.com.br/poder-internacional/trabalhadores-protestam-contra-congelamento-de-salarios-na-volkswagen/": {
+  "descartar": true,
+  "por": "ia",
+  "em": "2026-12-17"
+ },
+ "https://www.contabeis.com.br/noticias/81877/simples-nacional-tera-credito-de-cbs-sobre-estoques-em-2027/": {
+  "falhas": 1
+ },
+ "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada": {
+  "resumo": "A Agência Brasil informou que entrou em vigor a nova regra que reduz o limite máximo da jornada semanal de 44 para 42 horas, adotando a escala de cinco dias de trabalho por dois de descanso, sem redução salarial. O Ministério do Trabalho e Emprego ressaltou que a obrigação é imediata e que as horas que passarem desse teto devem ser remuneradas como extras.",
+  "explicacao": [
+   "Segundo a Agência Brasil, o ministro do Trabalho e Emprego, Luiz Marinho, destacou que a diminuição da jornada máxima para 42 horas semanais já está valendo para os trabalhadores. Ele esclareceu que o prazo de 90 dias fixado pelo Supremo Tribunal Federal (STF) não posterga a vigência da lei, servindo apenas para sindicatos e empregadores rediscutirem contrapartidas de acordos coletivos antigos.",
+   "O ministro também apontou que os empregadores não podem cortar de forma unilateral benefícios garantidos em acordos coletivos, a exemplo do vale-refeição, devido à redução dos dias de trabalho. Foi pontuado ainda que o vale-alimentação não deve sofrer alterações por conta da nova rotina.",
+   "Para a fiscalização da nova jornada, os auditores-fiscais utilizarão o mecanismo da dupla visita com foco em orientar os negócios. O ministério alertou que demitir funcionários sob o regime da Consolidação das Leis do Trabalho (CLT) para recontratá-los como microempreendedores individuais (MEIs) configura fraude trabalhista sujeita a punições."
+  ],
+  "muda": [
+   "Jornada semanal máxima permitida cai de 44 para 42 horas na escala de 5 dias trabalhados por 2 de descanso, sem corte no salário.",
+   "Períodos de trabalho que excederem o limite de 42 horas na semana precisam ser pagos como horas extras.",
+   "Benefícios definidos por acordo coletivo, como vale-refeição e vale-alimentação, não podem ser diminuídos de forma unilateral.",
+   "Fiscalização do trabalho passa a utilizar procedimento de dupla visita para orientação das novas exigências."
+  ],
+  "paraQuem": [
+   "Empresas de todos os portes com funcionários contratados via CLT",
+   "Comércios, indústrias e prestadores de serviços que operavam no limite de 44 horas semanais"
+  ],
+  "quando": "Vigência imediata desde 16 de dezembro de 2026, com prazo de 90 dias do STF para renegociação de contrapartidas sindicais e nova redução para 40 horas semanais prevista para dezembro de 2027",
+  "fazer": [
+   "Ajustar as escalas dos funcionários para não ultrapassar 42 horas semanais ou programar o pagamento de horas extras.",
+   "Consultar o contador ou a assessoria trabalhista antes de alterar escalas e verificar as regras da convenção coletiva da categoria.",
+   "Acessar o portal de orientações do Ministério do Trabalho e Emprego para simular escalas adequadas ao setor do seu negócio."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://www.infomoney.com.br/business/empresas-que-anteciparam-5x2-testam-modelos-dinamicos-e-recebem-primeiros-retornos/": {
+  "resumo": "De acordo com o InfoMoney, o Supremo Tribunal Federal (STF) manteve para esta quarta-feira (16) o início obrigatório das regras de transição para o fim da jornada 6×1. A determinação judicial rejeitou o pedido de adiamento feito por representantes empresariais e estabelece a redução gradual da carga horária semanal.",
+  "explicacao": [
+   "Por um placar de 6 a 0, os ministros do STF decidiram manter o cronograma que diminui o limite de trabalho de 44 para 42 horas por semana. Essa fase inicial tem previsão de durar um ano dentro do cronograma de adequação.",
+   "Pela proposta do relator, ministro Flávio Dino, as 42 horas podem ser distribuídas em cinco dias com expediente de até 8 horas e 24 minutos. Uma decisão liminar do ministro autorizou que esse tempo diário complementar não gere pagamento de hora extra. Por outro lado, o Ministério do Trabalho e Emprego ressalta que escalas com mais de oito horas por dia continuam exigindo acordo ou convenção coletiva com os sindicatos.",
+   "Empresas do varejo e de serviços que já testavam o modelo 5×2 relataram ter adaptado os turnos analisando o fluxo de clientes e a demanda operacional, sem necessidade de novas contratações para cobrir a mudança."
+  ],
+  "muda": [
+   "Carga de trabalho semanal: o teto desce de 44 para 42 horas por semana durante a transição.",
+   "Formato das escalas: é permitida a divisão em cinco dias de trabalho de até 8 horas e 24 minutos.",
+   "Horas extras: liminar do STF dispensa o pagamento de adicional sobre os 24 minutos diários que excedem as oito horas normais.",
+   "Negociação coletiva: segundo o Ministério do Trabalho e Emprego, dias de trabalho acima de oito horas requerem previsão com sindicatos."
+  ],
+  "paraQuem": [
+   "Empresas que adotam a jornada 6×1 no comércio, serviços e outros setores",
+   "Empregadores que precisam reestruturar escalas de trabalho e folgas de funcionários"
+  ],
+  "quando": "Início da transição em 16 de dezembro de 2026, com término estabelecido para 15 de dezembro de 2027.",
+  "fazer": [
+   "Recalcular as escalas de funcionários para adequar a semana ao teto de 42 horas.",
+   "Verificar com o contador ou assessoria jurídica a necessidade de negociação coletiva para jornadas diárias acima de oito horas."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://www.metropoles.com/brasil/marinho-diz-que-empresas-nao-devem-reduzir-vale-alimentacao-com-escala-5x2": {
+  "resumo": "De acordo com o Metrópoles, o ministro do Trabalho e Emprego, Luiz Marinho, afirmou que as empresas não devem cortar benefícios como vale-alimentação e vale-transporte ao adotarem a escala de trabalho 5x2. A posição foi defendida em conversa com a imprensa nesta quarta-feira (16/12).",
+  "explicacao": [
+   "O titular da pasta avalia que a maioria dos empregadores manterá os auxílios atuais. O argumento central é que esses repasses já estão consolidados em acordos prévios, o que exigiria renegociar formalmente as cláusulas caso a empresa pretendesse alterá-los.",
+   "Para o vale-alimentação, o ministro sustentou que não existe motivo para desconto em função da redução de dias trabalhados na semana, pois o valor visa cobrir as compras mensais do funcionário.",
+   "No caso de eventuais ajustes específicos no vale-refeição, Marinho ressaltou que essas discussões devem ocorrer dentro do ambiente de negociação dos acordos coletivos."
+  ],
+  "muda": [
+   "Vale-alimentação: a orientação do ministério é não aplicar descontos na migração para 5x2, já que o benefício custeia despesas mensais.",
+   "Vale-refeição: revisões ou mudanças nos repasses devem ser tratadas em acordos coletivos.",
+   "Contratos vigentes: benefícios consolidados em termos anteriores demandam nova negociação de cláusulas para sofrer alterações."
+  ],
+  "paraQuem": [
+   "Empresas de todos os setores que utilizam ou pretendem implantar a jornada 5x2",
+   "Empregadores que fornecem vale-alimentação, refeição ou transporte a seus colaboradores"
+  ],
+  "quando": "Declaração realizada em 16 de dezembro; não há alteração legal imediata citada no texto",
+  "fazer": [
+   "Verificar os acordos e convenções coletivas da categoria antes de planejar qualquer corte ou ajuste em benefícios.",
+   "Consultar o setor de recursos humanos ou a contabilidade para avaliar a segurança jurídica na gestão dos auxílios durante mudanças de escala."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://www.infomoney.com.br/advisor/cnpj-tecnico-2027-quem-precisa-se-cadastrar/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81890/fim-da-escala-6x1-tambem-reduz-jornada-de-quem-faz-5x2/": {
+  "falhas": 1
+ },
+ "https://agenciasebrae.com.br/economia-e-politica/desenrola-3-0-renegociacao-de-dividas-bancarias-do-mei-segue-para-sancao-do-presidente-da-republica/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81887/senado-aprova-direitos-para-trabalhadores-de-cozinhas-industriais/": {
+  "falhas": 1
+ },
+ "https://www.metropoles.com/colunas/grande-angular/flavio-alerta-contra-6x1-critica-aprovacao-em-campanha-mas-votou-a-favor": {
+  "descartar": true,
+  "por": "ia",
+  "em": "2026-12-17"
+ },
+ "https://www.contabeis.com.br/noticias/81898/contratacao-de-mei-pode-gerar-nova-contribuicao-previdenciaria/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81888/escala-5x2-feriado-conta-como-folga-veja-as-regras/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81891/escala-5x2-pode-mudar-valores-de-vr-va-e-vt/": {
+  "falhas": 1
+ },
+ "https://www.metropoles.com/colunas/rogerio-pagnan/cartel-de-remedios-diretor-de-licitacao-pediu-forcinha-a-empresario": {
+  "descartar": true,
+  "por": "ia",
+  "em": "2026-12-17"
+ },
+ "https://agenciasebrae.com.br/cultura-empreendedora/sebrae-atinge-nota-recorde-de-imagem-junto-a-sociedade-brasileira-em-2026/": {
+  "descartar": true,
+  "por": "ia",
+  "em": "2026-12-17"
+ },
+ "https://www.infomoney.com.br/mercados/reforma-tributaria-vira-dor-de-cabeca-para-localiza-e-saneamento-mas-favorece-rumo/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81913/reforma-tributaria-exige-analise-de-contratos-publicos/": {
+  "falhas": 1
+ },
+ "https://agenciasebrae.com.br/economia-e-politica/prazo-para-cancelar-a-opcao-pelo-simples-nacional-ou-pelo-regime-regular-termina-no-domingo-20/": {
+  "resumo": "O Sebrae alertou que termina neste domingo (20) o prazo final para cancelar a opção entre o Simples Nacional e o regime regular para o pagamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS). O modelo definido entra em vigor em 1º de janeiro de 2027.",
+  "explicacao": [
+   "A definição estabelece como os pequenos negócios vão recolher os novos tributos criados pela Reforma Tributária a partir de janeiro de 2027. Quem optar pelo Simples Nacional tradicional pagará o IBS e a CBS incluídos diretamente no Documento de Arrecadação do Simples Nacional (DAS).",
+   "Já a empresa que preferir o regime regular, também chamado de híbrido, terá a apuração e a quitação do IBS e da CBS feitas de forma separada da guia única do Simples. A decisão tributária adotada agora terá vigência de seis meses.",
+   "Para quem desistir do enquadramento escolhido antes do início da vigência, o cancelamento da opção pelo regime regular deve ser realizado na plataforma gov.br, exigindo acesso nível prata ou ouro. No caso de desistência do Simples Nacional, o procedimento ocorre diretamente pelo Portal do Simples Nacional."
+  ],
+  "muda": [
+   "Forma de pagamento dos novos tributos: no Simples, IBS e CBS seguem unificados no DAS; no regime híbrido, a cobrança ocorre em guias individuais.",
+   "Duração da escolha: a alternativa selecionada permanece obrigatória por seis meses, com nova janela para mudança aberta a partir de março de 2027.",
+   "Locais de solicitação: o cancelamento do regime regular deve ser feito no portal gov.br, enquanto o cancelamento do Simples Nacional é solicitado no Portal do Simples Nacional."
+  ],
+  "paraQuem": [
+   "Microempresas (ME)",
+   "Empresas de Pequeno Porte (EPP)"
+  ],
+  "quando": "Prazo para cancelamento termina em 20 de dezembro de 2026; vigência a partir de 1º de janeiro de 2027; nova opção permitida a partir de 1º de março de 2027.",
+  "fazer": [
+   "Avaliar com o contador as margens do negócio e a utilização de insumos para identificar o regime mais vantajoso.",
+   "Acessar as ferramentas de simulação disponibilizadas pelo Sebrae antes de consolidar a escolha.",
+   "Formalizar o cancelamento nos sistemas oficiais (gov.br ou Portal do Simples Nacional) até o domingo (20), se não desejar manter a opção registrada."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://www.metropoles.com/colunas/mirelle-pinheiro/lulinha-diz-que-eustaquio-pediu-pix-e-usou-invasao-para-fins-eleitorais": {
+  "descartar": true,
+  "por": "ia",
+  "em": "2026-12-17"
+ },
+ "https://www.contabeis.com.br/noticias/81851/fenacon-orienta-negociacao-sobre-jornada-de-trabalho-5x2/": {
+  "falhas": 1
+ },
+ "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria": {
+  "resumo": "A Agência Brasil informou que o ministro Dias Toffoli, do Supremo Tribunal Federal (STF), negou o pedido de entidades empresariais para adiar a implementação da reforma tributária. Com a decisão provisória, a cobrança da Contribuição sobre Bens e Serviços (CBS) continua confirmada para 1º de janeiro. O caso ainda será submetido a julgamento no plenário virtual da Corte.",
+  "explicacao": [
+   "A solicitação de adiamento partiu de quatro entidades representativas dos setores de agricultura e pecuária (CNA), comércio e turismo (CNC), transportes (CNT) e serviços (CNS). As entidades pediam a prorrogação das regras atuais de transição por apontarem insegurança jurídica em pontos técnicos, como a divisão prévia de tributos (split payment) e as regras de créditos presumidos, além do curto prazo de 22 dias entre a fixação da alíquota da CBS pelo Senado e o início da vigência.",
+   "Ao analisar o caso, Toffoli considerou que a própria emenda constitucional da reforma já previa a dispensa do prazo de noventa dias para os novos tributos com bastante antecedência. O magistrado destacou que os órgãos públicos já adotaram a maior parte das providências necessárias e que suspender o início geraria um risco sistêmico maior do que manter a transição.",
+   "Com a determinação, a nova CBS entrará em vigor substituindo o PIS (Programa de Integração Social) e a Cofins (Contribuição para o Financiamento da Seguridade Social), que serão extintos. O cronograma para o novo Imposto sobre Bens e Serviços (IBS) também permanece inalterado para o começo de 2027."
+  ],
+  "muda": [
+   "CBS confirmada para 1º de janeiro: a nova contribuição passa a valer na data prevista, substituindo em definitivo a cobrança do PIS e da Cofins.",
+   "Cronograma do IBS mantido: a cobrança do Imposto sobre Bens e Serviços segue programada para começar no início de 2027.",
+   "Sem prazo extra para sistemas: as rotinas técnicas, como o modelo de créditos presumidos e a sistemática de split payment, continuam com os prazos oficiais de entrada em vigor mantidos."
+  ],
+  "paraQuem": [
+   "Empresas do comércio, serviços, transportes e agronegócio",
+   "Empresas e negócios atualmente sujeitos ao recolhimento de PIS e Cofins"
+  ],
+  "quando": "1º de janeiro para o início da CBS e início de 2027 para a cobrança do IBS, pendente de confirmação no plenário virtual extraordinário do STF.",
+  "fazer": [
+   "Manter a preparação de sistemas operacionais e fiscais para a virada de tributação em 1º de janeiro.",
+   "Confirmar com o contador como fica a apuração da empresa a partir do encerramento do PIS e da Cofins."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://www.metropoles.com/brasil/ministerio-trabalho-lanca-site-orientacoes-sobre-fim-escala-6x1": {
+  "resumo": "Segundo o Metrópoles, o Ministério do Trabalho e Emprego (MTE) lançou um portal para esclarecer regras sobre o fim da escala 6x1. A ferramenta digital visa orientar empresas e trabalhadores durante o período de adaptação às novas jornadas.",
+  "explicacao": [
+   "O Ministério do Trabalho e Emprego colocou no ar a página digital 'Fim da 6x1', voltada a responder dúvidas sobre a nova organização da jornada de trabalho. O canal reúne diretrizes tanto para empregadores quanto para profissionais contratados.",
+   "O ambiente virtual traz informações sobre a trajetória de redução das horas trabalhadas e compila as exigências legais ligadas à Emenda Constitucional nº 141/2026, servindo de base de consulta durante a fase de transição."
+  ],
+  "muda": [
+   "Canal de apoio governamental: empregadores têm uma plataforma oficial para sanar dúvidas sobre as mudanças na jornada.",
+   "Centralização de normas: o histórico e as diretrizes da Emenda Constitucional nº 141/2026 ficam disponíveis para consulta direta."
+  ],
+  "paraQuem": [
+   "Empresas que utilizam a escala de trabalho 6x1",
+   "Empregadores do comércio, serviços e indústria em fase de adaptação de escalas"
+  ],
+  "quando": "Plataforma disponibilizada em 16/12/2026",
+  "fazer": [
+   "Acessar a plataforma informativa do Ministério do Trabalho e Emprego para verificar as diretrizes oficiais.",
+   "Reunir-se com o contador ou a assessoria trabalhista para avaliar as exigências da Emenda Constitucional nº 141/2026."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://www.infomoney.com.br/brasil/24-dezembro-e-feriado/": {
+  "resumo": "Segundo o InfoMoney, o dia 24 de dezembro não é feriado por lei, o que permite às empresas manterem o expediente regular de trabalho. Já o dia 25 de dezembro é feriado nacional obrigatório, exigindo folga ou pagamento em dobro para quem for escalado, salvo regras específicas de cada categoria.",
+  "explicacao": [
+   "A véspera de Natal costuma gerar dúvidas entre empregadores e trabalhadores, mas a legislação não estabelece descanso obrigatório para a data. Pontos facultativos decretados por órgãos públicos valem apenas para servidores e não se estendem automaticamente ao setor privado. Dessa forma, liberar os empregados mais cedo ou conceder folga no dia 24 é uma decisão exclusiva de cada empresa ou fruto de acordos coletivos.",
+   "Caso o negócio funcione normalmente no dia 24 e o colaborador falte sem apresentar justificativa legal, a empresa tem o direito de descontar o dia de trabalho, o valor referente ao descanso semanal remunerado e até a remuneração do feriado de Natal.",
+   "Para o dia 25, a folga é garantida por lei para a maioria das atividades com carteira assinada. O trabalho no comércio em feriados depende de permissão em convenção coletiva e normas municipais, enquanto setores com autorização permanente, como hotelaria e alimentação, precisam conceder folga compensatória em outro dia ou pagar a jornada trabalhada em dobro."
+  ],
+  "muda": [
+   "Expediente no dia 24: a empresa pode exigir trabalho normal, pois a data não é feriado oficial.",
+   "Faltas injustificadas na véspera: ausências sem motivo legal permitem o desconto do salário, do descanso remunerado e do feriado.",
+   "Trabalho no dia 25: quem atuar no feriado de Natal tem direito a folga em outra data ou a receber o pagamento em dobro, exceto na escala de 12 por 36 horas.",
+   "Comércio geral: a abertura no feriado exige previsão expressa em convenção coletiva e autorização da legislação da cidade."
+  ],
+  "paraQuem": [
+   "Empresas do comércio varejista e atacadista",
+   "Bares, restaurantes e hotéis",
+   "Empresas de serviços e indústrias com jornadas contínuas",
+   "Empregadores em geral que contratam sob regime da CLT"
+  ],
+  "quando": "Regras aplicáveis para os dias 24 e 25 de dezembro.",
+  "fazer": [
+   "Consultar a convenção coletiva do sindicato da categoria para verificar se há regras específicas sobre a véspera ou o feriado de Natal.",
+   "Comunicar a equipe com antecedência sobre o funcionamento, escalas e horários adotados no dia 24 de dezembro.",
+   "Organizar previamente as folgas compensatórias ou o pagamento dobrado com o setor contábil para os funcionários que trabalharem no dia 25."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-17"
+ },
+ "https://www.infomoney.com.br/politica/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1o-de-janeiro/": {
+  "falhas": 1
+ },
+ "https://www.poder360.com.br/poder-congresso/simples-nacional-pode-anular-esforco-fiscal-do-governo-avaliam-lideres/": {
+  "falhas": 1
+ },
+ "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-esclarece-regras-cadastrais-para-produtores-rurais-de-sao-paulo-e-alagoas": {
+  "resumo": "A Receita Federal informou que produtores rurais pessoas físicas de São Paulo e Alagoas já inscritos no CNPJ não precisam atualizar seus dados cadastrais. O esclarecimento foi feito após a expansão para todo o Brasil do serviço de cadastro nacional para a categoria, voltado aos contribuintes do IBS e da CBS.",
+  "explicacao": [
+   "De acordo com a Receita Federal, os produtores rurais de São Paulo e Alagoas que já possuem registro no Cadastro Nacional da Pessoa Jurídica (CNPJ) e se enquadram como contribuintes do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS) mantêm a situação regular sem necessidade de novos procedimentos.",
+   "A diferenciação ocorre porque a ferramenta de inscrição no CNPJ para produtores rurais pessoas físicas, antes restrita aos dois estados, passou a valer em todo o território nacional. O órgão destacou que o número de CNPJ tem função exclusivamente fiscal e cadastral, não transformando o produtor rural individual em empresa nem conferindo o status de empresário.",
+   "Pela regra geral, a contribuição ao IBS e à CBS é obrigatória para quem atinge faturamento anual igual ou superior a R$ 3,6 milhões, montante corrigido anualmente pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA). Produtores com ganhos abaixo desse patamar podem escolher aderir por vontade própria ao regime regular de recolhimento."
+  ],
+  "muda": [
+   "Produtores de SP e AL já cadastrados: não precisam solicitar um novo CNPJ nem refazer o cadastro atual.",
+   "Produtores rurais em geral: passam a ter acesso nacional ao serviço de inscrição no CNPJ para pessoa física.",
+   "Adesão voluntária ao IBS e CBS: quem fatura menos de R$ 3,6 milhões por ano pode ingressar no regime regular via Portal Nacional de Tributação de Bens e Serviços, com vigência no primeiro dia do mês seguinte."
+  ],
+  "paraQuem": [
+   "Produtores rurais pessoas físicas de São Paulo e Alagoas já inscritos no CNPJ",
+   "Produtores rurais com faturamento anual a partir de R$ 3,6 milhões",
+   "Produtores rurais com faturamento menor que queiram optar pelo regime regular de IBS e CBS"
+  ],
+  "quando": "Orientações publicadas em 17 de dezembro de 2026; a opção voluntária pelo regime regular produz efeitos no primeiro dia do mês seguinte ao pedido",
+  "fazer": [
+   "Verifique se o seu faturamento anual atinge o teto de R$ 3,6 milhões para identificar a obrigatoriedade perante o IBS e a CBS.",
+   "Caso fature abaixo do limite, consulte seu contador para analisar a vantagem de aderir voluntariamente ao regime regular por meio do Portal Nacional de Tributação de Bens e Serviços."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-18"
+ },
+ "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi": {
+  "resumo": "A Receita Federal informou que incluiu 38 novos benefícios tributários na Dirbi (Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária) e adicionou a CBS (Contribuição sobre Bens e Serviços) à lista de tributos abrangidos. A nova exigência começa a valer a partir da apuração de janeiro de 2027.",
+  "explicacao": [
+   "Por meio da Instrução Normativa RFB nº 2.353, o órgão federal aumentou de 173 para 211 o número de itens listados no Anexo Único da declaração. A medida faz parte da adaptação do Fisco à implementação da Reforma Tributária do Consumo, buscando maior controle e transparência sobre as renúncias fiscais federais.",
+   "Além de inserir os novos benefícios e contemplar a CBS, a norma atualizou os dados exigidos para a apuração da Contribuição para o PIS/Pasep e da Cofins, incluindo movimentações no setor de importação. A regulamentação também delimitou datas de início e fim da obrigatoriedade para cada tipo de incentivo."
+  ],
+  "muda": [
+   "Mais itens monitorados: o total de benefícios que devem ser informados na declaração subiu de 173 para 211.",
+   "Inclusão da CBS: a Contribuição sobre Bens e Serviços entra no rol de tributos declarados na Dirbi conforme suas regras de transição.",
+   "Ajustes em PIS/Pasep e Cofins: o Fisco atualizou as regras de prestação de informações dessas contribuições, inclusive sobre operações de importação."
+  ],
+  "paraQuem": [
+   "Empresas de diversos portes que utilizam incentivos, renúncias ou benefícios tributários federais",
+   "Empresas importadoras sujeitas a benefícios de PIS/Pasep e Cofins"
+  ],
+  "quando": "A declaração dos 38 novos itens passa a ser cobrada a partir do período de apuração de janeiro de 2027, com prazo de entrega até 20 de março de 2027.",
+  "fazer": [
+   "Verificar com a equipe contábil se os benefícios fiscais utilizados pelo negócio estão entre os itens incluídos no novo Anexo Único da Dirbi.",
+   "Acompanhar o calendário de transição tributária para planejar o preenchimento da declaração referente aos períodos de 2027."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-18"
+ },
+ "https://www.camara.leg.br/noticias/1330911-camara-pode-retomar-votacao-de-projeto-sobre-registro-digital-de-imoveis": {
+  "resumo": "A Câmara dos Deputados colocou em pauta a proposta que eleva o teto de faturamento do MEI para R$ 130 mil ao ano e permite admitir até dois colaboradores. A Agência Câmara informou que a pauta de votações também reúne projetos sobre registro digital de imóveis e regras para inteligência artificial.",
+  "explicacao": [
+   "A Agência Câmara informou que o Plenário da Câmara dos Deputados incluiu em sua pauta o Projeto de Lei Complementar 108/21. O texto, vindo do Senado, prevê a ampliação do limite anual de receita bruta do Microempreendedor Individual (MEI) para R$ 130 mil e autoriza a contratação de até dois empregados pela empresa enquadrada na categoria.",
+   "Outro item sob análise é o Projeto de Lei 3024/26, que cria diretrizes para a representação digital de direitos imobiliários. Com o texto-base já aprovado em sessão anterior, a intenção é destravar transações de imóveis e atrair investimentos com maior respaldo jurídico para compradores e vendedores.",
+   "A lista de prioridades inclui ainda a regulamentação do uso de inteligência artificial (PL 2338/23), que define critérios e riscos para ferramentas digitais, além de matérias voltadas a padrões de segurança em academias (PL 6059/26) e normas tributárias em parcelamentos de solo com contrato de parceria (PLP 131/26)."
+  ],
+  "muda": [
+   "Microempreendedores individuais (MEIs): se o projeto for aprovado e entrar em vigor, o limite anual sobe de R$ 81 mil para R$ 130 mil, com permissão para contratar até dois funcionários.",
+   "Setor imobiliário: o registro eletrônico de direitos deve tornar as etapas de negociação e investimento mais ágeis e menos burocráticas.",
+   "Desenvolvedores e usuários de IA: a proposta em debate estabelece classificação de riscos para soluções tecnológicas, impondo exigências conforme a aplicação.",
+   "Academias e centros de treinamento: proposta na pauta define regras de prevenção e segurança para a rotina de atividades físicas nos estabelecimentos."
+  ],
+  "paraQuem": [
+   "Microempreendedores individuais (MEIs) e empreendedores no limite de transição de porte",
+   "Empresas do mercado imobiliário, loteadoras e cartórios",
+   "Negócios de tecnologia ou que adotam soluções de inteligência artificial",
+   "Academias e estúdios de condicionamento físico"
+  ],
+  "quando": "Votação pautada para 17 de dezembro; os textos precisam concluir a tramitação legislativa e passar por sanção para virarem lei.",
+  "fazer": [
+   "Acompanhar o andamento das votações no Congresso Nacional, já que as regras ainda não estão em vigor.",
+   "Monitorar a projeção de faturamento do negócio para avaliar futura migração de enquadramento caso o novo teto do MEI seja confirmado.",
+   "Conversar com o contador para alinhar os possíveis impactos tributários e trabalhistas no planejamento da empresa."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-18"
+ },
+ "https://www.cnnbrasil.com.br/economia/money/macroeconomia/reducao-da-jornada-deve-gerar-desemprego-e-rotatividade-diz-economista/": {
+  "falhas": 1
+ },
+ "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027": {
+  "resumo": "A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) criaram um regime transitório que amplia o prazo para o pagamento do saldo definitivo da CBS e do IBS. A medida abrange os períodos de apuração de janeiro a outubro de 2027 e foi instituída pelo Ato Conjunto RFB/CGIBS nº 15. A regra busca dar mais fôlego para as empresas adaptarem sistemas e conferirem créditos no primeiro ano dos novos tributos.",
+  "explicacao": [
+   "Segundo a Receita Federal e o CGIBS, as empresas terão um prazo maior para quitar o saldo final apurado, mas deverão recolher uma parcela estimada até o último dia útil do mês seguinte ao fato gerador. Esse valor estimado corresponde à diferença positiva entre débitos e créditos do período.",
+   "A norma trata exclusivamente do calendário e das rotinas de recolhimento, sem mexer em alíquotas, cálculos ou hipóteses de incidência. Quem preferir quitar o saldo integral logo no primeiro vencimento fica liberado de calcular e pagar a parcela estimada.",
+   "O regime temporário também autoriza que créditos de CBS ou de IBS obtidos em um mês compensem débitos do mesmo imposto referentes a períodos anteriores que ainda não estejam vencidos. As novas datas não valem para operações de importação de bens materiais."
+  ],
+  "muda": [
+   "CBS de janeiro a maio de 2027: pagamento estimado até o último dia útil do mês seguinte e acerto do saldo definitivo até o último dia útil do segundo mês subsequente.",
+   "IBS de janeiro a maio de 2027: saldo de janeiro a março pode ser pago até o fim de abril; apurações de abril e maio têm estimado no mês seguinte e saldo final no segundo mês subsequente.",
+   "CBS e IBS de junho a outubro de 2027: estimado até o último dia útil do mês posterior e saldo final até o dia 15 do segundo mês seguinte (antecipado se não for dia útil).",
+   "Dispensa de estimativa: o negócio que quitar a totalidade do saldo a recolher no primeiro prazo não precisa calcular nem pagar o valor estimado."
+  ],
+  "paraQuem": [
+   "Empresas e contribuintes sujeitos ao recolhimento da CBS e do IBS a partir de 2027"
+  ],
+  "quando": "Válido para as apurações de janeiro a outubro de 2027; o ato conjunto entrou em vigor em dezembro de 2026",
+  "fazer": [
+   "Planejar o fluxo de caixa de 2027 junto à contabilidade, avaliando se vale a pena quitar o saldo integral de uma vez ou usar o parcelamento em valor estimado e definitivo.",
+   "Acompanhar as ferramentas de apuração assistida que serão disponibilizadas pela Receita Federal e pelo Comitê Gestor, cujo uso se tornará obrigatório quando liberadas."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-18"
+ },
+ "https://www.cnnbrasil.com.br/politica/espero-que-empresarios-compreendam-necessidade-diz-lula-sobre-5x2/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81838/escala-5x2-comeca-a-valer-hoje-16-o-que-muda-para-empregadores/": {
+  "falhas": 1
+ },
+ "https://www.poder360.com.br/poder-midia/com-fim-da-6-x-1-ebc-tira-reporter-brasil-do-ar-aos-sabados/": {
+  "falhas": 1
+ },
+ "https://www.metropoles.com/sao-paulo/prefeitura-preve-impacto-de-r-1-bilhao-no-sistema-de-onibus-com-fim-da-6x1": {
+  "resumo": "De acordo com o Metrópoles, a Prefeitura de São Paulo estima que a troca da escala 6x1 pela jornada 5x2 pode elevar a tarifa de ônibus de R$ 5,30 para R$ 6,34 na capital. O estudo, conduzido pela Secretaria Municipal de Mobilidade Urbana e Transporte (SMT) e pela SPTrans, aponta um aumento de R$ 1 bilhão por ano nas despesas operacionais do sistema. Se os custos forem repassados de forma integral à população, o reajuste no bilhete chegará a 19,6%.",
+  "explicacao": [
+   "O levantamento da SMT e da SPTrans avaliou as consequências financeiras da mudança no regime de trabalho dos motoristas e funcionários das linhas municipais paulistanas.",
+   "Segundo o relatório, a transição para a jornada 5x2 demandaria R$ 1 bilhão adicional anualmente para manter a circulação dos coletivos na cidade.",
+   "Caso a administração municipal decida transferir essa conta inteiramente aos usuários, o valor da passagem sofreria uma correção imediata de quase 20%."
+  ],
+  "muda": [
+   "Tarifa de ônibus em São Paulo: pode subir dos atuais R$ 5,30 para R$ 6,34 se o impacto for totalmente repassado.",
+   "Custo com vale-transporte: aumento potencial de 19,6% no gasto com transporte público municipal pago aos empregados.",
+   "Custo operacional do transporte: despesas do sistema paulistano podem subir R$ 1 bilhão ao ano."
+  ],
+  "paraQuem": [
+   "Empresas estabelecidas na cidade de São Paulo",
+   "Empregadores que fornecem vale-transporte para funcionários que utilizam os ônibus da SPTrans"
+  ],
+  "quando": "Sem data definida na fonte",
+  "fazer": [
+   "Acompanhar a tramitação das discussões sobre a escala de trabalho e seus desdobramentos nas tarifas públicas.",
+   "Calcular a representatividade do vale-transporte nos custos mensais da empresa para prever possíveis reajustes operacionais."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-18"
  }
 }
