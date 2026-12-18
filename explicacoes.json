@@ -3947,5 +3947,40 @@
  },
  "https://www12.senado.leg.br/noticias/materias/2026/12/15/paim-pede-que-empresas-nao-recorram-a-justica-contra-o-fim-da-escala-6x1": {
   "falhas": 1
+ },
+ "https://www.infomoney.com.br/politica/por-7-a-3-stf-mantem-inicio-da-reforma-tributaria-em-1o-de-janeiro/": {
+  "resumo": "De acordo com o InfoMoney, o Supremo Tribunal Federal (STF) decidiu manter a data de início da reforma tributária para o dia 1º de janeiro de 2027. Por um placar de 7 votos a 3, a Corte negou os pedidos de confederações empresariais que tentavam adiar o cronograma.",
+  "explicacao": [
+   "A decisão foi tomada no plenário virtual após entidades representantes dos setores de comércio, serviços, transporte e agropecuária solicitarem mais prazo. As confederações alegavam que o adiamento traria maior previsibilidade e segurança jurídica para os negócios se adaptarem.",
+   "Prevaleceu a posição do ministro relator Dias Toffoli, acompanhado pela maioria dos ministros, que avaliou não haver justificativa legal de urgência para postergar o cronograma já estabelecido pelo Congresso Nacional. Uma ala minoritária defendeu prorrogar o início para março visando respeitar a regra de 90 dias após a publicação da alíquota de 10,5% da CBS.",
+   "Com a conclusão do julgamento, a reforma começa efetivamente em 2027 com a cobrança da Contribuição sobre Bens e Serviços (CBS), que entrará no lugar do PIS e da Cofins, iniciando um período de transição que durará até 2033."
+  ],
+  "muda": [
+   "Início confirmado: a transição da reforma tributária começará pontualmente em 1º de janeiro de 2027, sem adiamentos concedidos pela Justiça.",
+   "Novo tributo: a Contribuição sobre Bens e Serviços (CBS) passa a incidir no começo de 2027, substituindo os atuais tributos federais PIS e Cofins.",
+   "Período de transição: as mudanças no modelo de tributação seguirão de forma gradual ao longo dos anos, com encerramento previsto para 2033."
+  ],
+  "paraQuem": [
+   "Empresas do comércio",
+   "Empresas do setor de serviços",
+   "Empresas de transporte",
+   "Produtores e companhias do setor agropecuário"
+  ],
+  "quando": "1º de janeiro de 2027 para o início da CBS, com transição até 2033",
+  "fazer": [
+   "Manter o planejamento de adaptação dos sistemas internos e emissão fiscal para o primeiro dia de 2027.",
+   "Conversar com a contabilidade para checar os reflexos da cobrança da nova CBS sobre o modelo de negócios da sua empresa."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-18"
+ },
+ "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fux-homologa-acordo-entre-uniao-e-gdf-para-socorrer-o-brb/": {
+  "descartar": true,
+  "por": "ia",
+  "em": "2026-12-18"
+ },
+ "https://www.cnnbrasil.com.br/pop/procon-sc-notifica-empresas-apos-cancelamento-de-show-de-shakira/": {
+  "falhas": 1
  }
 }
