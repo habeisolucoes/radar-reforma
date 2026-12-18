@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T11:56:25.484Z",
+ "atualizado": "2026-12-18T13:10:56.199Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -16,9 +16,9 @@
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
-  "Comitê Gestor do IBS": "ok: 20 (reforma) / 15 (linha do tempo) de 20",
-  "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
+  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "Comitê Gestor do IBS": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Portal da NF-e": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
   "Ministério da Fazenda": "ok: 8 (reforma) / 1 (linha do tempo) de 30",
@@ -26,7 +26,7 @@
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
-  "Agência Sebrae": "ok: 2 (reforma) / 4 (linha do tempo) de 10",
+  "Agência Sebrae": "ok: 3 (reforma) / 2 (linha do tempo) de 10",
   "Agência Brasil": "ok: 1 (reforma) / 0 (linha do tempo) de 10",
   "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
@@ -36,14 +36,14 @@
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Contábeis": "ok: 7 (reforma) / 10 (linha do tempo) de 30",
+  "Contábeis": "ok: 5 (reforma) / 8 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 2 (reforma) / 12 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 5 redigidas, 0 descartadas (não são de empresa), 5 com erro, de 10 | g1: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Metrópoles: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | g1: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 56,
  "itens": [
