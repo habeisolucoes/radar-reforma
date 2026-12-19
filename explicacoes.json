@@ -3882,7 +3882,7 @@
   "falhas": 1
  },
  "https://www.poder360.com.br/reforma-tributaria-2027/cnc-reafirma-preocupacao-com-prazos-da-reforma-tributaria/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-entenda-a-atualizacao-das-regras-para-o-simples-nacional/": {
   "resumo": "A Agência Sebrae informou que o Comitê Gestor do Simples Nacional (CGSN) publicou a Resolução nº 196/2026 para adaptar o regime à Reforma Tributária. As novas regras disciplinam a cobrança da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS). As exigências entram em vigor a partir de 1º de janeiro de 2027.",
@@ -4452,5 +4452,60 @@
  },
  "https://www.infomoney.com.br/business/varejo-corre-para-se-adaptar-a-escala-5x2-que-pode-custar-r-17-bi-a-varejistas/": {
   "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81869/jornada-5x2-pode-elevar-quadro-de-funcionarios-em-20/": {
+  "resumo": "De acordo com o Portal Contábeis, a migração da escala 6x1 para o modelo 5x2 pode exigir que empresas com atendimento ininterrupto aumentem em cerca de 20% o quadro de colaboradores. A estimativa baseia-se nas regras da Emenda Constitucional 141/2026, que estabelece a redução gradual das horas trabalhadas sem diminuição de salário. Para atenuar o impacto financeiro, o estudo aponta o regime de trabalho intermitente como alternativa.",
+  "explicacao": [
+   "Promulgada em outubro, a Emenda Constitucional 141/2026 iniciou a redução escalonada da jornada máxima de trabalho no país. A partir de 16 de dezembro de 2026, o teto semanal caiu de 44 para 42 horas, exigindo dois dias de descanso remunerado, com previsão de nova queda para 40 horas semanais em dezembro de 2027.",
+   "Uma simulação da empresa Equipe na Nuvem apontou que uma operação contínua com 100 empregados precisaria saltar para 120 profissionais para assegurar o mesmo tempo de cobertura. Atividades como comércio varejista, hotelaria, segurança, estacionamentos e prestação de serviços tendem a enfrentar maior pressão operacional e financeira com essa reorganização.",
+   "Diante da dificuldade de preencher novas vagas e do risco de ociosidade em períodos calmos, o estudo indica a adoção de escalas híbridas. A combinação de empregados fixos com contratos intermitentes pode gerar uma economia calculada em 19,37% na comparação com a admissão exclusiva de pessoal permanente."
+  ],
+  "muda": [
+   "Cobertura de escalas: empresas com atendimento em todos os dias da semana podem ter que ampliar a equipe em até 20% para cobrir os dois descansos semanais.",
+   "Limite de jornada: a carga máxima permitida passou de 44 para 42 horas semanais, sem redução de salários.",
+   "Contratação flexível: o trabalho intermitente ganha espaço como opção legal para reforçar turnos de maior movimento sem inflar a folha fixa."
+  ],
+  "paraQuem": [
+   "Empresas do varejo e comércio em geral",
+   "Prestadores de serviços, hotelaria, segurança e facilities",
+   "Empregadores que utilizam escalas contínuas de sete dias na semana"
+  ],
+  "quando": "Carga de 42 horas em vigor desde 16 de dezembro de 2026; redução para 40 horas semanais prevista para dezembro de 2027.",
+  "fazer": [
+   "Mapear a distribuição da demanda ao longo da semana para identificar picos de atendimento e horários ociosos.",
+   "Consultar a contabilidade para avaliar a viabilidade de aplicar contratos intermitentes em períodos específicos.",
+   "Reestruturar o quadro de horários e turnos para se adequar ao limite semanal de 42 horas."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-19"
+ },
+ "https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/": {
+  "resumo": "Segundo o Portal Contábeis, a alíquota-padrão da Contribuição sobre Bens e Serviços (CBS) será de 10,4% em 2027, após o Senado Federal definir a taxa de referência em 10,5% e aplicar o desconto de 0,1 ponto para compensar o Imposto sobre Bens e Serviços (IBS). O valor final a ser recolhido, no entanto, vai variar conforme o volume de créditos tributários e o perfil dos fornecedores de cada empresa. A nova contribuição entra em vigor a partir de janeiro de 2027, em substituição ao PIS e à Cofins.",
+  "explicacao": [
+   "A CBS funcionará no sistema da não cumulatividade plena para quem estiver no regime regular. Isso significa que a empresa calcula o imposto devido sobre suas vendas, mas abate créditos gerados pelas compras de insumos e serviços que também pagaram o tributo.",
+   "Negócios do mesmo segmento e com o mesmo faturamento podem recolher valores finais muito distintos. Uma empresa que terceiriza serviços e adquire insumos de fornecedores que geram créditos pagará menos imposto final do que um concorrente cujas despesas estão concentradas na folha de pagamento, já que salários e encargos trabalhistas não geram créditos de CBS.",
+   "Para quem vende para outras empresas (B2B), a tributação dos clientes também passa a interferir na negociação comercial. Clientes no regime regular darão preferência a fornecedores que permitam abater créditos tributários, o que coloca pressão inclusive sobre quem está no Simples Nacional e pode optar pelo modelo híbrido para transferir créditos integrais."
+  ],
+  "muda": [
+   "Locação de imóveis: terá alíquota reduzida em 70% e permitirá abater créditos sobre custos da operação, como reformas, manutenção, taxas de administração, corretagem e honorários contábeis.",
+   "Folha de pagamento: gastos com salários de funcionários não dão direito a créditos tributários de CBS, exigindo atenção de empresas intensivas em mão de obra.",
+   "Vendas no Simples Nacional: empresas do Simples que vendem para outras pessoas jurídicas precisarão avaliar o Simples híbrido para transferir créditos de IBS e CBS aos compradores e não perder espaço comercial.",
+   "Multas por divergência: o Ato Conjunto RFB/CGIBS nº 9 prevê o afastamento de penalidades em 2027 por erros de interpretação em obrigações acessórias, desde que comprovada a boa-fé e fundamentação jurídica razoável."
+  ],
+  "paraQuem": [
+   "Empresas do regime regular (Lucro Presumido e Lucro Real)",
+   "Empresas optantes pelo Simples Nacional que vendem para outras empresas",
+   "Empresas de locação e gestão patrimonial de imóveis"
+  ],
+  "quando": "A cobrança da CBS começa em janeiro de 2027, com período de transição tributária previsto para durar até 2033.",
+  "fazer": [
+   "Mapear com a contabilidade o regime tributário dos principais fornecedores para descobrir quanto de crédito a empresa conseguirá abater das compras em 2027.",
+   "Analisar a carteira de clientes para verificar se eles demandarão créditos tributários e simular o impacto de adotar o Simples híbrido, caso a empresa seja optante desse regime.",
+   "Separar receitas, despesas operacionais e custos por contrato ou atividade para identificar quais operações manterão margens de lucro saudáveis no novo modelo."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-19"
  }
 }
