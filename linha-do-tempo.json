@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T20:48:11.822Z",
+ "atualizado": "2026-12-19T21:45:12.415Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -128,7 +128,7 @@
   "PGFN": "ok: 0 (reforma) / 2 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
   "Agência Sebrae": "ok: 3 (reforma) / 2 (linha do tempo) de 10",
-  "Agência Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Agência Brasil": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
   "Banco Central": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
   "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 23",
@@ -138,13 +138,13 @@
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 7 (reforma) / 7 (linha do tempo) de 30",
-  "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Agência Brasil (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "g1 Economia": "ok: 4 (reforma) / 13 (linha do tempo) de 100",
   "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "CNN Brasil": "ok: 1 (reforma) / 2 (linha do tempo) de 60",
   "Metrópoles": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
-  "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Agência Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Conselho Federal de Contabilidade: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "InfoMoney": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Agência Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Metrópoles: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 169,
  "itens": [
@@ -6453,7 +6453,31 @@
  ],
  "pendentes": [
   {
-   "titulo": "Governo aceita aumentar período de testes da Reforma Tributária",
+   "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
+   "data": "2026-12-19",
+   "hora": "18:20",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Setores apoiam pedido do governo para adiar início da Reforma Tributária",
+   "data": "2026-12-19",
+   "hora": "17:44",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "link": "https://www.metropoles.com/brasil/setores-apoiam-pedido-do-governo-para-adiar-inicio-da-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Governo aceita aumentar período de testes da reforma tributária",
    "data": "2026-12-19",
    "hora": "17:26",
    "fonte": "Agência Brasil",
@@ -6501,12 +6525,12 @@
    ]
   },
   {
-   "titulo": "Governo pede ao STF para adiar início da reforma tributária",
+   "titulo": "Governo propõe acordo para adiar novos impostos da reforma tributária para março",
    "data": "2026-12-19",
-   "hora": "16:12",
-   "fonte": "Metrópoles",
+   "hora": "16:07",
+   "fonte": "InfoMoney",
    "tipo": "portal",
-   "link": "https://www.metropoles.com/brasil/governo-anuncia-acordo-para-adiar-reforma-tributaria-para-marco",
+   "link": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
