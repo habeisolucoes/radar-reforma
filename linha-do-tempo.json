@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T10:51:06.353Z",
+ "atualizado": "2026-12-19T12:01:46.648Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -92,23 +92,23 @@
    "n": 8
   },
   {
+   "tema": "MEI",
+   "q": "MEI",
+   "n": 4
+  },
+  {
    "tema": "Simples Nacional",
    "q": "Simples",
    "n": 3
   },
   {
-   "tema": "MEI",
-   "q": "MEI",
+   "tema": "Nota fiscal",
+   "q": "nota",
    "n": 3
   },
   {
    "tema": "Crédito para empresas",
    "q": "crédito",
-   "n": 3
-  },
-  {
-   "tema": "Produtor rural",
-   "q": "produtor",
    "n": 3
   }
  ],
@@ -133,20 +133,20 @@
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
   "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 23",
   "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "CFC": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "CFC": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Contábeis": "ok: 6 (reforma) / 4 (linha do tempo) de 30",
+  "Contábeis": "ok: 7 (reforma) / 5 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 2 (reforma) / 11 (linha do tempo) de 100",
-  "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
-  "Metrópoles": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
+  "Metrópoles": "ok: 2 (reforma) / 2 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 8 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Agência Senado: texto da fonte curto demais | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 4 com erro, de 10 | Portal Contábeis: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Conselho Federal de Contabilidade: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Metrópoles: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 159,
+ "total": 166,
  "itens": [
   {
    "id": "20261219-stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de",
@@ -1882,6 +1882,192 @@
    }
   },
   {
+   "id": "20261215-cni-pede-adiamento-da-escala-52-para-evitar-alta-de-precos",
+   "titulo": "CNI pede adiamento da escala 5×2 para evitar alta de preços no Natal",
+   "data": "2026-12-15",
+   "hora": "14:37",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cni-pede-adiamento-da-escala-5x2-para-evitar-alta-de-precos-no-natal/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "A CNI (Confederação Nacional da Indústria) criticou o início da transição para a escala 5x2 perto do Natal e pediu adiamento da Reforma Tributária. O STF (Supremo Tribunal Federal) analisava ações sobre o fim da escala 6x1.",
+    "explicacao": [
+     "Em 15/12/2026, o presidente da CNI disse que começar a troca da escala 6x1 pela 5x2 às vésperas do Natal pode deixar produtos e serviços mais caros. Ele também defendeu adiar a Reforma Tributária, dizendo que as empresas ainda não estão prontas.",
+     "A CNI entrou com duas ações no STF contra o fim da escala 6x1. Até a publicação, o relator, ministro Flávio Dino, e mais quatro ministros tinham votado para manter o início da transição em 16/12. A matéria não traz o resultado final do julgamento."
+    ],
+    "muda": [
+     "Não, de imediato: é uma crítica e um pedido da indústria, não uma regra nova.",
+     "O pedido de adiar a Reforma Tributária não muda nada por si só; a Reforma segue prevista para 1º/01/2027.",
+     "Para empregadores, as regras da escala de trabalho dependem do julgamento no STF e da lei em vigor."
+    ],
+    "paraQuem": [
+     "empregadores",
+     "comércio",
+     "indústria",
+     "contadores"
+    ],
+    "quando": "Notícia de 15/12/2026. O resultado final do julgamento no STF não constava na matéria.",
+    "fazer": [
+     "Confirme com o seu contador ou advogado trabalhista como ficou a escala de trabalho para a sua empresa.",
+     "Acompanhe as fontes oficiais antes de mudar jornadas ou preços."
+    ]
+   }
+  },
+  {
+   "id": "20261215-reforma-tributaria-pode-elevar-custos-e-pressionar-caixa-do",
+   "titulo": "Reforma tributária pode elevar custos e pressionar caixa do varejo, aponta JPMorgan",
+   "data": "2026-12-15",
+   "hora": "13:11",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "credito": "Fonte: InfoMoney",
+   "link": "https://www.infomoney.com.br/mercados/reforma-tributaria-pode-elevar-custos-e-pressionar-caixa-do-varejo-aponta-jpmorgan/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Uma análise do banco JPMorgan diz que a Reforma Tributária pode aumentar custos e apertar o caixa do varejo, mas também ampliar os créditos de imposto. Nada muda de imediato.",
+    "explicacao": [
+     "O banco ouviu duas grandes redes de varejo e listou ganhos e riscos da Reforma. O ganho principal é o crédito: mais gastos da empresa, como segurança e manutenção, passam a gerar abatimento de imposto.",
+     "Os riscos citados: comprar de fornecedores do Simples Nacional ou do Lucro Presumido pode render menos crédito, e a folha de pagamento não gera crédito. O split payment (imposto separado na hora do pagamento) pode pesar no caixa quando começar."
+    ],
+    "muda": [
+     "Não, de imediato: é uma análise de banco, não uma regra nova.",
+     "Para o comércio, o texto aponta que o crédito vai depender de o fornecedor ter pago o imposto na etapa anterior.",
+     "Segundo a matéria, o split payment começaria nas vendas entre empresas no 2º semestre de 2027; para vendas ao consumidor, ainda não definido."
+    ],
+    "paraQuem": [
+     "comércio",
+     "varejo",
+     "fornecedores do Simples Nacional",
+     "contadores"
+    ],
+    "quando": "Análise de 15/12/2026. A Reforma começa em 1º/01/2027; o calendário do split payment ainda depende de regulamento.",
+    "fazer": [
+     "Converse com o seu contador sobre como os créditos e o caixa da sua empresa podem mudar em 2027.",
+     "Revise com o contador quais fornecedores geram crédito para você."
+    ]
+   }
+  },
+  {
+   "id": "20261215-mei-ja-pode-se-cadastrar-no-contratabrasil-pelo",
+   "titulo": "MEI já pode se cadastrar no Contrata+Brasil pelo WhatsApp",
+   "data": "2026-12-15",
+   "hora": "12:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81802/mei-ja-pode-se-cadastrar-no-contrata-brasil-pelo-whatsapp/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "Desde 10/12/2026, o MEI pode se cadastrar como fornecedor do governo no Contrata+Brasil pelo WhatsApp oficial do GOV.BR. O cadastro é gratuito.",
+    "explicacao": [
+     "O Contrata+Brasil é a plataforma em que órgãos públicos fazem compras pequenas de microempreendedores. Agora o MEI pode ver as oportunidades e fazer a inscrição conversando com o assistente do GOV.BR no WhatsApp.",
+     "Para só consultar, não precisa de login. Para se cadastrar, pode ser pedido o login da conta GOV.BR. A empresa continua precisando estar no Sicaf (cadastro de fornecedores do governo federal)."
+    ],
+    "muda": [
+     "Sim, para o MEI: fica mais fácil se inscrever como fornecedor do governo, direto pelo celular.",
+     "O envio de propostas de preço continua sendo feito na plataforma Contrata+Brasil.",
+     "Estar inscrito não garante que você será contratado."
+    ],
+    "paraQuem": [
+     "MEI",
+     "contadores"
+    ],
+    "quando": "Disponível desde 10/12/2026.",
+    "fazer": [
+     "Antes de mandar preço, leia na oportunidade o prazo de entrega, a forma de pagamento e os documentos pedidos.",
+     "Confira com o seu contador se a sua atividade combina com a compra e se o Sicaf está em dia."
+    ]
+   }
+  },
+  {
+   "id": "20261215-receita-federal-divulga-documentacao-da-nova-api-do",
+   "titulo": "Receita Federal divulga documentação da nova API do PGDAS-D.",
+   "data": "2026-12-15",
+   "hora": "11:46",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "credito": "Fonte: Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Atualização técnica: a Receita publicou o manual da nova ligação entre sistemas e o PGDAS-D, programa que calcula a guia do Simples Nacional. É voltado a quem faz software.",
+    "explicacao": [
+     "O PGDAS-D é o programa em que a empresa do Simples Nacional declara o faturamento e gera o DAS (a guia mensal). A Receita divulgou a documentação de uma nova API, que é a forma de um sistema conversar direto com o PGDAS-D.",
+     "A mudança acompanha a Reforma Tributária, que traz uma nova forma de classificar as atividades no PGDAS-D. Os materiais de apoio estão no Portal do Simples Nacional e podem ser atualizados."
+    ],
+    "muda": [
+     "Não, de imediato, para o empresário: é um material técnico para empresas de software e contadores.",
+     "Os sistemas que entregam a declaração do Simples precisarão se adaptar à nova API.",
+     "A classificação das atividades no PGDAS-D vai mudar com a Reforma; os detalhes estão nos materiais da Receita."
+    ],
+    "paraQuem": [
+     "Simples Nacional",
+     "contadores",
+     "empresas de software"
+    ],
+    "quando": "Documentação publicada em 15/12/2026. A nova API vale para as declarações de 2027; confira a data exata no Portal do Simples Nacional.",
+    "fazer": [
+     "Pergunte ao seu contador se a declaração do Simples de 2027 muda para a sua atividade.",
+     "Se você usa sistema que entrega o PGDAS-D, confirme com o fornecedor que ele vai se adaptar."
+    ]
+   }
+  },
+  {
+   "id": "20261215-receita-regulamenta-emissao-da-nfse-e-dps-por-prestadores",
+   "titulo": "Receita regulamenta emissão da NFS-e e DPS por prestadores de serviço",
+   "data": "2026-12-15",
+   "hora": "11:30",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81803/receita-regulamenta-emissao-da-nfs-e-e-dps-por-prestadores-de-servico/",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ],
+   "exp": {
+    "resumo": "A Receita Federal e o Comitê Gestor do IBS definiram quando o prestador de serviço deve emitir a NFS-e (nota fiscal de serviço eletrônica) na transição da Reforma. MEI e Simples Nacional devem usar o emissor nacional.",
+    "explicacao": [
+     "Saiu em 14/12/2026 o Ato Conjunto nº 12/2026, da Receita Federal e do Comitê Gestor do IBS (órgão que vai cuidar do novo imposto de estados e municípios). Ele diz em quais casos a NFS-e é obrigatória. Vale para serviços, locação de bens, taxas de condomínio e outros bens que não são mercadoria física.",
+     "Antes de cada nota, o sistema envia a DPS (Declaração de Prestação de Serviços). Ela é só o pedido da nota e não vale sozinha. Para corrigir uma nota, envia-se uma nova DPS, e a nota antiga é cancelada automaticamente."
+    ],
+    "muda": [
+     "Sim, para prestadores de serviço: a emissão da NFS-e passa a seguir um padrão único em todo o país.",
+     "MEI e empresas do Simples Nacional devem emitir pelo emissor nacional da NFS-e, em qualquer município.",
+     "O cancelamento pelo próprio emissor pode ser pedido até o 5º dia do mês seguinte ao da emissão, nas condições do ato.",
+     "Na compra de serviço do exterior, quem declara pode ser o intermediário ou o comprador no Brasil."
+    ],
+    "paraQuem": [
+     "MEI",
+     "Simples Nacional",
+     "prestadores de serviço",
+     "quem aluga imóveis ou bens",
+     "condomínios",
+     "contadores"
+    ],
+    "quando": "O ato vale desde 14/12/2026. As novas regras da Reforma para as notas começam em 2027.",
+    "fazer": [
+     "Confirme com o seu contador quais serviços da sua empresa exigem NFS-e.",
+     "Pergunte ao fornecedor do sistema se ele já emite pela DPS e pelo emissor nacional."
+    ]
+   }
+  },
+  {
    "id": "20261215-nfe-de-venda-nao-pode-mais-citar-uma-nfce-regra-vale-desde",
    "titulo": "NF-e de venda não pode mais citar uma NFC-e: regra vale desde 14/12",
    "data": "2026-12-15",
@@ -1964,6 +2150,47 @@
      "Acompanhar o resultado final do julgamento no STF para confirmar a manutenção imediata dos prazos.",
      "Revisar com o setor de recursos humanos e o contador as escalas de trabalho e o controle de ponto para adequar à carga de 42 horas semanais.",
      "Verificar acordos ou convenções coletivas do seu setor para identificar regras específicas sobre turnos e compensação de jornada."
+    ]
+   }
+  },
+  {
+   "id": "20261215-reforma-tributaria-ato-reune-regras-de-18-documentos",
+   "titulo": "Reforma Tributária: ato reúne regras de 18 documentos fiscais",
+   "data": "2026-12-15",
+   "hora": "09:30",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81800/reforma-tributaria-ato-reune-regras-de-18-documentos-fiscais/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Nota fiscal"
+   ],
+   "exp": {
+    "resumo": "Um único ato reuniu as regras de 18 notas e documentos fiscais eletrônicos para a CBS e o IBS. Os novos prazos de cancelamento só valem a partir de 1º/01/2028.",
+    "explicacao": [
+     "A Receita Federal e o Comitê Gestor do IBS publicaram em 14/12/2026 o Ato Conjunto nº 12/2026. Ele junta num só lugar as regras de 18 documentos fiscais, como NF-e, NFC-e (nota do consumidor), NFS-e e CT-e (nota do transporte). A CBS é o novo imposto federal e o IBS, o novo imposto de estados e municípios.",
+     "O ato explica quando emitir cada documento, quem emite e como fazer cancelamento, devolução e ajustes. Segundo os órgãos, ele não muda alíquotas nem o cálculo dos impostos. Também não obriga a refazer adaptações já feitas."
+    ],
+    "muda": [
+     "Sim, para quem emite nota fiscal: as regras de emissão ficam padronizadas, mas os impostos não mudam por causa deste ato.",
+     "A partir de 2028, os prazos de cancelamento ficam iguais em todo o país. Exemplo: NF-e em até 24 horas e NFC-e em até 30 minutos, se a venda não aconteceu.",
+     "Produtor rural não contribuinte pode continuar dispensado da NF-e até 31/12/2028, se cumprir os requisitos e a venda for dentro do estado.",
+     "A nota consolidada (uma nota juntando várias compras) segue permitida até 31/12/2027 onde o estado já autorizava em 31/10/2026."
+    ],
+    "paraQuem": [
+     "comércio",
+     "indústria",
+     "prestadores de serviço",
+     "transportadoras",
+     "produtor rural",
+     "contadores"
+    ],
+    "quando": "Vale desde 14/12/2026. Os prazos de cancelamento só valem a partir de 1º/01/2028; 2027 é ano de adaptação.",
+    "fazer": [
+     "Confirme com o seu contador quais documentos a sua empresa emite e o que muda.",
+     "Peça ao fornecedor do sistema que confirme a adaptação aos novos prazos de cancelamento até 2028."
     ]
    }
   },
@@ -2422,6 +2649,40 @@
      "Incluir o novo piso de R$ 1.743 no planejamento financeiro e nas provisões trabalhistas para 2027.",
      "Revisar o fluxo de caixa para absorver o aumento das guias do Documento de Arrecadação do Simples Nacional (DAS) do MEI a partir do próximo ano.",
      "Consultar o responsável pela contabilidade para conferir o cronograma de atualização dos sistemas de folha de pagamento."
+    ]
+   }
+  },
+  {
+   "id": "20261214-sebrae-promove-quatro-sessoes-sobre-pequenos-negocios-no",
+   "titulo": "Sebrae promove quatro sessões sobre pequenos negócios no Encontro Nacional de Economia 2026",
+   "data": "2026-12-14",
+   "hora": "09:55",
+   "fonte": "Agência Sebrae",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Sebrae",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/sebrae-promove-quatro-sessoes-sobre-pequenos-negocios-no-encontro-nacional-de-economia-2026/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "O Sebrae apresentou quatro sessões sobre pequenos negócios num encontro de economistas em Foz do Iguaçu (PR), de 15 a 17/12/2026. É um evento; nada muda de imediato.",
+    "explicacao": [
+     "O Sebrae levou pesquisadores ao Encontro Nacional de Economia 2026. Eles falaram de dados sobre pequenos negócios, crédito, vendas para o governo, inovação e resultados dos últimos 20 anos.",
+     "A agenda tratou de MEI, microempresas e empresas de pequeno porte. O encontro terminou com a entrega de um prêmio do Sebrae para estudos sobre pequenos negócios."
+    ],
+    "muda": [
+     "Não, para ninguém: foi um evento de debate e pesquisa, sem regra nova.",
+     "Os estudos apresentados podem servir de base para futuras políticas para pequenos negócios."
+    ],
+    "paraQuem": [
+     "MEI",
+     "microempresas",
+     "empresas de pequeno porte"
+    ],
+    "quando": "O evento aconteceu de 15 a 17/12/2026. Não há prazo para cumprir.",
+    "fazer": [
+     "Nada a fazer agora. Se tiver interesse, procure as pesquisas no site do Sebrae."
     ]
    }
   },
@@ -6078,6 +6339,43 @@
  ],
  "pendentes": [
   {
+   "titulo": "CBS 2027: empresas do mesmo setor podem pagar impostos diferentes",
+   "data": "2026-12-19",
+   "hora": "09:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
+   "data": "2026-12-19",
+   "hora": "08:58",
+   "fonte": "Conselho Federal de Contabilidade",
+   "tipo": "oficial",
+   "link": "https://cfc.org.br/noticias/cfc-publica-novas-orientacoes-tecnicas-relacionadas-com-a-reforma-tributaria/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Pix será taxado? Entenda o boato e o que muda com a reforma tributária",
+   "data": "2026-12-19",
+   "hora": "08:12",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "link": "https://www.metropoles.com/brasil/pix-sera-taxado-entenda-o-boato-e-o-que-muda-com-a-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Pix e pagamentos"
+   ]
+  },
+  {
    "titulo": "Procon-SC notifica empresas após cancelamento de show de Shakira",
    "data": "2026-12-18",
    "hora": "16:42",
@@ -6788,55 +7086,6 @@
    ]
   },
   {
-   "titulo": "CNI pede adiamento da escala 5×2 para evitar alta de preços no Natal",
-   "data": "2026-12-15",
-   "hora": "14:37",
-   "fonte": "CNN Brasil",
-   "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cni-pede-adiamento-da-escala-5x2-para-evitar-alta-de-precos-no-natal/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Reforma tributária pode elevar custos e pressionar caixa do varejo, aponta JPMorgan",
-   "data": "2026-12-15",
-   "hora": "13:11",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/mercados/reforma-tributaria-pode-elevar-custos-e-pressionar-caixa-do-varejo-aponta-jpmorgan/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "MEI já pode se cadastrar no Contrata+Brasil pelo WhatsApp",
-   "data": "2026-12-15",
-   "hora": "12:00",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81802/mei-ja-pode-se-cadastrar-no-contrata-brasil-pelo-whatsapp/",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples"
-   ]
-  },
-  {
-   "titulo": "Receita Federal divulga documentação da nova API do PGDAS-D.",
-   "data": "2026-12-15",
-   "hora": "11:46",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
    "titulo": "CNI prevê enfraquecimento da indústria da transformação pelo 3º ano seguido",
    "data": "2026-12-15",
    "hora": "11:46",
@@ -6846,18 +7095,6 @@
    "editoria": "Escala 6x1",
    "tags": [
     "Escala 6x1"
-   ]
-  },
-  {
-   "titulo": "Receita regulamenta emissão da NFS-e e DPS por prestadores de serviço",
-   "data": "2026-12-15",
-   "hora": "11:30",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81803/receita-regulamenta-emissao-da-nfs-e-e-dps-por-prestadores-de-servico/",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
    ]
   },
   {
@@ -6871,19 +7108,6 @@
    "tags": [
     "Reforma Tributária",
     "Escala 6x1"
-   ]
-  },
-  {
-   "titulo": "Reforma Tributária: ato reúne regras de 18 documentos fiscais",
-   "data": "2026-12-15",
-   "hora": "09:30",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81800/reforma-tributaria-ato-reune-regras-de-18-documentos-fiscais/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária",
-    "Nota fiscal"
    ]
   },
   {
@@ -6986,18 +7210,6 @@
    ]
   },
   {
-   "titulo": "Sebrae promove quatro sessões sobre pequenos negócios no Encontro Nacional de Economia 2026",
-   "data": "2026-12-14",
-   "hora": "09:55",
-   "fonte": "Agência Sebrae",
-   "tipo": "oficial",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/sebrae-promove-quatro-sessoes-sobre-pequenos-negocios-no-encontro-nacional-de-economia-2026/",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples"
-   ]
-  },
-  {
    "titulo": "EFD ICMS/IPI: versão 3.2.5 atualiza regras de escrituração",
    "data": "2026-12-14",
    "hora": "09:45",
@@ -7070,6 +7282,7 @@
   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fux-homologa-acordo-entre-uniao-e-gdf-para-socorrer-o-brb/"
  ],
  "apelidos": {
+  "20261214-reforma-tributaria-receita-federal-e-comite-gestor-do-ibs": "20261215-reforma-tributaria-ato-reune-regras-de-18-documentos",
   "20261218-por-7-a-3-stf-mantem-inicio-da-reforma-tributaria-em-1-de": "20261219-stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de",
   "20261217-receita-federal-amplia-lista-de-beneficios-tributarios-da": "20261218-receita-federal-amplia-lista-de-beneficios-tributarios-da",
   "20261218-stf-forma-maioria-para-manter-inicio-da-reforma-tributaria": "20261219-stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de",
@@ -7092,14 +7305,6 @@
   "20261209-audio-reforma-tributaria-vai-ao-plenario-cbs-de-105-a": "20261209-reforma-tributaria-senado-aprova-cbs-de-105-para"
  },
  "arquivo": {
-  "20261214-reforma-tributaria-receita-federal-e-comite-gestor-do-ibs": {
-   "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
-   "data": "2026-12-14",
-   "hora": "08:34",
-   "fonte": "Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
-   "editoria": "Reforma Tributária"
-  },
   "20261212-como-pagar-prestadores-pj-nota-fiscal-impostos-e": {
    "titulo": "Como pagar prestadores PJ: nota fiscal, impostos e prazos",
    "data": "2026-12-12",
