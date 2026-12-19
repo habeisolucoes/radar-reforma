@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T09:58:21.148Z",
+ "atualizado": "2026-12-19T10:51:06.353Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,16 +84,21 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 30
+   "n": 32
   },
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 7
+   "n": 8
   },
   {
    "tema": "Simples Nacional",
    "q": "Simples",
+   "n": 3
+  },
+  {
+   "tema": "MEI",
+   "q": "MEI",
    "n": 3
   },
   {
@@ -105,11 +110,6 @@
    "tema": "Produtor rural",
    "q": "produtor",
    "n": 3
-  },
-  {
-   "tema": "MEI",
-   "q": "MEI",
-   "n": 2
   }
  ],
  "fontes": {
@@ -142,12 +142,88 @@
   "g1 Economia": "ok: 2 (reforma) / 11 (linha do tempo) de 100",
   "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
-  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "Metrópoles": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 3 redigidas, 0 descartadas (não são de empresa), 7 com erro, de 10 | Poder360: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Agência Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Ministério da Fazenda: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Redação (IA)": "[Gemini] ok: 8 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Agência Senado: texto da fonte curto demais | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 151,
+ "total": 159,
  "itens": [
+  {
+   "id": "20261219-stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de",
+   "titulo": "STF mantém início da reforma tributária para janeiro de 2027",
+   "data": "2026-12-19",
+   "hora": "07:01",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/brasil/stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de-2027",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Segundo o Metrópoles, o Supremo Tribunal Federal (STF) decidiu manter a data de início da reforma tributária. O plenário rejeitou solicitações de entidades empresariais que pediam o adiamento das mudanças. Com isso, a cobrança dos novos tributos segue confirmada para começar em 1º de janeiro de 2027.",
+    "explicacao": [
+     "O julgamento ocorreu em sessão virtual extraordinária e terminou com o placar de 7 votos a 3 a favor da manutenção dos prazos originais. A maioria dos ministros acompanhou o posicionamento do relator, ministro Dias Toffoli, que já havia recusado pedidos anteriores para postergar o cronograma.",
+     "A contestação havia sido apresentada por confederações nacionais que representam os setores de comércio e turismo (CNC), agricultura e pecuária (CNA), transportes (CNT) e serviços (CNS) por meio de Ações Diretas de Inconstitucionalidade (ADIs). As entidades buscavam estender o prazo de preparação antes da entrada em vigor das novas regras.",
+     "Com a rejeição dos pedidos pela Suprema Corte, a implementação da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) não sofrerá atrasos no Judiciário e continuará com o calendário previsto pela legislação."
+    ],
+    "muda": [
+     "Cronograma mantido: a cobrança da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) segue oficialmente agendada para 1º de janeiro de 2027.",
+     "Pedidos de adiamento rejeitados: as solicitações de entidades do agro, comércio, transporte e serviços para prorrogar o prazo de transição não foram aceitas pelo tribunal.",
+     "Planejamento das empresas: os negócios devem manter seus cronogramas de adaptação para os novos tributos sem esperar por prorrogações judiciais."
+    ],
+    "paraQuem": [
+     "Empresas do setor de comércio, bens, serviços e turismo",
+     "Empresas e produtores do setor de agricultura e pecuária",
+     "Empresas de transporte e logística",
+     "Empresas em geral sujeitas ao futuro recolhimento da CBS e do IBS"
+    ],
+    "quando": "Cobrança dos novos tributos confirmada para 1º de janeiro de 2027; julgamento concluído em 18 de dezembro de 2026",
+    "fazer": [
+     "Acompanhar o planejamento de adequação fiscal e tecnológica da empresa sem contar com adiamentos judiciais do cronograma.",
+     "Consultar o contador ou a assessoria tributária para alinhar as etapas de transição para a CBS e o IBS previstas para 2027."
+    ]
+   }
+  },
+  {
+   "id": "20261219-reforma-tributaria-e-importante-mas-e-preciso-mais-prazo",
+   "titulo": "Reforma tributária é importante, mas é preciso mais prazo, diz CNI",
+   "data": "2026-12-19",
+   "hora": "06:10",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "credito": "Fonte: Poder360",
+   "link": "https://www.poder360.com.br/poder-economia/reforma-tributaria-e-importante-mas-e-preciso-mais-prazo-diz-cni/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "De acordo com o portal Poder360, a Confederação Nacional da Indústria (CNI) defendeu adiar o início da reforma tributária em até seis meses para suavizar a adaptação das empresas. O posicionamento ocorre logo após o Supremo Tribunal Federal validar o fim da jornada 6x1 e determinar a adoção imediata da escala 5x2.",
+    "explicacao": [
+     "Segundo a entidade, a sobreposição de mudanças estruturais traz incertezas e eleva despesas para o setor produtivo. Além das adaptações previstas no sistema de impostos, as empresas precisam reorganizar quadros operacionais devido ao início obrigatório da jornada de trabalho 5x2.",
+     "O presidente da CNI, Ricardo Alban, informou que a confederação desistiu de contestar a nova escala de trabalho na Justiça após a decisão da corte. A entidade agora pretende dialogar com o Congresso Nacional para tentar regulamentar por lei pontos como turnos, cálculo de horas extras e compensações.",
+     "A reforma tributária está programada para entrar em vigor efetivamente em 1º de janeiro de 2027, com fase preliminar em 2026 e transição completa até 2033. O setor industrial argumenta que uma prorrogação de quatro a seis meses evitaria turbulências econômicas no período de implementação."
+    ],
+    "muda": [
+     "Escala de trabalho: a jornada 5x2 começou a valer por ordem judicial, exigindo revisão imediata de turnos, folgas e cálculo de remuneração nas empresas.",
+     "Custos com pessoal: a nova divisão de jornada pode gerar pressão sobre horas extras e repouso semanal remunerado, com reflexo direto nos custos de produtos e serviços.",
+     "Cronograma tributário: por enquanto, o calendário da reforma permanece mantido para 2027, apesar do pedido de prazo adicional feito pela indústria."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes com funcionários em regime de escala",
+     "Indústrias, comércios e prestadores de serviços",
+     "Empregadores que utilizavam a escala 6x1"
+    ],
+    "quando": "Escala 5x2 começou a valer em 16 de dezembro de 2026; reforma tributária tem vigência efetiva prevista para 1º de janeiro de 2027 e transição até 2033.",
+    "fazer": [
+     "Adequar as escalas dos empregados ao formato 5x2 com o apoio do setor de departamento pessoal ou contabilidade.",
+     "Revisar o impacto da nova jornada nos custos da folha de pagamento e nos contratos coletivos de trabalho.",
+     "Acompanhar o cronograma oficial de implantação da reforma tributária para preparar os sistemas internos a tempo."
+    ]
+   }
+  },
   {
    "id": "20261218-bahia-encerra-prazo-para-negociar-dividas-com-ate-95-de",
    "titulo": "Bahia encerra prazo para negociar dívidas com até 95% de desconto",
@@ -183,6 +259,82 @@
      "Acessar os portais eletrônicos da Sefaz-BA ou da PGE-BA com o CNPJ para simular as condições e gerar o Documento de Arrecadação Estadual (DAE).",
      "Pagar o documento único ou a primeira parcela imediatamente até o vencimento para garantir a validação do acordo.",
      "Consultar o profissional de contabilidade para verificar a viabilidade de cancelar parcelamentos antigos e incluir os débitos pendentes nas condições do edital."
+    ]
+   }
+  },
+  {
+   "id": "20261218-cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e",
+   "titulo": "Cartilha da Receita Federal tira dúvidas sobre a CBS e desmonta boatos sobre a Reforma Tributária",
+   "data": "2026-12-18",
+   "hora": "",
+   "fonte": "Ministério da Fazenda",
+   "tipo": "oficial",
+   "credito": "Fonte: Ministério da Fazenda",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "A Receita Federal publicou um guia explicativo sobre as regras da Contribuição Social sobre Bens e Serviços (CBS), imposto que substituirá o PIS e a Cofins. O material esclarece o funcionamento da cobrança para as empresas e combate informações falsas sobre as novas alíquotas. As mudanças tributárias começam a valer oficialmente a partir do dia 1º de janeiro de 2027.",
+    "explicacao": [
+     "A nova publicação detalha como funcionará a transição tributária para os negócios a partir de 2027. Na data de início, os tributos federais PIS e Cofins deixam de existir, enquanto a alíquota-padrão da CBS será de 10,4% nos dois primeiros anos. O percentual foi definido para compensar a introdução do Imposto sobre Bens e Serviços (IBS), tributo estadual e municipal fixado em 0,1% para 2027 e 2028.",
+     "O documento oficial também combate informações incorretas que circulam no mercado. O órgão tributário esclareceu que a reforma não cria taxação sobre transferências via Pix nem sobre pagamentos de salários, pois a incidência ocorre apenas sobre operações com produtos e serviços.",
+     "Para quem atua por conta própria e pequenos negócios, as regras trazem definições específicas. O Microempreendedor Individual (MEI) continua quitando sua quantia fixa habitual pelo Documento de Arrecadação do Simples Nacional (DAS), e os negócios enquadrados no Simples Nacional seguem no modelo atual, dispondo da opção de recolher CBS e IBS de forma separada da guia única."
+    ],
+    "muda": [
+     "Alimentos da Cesta Básica Nacional: produtos como arroz e feijão contam com alíquota zero de CBS e IBS.",
+     "Serviços de saúde e educação: recebem desconto de 60% sobre a alíquota regular.",
+     "Medicamentos fora da alíquota zero: têm redução de 60% na cobrança.",
+     "Produtos antes sujeitos a IPI: terão o Imposto sobre Produtos Industrializados zerado para quase todas as categorias a partir de 2027.",
+     "Empresas do Simples Nacional: permanecem com a tributação habitual, mas ganham a possibilidade de recolher a CBS e o IBS fora do DAS."
+    ],
+    "paraQuem": [
+     "Empresas do Simples Nacional",
+     "Microempreendedores Individuais (MEI) e nanoempreendedores",
+     "Setores de comércio de alimentos, saúde, educação e medicamentos",
+     "Indústrias e empresas antes sujeitas ao IPI, PIS e Cofins"
+    ],
+    "quando": "A nova sistemática entra em vigor em 1º de janeiro de 2027.",
+    "fazer": [
+     "Converse com a sua contabilidade para verificar se os itens comercializados pelo negócio terão alíquota zero ou desconto de 60%.",
+     "Avalie com o contador se valerá a pena manter o recolhimento total no Simples Nacional ou apurar a CBS e o IBS fora da guia unificada a partir de 2027."
+    ]
+   }
+  },
+  {
+   "id": "20261218-receita-federal-amplia-lista-de-beneficios-tributarios-da",
+   "titulo": "Receita Federal amplia lista de benefícios tributários da Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária (Dirbi)",
+   "data": "2026-12-18",
+   "hora": "",
+   "fonte": "Ministério da Fazenda",
+   "tipo": "oficial",
+   "credito": "Fonte: Ministério da Fazenda",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-declaracao-de-incentivos-renuncias-beneficios-e-imunidades-de-natureza-tributaria-dirbi-1",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ],
+   "exp": {
+    "resumo": "A Receita Federal publicou a Instrução Normativa RFB nº 2.353, que amplia a lista de incentivos fiscais que devem ser declarados na Dirbi (Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária). A atualização adiciona 38 novos itens e inclui a Contribuição sobre Bens e Serviços (CBS). As novas regras passam a ser obrigatórias a partir do período de apuração de janeiro de 2027.",
+    "explicacao": [
+     "A Receita Federal informou que a revisão da declaração faz parte da preparação para a implementação da Reforma Tributária do Consumo. O novo texto substitui a relação anterior e aumenta de 173 para 211 a quantidade de benefícios sob acompanhamento do Fisco.",
+     "Entre as novidades, a Contribuição sobre Bens e Serviços (CBS) passa a integrar o rol de tributos reportados na Dirbi, conforme os benefícios específicos de cada caso. Também foram promovidos ajustes nas informações sobre a Contribuição para o PIS/Pasep e a Cofins, inclusive em transações de importação, além de fixados os períodos de início e término da obrigação para cada incentivo.",
+     "De acordo com o órgão, as mudanças buscam dar previsibilidade às empresas durante a transição do sistema tributário, além de dar mais transparência às renúncias de receitas federais e subsidiar a avaliação de políticas públicas."
+    ],
+    "muda": [
+     "Adição de 38 novos itens na lista da Dirbi, elevando o rol para 211 incentivos monitorados.",
+     "Inclusão da CBS entre os tributos que exigem detalhamento de benefícios fiscais.",
+     "Readequação das informações exigidas para PIS/Pasep e Cofins, abrangendo também operações de importação."
+    ],
+    "paraQuem": [
+     "Empresas que utilizam benefícios, incentivos ou desonerações tributárias federais listadas pela Receita Federal",
+     "Contribuintes sujeitos ao recolhimento e benefícios de PIS/Pasep, Cofins e da futura CBS"
+    ],
+    "quando": "Obrigatório para os novos itens a partir da apuração de janeiro de 2027, com entrega até 20 de março de 2027.",
+    "fazer": [
+     "Consultar o novo Anexo Único da Instrução Normativa RFB nº 2.353 para checar se os benefícios utilizados pelo negócio foram adicionados ou alterados.",
+     "Alinhar com a contabilidade o calendário e a organização das informações fiscais para cumprir a entrega no início de 2027."
     ]
    }
   },
@@ -1575,6 +1727,157 @@
      "Mapear a escala atual de trabalho para estimar a quantidade de vagas extras necessárias para manter o ritmo produtivo.",
      "Calcular o impacto financeiro de novas admissões nos custos da próxima safra ou ciclo de criação.",
      "Consultar o contador ou assessoria jurídica sobre modelos de turnos e acordos coletivos aplicáveis à sua atividade."
+    ]
+   }
+  },
+  {
+   "id": "20261215-a-um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala",
+   "titulo": "A um dia da mudança, mais da metade de acordos prevê escala 5x2",
+   "data": "2026-12-15",
+   "hora": "18:38",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala-5x2",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "A Agência Brasil informou que mais da metade dos acordos coletivos vigentes no país já está adequada à nova jornada 5x2, segundo dados do Ministério do Trabalho e Emprego (MTE). A mudança entra em vigor nesta quarta-feira, 16 de dezembro de 2026, reduzindo o limite semanal de trabalho para 42 horas.",
+    "explicacao": [
+     "De acordo com levantamento do MTE obtido pela Agência Brasil, 53,24% dos instrumentos coletivos registrados já cumprem as exigências da Emenda Constitucional 141/2026. O número inclui tanto convenções que já adotavam expedientes menores quanto acertos fechados nas últimas semanas para atender à nova determinação.",
+     "A nova regra encerra a jornada 6x1 e fixa o formato de cinco dias de trabalho para dois dias de descanso semanal, de preferência aos domingos. A implementação acontece sem redução de remuneração aos funcionários e prevê uma segunda etapa para dezembro de 2027, quando a carga máxima será reduzida para 40 horas por semana.",
+     "O empregador que aplicar diretamente o formato 5x2 dentro do teto permitido não é obrigado a formalizar novo acordo coletivo. A negociação com sindicatos continua exigida apenas para quem adotar escalas diferentes ou regimes específicos, como o modelo 12x36 e atividades autorizadas a funcionar em feriados e domingos."
+    ],
+    "muda": [
+     "Escala semanal: o modelo 6x1 é extinto, dando lugar a cinco dias trabalhados e dois de descanso.",
+     "Carga horária: o limite máximo cai imediatamente de 44 para 42 horas semanais, sem corte salarial.",
+     "Perda de validade: previsões em acordos coletivos que mantinham a escala 6x1 perdem efeito se contrariarem a emenda.",
+     "Próximo corte: a jornada máxima semanal terá nova redução para 40 horas em dezembro de 2027."
+    ],
+    "paraQuem": [
+     "Empresas de comércio, serviços e indústria que utilizam colaboradores com carteira assinada",
+     "Negócios que operavam na rotina de seis dias de atividade por um de descanso",
+     "Empregadores com regimes de trabalho aos domingos, feriados ou em turnos especiais"
+    ],
+    "quando": "16 de dezembro de 2026 (início da escala 5x2 e limite de 42 horas) e dezembro de 2027 (redução para 40 horas semanais)",
+    "fazer": [
+     "Reorganizar as escalas internas da equipe para cumprir o teto de 42 horas semanais e as duas folgas, mantendo os salários atuais.",
+     "Verificar se o negócio precisa de instrumentos coletivos específicos caso utilize formatos diferenciados, como 12x36.",
+     "Consultar o contador ou setor de recursos humanos para atualizar o registro de ponto e conferir a convenção da categoria."
+    ]
+   }
+  },
+  {
+   "id": "20261215-guia-pratico-da-escala-52-o-que-muda-a-partir-de",
+   "titulo": "Guia prático da escala 5×2: o que muda a partir de amanhã",
+   "data": "2026-12-15",
+   "hora": "17:59",
+   "fonte": "Agência Sebrae",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Sebrae",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/guia-pratico-da-escala-5x2-o-que-muda-a-partir-de-amanha/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "A maioria dos ministros do Supremo Tribunal Federal (STF) decidiu manter o início da jornada na escala 5×2 a partir de 16 de dezembro. A decisão confirma as diretrizes definidas pelo Congresso Nacional em Emenda Constitucional promulgada em outubro. A determinação assegura dois dias de repouso semanal para cada cinco dias de trabalho.",
+    "explicacao": [
+     "A Agência Sebrae informou que a decisão judicial preservou o calendário de transição da escala de trabalho, exigindo reorganização operacional imediata dos pequenos negócios. Pelo novo modelo, as horas contratadas devem ser divididas em cinco dias úteis, sendo expressamente proibido reduzir o salário-base dos colaboradores.",
+     "Para os estabelecimentos que precisam manter o atendimento durante seis dias na semana, a alternativa jurídica é a adoção de escalas de revezamento. A legislação não impõe que as duas folgas ocorram no sábado e no domingo, permitindo dias alternados ou consecutivos, contanto que o comércio assegure o descanso dominical ao menos uma vez a cada três semanas.",
+     "O expediente regular continua vinculado ao limite geral da Consolidação das Leis do Trabalho (CLT), com no máximo oito horas diárias normais e teto de duas horas extras, além do intervalo mínimo de uma hora para refeição em turnos que superem seis horas diárias."
+    ],
+    "muda": [
+     "Estrutura de jornada: colaboradores passam a cumprir cinco dias de atividade por dois dias de descanso remunerado, mantendo a remuneração integral.",
+     "Flexibilidade de descanso: as folgas semanais podem ser alternadas ao longo da semana, sem necessidade de serem consecutivas ou aos finais de semana.",
+     "Necessidade de escala: empresas que operam de segunda a sábado precisam implantar revezamento interno para cobrir os turnos sem exceder os limites legais."
+    ],
+    "paraQuem": [
+     "Empresas e empregadores de comércio, serviços, alimentação e oficinas com funcionários sob o regime da CLT"
+    ],
+    "quando": "Válido a partir de 16 de dezembro de 2026, com decisão judicial confirmada em 15 de dezembro de 2026.",
+    "fazer": [
+     "Consultar a convenção coletiva da categoria junto ao sindicato patronal ou ao contador para verificar regras específicas de compensação.",
+     "Montar a escala de revezamento com aviso prévio aos empregados e registrar as alterações em termo aditivo contratual.",
+     "Controlar os registros de horários da equipe para comprovar o cumprimento dos intervalos e evitar que alguém trabalhe mais de seis dias seguidos."
+    ]
+   }
+  },
+  {
+   "id": "20261215-nao-caia-em-golpe-pix-mei-de-ate-r-5-mil-ainda-nao-esta",
+   "titulo": "Não caia em golpe! Pix MEI de até R$ 5 mil ainda não está liberado",
+   "data": "2026-12-15",
+   "hora": "17:02",
+   "fonte": "Agência Sebrae",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Sebrae",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/nao-caia-em-golpe-pix-mei-de-ate-r-5-mil-ainda-nao-esta-liberado/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples",
+    "Pix e pagamentos"
+   ],
+   "exp": {
+    "resumo": "A Agência Sebrae alertou que são falsas as mensagens sobre a liberação imediata do Pix MEI, auxílio financeiro de até R$ 5 mil voltado a microempreendedores. A iniciativa faz parte de um programa federal que ainda está em fase de estruturação e terá início apenas em 2027. No momento, não há nenhum sistema de cadastro ou inscrição aberto.",
+    "explicacao": [
+     "Golpistas têm disseminado páginas fraudulentas na internet para capturar informações pessoais e financeiras de empresários sob a promessa de repasse imediato do dinheiro. Diante disso, o Sebrae reforçou o posicionamento do Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte (MEMP), confirmando que qualquer cobrança de taxa ou pedido de dados para cadastro é fraude.",
+     "O Pix MEI é uma das ações do programa federal Prospera MEI, anunciado em outubro. O plano prevê repassar até R$ 5 mil sem necessidade de devolução, sem cobrança de juros e sem configuração de empréstimo. O objetivo divulgado é alcançar cerca de 1 milhão de microempreendedores individuais no período de 2027 a 2030, totalizando R$ 5 bilhões em recursos públicos.",
+     "Quando estiver operacional, o montante precisará ser aplicado em melhorias na produtividade do negócio, como compra de ferramentas de trabalho, maquinários e adequações em veículos de entrega. As normas definitivas e os canais de solicitação ainda serão formalizados e divulgados pelas autoridades."
+    ],
+    "muda": [
+     "Nenhum cadastro ativo: qualquer página ou mensagem cobrando taxas ou pedindo dados para liberar o benefício agora é tentativa de golpe.",
+     "Formato a fundo perdido: quando entrar em vigor, o auxílio não exigirá devolução nem pagamento de juros.",
+     "Uso exclusivo na empresa: o recurso deverá ser comprovadamente investido na estrutura, ferramentas ou modernização da atividade produtiva."
+    ],
+    "paraQuem": [
+     "Microempreendedores Individuais (MEI)"
+    ],
+    "quando": "Início previsto para 2027, com execuções planejadas até 2030",
+    "fazer": [
+     "Não clicar em links suspeitos nem fornecer dados bancários ou pessoais sob promessa de liberação do auxílio.",
+     "Recusar cobranças de taxas ou depósitos prévios, pois o governo federal não cobra para conceder benefícios.",
+     "Buscar informações somente em canais oficiais, como o portal do Ministério do Empreendedorismo e os canais de atendimento do Sebrae."
+    ]
+   }
+  },
+  {
+   "id": "20261215-maioria-do-stf-mantem-para-amanha-inicio-da-escala",
+   "titulo": "Maioria do STF mantém para amanhã início da escala 5x2",
+   "data": "2026-12-15",
+   "hora": "16:47",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/maioria-do-stf-mantem-para-amanha-inicio-da-escala-5x2",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "A maioria dos ministros do Supremo Tribunal Federal (STF) decidiu manter a entrada em vigor da nova escala de trabalho 5x2 para a quarta-feira, 16 de dezembro. A decisão rejeitou pedidos de confederações empresariais que queriam adiar o início das novas regras. A Agência Brasil informou que o julgamento também trouxe medidas de flexibilização para a fase de transição.",
+    "explicacao": [
+     "A Agência Brasil informou que o STF formou maioria seguindo o voto do relator, ministro Flávio Dino, no plenário virtual. Entidades como a Confederação Nacional da Indústria (CNI) e a Confederação Nacional do Comércio (CNC) alegavam que o prazo da Emenda Constitucional 141/2026 era curto para fechar acordos coletivos, mas o tribunal entendeu que a mudança não deve ser adiada.",
+     "Para viabilizar a transição de um ano estabelecida pelo Congresso Nacional, na qual a carga horária será de 42 horas semanais antes de chegar a 40 horas, a decisão permitiu que os empregadores dividam o tempo adicional nos cinco dias de atividade. Com isso, os funcionários podem trabalhar até 8 horas e 24 minutos por dia sem a incidência de horas extras.",
+     "O tribunal também encurtou pela metade, de um ano para seis meses, o período de readequação do equilíbrio financeiro em contratos de prestadores de serviços com o Poder Público. Por fim, o relator defendeu que o Congresso aprove futuramente normas diferenciadas voltadas a micro e pequenas empresas, como pequenos comércios, restaurantes e oficinas."
+    ],
+    "muda": [
+     "Escala semanal: o regime de trabalho deve prever cinco dias de atividade e dois de descanso, sem adiamento do início da regra.",
+     "Jornada diária na transição: as empresas podem aplicar jornadas de até 8 horas e 24 minutos por dia, durante a transição de 42 horas semanais, sem pagar hora extra.",
+     "Contratos públicos: cai de um ano para seis meses o prazo para reequilibrar financeiramente os contratos de empresas privadas com órgãos públicos."
+    ],
+    "paraQuem": [
+     "Empresas de comércio, serviços e indústria que utilizam jornadas com seis dias de trabalho na semana",
+     "Empresas privadas que prestam serviços por meio de contratos com a administração pública",
+     "Empregadores em geral com funcionários contratados pelo regime da CLT"
+    ],
+    "quando": "Início da escala 5x2 em 16 de dezembro de 2026; prazo final de votação virtual no STF às 23h59 de 15 de dezembro de 2026; transição da jornada de 42 horas com duração de um ano; renegociação de contratos públicos em até seis meses.",
+    "fazer": [
+     "Reorganizar com urgência as escalas de trabalho e folga dos funcionários para cumprir o limite de cinco dias trabalhados na semana.",
+     "Ajustar os registros e sistemas de ponto para a jornada máxima de até 8 horas e 24 minutos diários na fase de transição de 42 horas.",
+     "Consultar o contador ou assessoria jurídica para orientações sobre convenções coletivas e pedidos de reequilíbrio em contratos públicos."
     ]
    }
   },
@@ -5775,30 +6078,6 @@
  ],
  "pendentes": [
   {
-   "titulo": "Reforma tributária é importante, mas é preciso mais prazo, diz CNI",
-   "data": "2026-12-19",
-   "hora": "06:10",
-   "fonte": "Poder360",
-   "tipo": "portal",
-   "link": "https://www.poder360.com.br/poder-economia/reforma-tributaria-e-importante-mas-e-preciso-mais-prazo-diz-cni/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "STF mantém início da reforma tributária em janeiro de 2027",
-   "data": "2026-12-18",
-   "hora": "18:42",
-   "fonte": "Agência Brasil",
-   "tipo": "oficial",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
    "titulo": "Procon-SC notifica empresas após cancelamento de show de Shakira",
    "data": "2026-12-18",
    "hora": "16:42",
@@ -5856,30 +6135,6 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Cartilha da Receita Federal tira dúvidas sobre a CBS e desmonta boatos sobre a Reforma Tributária",
-   "data": "2026-12-18",
-   "hora": "",
-   "fonte": "Ministério da Fazenda",
-   "tipo": "oficial",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Receita Federal amplia lista de benefícios tributários da Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária (Dirbi)",
-   "data": "2026-12-18",
-   "hora": "",
-   "fonte": "Ministério da Fazenda",
-   "tipo": "oficial",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-declaracao-de-incentivos-renuncias-beneficios-e-imunidades-de-natureza-tributaria-dirbi-1",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
    ]
   },
   {
@@ -6496,18 +6751,6 @@
    ]
   },
   {
-   "titulo": "A um dia da mudança, mais da metade de acordos prevê escala 5x2",
-   "data": "2026-12-15",
-   "hora": "18:38",
-   "fonte": "Agência Brasil",
-   "tipo": "oficial",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala-5x2",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1"
-   ]
-  },
-  {
    "titulo": "Itaú BBA rebaixa Natura (NATU3) para venda e corta preço-alvo em 62%; ação cai",
    "data": "2026-12-15",
    "hora": "18:21",
@@ -6517,19 +6760,6 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Guia prático da escala 5×2: o que muda a partir de amanhã",
-   "data": "2026-12-15",
-   "hora": "17:59",
-   "fonte": "Agência Sebrae",
-   "tipo": "oficial",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/guia-pratico-da-escala-5x2-o-que-muda-a-partir-de-amanha/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
    ]
   },
   {
@@ -6555,31 +6785,6 @@
    "editoria": "MEI e Simples",
    "tags": [
     "MEI e Simples"
-   ]
-  },
-  {
-   "titulo": "Não caia em golpe! Pix MEI de até R$ 5 mil ainda não está liberado",
-   "data": "2026-12-15",
-   "hora": "17:02",
-   "fonte": "Agência Sebrae",
-   "tipo": "oficial",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/nao-caia-em-golpe-pix-mei-de-ate-r-5-mil-ainda-nao-esta-liberado/",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples",
-    "Pix e pagamentos"
-   ]
-  },
-  {
-   "titulo": "Maioria do STF mantém para amanhã início da escala 5x2",
-   "data": "2026-12-15",
-   "hora": "16:47",
-   "fonte": "Agência Brasil",
-   "tipo": "oficial",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/maioria-do-stf-mantem-para-amanha-inicio-da-escala-5x2",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1"
    ]
   },
   {
@@ -6865,7 +7070,9 @@
   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fux-homologa-acordo-entre-uniao-e-gdf-para-socorrer-o-brb/"
  ],
  "apelidos": {
-  "20261218-stf-forma-maioria-para-manter-inicio-da-reforma-tributaria": "20261218-por-7-a-3-stf-mantem-inicio-da-reforma-tributaria-em-1-de",
+  "20261218-por-7-a-3-stf-mantem-inicio-da-reforma-tributaria-em-1-de": "20261219-stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de",
+  "20261217-receita-federal-amplia-lista-de-beneficios-tributarios-da": "20261218-receita-federal-amplia-lista-de-beneficios-tributarios-da",
+  "20261218-stf-forma-maioria-para-manter-inicio-da-reforma-tributaria": "20261219-stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de",
   "20261206-cooperativas-ganham-prazo-ate": "20261204-cooperativas-ganham-prazo-ate",
   "20261202-regulamento-da-cbs-e-do-ibs-e": "20261206-regulamento-da-cbs-e-do-ibs-e",
   "20261216-toffoli-nega-pedido-para-adiar-nova-etapa-da-reforma": "20261216-toffoli-nega-liminar-para-adiar-implementacao-de-reforma",
@@ -6885,22 +7092,6 @@
   "20261209-audio-reforma-tributaria-vai-ao-plenario-cbs-de-105-a": "20261209-reforma-tributaria-senado-aprova-cbs-de-105-para"
  },
  "arquivo": {
-  "20261218-por-7-a-3-stf-mantem-inicio-da-reforma-tributaria-em-1-de": {
-   "titulo": "Por 7 a 3, STF mantém início da reforma tributária em 1º de janeiro",
-   "data": "2026-12-18",
-   "hora": "17:42",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/politica/por-7-a-3-stf-mantem-inicio-da-reforma-tributaria-em-1o-de-janeiro/",
-   "editoria": "Reforma Tributária"
-  },
-  "20261217-receita-federal-amplia-lista-de-beneficios-tributarios-da": {
-   "titulo": "Receita Federal amplia lista de benefícios tributários da Dirbi",
-   "data": "2026-12-17",
-   "hora": "18:37",
-   "fonte": "Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi",
-   "editoria": "Reforma Tributária"
-  },
   "20261214-reforma-tributaria-receita-federal-e-comite-gestor-do-ibs": {
    "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
    "data": "2026-12-14",

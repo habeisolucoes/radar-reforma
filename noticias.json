@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T09:58:21.163Z",
+ "atualizado": "2026-12-19T10:51:06.365Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -41,12 +41,51 @@
   "g1 Economia": "ok: 2 (reforma) / 11 (linha do tempo) de 100",
   "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
-  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "Metrópoles": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 3 redigidas, 0 descartadas (não são de empresa), 7 com erro, de 10 | Poder360: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Agência Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Ministério da Fazenda: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Redação (IA)": "[Gemini] ok: 8 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Agência Senado: texto da fonte curto demais | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 55,
+ "total": 58,
  "itens": [
+  {
+   "titulo": "Reforma tributária é importante, mas é preciso mais prazo, diz CNI",
+   "data": "2026-12-19",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "credito": "Fonte: Poder360",
+   "link": "https://www.poder360.com.br/poder-economia/reforma-tributaria-e-importante-mas-e-preciso-mais-prazo-diz-cni/",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "De acordo com o portal Poder360, a Confederação Nacional da Indústria (CNI) defendeu adiar o início da reforma tributária em até seis meses para suavizar a adaptação das empresas. O posicionamento ocorre logo após o Supremo Tribunal Federal validar o fim da jornada 6x1 e determinar a adoção imediata da escala 5x2.",
+   "destaque": false
+  },
+  {
+   "titulo": "STF mantém início da reforma tributária para janeiro de 2027",
+   "data": "2026-12-19",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/brasil/stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de-2027",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "Segundo o Metrópoles, o Supremo Tribunal Federal (STF) decidiu manter a data de início da reforma tributária. O plenário rejeitou solicitações de entidades empresariais que pediam o adiamento das mudanças. Com isso, a cobrança dos novos tributos segue confirmada para começar em 1º de janeiro de 2027.",
+   "destaque": false
+  },
+  {
+   "titulo": "Cartilha da Receita Federal tira dúvidas sobre a CBS e desmonta boatos sobre a Reforma Tributária",
+   "data": "2026-12-18",
+   "fonte": "Ministério da Fazenda",
+   "tipo": "oficial",
+   "credito": "Fonte: Ministério da Fazenda",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "A Receita Federal publicou um guia explicativo sobre as regras da Contribuição Social sobre Bens e Serviços (CBS), imposto que substituirá o PIS e a Cofins. O material esclarece o funcionamento da cobrança para as empresas e combate informações falsas sobre as novas alíquotas. As mudanças tributárias começam a valer oficialmente a partir do dia 1º de janeiro de 2027.",
+   "destaque": false
+  },
   {
    "titulo": "Câmara pode retomar votação de projeto sobre registro digital de imóveis",
    "data": "2026-12-17",
