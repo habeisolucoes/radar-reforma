@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T14:51:39.040Z",
+ "atualizado": "2026-12-19T15:50:46.433Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -94,7 +94,7 @@
   {
    "tema": "MEI",
    "q": "MEI",
-   "n": 4
+   "n": 5
   },
   {
    "tema": "Simples Nacional",
@@ -144,9 +144,9 @@
   "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 1 redigidas, 1 descartadas (não são de empresa), 8 com erro, de 10 | CNN Brasil: The operation was aborted due to timeout | Conselho Federal de Contabilidade: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Metrópoles: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | Conselho Federal de Contabilidade: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | InfoMoney: The operation was aborted due to timeout | Portal Contábeis: texto da fonte curto demais"
  },
- "total": 169,
+ "total": 171,
  "itens": [
   {
    "id": "20261219-efdreinf-como-lancar-nota-de-dezembro-paga-em",
@@ -183,6 +183,42 @@
      "Checar no setor financeiro a data exata do crédito e do pagamento dos prestadores de serviço antes de efetuar transferências.",
      "Validar com a contabilidade os percentuais retidos e o valor líquido a pagar, evitando descontar valores desatualizados.",
      "Alinhar com os fornecedores caso boletos ou faturas tragam cálculos baseados na regra antiga."
+    ]
+   }
+  },
+  {
+   "id": "20261219-como-abrir-conta-mei-no-inter-veja-o-passo-a-passo-e",
+   "titulo": "Como abrir conta MEI no Inter? Veja o passo a passo e conheça os benefícios",
+   "data": "2026-12-19",
+   "hora": "11:00",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/money/negocios/como-abrir-conta-mei-no-inter-veja-o-passo-a-passo-e-conheca-os-beneficios/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "De acordo com a CNN Brasil, o banco Inter disponibilizou orientações para a abertura de conta digital voltada a Microempreendedores Individuais (MEIs). O serviço oferece isenção de taxa de manutenção e ferramentas para separar o caixa da empresa das finanças pessoais. O processo é totalmente remoto e a análise cadastral leva até dois dias úteis.",
+    "explicacao": [
+     "A instituição financeira oferece uma modalidade de conta para pequenos negócios com operação digital, sem tarifas de manutenção. O pacote inclui transferências via Pix sem custo e ilimitadas, emissão de boletos, cartão de crédito e débito sem anuidade mediante aprovação, além de opções de maquininha e investimentos.",
+     "Para solicitar a abertura, o empreendedor deve ter CNPJ ativo e regularizado na Receita Federal. O pedido pode ser feito pelo aplicativo tradicional do banco, pelo aplicativo Inter Empresas ou pela página da instituição na internet, passando por etapas de envio de documentos e reconhecimento facial.",
+     "A publicação também recorda que o teto anual de faturamento do MEI segue em R$ 81 mil em 2026. Conforme estabelecido pela Lei Complementar nº 238/2026, a elevação gradual desse limite passará para R$ 110 mil em 2027 e alcançará R$ 140 mil a partir de 2028."
+    ],
+    "muda": [
+     "Gestão financeira: possibilidade de concentrar cobranças, pagamentos a fornecedores e recebíveis em conta jurídica sem taxa de manutenção.",
+     "Custos operacionais: acesso a Pix gratuito e ilimitado, além de boletos sem cobrança de emissão ou liquidação, conforme regras vigentes.",
+     "Acesso a crédito e ferramentas: disponibilidade de cartão sem anuidade sob análise e serviços de maquininha com taxas sob medida."
+    ],
+    "paraQuem": [
+     "Microempreendedores Individuais (MEIs) com CNPJ ativo e dados regulares perante a Receita Federal"
+    ],
+    "quando": "Análise cadastral em até dois dias úteis após o envio dos dados; regras de faturamento de R$ 81 mil válidas para 2026, com mudança para R$ 110 mil em 2027",
+    "fazer": [
+     "Verificar se o cadastro do CNPJ está ativo e sem pendências no órgão federal antes de solicitar o serviço.",
+     "Separar a documentação exigida e escolher o canal de abertura mais conveniente (aplicativo ou site do banco).",
+     "Monitorar o faturamento anual da empresa para assegurar o enquadramento no limite legal vigente."
     ]
    }
   },
@@ -261,6 +297,43 @@
      "Mapear com a contabilidade o regime tributário dos principais fornecedores para descobrir quanto de crédito a empresa conseguirá abater das compras em 2027.",
      "Analisar a carteira de clientes para verificar se eles demandarão créditos tributários e simular o impacto de adotar o Simples híbrido, caso a empresa seja optante desse regime.",
      "Separar receitas, despesas operacionais e custos por contrato ou atividade para identificar quais operações manterão margens de lucro saudáveis no novo modelo."
+    ]
+   }
+  },
+  {
+   "id": "20261219-pix-sera-taxado-entenda-o-boato-e-o-que-muda-com-a-reforma",
+   "titulo": "Pix será taxado? Entenda o boato e o que muda com a reforma tributária",
+   "data": "2026-12-19",
+   "hora": "08:12",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/brasil/pix-sera-taxado-entenda-o-boato-e-o-que-muda-com-a-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Pix e pagamentos"
+   ],
+   "exp": {
+    "resumo": "Segundo o portal Metrópoles, o governo federal desmentiu boatos de que o Pix será taxado a partir de 2027 com a reforma tributária. A Receita Federal e o Ministério da Fazenda esclareceram que a criação do mecanismo de split payment não gera novos tributos, funcionando apenas como uma divisão automática de impostos em operações comerciais.",
+    "explicacao": [
+     "O Ministério da Fazenda e a Receita Federal esclareceram que a Contribuição sobre Bens e Serviços (CBS) e o Imposto sobre Bens e Serviços (IBS) não incidem sobre o Pix. As declarações foram feitas para rebater informações incorretas que circulavam sobre cobranças sobre o meio de pagamento a partir de 2027.",
+     "O que está previsto na reforma é a ferramenta de split payment. Trata-se de um método que separa automaticamente o valor correspondente aos impostos no exato instante em que a venda é liquidada, aplicando-se a transferências via Pix, cartões ou outras opções eletrônicas.",
+     "A Receita Federal reforçou que essa medida altera apenas a forma como o imposto devido sobre a venda de bens ou serviços é recolhido pelo Fisco, sem criar encargos extras. Em um primeiro momento, o mecanismo deve ser direcionado para operações feitas entre empresas."
+    ],
+    "muda": [
+     "Forma de recolhimento: os tributos devidos em vendas eletrônicas poderão ser separados e recolhidos automaticamente na hora do pagamento.",
+     "Sem imposto sobre o Pix: o uso da ferramenta para receber ou transferir recursos segue sem cobrança tributária própria.",
+     "Foco inicial em transações entre empresas: a divisão imediata de valores pelo split payment deve começar pelas operações comerciais de pessoa jurídica para pessoa jurídica."
+    ],
+    "paraQuem": [
+     "Empresas de comércio, indústria e serviços que recebem pagamentos por meios eletrônicos",
+     "Empresas que realizam compras e vendas com outras pessoas jurídicas"
+    ],
+    "quando": "Ainda não há prazo definido para a implementação total do split payment; início da reforma tributária está mantido para janeiro de 2027.",
+    "fazer": [
+     "Acompanhar a regulamentação do split payment junto aos canais oficiais para planejar a gestão de caixa.",
+     "Conversar com o contador para verificar como o recolhimento automático no ato da venda pode afetar as rotinas financeiras do negócio."
     ]
    }
   },
@@ -6455,18 +6528,6 @@
  ],
  "pendentes": [
   {
-   "titulo": "Como abrir conta MEI no Inter? Veja o passo a passo e conheça os benefícios",
-   "data": "2026-12-19",
-   "hora": "11:00",
-   "fonte": "CNN Brasil",
-   "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/economia/money/negocios/como-abrir-conta-mei-no-inter-veja-o-passo-a-passo-e-conheca-os-beneficios/",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples"
-   ]
-  },
-  {
    "titulo": "Varejo corre para se adaptar à escala 5×2, que pode custar R$ 1,7 bi a varejistas",
    "data": "2026-12-19",
    "hora": "09:52",
@@ -6488,19 +6549,6 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Pix será taxado? Entenda o boato e o que muda com a reforma tributária",
-   "data": "2026-12-19",
-   "hora": "08:12",
-   "fonte": "Metrópoles",
-   "tipo": "portal",
-   "link": "https://www.metropoles.com/brasil/pix-sera-taxado-entenda-o-boato-e-o-que-muda-com-a-reforma-tributaria",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária",
-    "Pix e pagamentos"
    ]
   },
   {
