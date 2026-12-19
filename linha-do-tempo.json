@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T13:55:26.015Z",
+ "atualizado": "2026-12-19T14:51:39.040Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -137,17 +137,55 @@
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Contábeis": "ok: 7 (reforma) / 6 (linha do tempo) de 30",
+  "Contábeis": "ok: 7 (reforma) / 7 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 2 (reforma) / 11 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
+  "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | Conselho Federal de Contabilidade: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Metrópoles: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 1 descartadas (não são de empresa), 8 com erro, de 10 | CNN Brasil: The operation was aborted due to timeout | Conselho Federal de Contabilidade: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Metrópoles: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 168,
+ "total": 169,
  "itens": [
+  {
+   "id": "20261219-efdreinf-como-lancar-nota-de-dezembro-paga-em",
+   "titulo": "EFD-Reinf: como lançar nota de dezembro paga em janeiro",
+   "data": "2026-12-19",
+   "hora": "11:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81806/efd-reinf-como-lancar-nota-de-dezembro-paga-em-janeiro/",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ],
+   "exp": {
+    "resumo": "Segundo o Portal Contábeis, empresas que receberem notas fiscais de serviços em dezembro e realizarem o pagamento apenas em janeiro precisam dividir os lançamentos na EFD-Reinf. A separação ocorre porque o fato gerador de cada tributo retido pode acontecer em meses distintos. A orientação baseia-se em regras da Receita Federal e nas alterações tributárias válidas a partir de 2027.",
+    "explicacao": [
+     "A definição do mês de envio de cada tributo retido para a Escrituração Fiscal Digital de Retenções e Outras Informações Fiscais (EFD-Reinf) depende do momento da emissão, do crédito contábil e do pagamento efetivo. Dessa forma, uma mesma contratação de serviços pode exigir registros em competências diferentes.",
+     "Para notas com emissão e crédito financeiro em dezembro e quitação em janeiro, a retenção previdenciária e o Imposto de Renda Retido na Fonte (IRRF) podem entrar na apuração de dezembro. Já as contribuições federais retidas sobre a operação acompanham a data do efetivo desembolso.",
+     "Além disso, a partir de 1º de janeiro de 2027, a retenção federal sobre o pagamento passa a ser restrita a 1% de Contribuição Social sobre o Lucro Líquido (CSLL). As parcelas de PIS/Pasep e Cofins deixam de compor esse desconto conjunto, o que extingue a aplicação automática da antiga alíquota de 4,65%."
+    ],
+    "muda": [
+     "Retenção previdenciária: deve ser registrada na competência de dezembro (mês da emissão da nota) por meio do evento R-2010.",
+     "IRRF: vai para a competência de dezembro no evento R-4020 caso o crédito tenha ocorrido antes da quitação; se não houve crédito prévio, fica para janeiro.",
+     "CSLL: deve ser escriturada na apuração de janeiro no evento R-4020, pois a retenção incide na liquidação financeira, passando a recolher 1% em vez do pacote anterior de 4,65%."
+    ],
+    "paraQuem": [
+     "Empresas tomadoras de serviços prestados por outras pessoas jurídicas",
+     "Negócios fora do Simples Nacional sujeitos a retenções de tributos federais",
+     "Gestores financeiros e setores de contas a pagar"
+    ],
+    "quando": "Regras de retenção de 1% da CSLL entram em vigor em 1º de janeiro de 2027; envio da EFD-Reinf ocorre até o dia 15 do mês seguinte ao fato gerador, e o recolhimento do INSS retido vence dia 20 do mês seguinte à emissão da nota.",
+    "fazer": [
+     "Checar no setor financeiro a data exata do crédito e do pagamento dos prestadores de serviço antes de efetuar transferências.",
+     "Validar com a contabilidade os percentuais retidos e o valor líquido a pagar, evitando descontar valores desatualizados.",
+     "Alinhar com os fornecedores caso boletos ou faturas tragam cálculos baseados na regra antiga."
+    ]
+   }
+  },
   {
    "id": "20261219-jornada-5x2-pode-elevar-quadro-de-funcionarios-em",
    "titulo": "Jornada 5x2 pode elevar quadro de funcionários em 20%",
@@ -6417,6 +6455,18 @@
  ],
  "pendentes": [
   {
+   "titulo": "Como abrir conta MEI no Inter? Veja o passo a passo e conheça os benefícios",
+   "data": "2026-12-19",
+   "hora": "11:00",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "link": "https://www.cnnbrasil.com.br/economia/money/negocios/como-abrir-conta-mei-no-inter-veja-o-passo-a-passo-e-conheca-os-beneficios/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ]
+  },
+  {
    "titulo": "Varejo corre para se adaptar à escala 5×2, que pode custar R$ 1,7 bi a varejistas",
    "data": "2026-12-19",
    "hora": "09:52",
@@ -6451,18 +6501,6 @@
    "tags": [
     "Reforma Tributária",
     "Pix e pagamentos"
-   ]
-  },
-  {
-   "titulo": "Procon-SC notifica empresas após cancelamento de show de Shakira",
-   "data": "2026-12-18",
-   "hora": "16:42",
-   "fonte": "CNN Brasil",
-   "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/pop/procon-sc-notifica-empresas-apos-cancelamento-de-show-de-shakira/",
-   "editoria": "Consumidor e dados",
-   "tags": [
-    "Consumidor e dados"
    ]
   },
   {
@@ -7357,7 +7395,8 @@
   "https://www.metropoles.com/colunas/rogerio-pagnan/cartel-de-remedios-diretor-de-licitacao-pediu-forcinha-a-empresario",
   "https://agenciasebrae.com.br/cultura-empreendedora/sebrae-atinge-nota-recorde-de-imagem-junto-a-sociedade-brasileira-em-2026/",
   "https://www.metropoles.com/colunas/mirelle-pinheiro/lulinha-diz-que-eustaquio-pediu-pix-e-usou-invasao-para-fins-eleitorais",
-  "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fux-homologa-acordo-entre-uniao-e-gdf-para-socorrer-o-brb/"
+  "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fux-homologa-acordo-entre-uniao-e-gdf-para-socorrer-o-brb/",
+  "https://www.cnnbrasil.com.br/pop/procon-sc-notifica-empresas-apos-cancelamento-de-show-de-shakira/"
  ],
  "apelidos": {
   "20261214-reforma-tributaria-receita-federal-e-comite-gestor-do-ibs": "20261215-reforma-tributaria-ato-reune-regras-de-18-documentos",

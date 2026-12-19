@@ -3575,7 +3575,7 @@
   "falhas": 1
  },
  "https://www.poder360.com.br/poder-congresso/simples-nacional-pode-anular-esforco-fiscal-do-governo-avaliam-lideres/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-esclarece-regras-cadastrais-para-produtores-rurais-de-sao-paulo-e-alagoas": {
   "resumo": "A Receita Federal informou que produtores rurais pessoas físicas de São Paulo e Alagoas já inscritos no CNPJ não precisam atualizar seus dados cadastrais. O esclarecimento foi feito após a expansão para todo o Brasil do serviço de cadastro nacional para a categoria, voltado aos contribuintes do IBS e da CBS.",
@@ -3841,10 +3841,10 @@
   "em": "2026-12-18"
  },
  "https://www.contabeis.com.br/noticias/81926/escala-5x2-como-calcular-vr-va-e-vt-na-primeira-recarga/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.poder360.com.br/poder-economia/impostos-e-processos-judiciais-encarecem-voos-no-brasil-diz-ceo-da-latam/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/governo-lanca-plataforma-para-orientar-transicao-da-6x1-para-5x2.ghtml": {
   "falhas": 1
@@ -3917,7 +3917,7 @@
   "falhas": 1
  },
  "https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados": {
   "resumo": "A Agência Brasil informou que a Emenda Constitucional nº 141 entra em vigor nesta quarta-feira, 16 de dezembro de 2026, instituindo a escala 5x2 para todas as categorias profissionais. O Supremo Tribunal Federal (STF) formou maioria para manter a data de início da regra, que assegura dois dias de descanso semanal e extingue o modelo 6x1.",
@@ -3981,7 +3981,9 @@
   "em": "2026-12-18"
  },
  "https://www.cnnbrasil.com.br/pop/procon-sc-notifica-empresas-apos-cancelamento-de-show-de-shakira/": {
-  "falhas": 1
+  "descartar": true,
+  "por": "ia",
+  "em": "2026-12-19"
  },
  "https://www.contabeis.com.br/noticias/81944/bahia-encerra-prazo-para-negociar-dividas-com-ate-95-de-desconto/": {
   "resumo": "Segundo o Portal Contábeis, termina nesta sexta-feira (18) o prazo para empresas e pessoas físicas aderirem ao edital de transação tributária na Bahia. A medida oferece abatimentos de até 95% em encargos de débitos estaduais inscritos em dívida ativa.",
@@ -4507,5 +4509,35 @@
   "autor": "ia",
   "ia": "Gemini",
   "em": "2026-12-19"
+ },
+ "https://www.contabeis.com.br/noticias/81806/efd-reinf-como-lancar-nota-de-dezembro-paga-em-janeiro/": {
+  "resumo": "Segundo o Portal Contábeis, empresas que receberem notas fiscais de serviços em dezembro e realizarem o pagamento apenas em janeiro precisam dividir os lançamentos na EFD-Reinf. A separação ocorre porque o fato gerador de cada tributo retido pode acontecer em meses distintos. A orientação baseia-se em regras da Receita Federal e nas alterações tributárias válidas a partir de 2027.",
+  "explicacao": [
+   "A definição do mês de envio de cada tributo retido para a Escrituração Fiscal Digital de Retenções e Outras Informações Fiscais (EFD-Reinf) depende do momento da emissão, do crédito contábil e do pagamento efetivo. Dessa forma, uma mesma contratação de serviços pode exigir registros em competências diferentes.",
+   "Para notas com emissão e crédito financeiro em dezembro e quitação em janeiro, a retenção previdenciária e o Imposto de Renda Retido na Fonte (IRRF) podem entrar na apuração de dezembro. Já as contribuições federais retidas sobre a operação acompanham a data do efetivo desembolso.",
+   "Além disso, a partir de 1º de janeiro de 2027, a retenção federal sobre o pagamento passa a ser restrita a 1% de Contribuição Social sobre o Lucro Líquido (CSLL). As parcelas de PIS/Pasep e Cofins deixam de compor esse desconto conjunto, o que extingue a aplicação automática da antiga alíquota de 4,65%."
+  ],
+  "muda": [
+   "Retenção previdenciária: deve ser registrada na competência de dezembro (mês da emissão da nota) por meio do evento R-2010.",
+   "IRRF: vai para a competência de dezembro no evento R-4020 caso o crédito tenha ocorrido antes da quitação; se não houve crédito prévio, fica para janeiro.",
+   "CSLL: deve ser escriturada na apuração de janeiro no evento R-4020, pois a retenção incide na liquidação financeira, passando a recolher 1% em vez do pacote anterior de 4,65%."
+  ],
+  "paraQuem": [
+   "Empresas tomadoras de serviços prestados por outras pessoas jurídicas",
+   "Negócios fora do Simples Nacional sujeitos a retenções de tributos federais",
+   "Gestores financeiros e setores de contas a pagar"
+  ],
+  "quando": "Regras de retenção de 1% da CSLL entram em vigor em 1º de janeiro de 2027; envio da EFD-Reinf ocorre até o dia 15 do mês seguinte ao fato gerador, e o recolhimento do INSS retido vence dia 20 do mês seguinte à emissão da nota.",
+  "fazer": [
+   "Checar no setor financeiro a data exata do crédito e do pagamento dos prestadores de serviço antes de efetuar transferências.",
+   "Validar com a contabilidade os percentuais retidos e o valor líquido a pagar, evitando descontar valores desatualizados.",
+   "Alinhar com os fornecedores caso boletos ou faturas tragam cálculos baseados na regra antiga."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-19"
+ },
+ "https://www.cnnbrasil.com.br/economia/money/negocios/como-abrir-conta-mei-no-inter-veja-o-passo-a-passo-e-conheca-os-beneficios/": {
+  "falhas": 1
  }
 }
