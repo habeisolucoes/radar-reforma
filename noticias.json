@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T11:03:05.494Z",
+ "atualizado": "2026-12-19T10:51:06.365Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -12,41 +12,80 @@
   "Pessoa física"
  ],
  "fontes": {
-  "Receita Federal": "ok: 8 (reforma) / 9 (linha do tempo) de 45",
+  "Receita Federal": "ok: 7 (reforma) / 8 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 15 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
-  "Ministério da Fazenda": "ok: 8 (reforma) / 1 (linha do tempo) de 30",
+  "Ministério da Fazenda": "ok: 5 (reforma) / 3 (linha do tempo) de 30",
   "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
-  "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
+  "PGFN": "ok: 0 (reforma) / 2 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
-  "Agência Sebrae": "ok: 2 (reforma) / 4 (linha do tempo) de 10",
-  "Agência Brasil": "ok: 1 (reforma) / 0 (linha do tempo) de 10",
-  "Banco Central": "ok: 1 (reforma) / 3 (linha do tempo) de 10",
+  "Agência Sebrae": "ok: 3 (reforma) / 2 (linha do tempo) de 10",
+  "Agência Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Banco Central": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 22",
+  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 23",
   "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "CFC": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "Agência Brasil (justiça)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Contábeis": "ok: 7 (reforma) / 10 (linha do tempo) de 30",
+  "Agência Brasil (justiça)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Contábeis": "ok: 6 (reforma) / 4 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "g1 Economia": "ok: 2 (reforma) / 12 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
-  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "g1 Economia": "ok: 2 (reforma) / 11 (linha do tempo) de 100",
+  "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
+  "Metrópoles": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Poder360: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Redação (IA)": "[Gemini] ok: 8 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Agência Senado: texto da fonte curto demais | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 55,
+ "total": 58,
  "itens": [
+  {
+   "titulo": "Reforma tributária é importante, mas é preciso mais prazo, diz CNI",
+   "data": "2026-12-19",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "credito": "Fonte: Poder360",
+   "link": "https://www.poder360.com.br/poder-economia/reforma-tributaria-e-importante-mas-e-preciso-mais-prazo-diz-cni/",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "De acordo com o portal Poder360, a Confederação Nacional da Indústria (CNI) defendeu adiar o início da reforma tributária em até seis meses para suavizar a adaptação das empresas. O posicionamento ocorre logo após o Supremo Tribunal Federal validar o fim da jornada 6x1 e determinar a adoção imediata da escala 5x2.",
+   "destaque": false
+  },
+  {
+   "titulo": "STF mantém início da reforma tributária para janeiro de 2027",
+   "data": "2026-12-19",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/brasil/stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de-2027",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "Segundo o Metrópoles, o Supremo Tribunal Federal (STF) decidiu manter a data de início da reforma tributária. O plenário rejeitou solicitações de entidades empresariais que pediam o adiamento das mudanças. Com isso, a cobrança dos novos tributos segue confirmada para começar em 1º de janeiro de 2027.",
+   "destaque": false
+  },
+  {
+   "titulo": "Cartilha da Receita Federal tira dúvidas sobre a CBS e desmonta boatos sobre a Reforma Tributária",
+   "data": "2026-12-18",
+   "fonte": "Ministério da Fazenda",
+   "tipo": "oficial",
+   "credito": "Fonte: Ministério da Fazenda",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "A Receita Federal publicou um guia explicativo sobre as regras da Contribuição Social sobre Bens e Serviços (CBS), imposto que substituirá o PIS e a Cofins. O material esclarece o funcionamento da cobrança para as empresas e combate informações falsas sobre as novas alíquotas. As mudanças tributárias começam a valer oficialmente a partir do dia 1º de janeiro de 2027.",
+   "destaque": false
+  },
   {
    "titulo": "Câmara pode retomar votação de projeto sobre registro digital de imóveis",
    "data": "2026-12-17",
