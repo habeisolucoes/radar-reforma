@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T15:50:46.447Z",
+ "atualizado": "2026-12-19T16:51:16.009Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -43,7 +43,7 @@
   "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | Conselho Federal de Contabilidade: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | InfoMoney: The operation was aborted due to timeout | Portal Contábeis: texto da fonte curto demais"
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Conselho Federal de Contabilidade: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 59,
  "itens": [
