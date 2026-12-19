@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T23:44:43.467Z",
+ "atualizado": "2026-12-19T01:15:59.467Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,17 +84,12 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 33
+   "n": 29
   },
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 9
-  },
-  {
-   "tema": "Produtor rural",
-   "q": "produtor",
-   "n": 4
+   "n": 7
   },
   {
    "tema": "Simples Nacional",
@@ -107,13 +102,18 @@
    "n": 3
   },
   {
+   "tema": "Produtor rural",
+   "q": "produtor",
+   "n": 3
+  },
+  {
    "tema": "MEI",
    "q": "MEI",
    "n": 2
   }
  ],
  "fontes": {
-  "Receita Federal": "ok: 8 (reforma) / 9 (linha do tempo) de 45",
+  "Receita Federal": "ok: 7 (reforma) / 8 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
@@ -125,7 +125,7 @@
   "Ministério da Fazenda": "ok: 5 (reforma) / 3 (linha do tempo) de 30",
   "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
-  "PGFN": "ok: 0 (reforma) / 3 (linha do tempo) de 29",
+  "PGFN": "ok: 0 (reforma) / 2 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
   "Agência Sebrae": "ok: 3 (reforma) / 2 (linha do tempo) de 10",
   "Agência Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
