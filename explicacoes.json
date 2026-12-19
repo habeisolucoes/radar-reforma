@@ -3982,5 +3982,92 @@
  },
  "https://www.cnnbrasil.com.br/pop/procon-sc-notifica-empresas-apos-cancelamento-de-show-de-shakira/": {
   "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81944/bahia-encerra-prazo-para-negociar-dividas-com-ate-95-de-desconto/": {
+  "resumo": "Segundo o Portal Contábeis, termina nesta sexta-feira (18) o prazo para empresas e pessoas físicas aderirem ao edital de transação tributária na Bahia. A medida oferece abatimentos de até 95% em encargos de débitos estaduais inscritos em dívida ativa.",
+  "explicacao": [
+   "A iniciativa foi lançada pela Secretaria da Fazenda da Bahia (Sefaz-BA) junto com a Procuradoria-Geral do Estado (PGE-BA). O programa tem como foco débitos fiscais originados de Processos Administrativos Fiscais (PAFs) inscritos em dívida ativa até 31 de dezembro de 2025.",
+   "Para ter acesso aos benefícios, os débitos precisam ser considerados de pequeno valor, classificados como irrecuperáveis ou de difícil recuperação, ou pertencer a empresas em recuperação judicial. O abatimento incide apenas sobre as multas e acréscimos moratórios, mantendo o valor principal da dívida integral. Os honorários da dívida ativa são recalculados sobre o montante final com desconto.",
+   "A negociação pode ser feita à vista ou dividida em até seis parcelas, com prestação mínima de R$ 500. A adesão só se torna válida após a quitação total ou o pagamento da primeira guia de parcelamento dentro do vencimento."
+  ],
+  "muda": [
+   "Pagamento à vista: garante redução de até 95% sobre multas e acréscimos moratórios da dívida ativa.",
+   "Parcelamento em até seis vezes: concede abatimento de até 75% nas multas e encargos, respeitando o valor mínimo de R$ 500 por cota.",
+   "Manutenção do valor original: o desconto não se aplica ao valor principal do imposto devido.",
+   "Parcelamentos antigos: débitos já parcelados anteriormente podem entrar na nova negociação, desde que o contribuinte peça a rescisão do acordo anterior pelo Balcão Virtual da Sefaz-BA."
+  ],
+  "paraQuem": [
+   "Empresas baianas com dívidas de ICMS e outros tributos estaduais inscritos em dívida ativa até 31 de dezembro de 2025",
+   "Negócios em processo de recuperação judicial ou com débitos de pequeno valor e de difícil recuperação no estado da Bahia"
+  ],
+  "quando": "Prazo final de adesão em 18 de dezembro de 2026.",
+  "fazer": [
+   "Acessar os portais eletrônicos da Sefaz-BA ou da PGE-BA com o CNPJ para simular as condições e gerar o Documento de Arrecadação Estadual (DAE).",
+   "Pagar o documento único ou a primeira parcela imediatamente até o vencimento para garantir a validação do acordo.",
+   "Consultar o profissional de contabilidade para verificar a viabilidade de cancelar parcelamentos antigos e incluir os débitos pendentes nas condições do edital."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-19"
+ },
+ "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-veja-como-denunciar.ghtml": {
+  "falhas": 1
+ },
+ "https://www.metropoles.com/distrito-federal/entorno/sequestro-relampago-criminoso-captura-empresario-e-exige-r-95-mil-via-pix": {
+  "falhas": 1
+ },
+ "https://www.cnnbrasil.com.br/economia/money/macroeconomia/5x2-entra-em-vigor-com-duvidas-e-inseguranca-juridica-diz-cni/": {
+  "resumo": "De acordo com a CNN Brasil, o Supremo Tribunal Federal (STF) formou maioria para determinar o início da escala de trabalho 5x2 a partir do dia 16 de dezembro. A Confederação Nacional da Indústria (CNI) tentava adiar o prazo para evitar transtornos no fim de ano e esclarecer regras da nova jornada.",
+  "explicacao": [
+   "O STF decidiu manter a entrada em vigor da escala 5x2 para o dia 16 de dezembro. Representantes da indústria haviam solicitado a prorrogação do cronograma por um período de 15 a 30 dias, visando permitir uma adaptação mais suave do setor produtivo no período que antecede o Natal.",
+   "Segundo a CNI, o pedido de adiamento buscava evitar o repasse imediato de custos aos consumidores e diminuir a insegurança jurídica. A entidade apontou que questões operacionais e legais do novo formato ainda geram dúvidas e podem provocar divergências na Justiça do Trabalho, como no caso do segundo dia não remunerado.",
+   "A liderança da indústria ressaltou ainda que a mudança afeta não apenas grandes corporações, mas também microempreendedores individuais (MEI), micro e pequenas empresas, que precisam absorver as novas exigências sem prazo extra de transição."
+  ],
+  "muda": [
+   "Início imediato: a jornada no formato 5x2 passa a vigorar a partir de 16 de dezembro.",
+   "Organização de escalas: empregadores devem reestruturar a escala semanal de trabalho sem a prorrogação pedida pelo setor produtivo.",
+   "Atenção jurídica: pontos sem consenso claro, como o segundo dia não remunerado, exigem cautela para evitar passivos na Justiça do Trabalho."
+  ],
+  "paraQuem": [
+   "Empresas de comércio, serviços e indústria que contratam funcionários",
+   "Micro e pequenas empresas empregadoras",
+   "Microempreendedores Individuais (MEI) com empregado registrado"
+  ],
+  "quando": "A partir de 16 de dezembro (votação no STF concluída em 15 de dezembro).",
+  "fazer": [
+   "Ajustar imediatamente as escalas e horários de trabalho dos colaboradores para atender ao modelo 5x2.",
+   "Consultar o departamento jurídico ou a assessoria contábil para definir a aplicação correta dos dias de descanso e evitar autuações."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-19"
+ },
+ "https://www.cnnbrasil.com.br/agro/sul-e-centro-oeste-concentram-os-desafios-do-agro-com-fim-da-escala-6x1/": {
+  "resumo": "De acordo com a CNN Brasil, o possível fim da escala 6x1 pode gerar forte pressão operacional e financeira sobre o agronegócio, principalmente no Sul e no Centro-Oeste. As cadeias de operação contínua, como frigoríficos de aves e suínos, e as lavouras em épocas de safra seriam as mais atingidas. A mudança pode exigir novas contratações e elevar substancialmente os gastos com folha de pagamento no campo.",
+  "explicacao": [
+   "O setor de carnes e laticínios no Sul opera sem interrupções e deve enfrentar grandes desafios para reestruturar turnos de abate e processamento. Representantes do segmento calculam que a transição pode gerar a necessidade de até 100 mil novas contratações, elevando os gastos com pessoal em cerca de 40%. A instabilidade no ritmo das fábricas também traz riscos para os pequenos criadores integrados que fornecem os animais.",
+   "Já no Centro-Oeste, a preocupação maior está ligada ao cronograma das safras de grãos. Entre janeiro e março, a colheita da soja ocorre simultaneamente ao plantio do milho safrinha, exigindo intensidade máxima no uso de máquinas e caminhões. O corte na jornada pode exigir equipes extras de operadores e motoristas para que o plantio não perca a janela climática favorável, dinâmica que também afeta safras de café e cana-de-açúcar.",
+   "Um levantamento da MB Associados apresentado pela Associação Brasileira do Agronegócio (ABAG) indica que 71,4% dos trabalhadores rurais cumprem mais de 40 horas por semana. O estudo calcula um acréscimo de R$ 5 bilhões ao ano na folha salarial de todo o setor, despesa que pode comprimir margens de lucro, impactar preços de alimentos e influenciar contratos internacionais."
+  ],
+  "muda": [
+   "Contratação adicional de pessoal: agroindústrias e fazendas precisarão admitir mais funcionários para cobrir os dias de descanso e manter a produção.",
+   "Aumento nos custos operacionais: despesas com salários e encargos devem subir tanto na pecuária intensiva quanto na gestão de maquinários agrícolas.",
+   "Reorganização do calendário de safra: produtores de grãos e lavouras temporárias terão de ajustar turnos para evitar atrasos no plantio e na colheita.",
+   "Atenção para criadores integrados: pequenas propriedades fornecedoras de aves e suínos podem ter os ciclos de entrega alterados se o ritmo fabril desacelerar."
+  ],
+  "paraQuem": [
+   "Frigoríficos, cooperativas e laticínios de processamento contínuo",
+   "Produtores rurais integrados de aves e suínos",
+   "Agricultores de grãos, café e cana-de-açúcar"
+  ],
+  "quando": "Sem data definida na fonte",
+  "fazer": [
+   "Mapear a escala atual de trabalho para estimar a quantidade de vagas extras necessárias para manter o ritmo produtivo.",
+   "Calcular o impacto financeiro de novas admissões nos custos da próxima safra ou ciclo de criação.",
+   "Consultar o contador ou assessoria jurídica sobre modelos de turnos e acordos coletivos aplicáveis à sua atividade."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-19"
  }
 }
