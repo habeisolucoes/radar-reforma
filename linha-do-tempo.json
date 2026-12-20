@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T15:50:46.687Z",
+ "atualizado": "2026-12-20T17:08:23.773Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,7 +84,7 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 32
+   "n": 33
   },
   {
    "tema": "CBS e IBS",
@@ -140,14 +140,51 @@
   "Contábeis": "ok: 7 (reforma) / 7 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
   "g1 Economia": "ok: 6 (reforma) / 12 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 1 (reforma) / 3 (linha do tempo) de 60",
+  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 1 (reforma) / 2 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Agência Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | Poder360: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 178,
+ "total": 179,
  "itens": [
+  {
+   "id": "20261220-lula-comemora-nova-escala-5x2-e-admite-possiveis",
+   "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
+   "data": "2026-12-20",
+   "hora": "11:48",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "A Agência Brasil informou que a jornada de trabalho no modelo 5x2 passou a vigorar em todo o país após aprovação da Emenda Constitucional 141/2026. A nova regra substitui o padrão 6x1 e diminui a carga horária semanal para 42 horas sem corte nos salários dos empregados. Em pronunciamento, o presidente Luiz Inácio Lula da Silva celebrou a alteração e reconheceu que setores específicos podem enfrentar dificuldades de adaptação.",
+    "explicacao": [
+     "Segundo a Agência Brasil, a mudança na legislação trabalhista começou a valer no dia 16 de dezembro de 2026. O modelo padrão agora estabelece dois dias de descanso remunerado por semana, reduzindo o limite de 44 para 42 horas semanais sem qualquer redução salarial.",
+     "O presidente Lula destacou que o Ministério do Trabalho e Emprego e as entidades sindicais estão abertos para dialogar com os empresários que encontrarem obstáculos na aplicação prática da medida, buscando acordos para eventuais impasses operacionais.",
+     "A alteração faz parte de um cronograma escalonado: a Emenda Constitucional 141/2026 já estipula uma segunda etapa de redução da jornada, que passará para o teto de 40 horas semanais a partir de 16 de dezembro de 2027."
+    ],
+    "muda": [
+     "Fim da escala 6x1 padrão: os funcionários passam a ter direito a dois dias de descanso semanal remunerado.",
+     "Redução de horas: o teto da jornada semanal cai de 44 para 42 horas, sendo proibida a redução proporcional de salários.",
+     "Funcionamento nos fins de semana: estabelecimentos que abrem aos sábados e domingos continuam autorizados a funcionar, desde que reorganizem os turnos e escalas dos empregados dentro das novas regras.",
+     "Segunda redução prevista: a carga de trabalho sofrerá novo corte em dezembro de 2027, atingindo o limite de 40 horas semanais."
+    ],
+    "paraQuem": [
+     "Empresas e empregadores de todos os portes com empregados contratados pelo regime CLT",
+     "Comércios e prestadores de serviços que operam seis ou sete dias por semana"
+    ],
+    "quando": "Em vigor desde 16 de dezembro de 2026, com nova redução da jornada para 40 horas agendada para 16 de dezembro de 2027.",
+    "fazer": [
+     "Revisar as escalas de trabalho e turnos para adequar a equipe ao limite de 42 horas semanais e aos dois dias de folga.",
+     "Consultar o sindicato da categoria ou o contador caso o negócio enfrente dificuldades operacionais para estruturar a transição da escala."
+    ]
+   }
+  },
   {
    "id": "20261220-brasil-supera-eua-e-china-no-uso-frequente-de-ia-no",
    "titulo": "Brasil supera EUA e China no uso frequente de IA no trabalho, aponta estudo",
@@ -6775,18 +6812,6 @@
   }
  ],
  "pendentes": [
-  {
-   "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
-   "data": "2026-12-20",
-   "hora": "11:48",
-   "fonte": "Agência Brasil",
-   "tipo": "oficial",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1"
-   ]
-  },
   {
    "titulo": "Lula diz lamentar ações de empresários para adiar o fim da 6 X 1",
    "data": "2026-12-20",

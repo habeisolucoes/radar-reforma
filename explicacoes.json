@@ -4832,6 +4832,32 @@
   "falhas": 1
  },
  "https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/": {
-  "falhas": 1
+  "falhas": 2
+ },
+ "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais": {
+  "resumo": "A Agência Brasil informou que a jornada de trabalho no modelo 5x2 passou a vigorar em todo o país após aprovação da Emenda Constitucional 141/2026. A nova regra substitui o padrão 6x1 e diminui a carga horária semanal para 42 horas sem corte nos salários dos empregados. Em pronunciamento, o presidente Luiz Inácio Lula da Silva celebrou a alteração e reconheceu que setores específicos podem enfrentar dificuldades de adaptação.",
+  "explicacao": [
+   "Segundo a Agência Brasil, a mudança na legislação trabalhista começou a valer no dia 16 de dezembro de 2026. O modelo padrão agora estabelece dois dias de descanso remunerado por semana, reduzindo o limite de 44 para 42 horas semanais sem qualquer redução salarial.",
+   "O presidente Lula destacou que o Ministério do Trabalho e Emprego e as entidades sindicais estão abertos para dialogar com os empresários que encontrarem obstáculos na aplicação prática da medida, buscando acordos para eventuais impasses operacionais.",
+   "A alteração faz parte de um cronograma escalonado: a Emenda Constitucional 141/2026 já estipula uma segunda etapa de redução da jornada, que passará para o teto de 40 horas semanais a partir de 16 de dezembro de 2027."
+  ],
+  "muda": [
+   "Fim da escala 6x1 padrão: os funcionários passam a ter direito a dois dias de descanso semanal remunerado.",
+   "Redução de horas: o teto da jornada semanal cai de 44 para 42 horas, sendo proibida a redução proporcional de salários.",
+   "Funcionamento nos fins de semana: estabelecimentos que abrem aos sábados e domingos continuam autorizados a funcionar, desde que reorganizem os turnos e escalas dos empregados dentro das novas regras.",
+   "Segunda redução prevista: a carga de trabalho sofrerá novo corte em dezembro de 2027, atingindo o limite de 40 horas semanais."
+  ],
+  "paraQuem": [
+   "Empresas e empregadores de todos os portes com empregados contratados pelo regime CLT",
+   "Comércios e prestadores de serviços que operam seis ou sete dias por semana"
+  ],
+  "quando": "Em vigor desde 16 de dezembro de 2026, com nova redução da jornada para 40 horas agendada para 16 de dezembro de 2027.",
+  "fazer": [
+   "Revisar as escalas de trabalho e turnos para adequar a equipe ao limite de 42 horas semanais e aos dois dias de folga.",
+   "Consultar o sindicato da categoria ou o contador caso o negócio enfrente dificuldades operacionais para estruturar a transição da escala."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-20"
  }
 }
