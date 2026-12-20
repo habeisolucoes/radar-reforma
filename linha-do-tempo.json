@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T19:50:51.017Z",
+ "atualizado": "2026-12-20T21:08:53.720Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -113,29 +113,29 @@
   }
  ],
  "fontes": {
-  "Receita Federal": "erro: fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)",
+  "Receita Federal": "ok: 7 (reforma) / 8 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-  "Agência Câmara": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-  "Agência Câmara (últimas)": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
+  "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 16 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
-  "Portal da NFS-e": "erro: fetch failed (ETIMEDOUT)",
+  "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
-  "Ministério da Fazenda": "erro: fetch failed (ETIMEDOUT)",
-  "eSocial": "erro: fetch failed (ETIMEDOUT)",
-  "Ministério do Trabalho": "erro: fetch failed (ETIMEDOUT)",
-  "PGFN": "erro: fetch failed (ETIMEDOUT)",
-  "Ministério da Agricultura": "erro: fetch failed (ETIMEDOUT)",
+  "Ministério da Fazenda": "ok: 5 (reforma) / 3 (linha do tempo) de 30",
+  "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
+  "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
+  "PGFN": "ok: 0 (reforma) / 2 (linha do tempo) de 29",
+  "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
   "Agência Sebrae": "ok: 3 (reforma) / 2 (linha do tempo) de 10",
   "Agência Brasil": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
   "Banco Central": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "INSS": "erro: fetch failed (ETIMEDOUT)",
-  "Previdência Social": "erro: fetch failed (ETIMEDOUT)",
+  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 23",
+  "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "CFC": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
-  "ITI (certificado digital)": "erro: fetch failed (ETIMEDOUT)",
-  "Ministério da Justiça": "erro: fetch failed (ETIMEDOUT)",
+  "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 7 (reforma) / 7 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
@@ -144,10 +144,47 @@
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 181,
+ "total": 182,
  "itens": [
+  {
+   "id": "20261220-adiamento-da-reforma-tributaria-veja-o-que-muda-para-as",
+   "titulo": "Adiamento da reforma tributária: veja o que muda para as empresas",
+   "data": "2026-12-20",
+   "hora": "16:17",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "credito": "Fonte: InfoMoney",
+   "link": "https://www.infomoney.com.br/business/adiamento-da-reforma-tributaria-veja-o-que-muda-para-as-empresas/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "De acordo com o InfoMoney, o Ministério da Fazenda aceitou um acordo com entidades empresariais para adiar a cobrança efetiva dos novos tributos da reforma tributária de 1º de janeiro para 1º de março de 2027. O acerto amplia o período de testes por dois meses, mas ainda precisa ser homologado pelo Supremo Tribunal Federal (STF). Até que haja essa validação judicial, a data inicial de janeiro continua formalmente em vigor.",
+    "explicacao": [
+     "O termo conjunto reúne o Ministério da Fazenda, a Advocacia-Geral da União (AGU) e o Comitê Gestor do Imposto sobre Bens e Serviços (IBS), atendendo a pedidos das confederações da agricultura, comércio, transporte e serviços. As entidades apontavam a falta de tempo hábil para adaptação tecnológica e regulamentações pendentes, como o modelo de pagamento imediato (split payment) e normas para o produtor rural.",
+     "Se o acordo for chancelado pelo STF durante o recesso judiciário, janeiro e fevereiro de 2027 seguirão apenas com alíquotas de teste de 0,9% para a Contribuição sobre Bens e Serviços (CBS) e 0,1% para o IBS. A cobrança real da CBS e do Imposto Seletivo começaria em março, enquanto PIS, Cofins, IPI e IOF-Seguros continuariam sendo cobrados nos dois primeiros meses do ano.",
+     "Enquanto a decisão judicial não ocorre, os órgãos oficiais orientam as empresas a manter o planejamento para a virada do ano. Para reduzir o impacto das incertezas, a Receita Federal e o Comitê Gestor já definiram um programa de conformidade que afasta a aplicação de multas por falhas no preenchimento de documentos fiscais cometidas de boa-fé ao longo de 2027."
+    ],
+    "muda": [
+     "CBS e Imposto Seletivo: cobrança definitiva passa para 1º de março de 2027 caso o STF confirme o acordo, mantendo alíquota de teste de 0,9% em janeiro e fevereiro.",
+     "PIS, Cofins e IPI: continuam vigentes e sendo recolhidos normalmente até o fim de fevereiro de 2027.",
+     "IBS: opera com alíquota teste de 0,1% nos dois primeiros meses e passa a ser recolhido nesse mesmo percentual a partir de março.",
+     "Dispensa de penalidades: infrações acessórias cometidas por dúvida real e de boa-fé nas regras do IBS e da CBS não sofrerão multas até 31 de dezembro de 2027."
+    ],
+    "paraQuem": [
+     "Empresas de comércio, indústria, serviços e agronegócio que recolhem tributos sobre o consumo."
+    ],
+    "quando": "Proposta prevê cobrança efetiva a partir de 1º de março de 2027, mas depende de homologação do STF; até a decisão, vigora o prazo de 1º de janeiro de 2027. Programa de conformidade sem multas vale até 31 de dezembro de 2027.",
+    "fazer": [
+     "Manter os sistemas e processos prontos para a data original de 1º de janeiro, acompanhando as decisões do STF sobre a validação do acordo.",
+     "Conversar com o contador para planejar a apuração em cenário de coexistência dos tributos antigos com as novas regras.",
+     "Revisar contratos comerciais e parametrizações operacionais para garantir o controle na apropriação dos créditos tributários."
+    ]
+   }
+  },
   {
    "id": "20261220-lula-comemora-nova-escala-5x2-e-admite-possiveis",
    "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
@@ -6900,18 +6937,6 @@
    "tags": [
     "Reforma Tributária",
     "MEI e Simples"
-   ]
-  },
-  {
-   "titulo": "Adiamento da reforma tributária: veja o que muda para as empresas",
-   "data": "2026-12-20",
-   "hora": "16:17",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/business/adiamento-da-reforma-tributaria-veja-o-que-muda-para-as-empresas/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
    ]
   },
   {

@@ -4826,7 +4826,7 @@
   "falhas": 1
  },
  "https://www.cgibs.gov.br/mni": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.infomoney.com.br/minhas-financas/meis-empresas-emitir-nota-fiscal-pelo-whatsapp-ia/": {
   "resumo": "Segundo o portal InfoMoney, uma solução privada integrada ao WhatsApp passou a permitir a emissão de notas fiscais por meio de comandos de texto, áudio ou imagens com uso de inteligência artificial. A tecnologia foi desenvolvida voltada para produtores rurais, microempreendedores e prestadores de serviços, operando como uma alternativa comercial aos sistemas tradicionais.",
@@ -4913,5 +4913,31 @@
  },
  "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/20/o-que-fazer-se-seus-dados-vazaram-em-ataque-hacker-a-empresas-online.ghtml": {
   "falhas": 1
+ },
+ "https://www.infomoney.com.br/business/adiamento-da-reforma-tributaria-veja-o-que-muda-para-as-empresas/": {
+  "resumo": "De acordo com o InfoMoney, o Ministério da Fazenda aceitou um acordo com entidades empresariais para adiar a cobrança efetiva dos novos tributos da reforma tributária de 1º de janeiro para 1º de março de 2027. O acerto amplia o período de testes por dois meses, mas ainda precisa ser homologado pelo Supremo Tribunal Federal (STF). Até que haja essa validação judicial, a data inicial de janeiro continua formalmente em vigor.",
+  "explicacao": [
+   "O termo conjunto reúne o Ministério da Fazenda, a Advocacia-Geral da União (AGU) e o Comitê Gestor do Imposto sobre Bens e Serviços (IBS), atendendo a pedidos das confederações da agricultura, comércio, transporte e serviços. As entidades apontavam a falta de tempo hábil para adaptação tecnológica e regulamentações pendentes, como o modelo de pagamento imediato (split payment) e normas para o produtor rural.",
+   "Se o acordo for chancelado pelo STF durante o recesso judiciário, janeiro e fevereiro de 2027 seguirão apenas com alíquotas de teste de 0,9% para a Contribuição sobre Bens e Serviços (CBS) e 0,1% para o IBS. A cobrança real da CBS e do Imposto Seletivo começaria em março, enquanto PIS, Cofins, IPI e IOF-Seguros continuariam sendo cobrados nos dois primeiros meses do ano.",
+   "Enquanto a decisão judicial não ocorre, os órgãos oficiais orientam as empresas a manter o planejamento para a virada do ano. Para reduzir o impacto das incertezas, a Receita Federal e o Comitê Gestor já definiram um programa de conformidade que afasta a aplicação de multas por falhas no preenchimento de documentos fiscais cometidas de boa-fé ao longo de 2027."
+  ],
+  "muda": [
+   "CBS e Imposto Seletivo: cobrança definitiva passa para 1º de março de 2027 caso o STF confirme o acordo, mantendo alíquota de teste de 0,9% em janeiro e fevereiro.",
+   "PIS, Cofins e IPI: continuam vigentes e sendo recolhidos normalmente até o fim de fevereiro de 2027.",
+   "IBS: opera com alíquota teste de 0,1% nos dois primeiros meses e passa a ser recolhido nesse mesmo percentual a partir de março.",
+   "Dispensa de penalidades: infrações acessórias cometidas por dúvida real e de boa-fé nas regras do IBS e da CBS não sofrerão multas até 31 de dezembro de 2027."
+  ],
+  "paraQuem": [
+   "Empresas de comércio, indústria, serviços e agronegócio que recolhem tributos sobre o consumo."
+  ],
+  "quando": "Proposta prevê cobrança efetiva a partir de 1º de março de 2027, mas depende de homologação do STF; até a decisão, vigora o prazo de 1º de janeiro de 2027. Programa de conformidade sem multas vale até 31 de dezembro de 2027.",
+  "fazer": [
+   "Manter os sistemas e processos prontos para a data original de 1º de janeiro, acompanhando as decisões do STF sobre a validação do acordo.",
+   "Conversar com o contador para planejar a apuração em cenário de coexistência dos tributos antigos com as novas regras.",
+   "Revisar contratos comerciais e parametrizações operacionais para garantir o controle na apropriação dos créditos tributários."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-20"
  }
 }
