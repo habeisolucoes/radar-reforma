@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T10:54:51.426Z",
+ "atualizado": "2026-12-20T11:51:32.421Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -143,10 +143,10 @@
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 2 (reforma) / 4 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 3 redigidas, 0 descartadas (não são de empresa), 7 com erro, de 10 | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | InfoMoney: The operation was aborted due to timeout | Agência Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Agência Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 177,
+ "total": 178,
  "itens": [
   {
    "id": "20261220-brasil-supera-eua-e-china-no-uso-frequente-de-ia-no",
@@ -323,6 +323,41 @@
     "fazer": [
      "Acompanhar o julgamento do STF para confirmar se o adiamento de dois meses será validado.",
      "Manter o cronograma de atualização dos sistemas de gestão e emissão de notas fiscais junto ao setor contábil."
+    ]
+   }
+  },
+  {
+   "id": "20261219-setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo",
+   "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
+   "data": "2026-12-19",
+   "hora": "18:20",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "A Agência Brasil informou que o governo federal concordou em adiar por 60 dias o início da cobrança dos novos impostos da reforma tributária. Caso o Supremo Tribunal Federal homologue o acordo, a cobrança da Contribuição sobre Bens e Serviços (CBS), do Imposto sobre Bens e Serviços (IBS) e do Imposto Seletivo começará em 1º de março de 2027.",
+    "explicacao": [
+     "A decisão foi comunicada pelo Ministério da Fazenda após entidades empresariais da indústria, comércio, agricultura e transporte apontarem que parte das empresas não teve prazo suficiente para se adaptar às novas obrigações fiscais. Anteriormente, o Supremo Tribunal Federal (STF) havia rejeitado um pedido dessas entidades e mantido a data original de 1º de janeiro de 2027.",
+     "Com a nova proposta encaminhada ao tribunal, os meses de janeiro e fevereiro de 2027 serão destinados a testes operacionais. Durante esse intervalo, os tributos federais antigos continuarão sendo exigidos normalmente, sem suspensão de cobrança.",
+     "A substituição definitiva dos tributos federais, estaduais e municipais pelos novos modelos seguirá um cronograma gradual com previsão de término em 2033."
+    ],
+    "muda": [
+     "Início da cobrança adiado: a exigência de recolhimento da CBS, do IBS e do Imposto Seletivo fica prevista para 1º de março de 2027, dependendo do aval do STF.",
+     "Impostos atuais em vigor: o Programa de Integração Social (PIS), a Contribuição para o Financiamento da Seguridade Social (Cofins), o Imposto sobre Produtos Industrializados (IPI) e o IOF-Seguros continuam valendo até 28 de fevereiro de 2027.",
+     "Período de testes ampliado: as empresas ganham dois meses a mais, entre janeiro e fevereiro de 2027, para homologar sistemas e rotinas sem o início imediato dos novos tributos."
+    ],
+    "paraQuem": [
+     "Empresas do comércio, serviços, indústria, agropecuária e transporte que lidam com impostos sobre o consumo."
+    ],
+    "quando": "Início da cobrança proposto para 1º de março de 2027; tributos antigos válidos até 28 de fevereiro de 2027; transição completa até 2033.",
+    "fazer": [
+     "Acompanhar a validação final do acordo junto ao Supremo Tribunal Federal.",
+     "Utilizar o prazo extra de testes nos sistemas de faturamento e emissão de notas fiscais com orientação do contador."
     ]
    }
   },
@@ -6741,6 +6776,18 @@
  ],
  "pendentes": [
   {
+   "titulo": "Reforma tributária deve mudar mapa dos galpões logísticos no país, avalia CEO da Log",
+   "data": "2026-12-20",
+   "hora": "08:00",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "link": "https://www.infomoney.com.br/onde-investir/reforma-tributaria-deve-mudar-mapa-dos-galpoes-logisticos-no-pais-avalia-ceo-da-log/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
    "titulo": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
    "data": "2026-12-20",
    "hora": "00:00",
@@ -6774,18 +6821,6 @@
    "editoria": "MEI e Simples",
    "tags": [
     "MEI e Simples"
-   ]
-  },
-  {
-   "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
-   "data": "2026-12-19",
-   "hora": "18:20",
-   "fonte": "Agência Brasil",
-   "tipo": "oficial",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
    ]
   },
   {

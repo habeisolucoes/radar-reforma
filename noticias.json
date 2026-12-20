@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T10:54:51.437Z",
+ "atualizado": "2026-12-20T11:51:32.435Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -42,10 +42,10 @@
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 2 (reforma) / 4 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 3 redigidas, 0 descartadas (não são de empresa), 7 com erro, de 10 | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | InfoMoney: The operation was aborted due to timeout | Agência Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Agência Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 62,
+ "total": 63,
  "itens": [
   {
    "titulo": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
@@ -125,6 +125,19 @@
     "Reforma"
    ],
    "resumo": "De acordo com o portal Poder360, a Confederação Nacional da Indústria (CNI) defendeu adiar o início da reforma tributária em até seis meses para suavizar a adaptação das empresas. O posicionamento ocorre logo após o Supremo Tribunal Federal validar o fim da jornada 6x1 e determinar a adoção imediata da escala 5x2.",
+   "destaque": false
+  },
+  {
+   "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
+   "data": "2026-12-19",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "A Agência Brasil informou que o governo federal concordou em adiar por 60 dias o início da cobrança dos novos impostos da reforma tributária. Caso o Supremo Tribunal Federal homologue o acordo, a cobrança da Contribuição sobre Bens e Serviços (CBS), do Imposto sobre Bens e Serviços (IBS) e do Imposto Seletivo começará em 1º de março de 2027.",
    "destaque": false
   },
   {

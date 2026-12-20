@@ -4740,7 +4740,7 @@
   "falhas": 1
  },
  "https://cfc.org.br/noticias/cfc-e-fenacon-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml": {
   "falhas": 1
@@ -4797,5 +4797,35 @@
   "autor": "ia",
   "ia": "Gemini",
   "em": "2026-12-20"
+ },
+ "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo": {
+  "resumo": "A Agência Brasil informou que o governo federal concordou em adiar por 60 dias o início da cobrança dos novos impostos da reforma tributária. Caso o Supremo Tribunal Federal homologue o acordo, a cobrança da Contribuição sobre Bens e Serviços (CBS), do Imposto sobre Bens e Serviços (IBS) e do Imposto Seletivo começará em 1º de março de 2027.",
+  "explicacao": [
+   "A decisão foi comunicada pelo Ministério da Fazenda após entidades empresariais da indústria, comércio, agricultura e transporte apontarem que parte das empresas não teve prazo suficiente para se adaptar às novas obrigações fiscais. Anteriormente, o Supremo Tribunal Federal (STF) havia rejeitado um pedido dessas entidades e mantido a data original de 1º de janeiro de 2027.",
+   "Com a nova proposta encaminhada ao tribunal, os meses de janeiro e fevereiro de 2027 serão destinados a testes operacionais. Durante esse intervalo, os tributos federais antigos continuarão sendo exigidos normalmente, sem suspensão de cobrança.",
+   "A substituição definitiva dos tributos federais, estaduais e municipais pelos novos modelos seguirá um cronograma gradual com previsão de término em 2033."
+  ],
+  "muda": [
+   "Início da cobrança adiado: a exigência de recolhimento da CBS, do IBS e do Imposto Seletivo fica prevista para 1º de março de 2027, dependendo do aval do STF.",
+   "Impostos atuais em vigor: o Programa de Integração Social (PIS), a Contribuição para o Financiamento da Seguridade Social (Cofins), o Imposto sobre Produtos Industrializados (IPI) e o IOF-Seguros continuam valendo até 28 de fevereiro de 2027.",
+   "Período de testes ampliado: as empresas ganham dois meses a mais, entre janeiro e fevereiro de 2027, para homologar sistemas e rotinas sem o início imediato dos novos tributos."
+  ],
+  "paraQuem": [
+   "Empresas do comércio, serviços, indústria, agropecuária e transporte que lidam com impostos sobre o consumo."
+  ],
+  "quando": "Início da cobrança proposto para 1º de março de 2027; tributos antigos válidos até 28 de fevereiro de 2027; transição completa até 2033.",
+  "fazer": [
+   "Acompanhar a validação final do acordo junto ao Supremo Tribunal Federal.",
+   "Utilizar o prazo extra de testes nos sistemas de faturamento e emissão de notas fiscais com orientação do contador."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-20"
+ },
+ "https://www.poder360.com.br/reforma-tributaria-2027/confederacoes-elogiam-governo-por-propor-adiar-reforma-tributaria/": {
+  "falhas": 1
+ },
+ "https://www.cgibs.gov.br/mni": {
+  "falhas": 1
  }
 }
