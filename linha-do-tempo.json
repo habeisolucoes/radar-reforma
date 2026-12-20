@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T23:42:29.912Z",
+ "atualizado": "2026-12-20T01:14:24.915Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,12 +84,12 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 33
+   "n": 31
   },
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 9
+   "n": 8
   },
   {
    "tema": "MEI",
@@ -107,8 +107,8 @@
    "n": 3
   },
   {
-   "tema": "Crédito para empresas",
-   "q": "crédito",
+   "tema": "Produtor rural",
+   "q": "produtor",
    "n": 3
   }
  ],
@@ -116,8 +116,8 @@
   "Receita Federal": "erro: fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-  "Agência Câmara": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-  "Agência Câmara (últimas)": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 16 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "erro: fetch failed (ETIMEDOUT)",
@@ -141,10 +141,10 @@
   "Agência Brasil (últimas)": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
   "g1 Economia": "ok: 4 (reforma) / 12 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 1 (reforma) / 2 (linha do tempo) de 60",
+  "CNN Brasil": "ok: 2 (reforma) / 3 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 169,
  "itens": [
@@ -6452,6 +6452,18 @@
   }
  ],
  "pendentes": [
+  {
+   "titulo": "Adiamento da reforma tributária vai ajudar a organizar transição, diz tributarista",
+   "data": "2026-12-19",
+   "hora": "20:51",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-vai-ajudar-a-organizar-transicao-diz-tributarista/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
   {
    "titulo": "Adiar reforma tributária por dois meses só traz prejuízos, diz Hauly, do Podemos",
    "data": "2026-12-19",
