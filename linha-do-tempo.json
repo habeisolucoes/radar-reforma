@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T09:56:03.005Z",
+ "atualizado": "2026-12-20T10:54:51.426Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,7 +84,7 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 31
+   "n": 32
   },
   {
    "tema": "CBS e IBS",
@@ -139,14 +139,14 @@
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 7 (reforma) / 7 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
-  "g1 Economia": "ok: 6 (reforma) / 14 (linha do tempo) de 100",
+  "g1 Economia": "ok: 6 (reforma) / 12 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 2 (reforma) / 4 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 5 redigidas, 0 descartadas (não são de empresa), 5 com erro, de 10 | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Redação (IA)": "[Gemini] ok: 3 redigidas, 0 descartadas (não são de empresa), 7 com erro, de 10 | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | InfoMoney: The operation was aborted due to timeout | Agência Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 174,
+ "total": 177,
  "itens": [
   {
    "id": "20261220-brasil-supera-eua-e-china-no-uso-frequente-de-ia-no",
@@ -258,6 +258,39 @@
    }
   },
   {
+   "id": "20261220-escala-5x2-no-agronegocio-pode-criar-300-mil-novos-postos",
+   "titulo": "Escala 5x2 no agronegócio pode criar 300 mil novos postos de trabalho e aumentar custos de produção, diz estudo",
+   "data": "2026-12-20",
+   "hora": "00:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/20/escala-5x2-no-agronegocio-pode-criar-300-mil-novos-postos-de-trabalho-e-aumentar-custos-de-producao-diz-estudo.ghtml",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "Segundo o g1, a adoção da escala de trabalho 5x2 no agronegócio pode gerar cerca de 313,5 mil vagas formais para manter o ritmo produtivo no campo. Ao mesmo tempo, a mudança deve elevar as despesas com a folha de pagamento do setor em 6,2%, segundo levantamento da FGV Agro. A implementação do modelo teve início em 16 de dezembro.",
+    "explicacao": [
+     "De acordo com levantamento do Centro de Estudos do Agronegócio da Fundação Getulio Vargas (FGV Agro), a transição para a jornada 5x2 exigirá mais mão de obra em tempo integral para que as operações agrícolas não sofram interrupções.",
+     "O estudo aponta que a atividade no campo se diferencia de outros setores por depender diretamente do ciclo das safras, com períodos críticos e específicos de plantio e colheita. Os trabalhadores com registro em carteira representam 38% dos 13,3 milhões de ocupados na agropecuária nacional."
+    ],
+    "muda": [
+     "Necessidade potencial de contratações adicionais para suprir as folgas semanais sem interromper a produção.",
+     "Aumento médio projetado de 6,2% nas despesas com a folha de pagamento de funcionários com carteira assinada."
+    ],
+    "paraQuem": [
+     "Produtores rurais e empregadores do agronegócio com funcionários contratados em regime formal."
+    ],
+    "quando": "A nova escala começou a ser implementada em 16 de dezembro.",
+    "fazer": [
+     "Calcular a estimativa de impacto do novo modelo nos gastos com pessoal e encargos trabalhistas.",
+     "Reorganizar o cronograma e os turnos das equipes de acordo com o calendário de plantio e colheita da propriedade."
+    ]
+   }
+  },
+  {
    "id": "20261219-adiamento-da-reforma-tributaria-vai-ajudar-a-organizar",
    "titulo": "Adiamento da reforma tributária vai ajudar a organizar transição, diz tributarista",
    "data": "2026-12-19",
@@ -325,6 +358,44 @@
     "fazer": [
      "Acompanhar a decisão oficial sobre a aceitação do adiamento do cronograma.",
      "Manter contato com o contador para alinhar o cronograma de adaptação dos controles fiscais."
+    ]
+   }
+  },
+  {
+   "id": "20261219-governo-propoe-acordo-para-adiar-novos-impostos-da-reforma",
+   "titulo": "Governo propõe acordo para adiar novos impostos da reforma tributária para março",
+   "data": "2026-12-19",
+   "hora": "16:07",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "credito": "Fonte: InfoMoney",
+   "link": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Segundo o portal InfoMoney, o governo federal e o Comitê Gestor do IBS fecharam um acordo com confederações empresariais para propor ao Supremo Tribunal Federal (STF) o adiamento do início da cobrança plena da Reforma Tributária para 1º de março de 2027. A alteração ainda depende de aprovação da Corte, e a data oficial continua fixada em 1º de janeiro de 2027 até uma deliberação final.",
+    "explicacao": [
+     "O pedido foi construído em conjunto pelo Ministério da Fazenda, Advocacia-Geral da União (AGU) e entidades do comércio, serviços, indústria e agropecuária. A intenção é conceder uma janela adicional de 60 dias para que os negócios consigam ajustar sistemas emissores, softwares de gestão e rotinas contábeis às novas obrigações.",
+     "Caso o STF homologue a proposta, os meses de janeiro e fevereiro de 2027 funcionarão como extensão do período de testes. O governo esclareceu que o acordo não cancela a cobrança de tributos: PIS, Cofins, IPI e IOF-Seguros continuarão sendo apurados e pagos normalmente pelas empresas até o dia 28 de fevereiro de 2027.",
+     "O anúncio ocorreu logo após o STF ter rejeitado ações prévias que tentavam barrar o início em janeiro. Por enquanto, a orientação oficial do Ministério da Fazenda é que o setor produtivo mantenha o planejamento voltado para 1º de janeiro, pois a prorrogação só terá validade jurídica se for chancelada pelos ministros do tribunal."
+    ],
+    "muda": [
+     "Cronograma de implantação: a entrada em vigor plena da CBS (Contribuição sobre Bens e Serviços) e do IBS (Imposto sobre Bens e Serviços) passa para 1º de março de 2027, caso o STF aprove o acordo.",
+     "Tributos antigos mantidos: PIS, Cofins, IPI e IOF-Seguros seguem cobrados normalmente até 28 de fevereiro de 2027 se a prorrogação for aceita.",
+     "Período de testes: a fase de testes dos novos tributos ganha extensão durante janeiro e fevereiro de 2027 sob aprovação da Corte.",
+     "Cigarros, bebidas e veículos: a cobrança do Imposto Seletivo sobre esses produtos também fica prevista para vigorar a partir de 1º de março de 2027 caso haja aval judicial."
+    ],
+    "paraQuem": [
+     "Empresas de comércio, serviços, indústria e agropecuária sujeitas à transição da Reforma Tributária",
+     "Contribuintes que recolhem PIS, Cofins, IPI e IOF-Seguros",
+     "Negócios que comercializam itens sujeitos ao futuro Imposto Seletivo"
+    ],
+    "quando": "A proposta adia a cobrança plena para 1º de março de 2027, mantendo impostos atuais até 28 de fevereiro de 2027; até o julgamento do STF, a data oficial segue em 1º de janeiro de 2027.",
+    "fazer": [
+     "Manter os testes e a parametrização de softwares de emissão fiscal considerando o prazo original de 1º de janeiro até que saia a decisão do STF.",
+     "Acompanhar com o contador a homologação do acordo judicial para confirmar o calendário exato de recolhimento dos tributos federais."
     ]
    }
   },
@@ -477,6 +548,43 @@
      "Mapear com a contabilidade o regime tributário dos principais fornecedores para descobrir quanto de crédito a empresa conseguirá abater das compras em 2027.",
      "Analisar a carteira de clientes para verificar se eles demandarão créditos tributários e simular o impacto de adotar o Simples híbrido, caso a empresa seja optante desse regime.",
      "Separar receitas, despesas operacionais e custos por contrato ou atividade para identificar quais operações manterão margens de lucro saudáveis no novo modelo."
+    ]
+   }
+  },
+  {
+   "id": "20261219-cfc-publica-novas-orientacoes-tecnicas-relacionadas-com-a",
+   "titulo": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
+   "data": "2026-12-19",
+   "hora": "08:58",
+   "fonte": "Conselho Federal de Contabilidade",
+   "tipo": "oficial",
+   "credito": "Fonte: Conselho Federal de Contabilidade",
+   "link": "https://cfc.org.br/noticias/cfc-publica-novas-orientacoes-tecnicas-relacionadas-com-a-reforma-tributaria/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "O Conselho Federal de Contabilidade (CFC) divulgou novas orientações técnicas para padronizar os registros contábeis da Reforma Tributária. Os documentos detalham como escriturar o Imposto sobre Bens e Serviços (IBS) e a Contribuição Social sobre Bens e Serviços (CBS) em microentidades e no setor financeiro. As diretrizes já consideram o período de transição que tem início no ano de 2026.",
+    "explicacao": [
+     "O Conselho Federal de Contabilidade informou que as novas orientações técnicas buscam diminuir dúvidas e interpretações divergentes sobre o registro contábil dos novos tributos criados pela Reforma Tributária.",
+     "Um dos documentos é voltado especificamente para as microentidades. Esse texto aborda o reconhecimento, a mensuração e a evidenciação das operações, trazendo modelos práticos de lançamentos contábeis, como a venda de mercadorias no regime único e casos de devolução de vendas.",
+     "Outra diretriz foca no mercado supervisionado pela Superintendência de Seguros Privados (Susep). Ela estabelece regras próprias para seguros, resseguros, previdência complementar aberta, capitalização e intermediação, que possuem regras contábeis diferentes do regime regular."
+    ],
+    "muda": [
+     "Microentidades: contam com modelos oficiais para lançar contabilmente vendas com IBS e CBS recolhidos no regime único e devoluções de mercadorias.",
+     "Setor de seguros e previdência: passa a seguir regras específicas para reconhecer e mensurar operações sob supervisão da Susep, diferenciando-se do regime regular.",
+     "Escrituração da transição: estabelece procedimentos contábeis claros para as movimentações realizadas durante o exercício de 2026."
+    ],
+    "paraQuem": [
+     "Microentidades e pequenos negócios que realizam escrituração contábil",
+     "Empresas de seguros, resseguros, capitalização e previdência complementar aberta",
+     "Empresas de intermediação enquadradas no regime de serviços financeiros"
+    ],
+    "quando": "Exercício e período de transição de 2026",
+    "fazer": [
+     "Consultar o profissional de contabilidade responsável pela empresa para adequar os lançamentos contábeis às novas diretrizes do CFC.",
+     "Verificar com a assessoria contábil se o negócio se enquadra nas regras para microentidades ou no regime específico de serviços financeiros."
     ]
    }
   },
@@ -6645,18 +6753,6 @@
    ]
   },
   {
-   "titulo": "Escala 5x2 no agronegócio pode criar 300 mil novos postos de trabalho e aumentar custos de produção, diz estudo",
-   "data": "2026-12-20",
-   "hora": "00:00",
-   "fonte": "g1",
-   "tipo": "portal",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/20/escala-5x2-no-agronegocio-pode-criar-300-mil-novos-postos-de-trabalho-e-aumentar-custos-de-producao-diz-estudo.ghtml",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1"
-   ]
-  },
-  {
    "titulo": "Adiar reforma tributária por dois meses só traz prejuízos, diz Hauly, do Podemos",
    "data": "2026-12-19",
    "hora": "20:09",
@@ -6741,18 +6837,6 @@
    ]
   },
   {
-   "titulo": "Governo propõe acordo para adiar novos impostos da reforma tributária para março",
-   "data": "2026-12-19",
-   "hora": "16:07",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
    "titulo": "Varejo corre para se adaptar à escala 5×2, que pode custar R$ 1,7 bi a varejistas",
    "data": "2026-12-19",
    "hora": "09:52",
@@ -6762,18 +6846,6 @@
    "editoria": "Trabalho e eSocial",
    "tags": [
     "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
-   "data": "2026-12-19",
-   "hora": "08:58",
-   "fonte": "Conselho Federal de Contabilidade",
-   "tipo": "oficial",
-   "link": "https://cfc.org.br/noticias/cfc-publica-novas-orientacoes-tecnicas-relacionadas-com-a-reforma-tributaria/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
    ]
   },
   {

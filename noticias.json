@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T09:56:03.024Z",
+ "atualizado": "2026-12-20T10:54:51.437Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -38,14 +38,14 @@
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 7 (reforma) / 7 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
-  "g1 Economia": "ok: 6 (reforma) / 14 (linha do tempo) de 100",
+  "g1 Economia": "ok: 6 (reforma) / 12 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 2 (reforma) / 4 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 5 redigidas, 0 descartadas (não são de empresa), 5 com erro, de 10 | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Redação (IA)": "[Gemini] ok: 3 redigidas, 0 descartadas (não são de empresa), 7 com erro, de 10 | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | InfoMoney: The operation was aborted due to timeout | Agência Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 61,
+ "total": 62,
  "itens": [
   {
    "titulo": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
@@ -99,6 +99,19 @@
     "CBS e IBS"
    ],
    "resumo": "Segundo o Portal Contábeis, a alíquota-padrão da Contribuição sobre Bens e Serviços (CBS) será de 10,4% em 2027, após o Senado Federal definir a taxa de referência em 10,5% e aplicar o desconto de 0,1 ponto para compensar o Imposto sobre Bens e Serviços (IBS). O valor final a ser recolhido, no entanto, vai variar conforme o volume de créditos tributários e o perfil dos fornecedores de cada empresa. A nova contribuição entra em vigor a partir de janeiro de 2027, em substituição ao PIS e à Cofins.",
+   "destaque": false
+  },
+  {
+   "titulo": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
+   "data": "2026-12-19",
+   "fonte": "Conselho Federal de Contabilidade",
+   "tipo": "oficial",
+   "credito": "Fonte: Conselho Federal de Contabilidade",
+   "link": "https://cfc.org.br/noticias/cfc-publica-novas-orientacoes-tecnicas-relacionadas-com-a-reforma-tributaria/",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "O Conselho Federal de Contabilidade (CFC) divulgou novas orientações técnicas para padronizar os registros contábeis da Reforma Tributária. Os documentos detalham como escriturar o Imposto sobre Bens e Serviços (IBS) e a Contribuição Social sobre Bens e Serviços (CBS) em microentidades e no setor financeiro. As diretrizes já consideram o período de transição que tem início no ano de 2026.",
    "destaque": false
   },
   {

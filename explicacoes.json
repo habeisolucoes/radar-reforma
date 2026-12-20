@@ -4713,5 +4713,89 @@
   "autor": "ia",
   "ia": "Gemini",
   "em": "2026-12-20"
+ },
+ "https://g1.globo.com/economia/agronegocios/noticia/2026/12/20/escala-5x2-no-agronegocio-pode-criar-300-mil-novos-postos-de-trabalho-e-aumentar-custos-de-producao-diz-estudo.ghtml": {
+  "resumo": "Segundo o g1, a adoção da escala de trabalho 5x2 no agronegócio pode gerar cerca de 313,5 mil vagas formais para manter o ritmo produtivo no campo. Ao mesmo tempo, a mudança deve elevar as despesas com a folha de pagamento do setor em 6,2%, segundo levantamento da FGV Agro. A implementação do modelo teve início em 16 de dezembro.",
+  "explicacao": [
+   "De acordo com levantamento do Centro de Estudos do Agronegócio da Fundação Getulio Vargas (FGV Agro), a transição para a jornada 5x2 exigirá mais mão de obra em tempo integral para que as operações agrícolas não sofram interrupções.",
+   "O estudo aponta que a atividade no campo se diferencia de outros setores por depender diretamente do ciclo das safras, com períodos críticos e específicos de plantio e colheita. Os trabalhadores com registro em carteira representam 38% dos 13,3 milhões de ocupados na agropecuária nacional."
+  ],
+  "muda": [
+   "Necessidade potencial de contratações adicionais para suprir as folgas semanais sem interromper a produção.",
+   "Aumento médio projetado de 6,2% nas despesas com a folha de pagamento de funcionários com carteira assinada."
+  ],
+  "paraQuem": [
+   "Produtores rurais e empregadores do agronegócio com funcionários contratados em regime formal."
+  ],
+  "quando": "A nova escala começou a ser implementada em 16 de dezembro.",
+  "fazer": [
+   "Calcular a estimativa de impacto do novo modelo nos gastos com pessoal e encargos trabalhistas.",
+   "Reorganizar o cronograma e os turnos das equipes de acordo com o calendário de plantio e colheita da propriedade."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-20"
+ },
+ "https://www.infomoney.com.br/politica/adiar-reforma-tributaria-por-dois-meses-so-traz-prejuizos-diz-hauly-do-podemos/": {
+  "falhas": 1
+ },
+ "https://cfc.org.br/noticias/cfc-e-fenacon-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/": {
+  "falhas": 1
+ },
+ "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml": {
+  "falhas": 1
+ },
+ "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/": {
+  "resumo": "Segundo o portal InfoMoney, o governo federal e o Comitê Gestor do IBS fecharam um acordo com confederações empresariais para propor ao Supremo Tribunal Federal (STF) o adiamento do início da cobrança plena da Reforma Tributária para 1º de março de 2027. A alteração ainda depende de aprovação da Corte, e a data oficial continua fixada em 1º de janeiro de 2027 até uma deliberação final.",
+  "explicacao": [
+   "O pedido foi construído em conjunto pelo Ministério da Fazenda, Advocacia-Geral da União (AGU) e entidades do comércio, serviços, indústria e agropecuária. A intenção é conceder uma janela adicional de 60 dias para que os negócios consigam ajustar sistemas emissores, softwares de gestão e rotinas contábeis às novas obrigações.",
+   "Caso o STF homologue a proposta, os meses de janeiro e fevereiro de 2027 funcionarão como extensão do período de testes. O governo esclareceu que o acordo não cancela a cobrança de tributos: PIS, Cofins, IPI e IOF-Seguros continuarão sendo apurados e pagos normalmente pelas empresas até o dia 28 de fevereiro de 2027.",
+   "O anúncio ocorreu logo após o STF ter rejeitado ações prévias que tentavam barrar o início em janeiro. Por enquanto, a orientação oficial do Ministério da Fazenda é que o setor produtivo mantenha o planejamento voltado para 1º de janeiro, pois a prorrogação só terá validade jurídica se for chancelada pelos ministros do tribunal."
+  ],
+  "muda": [
+   "Cronograma de implantação: a entrada em vigor plena da CBS (Contribuição sobre Bens e Serviços) e do IBS (Imposto sobre Bens e Serviços) passa para 1º de março de 2027, caso o STF aprove o acordo.",
+   "Tributos antigos mantidos: PIS, Cofins, IPI e IOF-Seguros seguem cobrados normalmente até 28 de fevereiro de 2027 se a prorrogação for aceita.",
+   "Período de testes: a fase de testes dos novos tributos ganha extensão durante janeiro e fevereiro de 2027 sob aprovação da Corte.",
+   "Cigarros, bebidas e veículos: a cobrança do Imposto Seletivo sobre esses produtos também fica prevista para vigorar a partir de 1º de março de 2027 caso haja aval judicial."
+  ],
+  "paraQuem": [
+   "Empresas de comércio, serviços, indústria e agropecuária sujeitas à transição da Reforma Tributária",
+   "Contribuintes que recolhem PIS, Cofins, IPI e IOF-Seguros",
+   "Negócios que comercializam itens sujeitos ao futuro Imposto Seletivo"
+  ],
+  "quando": "A proposta adia a cobrança plena para 1º de março de 2027, mantendo impostos atuais até 28 de fevereiro de 2027; até o julgamento do STF, a data oficial segue em 1º de janeiro de 2027.",
+  "fazer": [
+   "Manter os testes e a parametrização de softwares de emissão fiscal considerando o prazo original de 1º de janeiro até que saia a decisão do STF.",
+   "Acompanhar com o contador a homologação do acordo judicial para confirmar o calendário exato de recolhimento dos tributos federais."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-20"
+ },
+ "https://cfc.org.br/noticias/cfc-publica-novas-orientacoes-tecnicas-relacionadas-com-a-reforma-tributaria/": {
+  "resumo": "O Conselho Federal de Contabilidade (CFC) divulgou novas orientações técnicas para padronizar os registros contábeis da Reforma Tributária. Os documentos detalham como escriturar o Imposto sobre Bens e Serviços (IBS) e a Contribuição Social sobre Bens e Serviços (CBS) em microentidades e no setor financeiro. As diretrizes já consideram o período de transição que tem início no ano de 2026.",
+  "explicacao": [
+   "O Conselho Federal de Contabilidade informou que as novas orientações técnicas buscam diminuir dúvidas e interpretações divergentes sobre o registro contábil dos novos tributos criados pela Reforma Tributária.",
+   "Um dos documentos é voltado especificamente para as microentidades. Esse texto aborda o reconhecimento, a mensuração e a evidenciação das operações, trazendo modelos práticos de lançamentos contábeis, como a venda de mercadorias no regime único e casos de devolução de vendas.",
+   "Outra diretriz foca no mercado supervisionado pela Superintendência de Seguros Privados (Susep). Ela estabelece regras próprias para seguros, resseguros, previdência complementar aberta, capitalização e intermediação, que possuem regras contábeis diferentes do regime regular."
+  ],
+  "muda": [
+   "Microentidades: contam com modelos oficiais para lançar contabilmente vendas com IBS e CBS recolhidos no regime único e devoluções de mercadorias.",
+   "Setor de seguros e previdência: passa a seguir regras específicas para reconhecer e mensurar operações sob supervisão da Susep, diferenciando-se do regime regular.",
+   "Escrituração da transição: estabelece procedimentos contábeis claros para as movimentações realizadas durante o exercício de 2026."
+  ],
+  "paraQuem": [
+   "Microentidades e pequenos negócios que realizam escrituração contábil",
+   "Empresas de seguros, resseguros, capitalização e previdência complementar aberta",
+   "Empresas de intermediação enquadradas no regime de serviços financeiros"
+  ],
+  "quando": "Exercício e período de transição de 2026",
+  "fazer": [
+   "Consultar o profissional de contabilidade responsável pela empresa para adequar os lançamentos contábeis às novas diretrizes do CFC.",
+   "Verificar com a assessoria contábil se o negócio se enquadra nas regras para microentidades ou no regime específico de serviços financeiros."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-20"
  }
 }
