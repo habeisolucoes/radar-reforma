@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T01:56:04.463Z",
+ "atualizado": "2026-12-20T09:56:03.005Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -89,7 +89,7 @@
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 8
+   "n": 9
   },
   {
    "tema": "MEI",
@@ -99,7 +99,7 @@
   {
    "tema": "Simples Nacional",
    "q": "Simples",
-   "n": 3
+   "n": 4
   },
   {
    "tema": "Nota fiscal",
@@ -139,15 +139,195 @@
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 7 (reforma) / 7 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
-  "g1 Economia": "ok: 4 (reforma) / 12 (linha do tempo) de 100",
+  "g1 Economia": "ok: 6 (reforma) / 14 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 2 (reforma) / 3 (linha do tempo) de 60",
+  "CNN Brasil": "ok: 2 (reforma) / 4 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 5 redigidas, 0 descartadas (não são de empresa), 5 com erro, de 10 | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 169,
+ "total": 174,
  "itens": [
+  {
+   "id": "20261220-brasil-supera-eua-e-china-no-uso-frequente-de-ia-no",
+   "titulo": "Brasil supera EUA e China no uso frequente de IA no trabalho, aponta estudo",
+   "data": "2026-12-20",
+   "hora": "04:10",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/brasil-supera-eua-e-china-no-uso-frequente-de-ia-no-trabalho-aponta-estudo/",
+   "editoria": "Consumidor e dados",
+   "tags": [
+    "Consumidor e dados"
+   ],
+   "exp": {
+    "resumo": "De acordo com a CNN Brasil, quase metade dos trabalhadores brasileiros já utiliza inteligência artificial generativa de forma rotineira no expediente. O levantamento internacional aponta que o país superou potências como Estados Unidos e China na frequência de uso da tecnologia no trabalho. Diante desse avanço rápido, especialistas alertam que as empresas precisam criar regras internas para evitar riscos jurídicos e vazamento de informações.",
+    "explicacao": [
+     "Um estudo feito pela Society for Human Resource Management com profissionais de 26 países apontou que 48% dos trabalhadores no Brasil usam inteligência artificial frequentemente ou sempre em suas tarefas. Esse índice coloca o país na sétima posição global e na liderança da América Latina, bem à frente dos Estados Unidos, onde a taxa de utilização frequente é de 26%.",
+     "Apesar da facilidade com que a mão de obra nacional adotou as ferramentas digitais, especialistas em direito empresarial destacam que a maioria das empresas ainda não tem maturidade de governança para lidar com a novidade. O ritmo veloz de adoção pelos empregados ocorre sem que os negócios estabeleçam mecanismos formais de segurança.",
+     "Mesmo sem uma lei específica em vigor voltada exclusivamente para a inteligência artificial, normas já consolidadas no país sobre direitos autorais, relações trabalhistas e proteção de dados pessoais continuam aplicáveis. Erros operacionais gerados por ferramentas automatizadas ou o envio indevido de dados estratégicos podem gerar passivos diretos para o empregador."
+    ],
+    "muda": [
+     "Responsabilidade sobre falhas: erros e decisões tomadas com apoio de inteligência artificial podem recair juridicamente sobre a empresa contratante.",
+     "Segurança da informação: o envio rotineiro de relatórios ou dados do negócio para sistemas abertos eleva o perigo de exposição de segredos comerciais e infração a normas de dados pessoais.",
+     "Propriedade de conteúdos: materiais e códigos gerados por funcionários com auxílio dessas ferramentas precisam de regras contratuais claras para definir a titularidade dos direitos."
+    ],
+    "paraQuem": [
+     "Empresas de comércio, serviços e indústria com equipes que usam computadores e ferramentas digitais",
+     "Empregadores que lidam com dados sigilosos ou informações de clientes",
+     "Pequenas e médias empresas que ainda não possuem diretrizes sobre tecnologia"
+    ],
+    "quando": "Estudo realizado no segundo semestre de 2026; obrigações e riscos legais têm aplicação imediata",
+    "fazer": [
+     "Criar uma política interna clara que determine quais ferramentas de inteligência artificial podem ser acessadas e como utilizá-las no trabalho.",
+     "Revisar contratos de trabalho e termos com clientes para delimitar responsabilidades e a posse dos materiais produzidos.",
+     "Capacitar a equipe sobre o manuseio responsável da tecnologia e os cuidados para não inserir dados confidenciais nos sistemas."
+    ]
+   }
+  },
+  {
+   "id": "20261220-simples-nacional-prazo-para-cancelar-opcoes-de-ibs-e-cbs",
+   "titulo": "Simples Nacional: prazo para cancelar opções de IBS e CBS termina domingo",
+   "data": "2026-12-20",
+   "hora": "00:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/20/simples-nacional-prazo-para-cancelar-opcoes-de-ibs-e-cbs.ghtml",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "Segundo o g1, termina neste domingo (20) o prazo para micro e pequenas empresas do Simples Nacional cancelarem a forma escolhida para recolher o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS). Conforme o Comitê Gestor do Simples Nacional (CGSN), a desistência tem caráter definitivo e não permite volta atrás. O modelo adotado começará a valer no dia 1º de janeiro de 2027.",
+    "explicacao": [
+     "Com as alterações da reforma tributária, os negócios do Simples Nacional podem definir como pretendem apurar os novos tributos: mantendo o recolhimento conjunto por meio da guia única ou migrando para o regime regular, no qual o IBS e a CBS são calculados e quitados de maneira apartada.",
+     "Os empreendedores que já haviam registrado uma opção e desejam alterá-la têm até o fim do domingo para desistir do modelo escolhido, seja ele o Simples ou o formato regular. O CGSN reforça que o procedimento encerra a escolha de forma irreversível."
+    ],
+    "muda": [
+     "Opção de recolhimento: a empresa pode cancelar a via selecionada para pagar IBS e CBS, optando pela guia unificada ou pelo regime regular com apuração individual.",
+     "Decisão sem retorno: o cancelamento formalizado dentro do prazo não poderá ser desfeito posteriormente.",
+     "Início dos efeitos: a sistemática definida para esses tributos passa a vigorar em 1º de janeiro de 2027."
+    ],
+    "paraQuem": [
+     "Micro e pequenas empresas cadastradas no Simples Nacional."
+    ],
+    "quando": "Prazo para cancelamento encerra em 20 de dezembro de 2026; vigência começa em 1º de janeiro de 2027.",
+    "fazer": [
+     "Analisar com a contabilidade qual regime de apuração do IBS e da CBS atende melhor a empresa.",
+     "Registrar o cancelamento da opção até este domingo (20), caso a estratégia tributária exija a mudança."
+    ]
+   }
+  },
+  {
+   "id": "20261220-adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias",
+   "titulo": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
+   "data": "2026-12-20",
+   "hora": "00:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Segundo o portal g1, o governo federal decidiu propor ao Supremo Tribunal Federal (STF) o adiamento do início da cobrança da reforma tributária de 1º de janeiro para 1º de março de 2027. A iniciativa atende a pedidos de entidades empresariais para dar mais fôlego à adaptação dos negócios. A mudança ainda depende da homologação do STF.",
+    "explicacao": [
+     "O Ministério da Fazenda, junto com a Advocacia-Geral da União (AGU) e o Comitê Gestor do IBS, acolheu a solicitação das confederações nacionais para estender o período de testes das novas regras tributárias. Caso a proposta seja validada pela Justiça, a cobrança plena da Contribuição sobre Bens e Serviços (CBS), do Imposto sobre Bens e Serviços (IBS) com alíquota marginal e do Imposto Seletivo passará a valer a partir de março de 2027.",
+     "Até que a nova fase comece, os tributos tradicionais continuam vigorando normalmente. De acordo com o governo federal, PIS, Cofins, IPI e IOF-Seguros permanecem cobrados até o dia 28 de fevereiro de 2027, garantindo que não haja interrupção na arrecadação durante a fase ampliada de testes.",
+     "Entidades que representam o comércio (CNC), a indústria (CNI), o agro (CNA) e os transportes (CNT) manifestaram apoio à prorrogação. Segundo as confederações, esses 60 dias extras ajudam principalmente os pequenos e médios empresários a atualizar sistemas internos e processos operacionais sem comprometer as atividades produtivas."
+    ],
+    "muda": [
+     "Início da nova tributação: a cobrança da CBS, do IBS marginal e do Imposto Seletivo é adiada de janeiro para 1º de março de 2027, se o STF aprovar o acordo.",
+     "Regras atuais mantidas: tributos como PIS, Cofins, IPI e IOF-Seguros seguem sendo cobrados normalmente até 28 de fevereiro de 2027.",
+     "Mais tempo para testes: as empresas ganham dois meses adicionais para ajustar sistemas de emissão fiscal e rotinas contábeis."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes dos setores de comércio, serviços, indústria, agronegócio e transportes",
+     "Pequenas e médias empresas em fase de adequação às novas regras fiscais"
+    ],
+    "quando": "Proposta prevê prorrogação dos testes até 28 de fevereiro de 2027 e início da cobrança em 1º de março de 2027, dependendo de aprovação do STF.",
+    "fazer": [
+     "Acompanhar a decisão final do STF sobre a homologação do acordo proposto pelo governo.",
+     "Aproveitar o prazo adicional para revisar sistemas emissores e alinhar com a assessoria contábil as rotinas exigidas pelos novos impostos."
+    ]
+   }
+  },
+  {
+   "id": "20261219-adiamento-da-reforma-tributaria-vai-ajudar-a-organizar",
+   "titulo": "Adiamento da reforma tributária vai ajudar a organizar transição, diz tributarista",
+   "data": "2026-12-19",
+   "hora": "20:51",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-vai-ajudar-a-organizar-transicao-diz-tributarista/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "De acordo com a CNN Brasil, o Ministério da Fazenda aceitou uma proposta de entidades empresariais para adiar em dois meses o início da cobrança da reforma tributária. Pelo plano acordado, a cobrança começará em 1º de março de 2027, usando janeiro e fevereiro como meses adicionais de testes operacionais. A alteração ainda precisa ser aprovada pelo Supremo Tribunal Federal (STF).",
+    "explicacao": [
+     "A proposta pactuada entre o governo e as entidades empresariais prevê que a cobrança da Contribuição sobre Bens e Serviços (CBS), do Imposto sobre Bens e Serviços (IBS) e do Imposto Seletivo passe para março de 2027. A intenção é conceder tempo extra para que as empresas ajustem seus sistemas sem interrupções bruscas na transição.",
+     "Durante janeiro e fevereiro de 2027, os tributos atuais seguirão em vigor. O recolhimento de PIS, Cofins, Imposto sobre Produtos Industrializados (IPI) e IOF-Seguros (Imposto sobre Operações Financeiras) será mantido integralmente no primeiro bimestre para garantir que a arrecadação da União não seja prejudicada.",
+     "Anteriormente, o STF havia rejeitado pedidos de adiamento apresentados individualmente por confederações empresariais. Contudo, a formalização de um acordo com o Ministério da Fazenda muda o cenário jurídico, embora a data oficial de início continue sendo 1º de janeiro de 2027 até que o tribunal faça a homologação."
+    ],
+    "muda": [
+     "Período ampliado de testes: caso o STF confirme o acordo, janeiro e fevereiro de 2027 servirão para adaptação e testes de sistemas.",
+     "Permanência dos tributos vigentes: PIS, Cofins, IPI e IOF-Seguros continuarão sendo cobrados normalmente nos dois primeiros meses de 2027.",
+     "Início da nova cobrança: a aplicação efetiva da CBS, do IBS e do Imposto Seletivo fica prevista para 1º de março de 2027."
+    ],
+    "paraQuem": [
+     "Empresas de todos os setores (comércio, indústria e serviços)",
+     "Gestores e responsáveis pelo planejamento fiscal e sistemas de gestão"
+    ],
+    "quando": "Início da cobrança proposto para 1º de março de 2027, dependendo de homologação do STF; a regra oficial vigente ainda marca o início para 1º de janeiro de 2027.",
+    "fazer": [
+     "Acompanhar o julgamento do STF para confirmar se o adiamento de dois meses será validado.",
+     "Manter o cronograma de atualização dos sistemas de gestão e emissão de notas fiscais junto ao setor contábil."
+    ]
+   }
+  },
+  {
+   "id": "20261219-setores-apoiam-pedido-do-governo-para-adiar-inicio-da",
+   "titulo": "Setores apoiam pedido do governo para adiar início da Reforma Tributária",
+   "data": "2026-12-19",
+   "hora": "17:44",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/brasil/setores-apoiam-pedido-do-governo-para-adiar-inicio-da-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "De acordo com o Metrópoles, as principais entidades empresariais do país apoiaram o pedido do governo federal para adiar o início da Reforma Tributária por 60 dias. A solicitação foi encaminhada ao Supremo Tribunal Federal para dar mais tempo de preparação às empresas. O setor produtivo avaliou o movimento como um avanço para uma transição organizada.",
+    "explicacao": [
+     "A Confederação Nacional da Indústria (CNI), a Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC), a Confederação da Agricultura e Pecuária do Brasil (CNA) e a Confederação Nacional do Transporte (CNT) publicaram uma manifestação conjunta em defesa do adiamento.",
+     "As organizações afirmaram que a prorrogação no prazo representa um passo importante para organizar a migração para as novas regras, com benefício direto para os negócios de pequeno e médio porte.",
+     "As entidades também declararam abertura ao diálogo com a equipe econômica do governo federal e com o novo titular do Ministério da Fazenda, Luiz Trabuco, para acompanhar a implementação do sistema."
+    ],
+    "muda": [
+     "Prazo de início sob avaliação: a vigência das regras da Reforma Tributária pode ser postergada por dois meses caso a solicitação seja aprovada.",
+     "Margem para adequação: se confirmada a dilação de 60 dias, os empreendimentos ganham tempo adicional para organizar processos internos e sistemas para o novo modelo de tributação."
+    ],
+    "paraQuem": [
+     "Empresas dos setores de comércio, serviços, indústria, agropecuária e transportes",
+     "Pequenos e médios negócios em fase de preparação para o novo regime fiscal"
+    ],
+    "quando": "Pedido de adiamento por 60 dias em tramitação",
+    "fazer": [
+     "Acompanhar a decisão oficial sobre a aceitação do adiamento do cronograma.",
+     "Manter contato com o contador para alinhar o cronograma de adaptação dos controles fiscais."
+    ]
+   }
+  },
   {
    "id": "20261219-efdreinf-como-lancar-nota-de-dezembro-paga-em",
    "titulo": "EFD-Reinf: como lançar nota de dezembro paga em janeiro",
@@ -6453,15 +6633,27 @@
  ],
  "pendentes": [
   {
-   "titulo": "Adiamento da reforma tributária vai ajudar a organizar transição, diz tributarista",
-   "data": "2026-12-19",
-   "hora": "20:51",
-   "fonte": "CNN Brasil",
+   "titulo": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
+   "data": "2026-12-20",
+   "hora": "00:00",
+   "fonte": "g1",
    "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-vai-ajudar-a-organizar-transicao-diz-tributarista/",
-   "editoria": "Reforma Tributária",
+   "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/20/o-que-fazer-se-seus-dados-vazaram-em-ataque-hacker-a-empresas-online.ghtml",
+   "editoria": "Consumidor e dados",
    "tags": [
-    "Reforma Tributária"
+    "Consumidor e dados"
+   ]
+  },
+  {
+   "titulo": "Escala 5x2 no agronegócio pode criar 300 mil novos postos de trabalho e aumentar custos de produção, diz estudo",
+   "data": "2026-12-20",
+   "hora": "00:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/20/escala-5x2-no-agronegocio-pode-criar-300-mil-novos-postos-de-trabalho-e-aumentar-custos-de-producao-diz-estudo.ghtml",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
    ]
   },
   {
@@ -6495,18 +6687,6 @@
    "fonte": "Agência Brasil",
    "tipo": "oficial",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Setores apoiam pedido do governo para adiar início da Reforma Tributária",
-   "data": "2026-12-19",
-   "hora": "17:44",
-   "fonte": "Metrópoles",
-   "tipo": "portal",
-   "link": "https://www.metropoles.com/brasil/setores-apoiam-pedido-do-governo-para-adiar-inicio-da-reforma-tributaria",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T01:56:04.474Z",
+ "atualizado": "2026-12-20T09:56:03.024Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -38,15 +38,56 @@
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 7 (reforma) / 7 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
-  "g1 Economia": "ok: 4 (reforma) / 12 (linha do tempo) de 100",
+  "g1 Economia": "ok: 6 (reforma) / 14 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 2 (reforma) / 3 (linha do tempo) de 60",
+  "CNN Brasil": "ok: 2 (reforma) / 4 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 5 redigidas, 0 descartadas (não são de empresa), 5 com erro, de 10 | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 58,
+ "total": 61,
  "itens": [
+  {
+   "titulo": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
+   "data": "2026-12-20",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "Segundo o portal g1, o governo federal decidiu propor ao Supremo Tribunal Federal (STF) o adiamento do início da cobrança da reforma tributária de 1º de janeiro para 1º de março de 2027. A iniciativa atende a pedidos de entidades empresariais para dar mais fôlego à adaptação dos negócios. A mudança ainda depende da homologação do STF.",
+   "destaque": false
+  },
+  {
+   "titulo": "Simples Nacional: prazo para cancelar opções de IBS e CBS termina domingo",
+   "data": "2026-12-20",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/20/simples-nacional-prazo-para-cancelar-opcoes-de-ibs-e-cbs.ghtml",
+   "assuntos": [
+    "CBS e IBS",
+    "MEI",
+    "Simples Nacional"
+   ],
+   "resumo": "Segundo o g1, termina neste domingo (20) o prazo para micro e pequenas empresas do Simples Nacional cancelarem a forma escolhida para recolher o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS). Conforme o Comitê Gestor do Simples Nacional (CGSN), a desistência tem caráter definitivo e não permite volta atrás. O modelo adotado começará a valer no dia 1º de janeiro de 2027.",
+   "destaque": false
+  },
+  {
+   "titulo": "Adiamento da reforma tributária vai ajudar a organizar transição, diz tributarista",
+   "data": "2026-12-19",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-vai-ajudar-a-organizar-transicao-diz-tributarista/",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "De acordo com a CNN Brasil, o Ministério da Fazenda aceitou uma proposta de entidades empresariais para adiar em dois meses o início da cobrança da reforma tributária. Pelo plano acordado, a cobrança começará em 1º de março de 2027, usando janeiro e fevereiro como meses adicionais de testes operacionais. A alteração ainda precisa ser aprovada pelo Supremo Tribunal Federal (STF).",
+   "destaque": false
+  },
   {
    "titulo": "CBS 2027: empresas do mesmo setor podem pagar impostos diferentes",
    "data": "2026-12-19",
