@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T17:08:23.773Z",
+ "atualizado": "2026-12-20T18:03:28.302Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -104,12 +104,12 @@
   {
    "tema": "Nota fiscal",
    "q": "nota",
-   "n": 3
+   "n": 4
   },
   {
    "tema": "Produtor rural",
    "q": "produtor",
-   "n": 3
+   "n": 4
   }
  ],
  "fontes": {
@@ -138,15 +138,15 @@
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 7 (reforma) / 7 (linha do tempo) de 30",
-  "Agência Brasil (últimas)": "ok: 1 (reforma) / 2 (linha do tempo) de 10",
+  "Agência Brasil (últimas)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
   "g1 Economia": "ok: 6 (reforma) / 12 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 1 (reforma) / 2 (linha do tempo) de 60",
+  "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | Poder360: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | g1: The operation was aborted due to timeout | Agência Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 179,
+ "total": 181,
  "itens": [
   {
    "id": "20261220-lula-comemora-nova-escala-5x2-e-admite-possiveis",
@@ -182,6 +182,83 @@
     "fazer": [
      "Revisar as escalas de trabalho e turnos para adequar a equipe ao limite de 42 horas semanais e aos dois dias de folga.",
      "Consultar o sindicato da categoria ou o contador caso o negócio enfrente dificuldades operacionais para estruturar a transição da escala."
+    ]
+   }
+  },
+  {
+   "id": "20261220-nota-fiscal-pelo-whatsapp-meis-e-produtores-rurais-ja",
+   "titulo": "Nota fiscal pelo WhatsApp? MEIs e produtores rurais já emitem com ferramenta de IA",
+   "data": "2026-12-20",
+   "hora": "09:00",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "credito": "Fonte: InfoMoney",
+   "link": "https://www.infomoney.com.br/minhas-financas/meis-empresas-emitir-nota-fiscal-pelo-whatsapp-ia/",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal",
+    "Agro"
+   ],
+   "exp": {
+    "resumo": "Segundo o portal InfoMoney, uma solução privada integrada ao WhatsApp passou a permitir a emissão de notas fiscais por meio de comandos de texto, áudio ou imagens com uso de inteligência artificial. A tecnologia foi desenvolvida voltada para produtores rurais, microempreendedores e prestadores de serviços, operando como uma alternativa comercial aos sistemas tradicionais.",
+    "explicacao": [
+     "A ferramenta Minha Nota no Zap, criada pela OMA Labs junto com a C-tec Contabilidade, processa solicitações de documentos fiscais pelo aplicativo de mensagens. O usuário realiza um cadastro inicial informando Cadastro Nacional da Pessoa Jurídica (CNPJ), códigos da atividade e certificado digital A1, recebendo a nota em PDF e XML após validar os dados na conversa.",
+     "O serviço cobra mensalidades que variam de R$ 29,90 a R$ 299,90 de acordo com a quantidade de documentos emitidos, incluindo o certificado digital na contratação anual. A solução começou focada no agronegócio, para atender trabalhadores em campo sem acesso a computadores, e passou a alcançar também prestadores de serviços urbanos.",
+     "Apesar do surgimento de ferramentas pagas, os prestadores de serviço continuam contando com o Emissor Nacional da Nota Fiscal de Serviços eletrônica (NFS-e), sistema oficial e gratuito mantido pelo poder público. O padrão nacional passou a ser obrigatório desde 1º de novembro para microempresas e empresas de pequeno porte do Simples Nacional."
+    ],
+    "muda": [
+     "Envio de dados prático: o empreendedor pode solicitar a emissão de documentos fiscais por voz, texto ou foto diretamente no mensageiro.",
+     "Custo operacional opcional: a adoção dessa solução específica gera despesas mensais entre R$ 29,90 e R$ 299,90 conforme a demanda de faturamento.",
+     "Manutenção da via oficial: a utilização da ferramenta privada é facultativa, permanecendo acessível o emissor governamental gratuito."
+    ],
+    "paraQuem": [
+     "Microempreendedores individuais (MEIs)",
+     "Produtores rurais",
+     "Prestadores de serviços em geral",
+     "Microempresas e empresas de pequeno porte optantes pelo Simples Nacional"
+    ],
+    "quando": "A ferramenta privada está em operação desde maio. A obrigatoriedade de uso do padrão nacional da NFS-e para optantes do Simples Nacional vigora desde 1º de novembro.",
+    "fazer": [
+     "Analisar o volume de notas emitidas e calcular se o custo de uma plataforma privada traz ganho real de tempo em comparação aos canais convencionais.",
+     "Conversar com o contador para garantir que a atividade exercida e o certificado digital atendam às exigências fiscais do município e da União."
+    ]
+   }
+  },
+  {
+   "id": "20261220-reforma-tributaria-deve-mudar-mapa-dos-galpoes-logisticos",
+   "titulo": "Reforma tributária deve mudar mapa dos galpões logísticos no país, avalia CEO da Log",
+   "data": "2026-12-20",
+   "hora": "08:00",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "credito": "Fonte: InfoMoney",
+   "link": "https://www.infomoney.com.br/onde-investir/reforma-tributaria-deve-mudar-mapa-dos-galpoes-logisticos-no-pais-avalia-ceo-da-log/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Segundo o portal InfoMoney, a reforma tributária deve transformar a distribuição geográfica de centros logísticos no Brasil. Com a perda gradual do peso dos incentivos fiscais, a escolha do local para armazenar produtos passará a priorizar a proximidade dos clientes e o acesso a trabalhadores.",
+    "explicacao": [
+     "O mercado de galpões logísticos passa por um momento de alta demanda e pouca oferta disponível, com a taxa de desocupação perto de 5%, a menor já verificada. O avanço do comércio eletrônico e a busca por estruturas mais modernas impulsionam essa procura.",
+     "Com a reforma tributária, os benefícios fiscais estaduais deixam de ser o fator decisivo para a escolha de onde montar um estoque. O foco das companhias volta-se para critérios operacionais, como tempo de entrega até o comprador e disponibilidade de mão de obra, abrindo espaço para expansão em regiões antes carentes de infraestrutura, como o Nordeste.",
+     "Por outro lado, o ritmo de novas obras não acompanha a necessidade do mercado, freado pelo custo elevado de financiamento. Esse descompasso mantém os aluguéis com reajustes frequentes acima da inflação, com expectativa de novas elevações nos próximos períodos."
+    ],
+    "muda": [
+     "Critérios de escolha: a definição de centros de distribuição passa a ser pautada pelo alcance ao consumidor final e eficiência operacional, em vez de incentivos fiscais.",
+     "Custos de armazenagem: os preços de aluguel de galpões tendem a continuar em alta devido à escassez de espaço disponível.",
+     "Oferta mais descentralizada: regiões com carência de estruturas modernas, como cidades do Nordeste, devem receber mais opções de galpões logísticos."
+    ],
+    "paraQuem": [
+     "Empresas que atuam no comércio eletrônico",
+     "Distribuidoras e atacadistas",
+     "Indústrias que utilizam centros de distribuição terceirizados"
+    ],
+    "quando": "Previsões de entregas de novos empreendimentos e continuidade de reajustes de locação apontadas para 2027.",
+    "fazer": [
+     "Analisar se a localização dos seus estoques continuará vantajosa financeiramente sem a dependência exclusiva de incentivos fiscais.",
+     "Negociar contratos de armazenagem com antecedência para mitigar a pressão do aumento dos aluguéis logísticos.",
+     "Verificar a viabilidade de utilizar pontos de distribuição mais próximos aos principais centros de consumo para baratear e agilizar as entregas."
     ]
    }
   },
@@ -6831,31 +6908,6 @@
    "fonte": "Portal Contábeis",
    "tipo": "portal",
    "link": "https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Nota fiscal pelo WhatsApp? MEIs e produtores rurais já emitem com ferramenta de IA",
-   "data": "2026-12-20",
-   "hora": "09:00",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/minhas-financas/meis-empresas-emitir-nota-fiscal-pelo-whatsapp-ia/",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal",
-    "Agro"
-   ]
-  },
-  {
-   "titulo": "Reforma tributária deve mudar mapa dos galpões logísticos no país, avalia CEO da Log",
-   "data": "2026-12-20",
-   "hora": "08:00",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/onde-investir/reforma-tributaria-deve-mudar-mapa-dos-galpoes-logisticos-no-pais-avalia-ceo-da-log/",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
