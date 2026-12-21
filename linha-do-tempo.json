@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T17:55:38.427Z",
+ "atualizado": "2026-12-21T19:04:10.402Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -129,22 +129,22 @@
   "Ministério da Agricultura": "erro: fetch failed (ETIMEDOUT)",
   "Agência Sebrae": "ok: 2 (reforma) / 0 (linha do tempo) de 10",
   "Agência Brasil": "ok: 3 (reforma) / 3 (linha do tempo) de 10",
-  "Banco Central": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
-  "Banco Central (notas)": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
+  "Banco Central": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
+  "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
   "INSS": "erro: fetch failed (ETIMEDOUT)",
   "Previdência Social": "erro: fetch failed (ETIMEDOUT)",
   "CFC": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
   "ITI (certificado digital)": "erro: fetch failed (ETIMEDOUT)",
   "Ministério da Justiça": "erro: fetch failed (ETIMEDOUT)",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Contábeis": "ok: 9 (reforma) / 7 (linha do tempo) de 30",
-  "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Contábeis": "ok: 10 (reforma) / 9 (linha do tempo) de 30",
+  "Agência Brasil (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "g1 Economia": "ok: 8 (reforma) / 10 (linha do tempo) de 100",
   "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 5 (reforma) / 7 (linha do tempo) de 60",
-  "Metrópoles": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
-  "InfoMoney": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 5 com erro, de 10 | Agência Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "CNN Brasil": "ok: 4 (reforma) / 5 (linha do tempo) de 60",
+  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 5 com erro, de 10 | Portal Contábeis: texto da fonte curto demais | Poder360: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Portal Contábeis: texto da fonte curto demais"
  },
  "total": 188,
  "itens": [
@@ -7152,6 +7152,42 @@
   }
  ],
  "pendentes": [
+  {
+   "titulo": "Toffoli homologa acordo e adia cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo para 1º de março",
+   "data": "2026-12-21",
+   "hora": "15:45",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Motta confirma que Simples Nacional e PL da misoginia ficam para 2027",
+   "data": "2026-12-21",
+   "hora": "15:39",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "link": "https://www.poder360.com.br/poder-congresso/motta-confirma-que-simples-nacional-e-pl-da-misoginia-ficam-para-2027/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ]
+  },
+  {
+   "titulo": "Balanço de 2026: mudanças que afetam empresas e trabalhadores",
+   "data": "2026-12-21",
+   "hora": "15:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/80369/balanco-de-2026-mudancas-que-afetam-empresas-e-trabalhadores/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
   {
    "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
    "data": "2026-12-21",
