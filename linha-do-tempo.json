@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T15:04:43.516Z",
+ "atualizado": "2026-12-21T15:59:47.847Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -127,7 +127,7 @@
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 0 (reforma) / 2 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
-  "Agência Sebrae": "ok: 2 (reforma) / 1 (linha do tempo) de 10",
+  "Agência Sebrae": "ok: 2 (reforma) / 0 (linha do tempo) de 10",
   "Agência Brasil": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
   "Banco Central": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
@@ -140,11 +140,11 @@
   "Contábeis": "ok: 9 (reforma) / 7 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 7 (reforma) / 9 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Poder360": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
   "CNN Brasil": "ok: 4 (reforma) / 4 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 10 | Portal Contábeis: texto da fonte curto demais | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 189,
  "itens": [
@@ -7191,6 +7191,30 @@
  ],
  "pendentes": [
   {
+   "titulo": "Dólar sobe com inflação e adiamento da reforma tributária em foco",
+   "data": "2026-12-21",
+   "hora": "12:39",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "link": "https://www.poder360.com.br/poder-economia/dolar-sobe-com-inflacao-e-adiamento-da-reforma-tributaria-em-foco/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Adiamento da reforma tributária pode custar R$ 11,3 bi em 2027",
+   "data": "2026-12-21",
+   "hora": "12:35",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "link": "https://www.poder360.com.br/poder-economia/adiamento-da-reforma-tributaria-pode-custar-r-113-bi-em-2027/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
    "titulo": "Simples Nacional e MEI em 2027: o que muda com a Reforma Tributária",
    "data": "2026-12-21",
    "hora": "12:00",
@@ -7252,12 +7276,12 @@
    ]
   },
   {
-   "titulo": "Ibovespa sobe com reforma tributária e inflação dos EUA no radar; dólar cai",
+   "titulo": "Dólar e Ibovespa operam em alta, com adiamento da reforma tributária e quadro fiscal brasileiro no radar",
    "data": "2026-12-21",
-   "hora": "09:22",
-   "fonte": "CNN Brasil",
+   "hora": "09:00",
+   "fonte": "g1",
    "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-21-dezembro-2026/",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/21/dolar-ibovespa.ghtml",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
@@ -7273,18 +7297,6 @@
    "editoria": "Crédito e dívidas",
    "tags": [
     "Crédito e dívidas"
-   ]
-  },
-  {
-   "titulo": "Adiamento da Reforma Tributária pode ter impacto fiscal de até R$ 11,3 bilhões",
-   "data": "2026-12-21",
-   "hora": "08:18",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/politica/adiamento-da-reforma-tributaria-pode-ter-impacto-fiscal-de-ate-r-113-bilhoes/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
    ]
   },
   {
