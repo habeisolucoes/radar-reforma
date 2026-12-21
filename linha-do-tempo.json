@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T22:52:45.326Z",
+ "atualizado": "2026-12-21T23:48:26.897Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -136,15 +136,15 @@
   "CFC": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "Agência Brasil (justiça)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Agência Brasil (justiça)": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
   "Contábeis": "ok: 10 (reforma) / 9 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "g1 Economia": "ok: 9 (reforma) / 11 (linha do tempo) de 100",
   "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "CNN Brasil": "ok: 2 (reforma) / 2 (linha do tempo) de 60",
-  "Metrópoles": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
+  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Agência Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 183,
  "itens": [
@@ -6972,6 +6972,18 @@
  ],
  "pendentes": [
   {
+   "titulo": "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária",
+   "data": "2026-12-21",
+   "hora": "20:02",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
    "titulo": "Saiba o que muda com o adiamento da reforma tributária",
    "data": "2026-12-21",
    "hora": "19:03",
@@ -6996,24 +7008,12 @@
    ]
   },
   {
-   "titulo": "STF tem 2 votos para manter acordo que adia reforma tributária para março de 2027",
+   "titulo": "STF tem 3 votos para manter acordo que adia reforma tributária para março de 2027",
    "data": "2026-12-21",
    "hora": "18:30",
    "fonte": "CNN Brasil",
    "tipo": "portal",
    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/stf-julga-acordo-que-adia-reforma-tributaria-para-marco-de-2027/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Fux acompanha Toffoli para adiar cobrança de tributos da Reforma Tributária",
-   "data": "2026-12-21",
-   "hora": "18:19",
-   "fonte": "Metrópoles",
-   "tipo": "portal",
-   "link": "https://www.metropoles.com/colunas/manoela-alcantara/stf-reforma-tributaria-julgamento-virtual",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
