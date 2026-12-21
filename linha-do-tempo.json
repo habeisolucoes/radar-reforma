@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T01:48:08.261Z",
+ "atualizado": "2026-12-21T11:13:11.219Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -139,14 +139,14 @@
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 7 (reforma) / 7 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "g1 Economia": "ok: 6 (reforma) / 11 (linha do tempo) de 100",
+  "g1 Economia": "ok: 6 (reforma) / 10 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | g1: The operation was aborted due to timeout | Poder360: The operation was aborted due to timeout | Agência Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 184,
+ "total": 186,
  "itens": [
   {
    "id": "20261220-frigorifico-de-sc-anuncia-encerramento-das-atividades-e",
@@ -258,6 +258,44 @@
     "fazer": [
      "Revisar as escalas de trabalho e turnos para adequar a equipe ao limite de 42 horas semanais e aos dois dias de folga.",
      "Consultar o sindicato da categoria ou o contador caso o negócio enfrente dificuldades operacionais para estruturar a transição da escala."
+    ]
+   }
+  },
+  {
+   "id": "20261220-lula-diz-lamentar-acoes-de-empresarios-para-adiar-o-fim-da",
+   "titulo": "Lula diz lamentar ações de empresários para adiar o fim da 6 X 1",
+   "data": "2026-12-20",
+   "hora": "11:40",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "credito": "Fonte: Poder360",
+   "link": "https://www.poder360.com.br/poder-governo/lula-diz-lamentar-acoes-de-empresarios-para-adiar-o-fim-da-6-x-1/",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "De acordo com o Poder360, o Supremo Tribunal Federal (STF) decidiu manter o início da transição do fim da escala 6x1, rejeitando os pedidos de entidades empresariais para adiar a medida. A primeira fase da alteração entrou em vigor em 16 de dezembro, reduzindo o limite semanal de 44 para 42 horas sem corte no salário. O governo federal declarou que o Ministério do Trabalho e Emprego está disponível para dialogar com segmentos que encontrem dificuldades de adaptação.",
+    "explicacao": [
+     "A Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC) e a Confederação Nacional da Indústria (CNI) haviam recorrido à Suprema Corte alegando prazo insuficiente para reestruturar escalas, jornadas e vínculos empregatícios. Embora a Procuradoria-Geral da República (PGR) tenha apoiado o adiamento, o plenário do STF votou por 7 a 3 pela preservação do calendário original.",
+     "Para amenizar o impacto operacional inicial, a Corte concedeu uma janela de 90 dias voltada à renegociação de cláusulas em acordos e convenções coletivas atingidas pela decisão. Essa flexibilização para os instrumentos sindicais, no entanto, não suspende a vigência imediata das novas exigências trabalhistas.",
+     "O presidente Luiz Inácio Lula da Silva criticou as iniciativas judiciais do meio corporativo, pontuando que eventuais entraves devem ser resolvidos em negociações diretas com sindicatos e com a pasta do Trabalho. Por outro lado, a presidência da CNI comunicou que não dará continuidade às contestações jurídicas sobre a matéria."
+    ],
+    "muda": [
+     "Carga horária semanal: o teto máximo de trabalho caiu de 44 para 42 horas semanais, sem redução de remuneração.",
+     "Descanso remunerado: os colaboradores têm assegurado o direito a dois dias de descanso semanal remunerado.",
+     "Adequação de acordos: foi aberto prazo de 90 dias para sindicatos e empregadores repactuarem normas coletivas impactadas.",
+     "Próxima redução: o limite semanal de trabalho passará para 40 horas em 16 de dezembro de 2027."
+    ],
+    "paraQuem": [
+     "Empresas do comércio, serviços e indústria que operavam sob o formato 6x1",
+     "Empregadores que mantinham contratos de trabalho com limite de 44 horas semanais"
+    ],
+    "quando": "A redução para 42 horas semanais passou a valer em 16 de dezembro de 2026; o prazo concedido pelo STF para negociações coletivas é de 90 dias; o teto de 40 horas semanais passará a vigorar em 16 de dezembro de 2027.",
+    "fazer": [
+     "Ajustar as escalas e o controle de ponto dos colaboradores para não ultrapassar 42 horas semanais e contemplar dois dias de descanso.",
+     "Acompanhar as negociações do sindicato da sua categoria para verificar eventuais repactuações de cláusulas coletivas dentro da janela de 90 dias.",
+     "Consultar o responsável pela área contábil ou jurídica para alinhar a formalização dos novos horários nos contratos vigentes."
     ]
    }
   },
@@ -1075,6 +1113,44 @@
      "Avaliar com o contador as margens do negócio e a utilização de insumos para identificar o regime mais vantajoso.",
      "Acessar as ferramentas de simulação disponibilizadas pelo Sebrae antes de consolidar a escolha.",
      "Formalizar o cancelamento nos sistemas oficiais (gov.br ou Portal do Simples Nacional) até o domingo (20), se não desejar manter a opção registrada."
+    ]
+   }
+  },
+  {
+   "id": "20261217-cnpj-tecnico-comeca-a-ser-exigido-em-2027-svn-explica-quem",
+   "titulo": "CNPJ técnico começa a ser exigido em 2027; SVN explica quem precisa se cadastrar",
+   "data": "2026-12-17",
+   "hora": "11:01",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "credito": "Fonte: InfoMoney",
+   "link": "https://www.infomoney.com.br/advisor/cnpj-tecnico-2027-quem-precisa-se-cadastrar/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "De acordo com o InfoMoney, pessoas físicas que exercem determinadas atividades econômicas de forma habitual terão que adotar o CNPJ Técnico a partir de 1º de janeiro de 2027, segundo o Decreto nº 13.075/2026. A regra integra a reforma tributária e serve para identificar a atividade perante o Fisco na cobrança dos novos tributos sobre o consumo. A inscrição não altera a natureza de pessoa física nem transforma o profissional em empresa.",
+    "explicacao": [
+     "O registro tem o nome oficial de CNPJ da Pessoa Física com Atividade Econômica (PFAE) e funcionará atrelado ao CPF do contribuinte. Conforme esclareceu a Receita Federal, o objetivo é exclusivamente cadastral e fiscal para recolhimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS), sem conceder condição de empresário e sem converter o trabalhador em Microempreendedor Individual (MEI).",
+     "A determinação atinge profissionais de categorias regulamentadas, a exemplo de médicos, dentistas e advogados, sem importar o volume de faturamento, visto que essas ocupações não entram no MEI nem na faixa de nanoempreendedor. Para as outras ocupações, quem obtiver receita bruta inferior a R$ 55 mil em 2027 e a R$ 70 mil em 2028 fica liberado da inscrição até o final de 2028. Trabalhadores que atuam unicamente com carteira assinada ou por meio de empresa própria também estão dispensados.",
+     "O regramento inclui ainda certas operações do setor imobiliário, titulares de cartórios e o agronegócio. Ficam obrigados a se inscrever locadores com mais de três propriedades distintas e faturamento de aluguel acima de R$ 240 mil ao ano (corrigido pela inflação), vendedores com operações imobiliárias recentes no padrão da lei e produtores rurais com rendimento anual a partir de R$ 3,6 milhões, salvo os produtores integrados."
+    ],
+    "muda": [
+     "Criação de registro fiscal próprio: o profissional físico passa a ter uma inscrição ligada ao CPF para controle do IBS e da CBS.",
+     "Preservação do status de pessoa física: a rotina de declaração de Imposto de Renda continua a mesma, sem transformação societária ou enquadramento como MEI.",
+     "Enquadramento para renda imobiliária e rural: locadores com múltiplos imóveis e produtores do agro com receita relevante entram na obrigação de cadastro."
+    ],
+    "paraQuem": [
+     "Profissionais liberais regulamentados (como médicos, dentistas e advogados) atuando na pessoa física",
+     "Locadores com mais de 3 imóveis e renda de locação anual acima de R$ 240 mil corrigidos pelo IPCA",
+     "Produtores rurais com faturamento anual igual ou superior a R$ 3,6 milhões (exceto integrados)",
+     "Vendedores frequentes de imóveis recentes e titulares de cartório"
+    ],
+    "quando": "Inscrições abertas desde 30 de novembro de 2026 no portal da Receita Federal; obrigatoriedade a partir de 1º de janeiro de 2027. Dispensa de nanoempreendedores válida até 31 de dezembro de 2028.",
+    "fazer": [
+     "Verificar com o contador se o seu faturamento ou atividade física se enquadra nos limites da nova regra.",
+     "Acessar gratuitamente o portal da Receita Federal para efetuar o cadastro antecipadamente, caso esteja obrigado."
     ]
    }
   },
@@ -7003,6 +7079,18 @@
  ],
  "pendentes": [
   {
+   "titulo": "Reforma Tributária: Adiamento pode ter impacto fiscal de até R$11,3 bi, segundo governo",
+   "data": "2026-12-21",
+   "hora": "07:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
    "titulo": "Com 5 X 2 e reforma tributária, 2027 será um desastre, diz Sachsida",
    "data": "2026-12-20",
    "hora": "16:36",
@@ -7013,18 +7101,6 @@
    "tags": [
     "Reforma Tributária",
     "MEI e Simples"
-   ]
-  },
-  {
-   "titulo": "Lula diz lamentar ações de empresários para adiar o fim da 6 X 1",
-   "data": "2026-12-20",
-   "hora": "11:40",
-   "fonte": "Poder360",
-   "tipo": "portal",
-   "link": "https://www.poder360.com.br/poder-governo/lula-diz-lamentar-acoes-de-empresarios-para-adiar-o-fim-da-6-x-1/",
-   "editoria": "Trabalho e eSocial",
-   "tags": [
-    "Trabalho e eSocial"
    ]
   },
   {
@@ -7268,18 +7344,6 @@
    "tags": [
     "Escala 6x1",
     "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "CNPJ técnico começa a ser exigido em 2027; SVN explica quem precisa se cadastrar",
-   "data": "2026-12-17",
-   "hora": "11:01",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/advisor/cnpj-tecnico-2027-quem-precisa-se-cadastrar/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
    ]
   },
   {

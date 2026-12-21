@@ -3419,7 +3419,31 @@
   "em": "2026-12-17"
  },
  "https://www.infomoney.com.br/advisor/cnpj-tecnico-2027-quem-precisa-se-cadastrar/": {
-  "falhas": 1
+  "resumo": "De acordo com o InfoMoney, pessoas físicas que exercem determinadas atividades econômicas de forma habitual terão que adotar o CNPJ Técnico a partir de 1º de janeiro de 2027, segundo o Decreto nº 13.075/2026. A regra integra a reforma tributária e serve para identificar a atividade perante o Fisco na cobrança dos novos tributos sobre o consumo. A inscrição não altera a natureza de pessoa física nem transforma o profissional em empresa.",
+  "explicacao": [
+   "O registro tem o nome oficial de CNPJ da Pessoa Física com Atividade Econômica (PFAE) e funcionará atrelado ao CPF do contribuinte. Conforme esclareceu a Receita Federal, o objetivo é exclusivamente cadastral e fiscal para recolhimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS), sem conceder condição de empresário e sem converter o trabalhador em Microempreendedor Individual (MEI).",
+   "A determinação atinge profissionais de categorias regulamentadas, a exemplo de médicos, dentistas e advogados, sem importar o volume de faturamento, visto que essas ocupações não entram no MEI nem na faixa de nanoempreendedor. Para as outras ocupações, quem obtiver receita bruta inferior a R$ 55 mil em 2027 e a R$ 70 mil em 2028 fica liberado da inscrição até o final de 2028. Trabalhadores que atuam unicamente com carteira assinada ou por meio de empresa própria também estão dispensados.",
+   "O regramento inclui ainda certas operações do setor imobiliário, titulares de cartórios e o agronegócio. Ficam obrigados a se inscrever locadores com mais de três propriedades distintas e faturamento de aluguel acima de R$ 240 mil ao ano (corrigido pela inflação), vendedores com operações imobiliárias recentes no padrão da lei e produtores rurais com rendimento anual a partir de R$ 3,6 milhões, salvo os produtores integrados."
+  ],
+  "muda": [
+   "Criação de registro fiscal próprio: o profissional físico passa a ter uma inscrição ligada ao CPF para controle do IBS e da CBS.",
+   "Preservação do status de pessoa física: a rotina de declaração de Imposto de Renda continua a mesma, sem transformação societária ou enquadramento como MEI.",
+   "Enquadramento para renda imobiliária e rural: locadores com múltiplos imóveis e produtores do agro com receita relevante entram na obrigação de cadastro."
+  ],
+  "paraQuem": [
+   "Profissionais liberais regulamentados (como médicos, dentistas e advogados) atuando na pessoa física",
+   "Locadores com mais de 3 imóveis e renda de locação anual acima de R$ 240 mil corrigidos pelo IPCA",
+   "Produtores rurais com faturamento anual igual ou superior a R$ 3,6 milhões (exceto integrados)",
+   "Vendedores frequentes de imóveis recentes e titulares de cartório"
+  ],
+  "quando": "Inscrições abertas desde 30 de novembro de 2026 no portal da Receita Federal; obrigatoriedade a partir de 1º de janeiro de 2027. Dispensa de nanoempreendedores válida até 31 de dezembro de 2028.",
+  "fazer": [
+   "Verificar com o contador se o seu faturamento ou atividade física se enquadra nos limites da nova regra.",
+   "Acessar gratuitamente o portal da Receita Federal para efetuar o cadastro antecipadamente, caso esteja obrigado."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-21"
  },
  "https://www.contabeis.com.br/noticias/81890/fim-da-escala-6x1-tambem-reduz-jornada-de-quem-faz-5x2/": {
   "falhas": 1
@@ -4987,6 +5011,39 @@
   "fazer": [
    "Manter o cronograma de preparação de sistemas e processos internos considerando 1º de janeiro de 2027 até a decisão final da Justiça.",
    "Acompanhar os comunicados do STF e confirmar os procedimentos de transição com a equipe contábil do negócio."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-21"
+ },
+ "https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml": {
+  "falhas": 1
+ },
+ "https://www.poder360.com.br/poder-economia/com-5-x-2-e-reforma-tributaria-2027-sera-um-desastre-diz-sachsida/": {
+  "falhas": 1
+ },
+ "https://www.poder360.com.br/poder-governo/lula-diz-lamentar-acoes-de-empresarios-para-adiar-o-fim-da-6-x-1/": {
+  "resumo": "De acordo com o Poder360, o Supremo Tribunal Federal (STF) decidiu manter o início da transição do fim da escala 6x1, rejeitando os pedidos de entidades empresariais para adiar a medida. A primeira fase da alteração entrou em vigor em 16 de dezembro, reduzindo o limite semanal de 44 para 42 horas sem corte no salário. O governo federal declarou que o Ministério do Trabalho e Emprego está disponível para dialogar com segmentos que encontrem dificuldades de adaptação.",
+  "explicacao": [
+   "A Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC) e a Confederação Nacional da Indústria (CNI) haviam recorrido à Suprema Corte alegando prazo insuficiente para reestruturar escalas, jornadas e vínculos empregatícios. Embora a Procuradoria-Geral da República (PGR) tenha apoiado o adiamento, o plenário do STF votou por 7 a 3 pela preservação do calendário original.",
+   "Para amenizar o impacto operacional inicial, a Corte concedeu uma janela de 90 dias voltada à renegociação de cláusulas em acordos e convenções coletivas atingidas pela decisão. Essa flexibilização para os instrumentos sindicais, no entanto, não suspende a vigência imediata das novas exigências trabalhistas.",
+   "O presidente Luiz Inácio Lula da Silva criticou as iniciativas judiciais do meio corporativo, pontuando que eventuais entraves devem ser resolvidos em negociações diretas com sindicatos e com a pasta do Trabalho. Por outro lado, a presidência da CNI comunicou que não dará continuidade às contestações jurídicas sobre a matéria."
+  ],
+  "muda": [
+   "Carga horária semanal: o teto máximo de trabalho caiu de 44 para 42 horas semanais, sem redução de remuneração.",
+   "Descanso remunerado: os colaboradores têm assegurado o direito a dois dias de descanso semanal remunerado.",
+   "Adequação de acordos: foi aberto prazo de 90 dias para sindicatos e empregadores repactuarem normas coletivas impactadas.",
+   "Próxima redução: o limite semanal de trabalho passará para 40 horas em 16 de dezembro de 2027."
+  ],
+  "paraQuem": [
+   "Empresas do comércio, serviços e indústria que operavam sob o formato 6x1",
+   "Empregadores que mantinham contratos de trabalho com limite de 44 horas semanais"
+  ],
+  "quando": "A redução para 42 horas semanais passou a valer em 16 de dezembro de 2026; o prazo concedido pelo STF para negociações coletivas é de 90 dias; o teto de 40 horas semanais passará a vigorar em 16 de dezembro de 2027.",
+  "fazer": [
+   "Ajustar as escalas e o controle de ponto dos colaboradores para não ultrapassar 42 horas semanais e contemplar dois dias de descanso.",
+   "Acompanhar as negociações do sindicato da sua categoria para verificar eventuais repactuações de cláusulas coletivas dentro da janela de 90 dias.",
+   "Consultar o responsável pela área contábil ou jurídica para alinhar a formalização dos novos horários nos contratos vigentes."
   ],
   "autor": "ia",
   "ia": "Gemini",
