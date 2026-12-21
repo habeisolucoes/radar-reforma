@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T23:51:02.939Z",
+ "atualizado": "2026-12-21T01:48:08.261Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,7 +84,7 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 33
+   "n": 29
   },
   {
    "tema": "CBS e IBS",
@@ -144,10 +144,49 @@
   "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 182,
+ "total": 184,
  "itens": [
+  {
+   "id": "20261220-frigorifico-de-sc-anuncia-encerramento-das-atividades-e",
+   "titulo": "Frigorífico de SC anuncia encerramento das atividades e cita Reforma Tributária e escala 5×2",
+   "data": "2026-12-20",
+   "hora": "19:12",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/agro/frigorifico-de-sc-anuncia-encerramento-das-atividades-e-cita-reforma-tributaria-e-escala-5x2/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Segundo a CNN Brasil, o Frigorífico 3 Irmãos, de Santa Catarina, anunciou o encerramento definitivo de suas atividades após quase 30 anos no mercado. A administração apontou o avanço da Reforma Tributária e os impactos de mudanças na jornada, como a escala 5x2, entre os motivos para inviabilizar a operação.",
+    "explicacao": [
+     "A empresa catarinense comunicou que já enfrentava dificuldades econômicas nos últimos anos e que o aumento de custos regulatórios e trabalhistas ampliou a pressão sobre sua competitividade. Segundo a nota oficial, encerrar as operações foi considerado necessário para não aumentar os prejuízos de empregados, fornecedores e credores.",
+     "A discussão sobre a escala 5x2 e a redução de horas trabalhadas preocupa o agronegócio. Conforme avaliação da Sociedade Rural Brasileira (SRB), esse modelo de turnos eleva as despesas na produção de proteína animal, afetando especialmente empresas no Sul do país que dependem de operação ininterrupta, como granjas, laticínios e suinoculturas.",
+     "A entidade destacou ainda que o impacto é mais severo em frigoríficos de menor porte e voltados ao abate de aves. O setor exige cuidados sanitários estritos, enfrenta escassez de contratações locais e tem menor margem financeira para diluir custos adicionais do que unidades de grande porte ou de bovinos."
+    ],
+    "muda": [
+     "Pressão sobre custos operacionais: a necessidade de reorganizar turnos de trabalho contínuo pode elevar a folha de pagamento e exigir mais capital de giro.",
+     "Desafio na contratação: agroindústrias que operam sem interrupção enfrentam dificuldade extra para preencher novas vagas exigidas por escalas reduzidas.",
+     "Incertezas de transição: adequações tributárias e regulatórias exigem planejamento preventivo para evitar deterioração financeira em empresas de menor margem."
+    ],
+    "paraQuem": [
+     "Frigoríficos e agroindústrias de proteína animal",
+     "Empresas com jornadas contínuas de trabalho",
+     "Pequenas e médias indústrias do setor de alimentos"
+    ],
+    "quando": "Sem data definida na fonte",
+    "fazer": [
+     "Calcular antecipadamente com seu departamento de pessoal ou contador o impacto financeiro de possíveis alterações em escalas e turnos de trabalho.",
+     "Revisar as projeções de fluxo de caixa considerando as mudanças fiscais que entram no horizonte das empresas do setor produtivo."
+    ]
+   }
+  },
   {
    "id": "20261220-adiamento-da-reforma-tributaria-veja-o-que-muda-para-as",
    "titulo": "Adiamento da reforma tributária: veja o que muda para as empresas",
@@ -544,6 +583,43 @@
     "fazer": [
      "Acompanhar a decisão oficial sobre a aceitação do adiamento do cronograma.",
      "Manter contato com o contador para alinhar o cronograma de adaptação dos controles fiscais."
+    ]
+   }
+  },
+  {
+   "id": "20261219-governo-aceita-aumentar-periodo-de-testes-da-reforma",
+   "titulo": "Governo aceita aumentar período de testes da reforma tributária",
+   "data": "2026-12-19",
+   "hora": "17:26",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "A Agência Brasil informou que o Ministério da Fazenda, a Advocacia-Geral da União e o Comitê Gestor do IBS concordaram em pedir ao STF a ampliação do período de testes da reforma tributária. A proposta prevê estender essa fase preliminar até 1º de março de 2027. A alteração, no entanto, ainda precisa ser homologada pelo tribunal para ter validade.",
+    "explicacao": [
+     "O pedido de adiamento foi apresentado por confederações patronais do comércio, serviços, transportes e agropecuária, após a aprovação da alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 10,5% pelo Senado. Na sexta-feira anterior, o plenário virtual da corte havia decidido manter o começo das novas regras para janeiro, mas o Poder Executivo aceitou negociar um prazo maior de transição.",
+     "Caso o acordo seja confirmado pelo STF, os meses de janeiro e fevereiro de 2027 funcionarão apenas como fase de testes para os novos tributos. Nesse intervalo, impostos federais atuais como PIS, Cofins, IPI e IOF-Seguros continuarão sendo cobrados normalmente até 28 de fevereiro de 2027.",
+     "O Comitê Gestor alertou que, até uma deliberação oficial do Judiciário, o cronograma original de 1º de janeiro de 2027 segue vigente. O órgão tributário também informou que a prioridade da fiscalização ao longo do ano de 2027 será orientar os contribuintes e corrigir inconsistências."
+    ],
+    "muda": [
+     "Cronograma sob análise: se o STF homologar o acordo, a cobrança efetiva de CBS, IBS e Imposto Seletivo começará em 1º de março de 2027 em vez de janeiro.",
+     "Tributos atuais mantidos no início do ano: PIS, Cofins, IPI e IOF-Seguros continuam valendo integralmente durante janeiro e fevereiro de 2027 caso o termo seja aceito.",
+     "Mais prazo de homologação técnica: empresas ganham dois meses adicionais para adaptar softwares de gestão, parametrização e emissão de notas fiscais.",
+     "Fiscalização educativa: o Fisco reforçou o compromisso de focar em orientação e ajuste de divergências durante todo o ano de 2027."
+    ],
+    "paraQuem": [
+     "Empresas de comércio, indústria, serviços e agronegócio sujeitas ao novo sistema tributário",
+     "Empreendedores que precisam atualizar sistemas de faturamento e regras de emissão fiscal"
+    ],
+    "quando": "Acordo propõe adiar início para 1º de março de 2027; até a homologação do STF, vale o prazo de 1º de janeiro de 2027; transição global vai até 2033.",
+    "fazer": [
+     "Manter o cronograma de preparação de sistemas e processos internos considerando 1º de janeiro de 2027 até a decisão final da Justiça.",
+     "Acompanhar os comunicados do STF e confirmar os procedimentos de transição com a equipe contábil do negócio."
     ]
    }
   },
@@ -6927,20 +7003,6 @@
  ],
  "pendentes": [
   {
-   "titulo": "Frigorífico de SC anuncia encerramento das atividades e cita Reforma Tributária e escala 5×2",
-   "data": "2026-12-20",
-   "hora": "19:12",
-   "fonte": "CNN Brasil",
-   "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/agro/frigorifico-de-sc-anuncia-encerramento-das-atividades-e-cita-reforma-tributaria-e-escala-5x2/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária",
-    "Escala 6x1",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
    "titulo": "Com 5 X 2 e reforma tributária, 2027 será um desastre, diz Sachsida",
    "data": "2026-12-20",
    "hora": "16:36",
@@ -7011,18 +7073,6 @@
    "editoria": "MEI e Simples",
    "tags": [
     "MEI e Simples"
-   ]
-  },
-  {
-   "titulo": "Governo aceita aumentar período de testes da reforma tributária",
-   "data": "2026-12-19",
-   "hora": "17:26",
-   "fonte": "Agência Brasil",
-   "tipo": "oficial",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
    ]
   },
   {

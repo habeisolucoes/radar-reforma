@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T23:51:02.949Z",
+ "atualizado": "2026-12-21T01:48:08.276Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -43,9 +43,9 @@
   "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 64,
+ "total": 66,
  "itens": [
   {
    "titulo": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
@@ -71,6 +71,19 @@
     "Reforma"
    ],
    "resumo": "De acordo com o InfoMoney, o Ministério da Fazenda aceitou um acordo com entidades empresariais para adiar a cobrança efetiva dos novos tributos da reforma tributária de 1º de janeiro para 1º de março de 2027. O acerto amplia o período de testes por dois meses, mas ainda precisa ser homologado pelo Supremo Tribunal Federal (STF). Até que haja essa validação judicial, a data inicial de janeiro continua formalmente em vigor.",
+   "destaque": false
+  },
+  {
+   "titulo": "Frigorífico de SC anuncia encerramento das atividades e cita Reforma Tributária e escala 5×2",
+   "data": "2026-12-20",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/agro/frigorifico-de-sc-anuncia-encerramento-das-atividades-e-cita-reforma-tributaria-e-escala-5x2/",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "Segundo a CNN Brasil, o Frigorífico 3 Irmãos, de Santa Catarina, anunciou o encerramento definitivo de suas atividades após quase 30 anos no mercado. A administração apontou o avanço da Reforma Tributária e os impactos de mudanças na jornada, como a escala 5x2, entre os motivos para inviabilizar a operação.",
    "destaque": false
   },
   {
@@ -125,6 +138,19 @@
     "CBS e IBS"
    ],
    "resumo": "O Conselho Federal de Contabilidade (CFC) divulgou novas orientações técnicas para padronizar os registros contábeis da Reforma Tributária. Os documentos detalham como escriturar o Imposto sobre Bens e Serviços (IBS) e a Contribuição Social sobre Bens e Serviços (CBS) em microentidades e no setor financeiro. As diretrizes já consideram o período de transição que tem início no ano de 2026.",
+   "destaque": false
+  },
+  {
+   "titulo": "Governo aceita aumentar período de testes da reforma tributária",
+   "data": "2026-12-19",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "A Agência Brasil informou que o Ministério da Fazenda, a Advocacia-Geral da União e o Comitê Gestor do IBS concordaram em pedir ao STF a ampliação do período de testes da reforma tributária. A proposta prevê estender essa fase preliminar até 1º de março de 2027. A alteração, no entanto, ainda precisa ser homologada pelo tribunal para ter validade.",
    "destaque": false
   },
   {
