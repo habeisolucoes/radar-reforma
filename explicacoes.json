@@ -3327,10 +3327,10 @@
   "falhas": 1
  },
  "https://www.contabeis.com.br/noticias/81889/plataforma-fim-da-6x1-sistema-do-governo-reune-regras-da-nova-jornada/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.contabeis.com.br/noticias/81882/imposto-seletivo-tera-regras-transitorias-em-fevereiro/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.poder360.com.br/poder-internacional/trabalhadores-protestam-contra-congelamento-de-salarios-na-volkswagen/": {
   "descartar": true,
@@ -5094,6 +5094,35 @@
   "fazer": [
    "Conversar com o contador para revisar o planejamento financeiro e tributário previsto para 2027.",
    "Dar andamento aos preparativos de adequação de sistemas internos e processos de faturamento sem esperar prorrogações."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-21"
+ },
+ "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-21-dezembro-2026/": {
+  "falhas": 1
+ },
+ "https://www.infomoney.com.br/politica/stf-deve-analisar-adiamento-da-reforma-tributaria-apos-acordo-com-confederacoes/": {
+  "resumo": "De acordo com o InfoMoney, o governo federal fechou um acordo com confederações empresariais para adiar o início da cobrança da Reforma Tributária de 1º de janeiro para 1º de março de 2027. A proposta precisa ser aprovada pelo Supremo Tribunal Federal (STF). Até que a Corte tome uma decisão, o cronograma com início em janeiro segue formalmente em vigor.",
+  "explicacao": [
+   "O entendimento reúne o Ministério da Fazenda, a Advocacia-Geral da União (AGU), o Comitê Gestor do Imposto sobre Bens e Serviços (IBS) e entidades empresariais. As confederações argumentavam que a fixação da alíquota da Contribuição sobre Bens e Serviços (CBS) ocorreu sem o prazo de 90 dias necessário para que os negócios pudessem preparar seus sistemas e fornecedores.",
+   "Se o acordo for validado pelos ministros do STF, o período de testes dos novos tributos continuará até o fim de fevereiro de 2027. Durante esse intervalo, as empresas seguirão recolhendo normalmente os tributos atuais, garantindo mais tempo para os ajustes tecnológicos.",
+   "A solicitação foi encaminhada durante o recesso do Judiciário e será incluída nos processos já relatados pelo ministro Dias Toffoli. Ainda não existe uma data marcada para o tribunal apreciar o pedido."
+  ],
+  "muda": [
+   "CBS e IBS: cobrança plena dos novos tributos pode mudar de 1º de janeiro para 1º de março de 2027, mantendo-se o regime de testes até lá caso o STF aprove o termo.",
+   "PIS, Cofins, IPI e IOF-Seguros: continuarão sendo pagos normalmente até 28 de fevereiro de 2027 no caso de homologação do pacto.",
+   "Cigarros, bebidas e carros: a incidência das alíquotas do Imposto Seletivo (IS), que estava prevista para começar em fevereiro, também ficaria adiada para 1º de março de 2027.",
+   "Regras vigentes: até que o Supremo Tribunal Federal emita nova decisão, as datas originais continuam válidas."
+  ],
+  "paraQuem": [
+   "Empresas de todos os portes dos setores de comércio, indústria, serviços e agropecuária",
+   "Fabricantes e comerciantes de cigarros, bebidas e automóveis"
+  ],
+  "quando": "Proposta prevê prorrogação para 1º de março de 2027, mantendo tributos atuais até 28 de fevereiro de 2027; apreciação pelo STF ainda não tem data definida.",
+  "fazer": [
+   "Acompanhar os próximos desdobramentos no STF junto ao seu contador para saber qual calendário prevalecerá.",
+   "Manter a preparação de sistemas emissores e rotinas contábeis, já que o cronograma atual continua válido até decisão judicial."
   ],
   "autor": "ia",
   "ia": "Gemini",
