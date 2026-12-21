@@ -3446,10 +3446,10 @@
   "em": "2026-12-21"
  },
  "https://www.contabeis.com.br/noticias/81890/fim-da-escala-6x1-tambem-reduz-jornada-de-quem-faz-5x2/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://agenciasebrae.com.br/economia-e-politica/desenrola-3-0-renegociacao-de-dividas-bancarias-do-mei-segue-para-sancao-do-presidente-da-republica/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.contabeis.com.br/noticias/81887/senado-aprova-direitos-para-trabalhadores-de-cozinhas-industriais/": {
   "falhas": 2
@@ -4712,7 +4712,32 @@
   "em": "2026-12-20"
  },
  "https://www.cnnbrasil.com.br/economia/money/macroeconomia/inadimplencia-sobe-e-atinge-95-milhoes-de-empresas-em-outubro-aponta-serasa/": {
-  "falhas": 1
+  "resumo": "Segundo a CNN Brasil, o total de empresas com contas em atraso no país atingiu 9,47 milhões em outubro de 2026, de acordo com o levantamento da Serasa Experian. O indicador teve um crescimento de 9,5% na comparação com o mesmo mês do ano anterior. O endividamento é puxado principalmente por micro e pequenos negócios, que representam 95% das ocorrências registradas.",
+  "explicacao": [
+   "O levantamento da Serasa Experian revelou que os negócios negativados somavam 70,2 milhões de dívidas pendentes em outubro, totalizando R$ 254,2 bilhões em débitos. Na comparação mensal, houve acréscimo de cerca de 95 mil pessoas jurídicas em relação a setembro.",
+   "As micro e pequenas empresas concentram a maior parte do problema, com 9,02 milhões de estabelecimentos no cadastro de inadimplentes. Esse grupo reúne 63,3 milhões de pendências financeiras, com um valor médio devido de R$ 24,4 mil por empresa.",
+   "Entre os setores com mais dificuldades, o segmento de serviços lidera com folga, abrangendo 56,2% do total de empresas com restrições cadastrais. O comércio aparece na segunda posição, correspondendo a 31,7% dos negócios negativados, enquanto o setor industrial representa 7,9%."
+  ],
+  "muda": [
+   "Cenário de crédito mais restrito: com o avanço generalizado da inadimplência comercial, instituições financeiras e credores tendem a aumentar as exigências para concessão de crédito a pequenos negócios.",
+   "Aumento do endividamento médio: o valor médio por dívida subiu para R$ 3.620,80, elevando o peso de cada atraso sobre o caixa das empresas.",
+   "Pressão concentrada no setor de serviços: prestadores de serviços continuam enfrentando o maior volume de pendências, tanto como devedores quanto na origem das contas em atraso (31,5% do total)."
+  ],
+  "paraQuem": [
+   "Micro e pequenas empresas (MPEs)",
+   "Empresas do setor de serviços",
+   "Empresas do comércio varejista",
+   "Pequenas indústrias"
+  ],
+  "quando": "Dados referentes a outubro de 2026, divulgados em dezembro de 2026.",
+  "fazer": [
+   "Fazer uma revisão detalhada do fluxo de caixa e renegociar pendências com bancos e fornecedores antes de o débito virar negativação.",
+   "Consultar a situação cadastral do CNPJ junto aos órgãos de proteção ao crédito para identificar e sanar restrições.",
+   "Acompanhar de perto a pontualidade dos recebimentos de clientes para evitar que a inadimplência externa afete os pagamentos próprios."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-21"
  },
  "https://www.metropoles.com/brasil/setores-apoiam-pedido-do-governo-para-adiar-inicio-da-reforma-tributaria": {
   "resumo": "De acordo com o Metrópoles, as principais entidades empresariais do país apoiaram o pedido do governo federal para adiar o início da Reforma Tributária por 60 dias. A solicitação foi encaminhada ao Supremo Tribunal Federal para dar mais tempo de preparação às empresas. O setor produtivo avaliou o movimento como um avanço para uma transição organizada.",
@@ -4761,7 +4786,7 @@
   "em": "2026-12-20"
  },
  "https://www.infomoney.com.br/politica/adiar-reforma-tributaria-por-dois-meses-so-traz-prejuizos-diz-hauly-do-podemos/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://cfc.org.br/noticias/cfc-e-fenacon-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/": {
   "falhas": 2
@@ -4847,7 +4872,7 @@
   "em": "2026-12-20"
  },
  "https://www.poder360.com.br/reforma-tributaria-2027/confederacoes-elogiam-governo-por-propor-adiar-reforma-tributaria/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.cgibs.gov.br/mni": {
   "falhas": 2
@@ -5020,7 +5045,7 @@
   "falhas": 1
  },
  "https://www.poder360.com.br/poder-economia/com-5-x-2-e-reforma-tributaria-2027-sera-um-desastre-diz-sachsida/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.poder360.com.br/poder-governo/lula-diz-lamentar-acoes-de-empresarios-para-adiar-o-fim-da-6-x-1/": {
   "resumo": "De acordo com o Poder360, o Supremo Tribunal Federal (STF) decidiu manter o início da transição do fim da escala 6x1, rejeitando os pedidos de entidades empresariais para adiar a medida. A primeira fase da alteração entrou em vigor em 16 de dezembro, reduzindo o limite semanal de 44 para 42 horas sem corte no salário. O governo federal declarou que o Ministério do Trabalho e Emprego está disponível para dialogar com segmentos que encontrem dificuldades de adaptação.",
@@ -5044,6 +5069,31 @@
    "Ajustar as escalas e o controle de ponto dos colaboradores para não ultrapassar 42 horas semanais e contemplar dois dias de descanso.",
    "Acompanhar as negociações do sindicato da sua categoria para verificar eventuais repactuações de cláusulas coletivas dentro da janela de 90 dias.",
    "Consultar o responsável pela área contábil ou jurídica para alinhar a formalização dos novos horários nos contratos vigentes."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-21"
+ },
+ "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027": {
+  "resumo": "A Agência Brasil informou que o Supremo Tribunal Federal (STF) decidiu manter a estreia da reforma tributária para 1º de janeiro de 2027. Por 7 votos a 3, a Corte rejeitou o pedido de adiamento feito por confederações empresariais. Com o resultado, o calendário oficial de transição dos tributos fica integralmente preservado.",
+  "explicacao": [
+   "Representantes dos setores de comércio, serviços, transporte e agropecuária recorreram ao STF para adiar o início das novas regras. As entidades alegaram falta de segurança jurídica e dificuldades no planejamento financeiro, já que parâmetros essenciais, como a alíquota da contribuição federal, foram publicados pouco tempo antes do início da cobrança.",
+   "A maioria dos ministros seguiu o relator Dias Toffoli, considerando que os argumentos não justificavam a suspensão do cronograma original. Houve divergência liderada pelo ministro Luiz Fux, que defendia empurrar a vigência para março de 2027 para cumprir o intervalo mínimo de 90 dias após a fixação da alíquota de 10,5% da nova contribuição federal.",
+   "O julgamento ocorreu no plenário virtual e teve caráter cautelar, o que significa que o mérito definitivo das ações ainda será analisado no futuro. Até lá, prevalece a obrigatoriedade de cumprir as etapas já legisladas."
+  ],
+  "muda": [
+   "Início confirmado: o novo sistema tributário começa a vigorar em 1º de janeiro de 2027, sem prazo extra para adaptação.",
+   "Tributos federais: a Contribuição sobre Bens e Serviços (CBS) passa a ser cobrada em substituição ao PIS e à Cofins.",
+   "Tributos estaduais e municipais: o Imposto sobre Bens e Serviços (IBS) entra em fase de implementação gradual para substituir o ICMS e o ISS até 2033."
+  ],
+  "paraQuem": [
+   "Empresas dos setores de comércio, serviços, agronegócio e transportes",
+   "Negócios que recolhem tributos sobre faturamento e consumo (PIS, Cofins, ICMS e ISS)"
+  ],
+  "quando": "1º de janeiro de 2027 para o início da cobrança, com período de transição estendido até 2033.",
+  "fazer": [
+   "Conversar com o contador para revisar o planejamento financeiro e tributário previsto para 2027.",
+   "Dar andamento aos preparativos de adequação de sistemas internos e processos de faturamento sem esperar prorrogações."
   ],
   "autor": "ia",
   "ia": "Gemini",

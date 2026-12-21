@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T11:13:11.219Z",
+ "atualizado": "2026-12-21T12:06:29.913Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -141,12 +141,12 @@
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 6 (reforma) / 10 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
+  "CNN Brasil": "ok: 2 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | g1: The operation was aborted due to timeout | Poder360: The operation was aborted due to timeout | Agência Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "InfoMoney": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
+  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Poder360: The operation was aborted due to timeout"
  },
- "total": 186,
+ "total": 188,
  "itens": [
   {
    "id": "20261220-frigorifico-de-sc-anuncia-encerramento-das-atividades-e",
@@ -555,6 +555,45 @@
    }
   },
   {
+   "id": "20261219-inadimplencia-sobe-e-atinge-95-milhoes-de-empresas-em",
+   "titulo": "Inadimplência sobe e atinge 9,5 milhões de empresas em outubro, aponta Serasa",
+   "data": "2026-12-19",
+   "hora": "19:55",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/inadimplencia-sobe-e-atinge-95-milhoes-de-empresas-em-outubro-aponta-serasa/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "Segundo a CNN Brasil, o total de empresas com contas em atraso no país atingiu 9,47 milhões em outubro de 2026, de acordo com o levantamento da Serasa Experian. O indicador teve um crescimento de 9,5% na comparação com o mesmo mês do ano anterior. O endividamento é puxado principalmente por micro e pequenos negócios, que representam 95% das ocorrências registradas.",
+    "explicacao": [
+     "O levantamento da Serasa Experian revelou que os negócios negativados somavam 70,2 milhões de dívidas pendentes em outubro, totalizando R$ 254,2 bilhões em débitos. Na comparação mensal, houve acréscimo de cerca de 95 mil pessoas jurídicas em relação a setembro.",
+     "As micro e pequenas empresas concentram a maior parte do problema, com 9,02 milhões de estabelecimentos no cadastro de inadimplentes. Esse grupo reúne 63,3 milhões de pendências financeiras, com um valor médio devido de R$ 24,4 mil por empresa.",
+     "Entre os setores com mais dificuldades, o segmento de serviços lidera com folga, abrangendo 56,2% do total de empresas com restrições cadastrais. O comércio aparece na segunda posição, correspondendo a 31,7% dos negócios negativados, enquanto o setor industrial representa 7,9%."
+    ],
+    "muda": [
+     "Cenário de crédito mais restrito: com o avanço generalizado da inadimplência comercial, instituições financeiras e credores tendem a aumentar as exigências para concessão de crédito a pequenos negócios.",
+     "Aumento do endividamento médio: o valor médio por dívida subiu para R$ 3.620,80, elevando o peso de cada atraso sobre o caixa das empresas.",
+     "Pressão concentrada no setor de serviços: prestadores de serviços continuam enfrentando o maior volume de pendências, tanto como devedores quanto na origem das contas em atraso (31,5% do total)."
+    ],
+    "paraQuem": [
+     "Micro e pequenas empresas (MPEs)",
+     "Empresas do setor de serviços",
+     "Empresas do comércio varejista",
+     "Pequenas indústrias"
+    ],
+    "quando": "Dados referentes a outubro de 2026, divulgados em dezembro de 2026.",
+    "fazer": [
+     "Fazer uma revisão detalhada do fluxo de caixa e renegociar pendências com bancos e fornecedores antes de o débito virar negativação.",
+     "Consultar a situação cadastral do CNPJ junto aos órgãos de proteção ao crédito para identificar e sanar restrições.",
+     "Acompanhar de perto a pontualidade dos recebimentos de clientes para evitar que a inadimplência externa afete os pagamentos próprios."
+    ]
+   }
+  },
+  {
    "id": "20261219-setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo",
    "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
    "data": "2026-12-19",
@@ -923,6 +962,42 @@
      "Adequar as escalas dos empregados ao formato 5x2 com o apoio do setor de departamento pessoal ou contabilidade.",
      "Revisar o impacto da nova jornada nos custos da folha de pagamento e nos contratos coletivos de trabalho.",
      "Acompanhar o cronograma oficial de implantação da reforma tributária para preparar os sistemas internos a tempo."
+    ]
+   }
+  },
+  {
+   "id": "20261218-stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de",
+   "titulo": "STF mantém início da reforma tributária em janeiro de 2027",
+   "data": "2026-12-18",
+   "hora": "18:42",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "A Agência Brasil informou que o Supremo Tribunal Federal (STF) decidiu manter a estreia da reforma tributária para 1º de janeiro de 2027. Por 7 votos a 3, a Corte rejeitou o pedido de adiamento feito por confederações empresariais. Com o resultado, o calendário oficial de transição dos tributos fica integralmente preservado.",
+    "explicacao": [
+     "Representantes dos setores de comércio, serviços, transporte e agropecuária recorreram ao STF para adiar o início das novas regras. As entidades alegaram falta de segurança jurídica e dificuldades no planejamento financeiro, já que parâmetros essenciais, como a alíquota da contribuição federal, foram publicados pouco tempo antes do início da cobrança.",
+     "A maioria dos ministros seguiu o relator Dias Toffoli, considerando que os argumentos não justificavam a suspensão do cronograma original. Houve divergência liderada pelo ministro Luiz Fux, que defendia empurrar a vigência para março de 2027 para cumprir o intervalo mínimo de 90 dias após a fixação da alíquota de 10,5% da nova contribuição federal.",
+     "O julgamento ocorreu no plenário virtual e teve caráter cautelar, o que significa que o mérito definitivo das ações ainda será analisado no futuro. Até lá, prevalece a obrigatoriedade de cumprir as etapas já legisladas."
+    ],
+    "muda": [
+     "Início confirmado: o novo sistema tributário começa a vigorar em 1º de janeiro de 2027, sem prazo extra para adaptação.",
+     "Tributos federais: a Contribuição sobre Bens e Serviços (CBS) passa a ser cobrada em substituição ao PIS e à Cofins.",
+     "Tributos estaduais e municipais: o Imposto sobre Bens e Serviços (IBS) entra em fase de implementação gradual para substituir o ICMS e o ISS até 2033."
+    ],
+    "paraQuem": [
+     "Empresas dos setores de comércio, serviços, agronegócio e transportes",
+     "Negócios que recolhem tributos sobre faturamento e consumo (PIS, Cofins, ICMS e ISS)"
+    ],
+    "quando": "1º de janeiro de 2027 para o início da cobrança, com período de transição estendido até 2033.",
+    "fazer": [
+     "Conversar com o contador para revisar o planejamento financeiro e tributário previsto para 2027.",
+     "Dar andamento aos preparativos de adequação de sistemas internos e processos de faturamento sem esperar prorrogações."
     ]
    }
   },
@@ -7079,12 +7154,24 @@
  ],
  "pendentes": [
   {
-   "titulo": "Reforma Tributária: Adiamento pode ter impacto fiscal de até R$11,3 bi, segundo governo",
+   "titulo": "STF deve analisar adiamento da Reforma Tributária após acordo com confederações",
    "data": "2026-12-21",
-   "hora": "07:00",
-   "fonte": "g1",
+   "hora": "08:26",
+   "fonte": "InfoMoney",
    "tipo": "portal",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml",
+   "link": "https://www.infomoney.com.br/politica/stf-deve-analisar-adiamento-da-reforma-tributaria-apos-acordo-com-confederacoes/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Adiamento da Reforma Tributária pode ter impacto fiscal de até R$ 11,3 bilhões",
+   "data": "2026-12-21",
+   "hora": "08:18",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "link": "https://www.infomoney.com.br/politica/adiamento-da-reforma-tributaria-pode-ter-impacto-fiscal-de-ate-r-113-bilhoes/",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
@@ -7140,18 +7227,6 @@
    ]
   },
   {
-   "titulo": "Inadimplência sobe e atinge 9,5 milhões de empresas em outubro, aponta Serasa",
-   "data": "2026-12-19",
-   "hora": "19:55",
-   "fonte": "CNN Brasil",
-   "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/inadimplencia-sobe-e-atinge-95-milhoes-de-empresas-em-outubro-aponta-serasa/",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples"
-   ]
-  },
-  {
    "titulo": "CFC e Fenacon reforçam articulação institucional e apoiam extensão de prazo na implementação da Reforma Tributária",
    "data": "2026-12-19",
    "hora": "16:56",
@@ -7194,18 +7269,6 @@
    "fonte": "Comitê Gestor do IBS",
    "tipo": "oficial",
    "link": "https://www.cgibs.gov.br/mni",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "STF mantém início da reforma tributária em janeiro de 2027",
-   "data": "2026-12-18",
-   "hora": "18:42",
-   "fonte": "Agência Brasil",
-   "tipo": "oficial",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
@@ -8095,10 +8158,11 @@
   "https://www.cnnbrasil.com.br/pop/procon-sc-notifica-empresas-apos-cancelamento-de-show-de-shakira/"
  ],
  "apelidos": {
+  "20261219-stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de": "20261218-stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de",
   "20261214-reforma-tributaria-receita-federal-e-comite-gestor-do-ibs": "20261215-reforma-tributaria-ato-reune-regras-de-18-documentos",
-  "20261218-por-7-a-3-stf-mantem-inicio-da-reforma-tributaria-em-1-de": "20261219-stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de",
+  "20261218-por-7-a-3-stf-mantem-inicio-da-reforma-tributaria-em-1-de": "20261218-stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de",
   "20261217-receita-federal-amplia-lista-de-beneficios-tributarios-da": "20261218-receita-federal-amplia-lista-de-beneficios-tributarios-da",
-  "20261218-stf-forma-maioria-para-manter-inicio-da-reforma-tributaria": "20261219-stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de",
+  "20261218-stf-forma-maioria-para-manter-inicio-da-reforma-tributaria": "20261218-stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de",
   "20261206-cooperativas-ganham-prazo-ate": "20261204-cooperativas-ganham-prazo-ate",
   "20261202-regulamento-da-cbs-e-do-ibs-e": "20261206-regulamento-da-cbs-e-do-ibs-e",
   "20261216-toffoli-nega-pedido-para-adiar-nova-etapa-da-reforma": "20261216-toffoli-nega-liminar-para-adiar-implementacao-de-reforma",
@@ -8124,14 +8188,6 @@
    "hora": "08:12",
    "fonte": "Metrópoles",
    "link": "https://www.metropoles.com/brasil/pix-sera-taxado-entenda-o-boato-e-o-que-muda-com-a-reforma-tributaria",
-   "editoria": "Reforma Tributária"
-  },
-  "20261219-stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de": {
-   "titulo": "STF mantém início da reforma tributária para janeiro de 2027",
-   "data": "2026-12-19",
-   "hora": "07:01",
-   "fonte": "Metrópoles",
-   "link": "https://www.metropoles.com/brasil/stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de-2027",
    "editoria": "Reforma Tributária"
   },
   "20261212-como-pagar-prestadores-pj-nota-fiscal-impostos-e": {

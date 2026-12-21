@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T11:13:11.238Z",
+ "atualizado": "2026-12-21T12:06:29.932Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -40,12 +40,12 @@
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 6 (reforma) / 10 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
+  "CNN Brasil": "ok: 2 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | g1: The operation was aborted due to timeout | Poder360: The operation was aborted due to timeout | Agência Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "InfoMoney": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
+  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Poder360: The operation was aborted due to timeout"
  },
- "total": 66,
+ "total": 67,
  "itens": [
   {
    "titulo": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
@@ -190,6 +190,19 @@
     "CBS e IBS"
    ],
    "resumo": "A Receita Federal publicou um guia explicativo sobre as regras da Contribuição Social sobre Bens e Serviços (CBS), imposto que substituirá o PIS e a Cofins. O material esclarece o funcionamento da cobrança para as empresas e combate informações falsas sobre as novas alíquotas. As mudanças tributárias começam a valer oficialmente a partir do dia 1º de janeiro de 2027.",
+   "destaque": false
+  },
+  {
+   "titulo": "STF mantém início da reforma tributária em janeiro de 2027",
+   "data": "2026-12-18",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "A Agência Brasil informou que o Supremo Tribunal Federal (STF) decidiu manter a estreia da reforma tributária para 1º de janeiro de 2027. Por 7 votos a 3, a Corte rejeitou o pedido de adiamento feito por confederações empresariais. Com o resultado, o calendário oficial de transição dos tributos fica integralmente preservado.",
    "destaque": false
   },
   {
