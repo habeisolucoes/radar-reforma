@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T01:21:34.514Z",
+ "atualizado": "2026-12-22T10:09:57.453Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -113,7 +113,7 @@
   }
  ],
  "fontes": {
-  "Receita Federal": "ok: 7 (reforma) / 8 (linha do tempo) de 45",
+  "Receita Federal": "ok: 5 (reforma) / 6 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
@@ -139,15 +139,86 @@
   "Agência Brasil (justiça)": "ok: 3 (reforma) / 3 (linha do tempo) de 10",
   "Contábeis": "ok: 10 (reforma) / 9 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
-  "g1 Economia": "ok: 9 (reforma) / 11 (linha do tempo) de 100",
-  "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 2 (reforma) / 3 (linha do tempo) de 60",
+  "g1 Economia": "ok: 9 (reforma) / 10 (linha do tempo) de 100",
+  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 3 (reforma) / 4 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Agência Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "InfoMoney": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
+  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | InfoMoney: The operation was aborted due to timeout | CNN Brasil: The operation was aborted due to timeout | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 185,
+ "total": 187,
  "itens": [
+  {
+   "id": "20261221-dino-pede-destaque-e-stf-levara-reforma-tributaria-ao",
+   "titulo": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
+   "data": "2026-12-21",
+   "hora": "21:41",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "A Agência Brasil informou que o ministro Flávio Dino pediu destaque no julgamento virtual do Supremo Tribunal Federal (STF) sobre o adiamento da cobrança dos tributos da reforma tributária. Com isso, a análise será reiniciada no plenário presencial da Corte, mas a prorrogação para 1º de março de 2027 segue em vigor provisoriamente.",
+    "explicacao": [
+     "O caso começou com a homologação, pelo ministro Dias Toffoli, de um acordo fechado entre o governo federal e confederações empresariais. As entidades relataram problemas para ajustar sistemas de informática e rotinas operacionais dentro do prazo original, pedindo mais tempo para a transição.",
+     "A decisão monocrática de Toffoli definiu que a Contribuição sobre Bens e Serviços (CBS), o Imposto sobre Bens e Serviços (IBS) e o Imposto Seletivo começarão a ser cobrados apenas em 1º de março de 2027. Até o término de fevereiro de 2027, permanece a cobrança dos tributos atuais, como PIS, Cofins, IPI, ICMS e ISS.",
+     "O julgamento no plenário virtual já somava três votos a favor do acordo quando Dino apresentou o pedido de destaque. O movimento transfere a votação para o plenário físico, com data a ser marcada pela presidência do STF, mas não revoga de imediato a decisão individual de Toffoli."
+    ],
+    "muda": [
+     "Cobrança de CBS, IBS e Imposto Seletivo: continua adiada para 1º de março de 2027 enquanto a decisão de Toffoli permanecer válida.",
+     "Impostos e contribuições atuais: tributos como PIS, Cofins, IPI, ICMS e ISS seguem ativos normalmente até o final de fevereiro de 2027.",
+     "Ambiente de adaptação: o ano de 2027 segue previsto como fase de conformidade assistida para implantação gradual dos novos modelos fiscais."
+    ],
+    "paraQuem": [
+     "Empresas do comércio, indústria, serviços e agronegócio que precisam adequar sistemas de faturamento e emissão de notas fiscais"
+    ],
+    "quando": "Início da cobrança adiado para 1º de março de 2027 pela decisão em vigor; data do novo julgamento presencial no STF ainda não foi definida",
+    "fazer": [
+     "Acompanhar o andamento do julgamento no plenário físico do STF junto à assessoria jurídica ou contábil.",
+     "Manter o cronograma de atualização de softwares e processos internos, aproveitando a margem de tempo aberta pela decisão."
+    ]
+   }
+  },
+  {
+   "id": "20261221-adiamento-da-reforma-tributaria-para-marco-foi-uma-boa",
+   "titulo": "Adiamento da reforma tributária para março foi uma boa decisão? Advogada avalia",
+   "data": "2026-12-21",
+   "hora": "21:34",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-para-marco-foi-uma-boa-decisao-advogada-avalia/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Segundo a CNN Brasil, o ministro Dias Toffoli homologou um acordo entre o governo federal e o setor produtivo que adia o início da cobrança dos novos impostos da reforma tributária de 1º de janeiro para 1º de março de 2027. A medida busca dar mais fôlego para que as empresas compreendam as normas e ajustem seus sistemas internos.",
+    "explicacao": [
+     "A decisão concedeu dois meses a mais para a transição dos tributos sobre o consumo. A prorrogação foi vista com alívio por entidades e especialistas, que apontavam grande insegurança gerada pelas regras complexas publicadas em dezembro e pelo pouco tempo hábil para implementação prática.",
+     "Apesar do alívio temporário, o prazo adicional de dois meses ainda é considerado apertado pelo mercado. O planejamento original previa um intervalo de adaptação bem maior, e instrumentos governamentais indispensáveis, como a apuração assistida do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS), seguem inacabados.",
+     "A mudança de regime preocupa de forma especial o segmento de serviços, apontado por analistas como o setor que mais sentirá os impactos da nova tributação. Especialistas alertam ainda para a falta de neutralidade na prática, diante da perspectiva de aumento da arrecadação com os novos tributos."
+    ],
+    "muda": [
+     "Início da cobrança: o recolhimento dos novos tributos federais, estaduais e municipais passa a valer a partir de 1º de março de 2027.",
+     "Tempo de preparação: as empresas ganham mais 60 dias para atualizar softwares de emissão e parametrização fiscal.",
+     "Setor de serviços: segmento apontado como o mais impactado pela reforma terá essa folga curta para revisar seus custos operacionais."
+    ],
+    "paraQuem": [
+     "Empresas de comércio, indústria e agropecuária",
+     "Prestadores de serviços em geral"
+    ],
+    "quando": "Início da cobrança adiado de 1º de janeiro de 2027 para 1º de março de 2027.",
+    "fazer": [
+     "Aproveitar o prazo estendido para alinhar com o contador os impactos das normas regulamentadoras já divulgadas.",
+     "Verificar com fornecedores de tecnologia e software a prontidão dos sistemas de gestão e emissão fiscal para o novo calendário."
+    ]
+   }
+  },
   {
    "id": "20261220-frigorifico-de-sc-anuncia-encerramento-das-atividades-e",
    "titulo": "Frigorífico de SC anuncia encerramento das atividades e cita Reforma Tributária e escala 5×2",
@@ -7043,24 +7114,37 @@
  ],
  "pendentes": [
   {
-   "titulo": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
-   "data": "2026-12-21",
-   "hora": "21:41",
-   "fonte": "Agência Brasil",
-   "tipo": "oficial",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
+   "titulo": "Fim da escala 6×1 pode reduzir VR, VA e vale-transporte? Advogados respondem",
+   "data": "2026-12-22",
+   "hora": "05:00",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "link": "https://www.infomoney.com.br/minhas-financas/fim-da-escala-6x1-pode-reduzir-vr-va-e-vale-transporte-advogados-respondem/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Reforma tributária não é neutra e CBS vai arrecadar R$ 65 bilhões a mais, diz Bichara",
+   "data": "2026-12-22",
+   "hora": "04:37",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/reforma-tributaria-nao-e-neutra-e-cbs-vai-arrecadar-r-65-bilhoes-a-mais-diz-bichara/",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
    ]
   },
   {
-   "titulo": "Adiamento da reforma tributária para março foi uma boa decisão? Advogada avalia",
-   "data": "2026-12-21",
-   "hora": "21:34",
+   "titulo": "Acordo por adiamento da reforma tributária segue válido até que novo julgamento seja marcado por Fachin",
+   "data": "2026-12-22",
+   "hora": "03:30",
    "fonte": "CNN Brasil",
    "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-para-marco-foi-uma-boa-decisao-advogada-avalia/",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/acordo-por-adiamento-da-reforma-tributaria-segue-valido-ate-que-novo-julgamento-seja-marcado-por-fachin/",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"

@@ -5136,5 +5136,66 @@
  },
  "https://www.contabeis.com.br/noticias/80369/balanco-de-2026-mudancas-que-afetam-empresas-e-trabalhadores/": {
   "falhas": 1
+ },
+ "https://www.infomoney.com.br/minhas-financas/fim-da-escala-6x1-pode-reduzir-vr-va-e-vale-transporte-advogados-respondem/": {
+  "falhas": 1
+ },
+ "https://www.cnnbrasil.com.br/economia/money/macroeconomia/reforma-tributaria-nao-e-neutra-e-cbs-vai-arrecadar-r-65-bilhoes-a-mais-diz-bichara/": {
+  "falhas": 1
+ },
+ "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico": {
+  "resumo": "A Agência Brasil informou que o ministro Flávio Dino pediu destaque no julgamento virtual do Supremo Tribunal Federal (STF) sobre o adiamento da cobrança dos tributos da reforma tributária. Com isso, a análise será reiniciada no plenário presencial da Corte, mas a prorrogação para 1º de março de 2027 segue em vigor provisoriamente.",
+  "explicacao": [
+   "O caso começou com a homologação, pelo ministro Dias Toffoli, de um acordo fechado entre o governo federal e confederações empresariais. As entidades relataram problemas para ajustar sistemas de informática e rotinas operacionais dentro do prazo original, pedindo mais tempo para a transição.",
+   "A decisão monocrática de Toffoli definiu que a Contribuição sobre Bens e Serviços (CBS), o Imposto sobre Bens e Serviços (IBS) e o Imposto Seletivo começarão a ser cobrados apenas em 1º de março de 2027. Até o término de fevereiro de 2027, permanece a cobrança dos tributos atuais, como PIS, Cofins, IPI, ICMS e ISS.",
+   "O julgamento no plenário virtual já somava três votos a favor do acordo quando Dino apresentou o pedido de destaque. O movimento transfere a votação para o plenário físico, com data a ser marcada pela presidência do STF, mas não revoga de imediato a decisão individual de Toffoli."
+  ],
+  "muda": [
+   "Cobrança de CBS, IBS e Imposto Seletivo: continua adiada para 1º de março de 2027 enquanto a decisão de Toffoli permanecer válida.",
+   "Impostos e contribuições atuais: tributos como PIS, Cofins, IPI, ICMS e ISS seguem ativos normalmente até o final de fevereiro de 2027.",
+   "Ambiente de adaptação: o ano de 2027 segue previsto como fase de conformidade assistida para implantação gradual dos novos modelos fiscais."
+  ],
+  "paraQuem": [
+   "Empresas do comércio, indústria, serviços e agronegócio que precisam adequar sistemas de faturamento e emissão de notas fiscais"
+  ],
+  "quando": "Início da cobrança adiado para 1º de março de 2027 pela decisão em vigor; data do novo julgamento presencial no STF ainda não foi definida",
+  "fazer": [
+   "Acompanhar o andamento do julgamento no plenário físico do STF junto à assessoria jurídica ou contábil.",
+   "Manter o cronograma de atualização de softwares e processos internos, aproveitando a margem de tempo aberta pela decisão."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-22"
+ },
+ "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-para-marco-foi-uma-boa-decisao-advogada-avalia/": {
+  "resumo": "Segundo a CNN Brasil, o ministro Dias Toffoli homologou um acordo entre o governo federal e o setor produtivo que adia o início da cobrança dos novos impostos da reforma tributária de 1º de janeiro para 1º de março de 2027. A medida busca dar mais fôlego para que as empresas compreendam as normas e ajustem seus sistemas internos.",
+  "explicacao": [
+   "A decisão concedeu dois meses a mais para a transição dos tributos sobre o consumo. A prorrogação foi vista com alívio por entidades e especialistas, que apontavam grande insegurança gerada pelas regras complexas publicadas em dezembro e pelo pouco tempo hábil para implementação prática.",
+   "Apesar do alívio temporário, o prazo adicional de dois meses ainda é considerado apertado pelo mercado. O planejamento original previa um intervalo de adaptação bem maior, e instrumentos governamentais indispensáveis, como a apuração assistida do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS), seguem inacabados.",
+   "A mudança de regime preocupa de forma especial o segmento de serviços, apontado por analistas como o setor que mais sentirá os impactos da nova tributação. Especialistas alertam ainda para a falta de neutralidade na prática, diante da perspectiva de aumento da arrecadação com os novos tributos."
+  ],
+  "muda": [
+   "Início da cobrança: o recolhimento dos novos tributos federais, estaduais e municipais passa a valer a partir de 1º de março de 2027.",
+   "Tempo de preparação: as empresas ganham mais 60 dias para atualizar softwares de emissão e parametrização fiscal.",
+   "Setor de serviços: segmento apontado como o mais impactado pela reforma terá essa folga curta para revisar seus custos operacionais."
+  ],
+  "paraQuem": [
+   "Empresas de comércio, indústria e agropecuária",
+   "Prestadores de serviços em geral"
+  ],
+  "quando": "Início da cobrança adiado de 1º de janeiro de 2027 para 1º de março de 2027.",
+  "fazer": [
+   "Aproveitar o prazo estendido para alinhar com o contador os impactos das normas regulamentadoras já divulgadas.",
+   "Verificar com fornecedores de tecnologia e software a prontidão dos sistemas de gestão e emissão fiscal para o novo calendário."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-22"
+ },
+ "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria": {
+  "falhas": 1
+ },
+ "https://www.cnnbrasil.com.br/agro/terra-santa-fecha-acordo-tributario-com-desconto-de-65-sobre-divida-de-r-636-milhoes/": {
+  "falhas": 1
  }
 }
