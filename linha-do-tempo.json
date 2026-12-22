@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T20:56:53.933Z",
+ "atualizado": "2026-12-22T21:52:02.935Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -127,11 +127,11 @@
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 1 (reforma) / 4 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
-  "Agência Sebrae": "ok: 3 (reforma) / 1 (linha do tempo) de 10",
+  "Agência Sebrae": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
   "Agência Brasil": "ok: 3 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 24",
+  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 25",
   "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "CFC": "ok: 3 (reforma) / 3 (linha do tempo) de 10",
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
@@ -142,9 +142,9 @@
   "g1 Economia": "ok: 10 (reforma) / 11 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 1 (reforma) / 0 (linha do tempo) de 60",
-  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "Metrópoles": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Conselho Federal de Contabilidade: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 10 | Banco Central: texto da fonte curto demais | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Metrópoles: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 205,
  "itens": [
@@ -7806,6 +7806,42 @@
  ],
  "pendentes": [
   {
+   "titulo": "BC comunica ocorrência em instituição",
+   "data": "2026-12-22",
+   "hora": "18:29",
+   "fonte": "Banco Central",
+   "tipo": "oficial",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21372/nota",
+   "editoria": "Pix e pagamentos",
+   "tags": [
+    "Pix e pagamentos"
+   ]
+  },
+  {
+   "titulo": "“2027 será um grande ano para fortalecer ainda mais o empreendedorismo”, diz presidente do Sebrae",
+   "data": "2026-12-22",
+   "hora": "18:05",
+   "fonte": "Agência Sebrae",
+   "tipo": "oficial",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/2027-sera-um-grande-ano-para-fortalecer-ainda-mais-o-empreendedorismo-diz-presidente-do-sebrae/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ]
+  },
+  {
+   "titulo": "Ana Elisa critica mudança no FGTS para jovens após veto de Lula cair",
+   "data": "2026-12-22",
+   "hora": "18:01",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "link": "https://www.metropoles.com/minas-gerais/ana-elisa-critica-mudanca-no-fgts-para-jovens-apos-veto-de-lula-cair",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ]
+  },
+  {
    "titulo": "Contabilidade ganha voz no STF: CFC e Fenacon integram debate sobre a Reforma Tributária",
    "data": "2026-12-22",
    "hora": "14:10",
@@ -7878,7 +7914,7 @@
    ]
   },
   {
-   "titulo": "Dólar sobe com adiamento da reforma tributária e inflação no radar",
+   "titulo": "Dólar fecha em leve queda, a R$ 5,655, com reforma tributária no radar; Ibovespa recua 0,98%",
    "data": "2026-12-22",
    "hora": "09:00",
    "fonte": "g1",

@@ -5642,5 +5642,8 @@
  },
  "https://www.cnnbrasil.com.br/branded-content/nacional/serasa-experian-lanca-app-de-gestao-financeira-para-pmes/": {
   "falhas": 1
+ },
+ "https://www.bcb.gov.br/detalhenoticia/21372/nota": {
+  "falhas": 1
  }
 }
