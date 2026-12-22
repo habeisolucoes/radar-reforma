@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T10:09:57.453Z",
+ "atualizado": "2026-12-22T11:02:16.731Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -141,10 +141,10 @@
   "Agência Brasil (últimas)": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
   "g1 Economia": "ok: 9 (reforma) / 10 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 3 (reforma) / 4 (linha do tempo) de 60",
+  "CNN Brasil": "ok: 4 (reforma) / 3 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | InfoMoney: The operation was aborted due to timeout | CNN Brasil: The operation was aborted due to timeout | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | CNN Brasil: The operation was aborted due to timeout | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
  "total": 187,
  "itens": [
@@ -7332,7 +7332,7 @@
    ]
   },
   {
-   "titulo": "Dólar e Ibovespa sobem com possível adiamento da reforma tributária no radar",
+   "titulo": "Dólar fecha a R$ 5,65, com possível adiamento da reforma tributária no radar; Ibovespa sobe",
    "data": "2026-12-21",
    "hora": "09:00",
    "fonte": "g1",
