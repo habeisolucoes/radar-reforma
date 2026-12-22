@@ -5539,5 +5539,14 @@
    "Entre no portal Regularize e veja se há mensagens ou exigências abertas.",
    "Confirme com o seu contador ou advogado a nova data final de cada prazo."
   ]
+ },
+ "https://www.metropoles.com/brasil/cotacao-dolar-hoje-22-12": {
+  "falhas": 1
+ },
+ "https://www.poder360.com.br/poder-brasil/receita-federal-abre-consulta-a-lote-da-malha-fina-do-imposto-de-renda/": {
+  "falhas": 1
+ },
+ "https://g1.globo.com/economia/noticia/2026/12/22/dolar-ibovespa.ghtml": {
+  "falhas": 1
  }
 }

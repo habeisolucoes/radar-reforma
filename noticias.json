@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T11:55:56.256Z",
+ "atualizado": "2026-12-22T13:21:47.743Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -36,14 +36,14 @@
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 3 (reforma) / 3 (linha do tempo) de 10",
-  "Contábeis": "ok: 10 (reforma) / 9 (linha do tempo) de 30",
-  "Agência Brasil (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "g1 Economia": "ok: 9 (reforma) / 10 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 4 (reforma) / 3 (linha do tempo) de 60",
-  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "Contábeis": "ok: 9 (reforma) / 9 (linha do tempo) de 30",
+  "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "g1 Economia": "ok: 10 (reforma) / 11 (linha do tempo) de 100",
+  "Poder360": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 3 (reforma) / 2 (linha do tempo) de 60",
+  "Metrópoles": "ok: 1 (reforma) / 1 (linha do tempo) de 20",
   "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 5 com erro, de 10 | Metrópoles: The operation was aborted due to timeout | Poder360: The operation was aborted due to timeout | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 74,
  "itens": [
