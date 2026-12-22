@@ -3940,9 +3940,6 @@
  "https://www.metropoles.com/brasil/camara-aprova-mp-do-desenrola-3-0-com-r-15-bilhoes-para-renegociar-dividas": {
   "falhas": 1
  },
- "https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/": {
-  "falhas": 2
- },
  "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados": {
   "resumo": "A Agência Brasil informou que a Emenda Constitucional nº 141 entra em vigor nesta quarta-feira, 16 de dezembro de 2026, instituindo a escala 5x2 para todas as categorias profissionais. O Supremo Tribunal Federal (STF) formou maioria para manter a data de início da regra, que assegura dois dias de descanso semanal e extingue o modelo 6x1.",
   "explicacao": [
@@ -4476,9 +4473,6 @@
  "https://www.poder360.com.br/poder-economia/pode-me-ligar-as-4h-da-manha-todos-os-dias-diz-skaf-a-lula/": {
   "falhas": 1
  },
- "https://www.infomoney.com.br/business/varejo-corre-para-se-adaptar-a-escala-5x2-que-pode-custar-r-17-bi-a-varejistas/": {
-  "falhas": 2
- },
  "https://www.contabeis.com.br/noticias/81869/jornada-5x2-pode-elevar-quadro-de-funcionarios-em-20/": {
   "resumo": "De acordo com o Portal Contábeis, a migração da escala 6x1 para o modelo 5x2 pode exigir que empresas com atendimento ininterrupto aumentem em cerca de 20% o quadro de colaboradores. A estimativa baseia-se nas regras da Emenda Constitucional 141/2026, que estabelece a redução gradual das horas trabalhadas sem diminuição de salário. Para atenuar o impacto financeiro, o estudo aponta o regime de trabalho intermitente como alternativa.",
   "explicacao": [
@@ -4788,9 +4782,6 @@
  "https://www.infomoney.com.br/politica/adiar-reforma-tributaria-por-dois-meses-so-traz-prejuizos-diz-hauly-do-podemos/": {
   "falhas": 2
  },
- "https://cfc.org.br/noticias/cfc-e-fenacon-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/": {
-  "falhas": 2
- },
  "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml": {
   "falhas": 1
  },
@@ -4874,9 +4865,6 @@
  "https://www.poder360.com.br/reforma-tributaria-2027/confederacoes-elogiam-governo-por-propor-adiar-reforma-tributaria/": {
   "falhas": 2
  },
- "https://www.cgibs.gov.br/mni": {
-  "falhas": 2
- },
  "https://www.infomoney.com.br/minhas-financas/meis-empresas-emitir-nota-fiscal-pelo-whatsapp-ia/": {
   "resumo": "Segundo o portal InfoMoney, uma solução privada integrada ao WhatsApp passou a permitir a emissão de notas fiscais por meio de comandos de texto, áudio ou imagens com uso de inteligência artificial. A tecnologia foi desenvolvida voltada para produtores rurais, microempreendedores e prestadores de serviços, operando como uma alternativa comercial aos sistemas tradicionais.",
   "explicacao": [
@@ -4903,9 +4891,6 @@
   "autor": "ia",
   "ia": "Gemini",
   "em": "2026-12-20"
- },
- "https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/": {
-  "falhas": 2
  },
  "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais": {
   "resumo": "A Agência Brasil informou que a jornada de trabalho no modelo 5x2 passou a vigorar em todo o país após aprovação da Emenda Constitucional 141/2026. A nova regra substitui o padrão 6x1 e diminui a carga horária semanal para 42 horas sem corte nos salários dos empregados. Em pronunciamento, o presidente Luiz Inácio Lula da Silva celebrou a alteração e reconheceu que setores específicos podem enfrentar dificuldades de adaptação.",
@@ -5549,9 +5534,6 @@
  "https://g1.globo.com/economia/noticia/2026/12/22/dolar-ibovespa.ghtml": {
   "falhas": 1
  },
- "https://www.contabeis.com.br/noticias/81301/ferias-coletivas-regras-prazos-e-pagamento-previstos-na-clt/": {
-  "falhas": 1
- },
  "https://www.metropoles.com/brasil/ibovespa-hoje-22-12": {
   "falhas": 1
  },
@@ -5645,5 +5627,256 @@
  },
  "https://www.bcb.gov.br/detalhenoticia/21372/nota": {
   "falhas": 1
+ },
+ "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa": {
+  "resumo": "Dívidas de contribuição ao INSS do MEI, vencidas até 13 de outubro de 2026, serão perdoadas a partir de 1º de janeiro de 2027. É automático e de graça.",
+  "explicacao": [
+   "A PGFN (que cobra as dívidas com a União) vai cancelar sozinha as dívidas de INSS do MEI. O perdão está na Lei Complementar 238/2026 e deve alcançar cerca de 4 milhões de pessoas. Entram as dívidas que já estão na PGFN e também as que ainda estão na Receita Federal.",
+   "Há uma condição para quem continua com o MEI ativo. É preciso pagar em dia o DAS (a guia mensal do MEI) dos meses de janeiro a junho de 2027. Quem não pagar perde o perdão, e a dívida volta a ser cobrada."
+  ],
+  "muda": [
+   "Sim, para o MEI que deve INSS com vencimento até 13 de outubro de 2026: essa dívida será cancelada.",
+   "Não é preciso fazer pedido, pagar taxa nem contratar alguém.",
+   "O que já foi pago não será devolvido.",
+   "Quem discute a dívida na Justiça precisa desistir da ação para ter o perdão."
+  ],
+  "paraQuem": [
+   "MEI com dívida de INSS",
+   "Ex-MEI com dívida de INSS",
+   "Contadores"
+  ],
+  "quando": "Perdão a partir de 1º de janeiro de 2027. A orientação é conferir o extrato a partir de 10 de janeiro. As guias que precisam ser pagas em dia vencem entre 20 de fevereiro e 20 de julho de 2027.",
+  "fazer": [
+   "Veja o extrato no site oficial www.regularize.pgfn.gov.br. O código 1573 indica a dívida de INSS.",
+   "Pague em dia as guias de janeiro a junho de 2027, se o seu MEI estiver ativo.",
+   "Desconfie de quem cobrar taxa ou pedir dados para liberar o perdão. Em caso de dúvida, confirme com o seu contador."
+  ]
+ },
+ "https://agenciasebrae.com.br/economia-e-politica/2027-sera-um-grande-ano-para-fortalecer-ainda-mais-o-empreendedorismo-diz-presidente-do-sebrae/": {
+  "resumo": "O presidente do Sebrae fez um balanço de 2026 e citou o novo limite de faturamento do MEI: R$ 110 mil em 2027. A entrevista não cria regra nova.",
+  "explicacao": [
+   "Décio Lima, presidente do Sebrae, falou à Record News em 22 de dezembro. Ele citou como avanços a reforma tributária, que troca os impostos sobre o consumo. Falou também do novo limite do MEI e do fim da escala 6x1.",
+   "Segundo a matéria, o limite do MEI passa de R$ 81 mil para R$ 110 mil por ano em 2027. Para 2028, a previsão é de R$ 140 mil, conforme as condições do orçamento público. A Lei Complementar 238/2026 também prevê que o MEI possa ter até dois empregados."
+  ],
+  "muda": [
+   "Não, a entrevista em si não muda nada de imediato: ela comenta regras já anunciadas.",
+   "Para o MEI, o ponto principal é o limite de R$ 110 mil por ano em 2027.",
+   "O limite de R$ 140 mil em 2028 ainda é uma previsão."
+  ],
+  "paraQuem": [
+   "MEI",
+   "Micro e pequenas empresas",
+   "Quem pensa em abrir um negócio"
+  ],
+  "quando": "Limite de R$ 110 mil em 2027. O de R$ 140 mil está previsto para 2028 e depende das condições do orçamento.",
+  "fazer": [
+   "Some o que você faturou em 2026 e compare com o limite do MEI.",
+   "Antes de contratar ou mudar de categoria, confirme com o seu contador a regra e a data."
+  ]
+ },
+ "https://www.metropoles.com/minas-gerais/ana-elisa-critica-mudanca-no-fgts-para-jovens-apos-veto-de-lula-cair": {
+  "resumo": "O Congresso derrubou o veto ao Programa do Primeiro Emprego. Com isso, a empresa que contratar jovem sem experiência poderá depositar menos FGTS. A matéria não informa a data de início.",
+  "explicacao": [
+   "O presidente Lula tinha barrado o projeto inteiro em junho. Em 17 de dezembro, deputados e senadores derrubaram essa decisão, e o texto vai virar lei. Ele cria um tipo de contrato para jovens sem experiência, com depósito menor no FGTS (a reserva do trabalhador, hoje de 8% do salário).",
+   "Segundo o Metrópoles, microempresas poderão depositar 2%. A deputada eleita Ana Elisa (PT-MG) criticou a mudança e disse que ela vale para jovens de 18 a 29 anos. Ela também afirmou que a parte da empresa no INSS cairia de 20% para 10%."
+  ],
+  "muda": [
+   "Sim, para quem pretende contratar jovens sem experiência: o custo do contrato poderá ser menor.",
+   "Para o jovem, o depósito no FGTS nesse tipo de contrato poderá ser menor.",
+   "A matéria não informa o percentual para empresas maiores nem todas as condições."
+  ],
+  "paraQuem": [
+   "Empregadores",
+   "Microempresas",
+   "Jovens em busca do primeiro emprego",
+   "Contadores"
+  ],
+  "quando": "O veto caiu em 17 de dezembro de 2026. A data de início não foi informada na matéria.",
+  "fazer": [
+   "Não mude o FGTS de quem já trabalha com você por causa desta notícia.",
+   "Antes de contratar nesse modelo, confirme com o seu contador se a lei já vale e quais são as condições."
+  ]
+ },
+ "https://cfc.org.br/noticias/stf-admite-cfc-e-fenacon-em-acao-sobre-a-reforma-tributaria/": {
+  "resumo": "Entidades dos contadores vão participar da ação no STF sobre a reforma tributária. A cobrança dos novos impostos segue marcada para 1º de março de 2027, até a decisão final.",
+  "explicacao": [
+   "O ministro Dias Toffoli, do STF (Supremo Tribunal Federal), aceitou a participação do CFC e da Fenacon no processo. O CFC é o conselho dos contadores, e a Fenacon representa as empresas de contabilidade. Elas podem levar informações aos ministros, mas não votam.",
+   "As entidades contam que receberam 763 relatos entre 16 de novembro e 14 de dezembro. Há queixas sobre sistemas, notas fiscais eletrônicas e Simples Nacional. O julgamento do adiamento foi interrompido em 21 de dezembro e recomeçará em sessão presencial."
+  ],
+  "muda": [
+   "Não, a entrada das entidades no processo não cria obrigação para a sua empresa.",
+   "Continua valendo o adiamento da CBS (novo imposto federal) para 1º de março de 2027.",
+   "O mesmo vale para as novas alíquotas do IBS (de estados e municípios) e para o Imposto Seletivo (sobre produtos nocivos)."
+  ],
+  "paraQuem": [
+   "Empresas em geral",
+   "Contadores"
+  ],
+  "quando": "Cobrança a partir de 1º de março de 2027, pela decisão em vigor. O julgamento final no STF ainda não tem data.",
+  "fazer": [
+   "Use o prazo extra para testar o sistema e a emissão de notas.",
+   "Se encontrar erros, avise o seu contador e o fornecedor do sistema."
+  ]
+ },
+ "https://www.contabeis.com.br/noticias/81301/ferias-coletivas-regras-prazos-e-pagamento-previstos-na-clt/": {
+  "resumo": "Férias coletivas precisam de aviso com pelo menos 15 dias e de pagamento até dois dias antes do início. Cada período deve ter no mínimo dez dias corridos.",
+  "explicacao": [
+   "Férias coletivas são dadas ao mesmo tempo para toda a empresa, uma filial ou um setor inteiro. O portal Contábeis reuniu as regras da CLT (a lei do trabalho). A empresa pode dividir essas férias em até dois períodos por ano.",
+   "Feriados e fins de semana entram na conta, salvo se o acordo do sindicato disser o contrário. As férias não podem começar nos dois dias antes de feriado ou da folga semanal. Quem tem menos de um ano de casa também participa e recebe férias proporcionais."
+  ],
+  "muda": [
+   "Não, a matéria não traz regra nova: ela explica o que a lei já exige do empregador.",
+   "Microempresas e empresas de pequeno porte não precisam avisar o Ministério do Trabalho.",
+   "Essa dispensa não vale para as demais obrigações, como o aviso aos empregados.",
+   "Chamar a parada de \"recesso\" não livra a empresa das regras, se ela descontar os dias das férias."
+  ],
+  "paraQuem": [
+   "Empregadores",
+   "Comércio",
+   "Prestadores de serviço",
+   "Departamento pessoal",
+   "Contadores"
+  ],
+  "quando": "Aviso com pelo menos 15 dias de antecedência. Pagamento, com o adicional de um terço, até dois dias antes do início.",
+  "fazer": [
+   "Defina as datas e os setores com antecedência e confira o acordo do sindicato.",
+   "Confirme com o seu contador os avisos, o cálculo e o registro no eSocial (sistema do governo para dados dos empregados)."
+  ]
+ },
+ "https://www.cgibs.gov.br/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros": {
+  "resumo": "O órgão que vai administrar o IBS (novo imposto de estados e municípios) criou sua Comissão de Ética. É um assunto interno e nada muda de imediato para as empresas.",
+  "explicacao": [
+   "O Comitê Gestor do IBS instalou a comissão em 22 de dezembro. Ela reúne representantes de estados, do Distrito Federal e de municípios. O presidente é Carlos Frederico Pinto e Netto, de Contagem (MG).",
+   "A comissão vai orientar os integrantes do próprio órgão sobre conduta. Ela também deve propor um código de ética. Não trata de imposto, nota fiscal ou cobrança."
+  ],
+  "muda": [
+   "Não, nada muda de imediato para empresas, MEI ou consumidores.",
+   "A medida vale para quem trabalha no Comitê Gestor do IBS."
+  ],
+  "paraQuem": [
+   "Integrantes do Comitê Gestor do IBS",
+   "Contadores que acompanham a reforma"
+  ],
+  "quando": "Comissão instalada em 22 de dezembro de 2026, com mandato até 31 de março de 2027. A proposta do código de ética deve sair em até 90 dias.",
+  "fazer": [
+   "Não é preciso fazer nada por causa desta notícia.",
+   "Siga a preparação para a reforma com o seu contador."
+  ]
+ },
+ "https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/": {
+  "resumo": "Os novos impostos serão somados ao preço, e não embutidos nele. Quem mantiver o mesmo preço final sem refazer a conta pode ganhar menos.",
+  "explicacao": [
+   "A CBS (novo imposto federal) e o IBS (novo imposto de estados e municípios) são calculados \"por fora\". Isso quer dizer que o imposto é aplicado sobre o valor do produto e somado depois. O portal Contábeis mostrou a conta com uma alíquota inventada de 10%, só como exemplo.",
+   "Um produto de R$ 100 passaria a custar R$ 110 para o cliente. Se o custo for de R$ 70, sobram R$ 30. Se a loja mantiver o preço final em R$ 100, o valor sem imposto cai para R$ 90,91 e sobram R$ 20,91."
+  ],
+  "muda": [
+   "Sim, para empresas que vão cobrar CBS e IBS: a forma de montar o preço será outra.",
+   "Para achar o valor sem imposto, divide-se o preço final. Com 10%, a conta é 100 dividido por 1,10.",
+   "Descontar 10% direto do preço final dá resultado errado.",
+   "O imposto pago nas compras nem sempre vira desconto do mesmo valor."
+  ],
+  "paraQuem": [
+   "Comércio",
+   "Prestadores de serviço",
+   "Indústria",
+   "Contadores"
+  ],
+  "quando": "A cobrança nova está marcada para 1º de março de 2027, por decisão do STF que ainda será analisada pelo plenário. Os 10% são só exemplo, não a alíquota real.",
+  "fazer": [
+   "Liste o custo e a margem dos produtos que você mais vende.",
+   "Peça ao seu contador uma simulação com as alíquotas do seu caso.",
+   "Pergunte ao fornecedor do sistema se o cálculo por fora já está pronto."
+  ]
+ },
+ "https://cfc.org.br/noticias/cfc-e-fenacon-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/": {
+  "resumo": "Entidades dos contadores apoiaram o adiamento da cobrança dos novos impostos para 1º de março de 2027. Dois dias depois, um ministro do STF aprovou o acordo, que ainda passará pelo plenário.",
+  "explicacao": [
+   "O CFC (conselho dos contadores) e a Fenacon (que representa empresas de contabilidade) defenderam mais prazo em 19 de dezembro. Elas dizem que as regras e os sistemas ficaram prontos muito perto da data de início. O CFC recebeu mais de 750 questões de profissionais.",
+   "O acordo envolve o governo federal, o Comitê Gestor do IBS (órgão de estados e municípios) e confederações de empresas. As entidades afirmam que não são contra a reforma. Elas pedem tempo para testar e se adaptar."
+  ],
+  "muda": [
+   "Não, o apoio das entidades não muda regra por si só.",
+   "O que mudou a data foi a decisão do STF de 21 de dezembro, que segue em vigor.",
+   "O adiamento vale para a CBS (novo imposto federal), as novas alíquotas do IBS (de estados e municípios) e o Imposto Seletivo."
+  ],
+  "paraQuem": [
+   "Empresas em geral",
+   "Contadores"
+  ],
+  "quando": "Cobrança a partir de 1º de março de 2027, pela decisão em vigor. A palavra final do plenário do STF está pendente, sem data.",
+  "fazer": [
+   "Não pare a preparação: use janeiro e fevereiro para testar.",
+   "Combine com o seu contador o que ainda falta ajustar."
+  ]
+ },
+ "https://www.infomoney.com.br/business/varejo-corre-para-se-adaptar-a-escala-5x2-que-pode-custar-r-17-bi-a-varejistas/": {
+  "resumo": "Desde 16 de dezembro, o limite de trabalho caiu de 44 para 42 horas por semana, com dois dias de folga. Grandes redes já mudam horários e usam mais autoatendimento.",
+  "explicacao": [
+   "A nova jornada não permite reduzir o salário. Por isso, a hora de trabalho fica cerca de 4,8% mais cara agora e 10% ao fim da mudança. Analistas calculam que o custo para o varejo pode chegar a R$ 1,7 bilhão.",
+   "Cada rede busca uma saída. O Assaí pretende cortar mais de uma hora de funcionamento por dia em parte das lojas, a partir de janeiro. Renner, C&A e Riachuelo apostam em caixas de autoatendimento. A C&A já usa a escala 5x2 em todas as lojas e, em testes, viu as faltas caírem 11,7%."
+  ],
+  "muda": [
+   "Sim, para quem tem empregados: a semana agora tem no máximo 42 horas e dois dias de folga paga.",
+   "O salário não pode ser reduzido por causa da nova jornada.",
+   "O valor de R$ 1,7 bilhão é uma estimativa de analistas, não um número oficial."
+  ],
+  "paraQuem": [
+   "Empregadores",
+   "Comércio",
+   "Supermercados",
+   "Farmácias",
+   "Trabalhadores do varejo"
+  ],
+  "quando": "Limite de 42 horas desde 16 de dezembro de 2026. Em dezembro de 2027, cai para 40 horas.",
+  "fazer": [
+   "Reveja a escala da equipe e os horários de menor movimento.",
+   "Confirme com o seu contador e com o sindicato como ajustar escalas e horas extras."
+  ]
+ },
+ "https://www.cgibs.gov.br/mni": {
+  "resumo": "Governo federal, estados e municípios propuseram ao STF adiar a cobrança dos novos impostos para 1º de março de 2027. O acordo foi aprovado por um ministro em 21 de dezembro e ainda passará pelo plenário.",
+  "explicacao": [
+   "Em 19 de dezembro, o Comitê Gestor do IBS (órgão de estados e municípios) anunciou o acordo. Participam também o Ministério da Fazenda e a AGU (que defende o governo na Justiça). O pedido partiu das confederações que representam as empresas.",
+   "Pela proposta, janeiro e fevereiro continuam como meses de teste. Os impostos atuais PIS, Cofins, IPI e IOF sobre seguros seguem até 28 de fevereiro. Dois dias depois do anúncio, o ministro Dias Toffoli, do STF, aprovou o acordo."
+  ],
+  "muda": [
+   "Sim, para as empresas que vão cobrar os novos impostos: há dois meses a mais para se preparar.",
+   "Ninguém fica livre de pagar imposto nesse período: os atuais continuam valendo.",
+   "O órgão diz que, em 2027, a prioridade será orientar e corrigir erros."
+  ],
+  "paraQuem": [
+   "Empresas em geral",
+   "Comércio",
+   "Prestadores de serviço",
+   "Contadores"
+  ],
+  "quando": "Testes e impostos atuais até 28 de fevereiro de 2027. Cobrança nova em 1º de março, pela decisão em vigor. A análise do plenário do STF está pendente, sem data.",
+  "fazer": [
+   "Continue pagando os impostos atuais nas datas normais.",
+   "Aproveite os dois meses para testar as notas com o fornecedor do sistema.",
+   "Confirme com o seu contador o que vale para a sua empresa."
+  ]
+ },
+ "https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/": {
+  "resumo": "Empresas que compram insumos para fabricar produtos de exportação terão menos burocracia até 30 de junho de 2027. Elas não precisarão de um cadastro extra para suspender os novos impostos.",
+  "explicacao": [
+   "O drawback é um benefício para quem exporta. Na modalidade suspensão, a empresa deixa de pagar impostos sobre os insumos, desde que exporte o produto final. As regras da reforma pediam uma autorização a mais para incluir a CBS (novo imposto federal) e o IBS (novo imposto de estados e municípios).",
+   "A Receita Federal e o Comitê Gestor do IBS dispensaram essa etapa por enquanto. Basta a autorização de drawback que a empresa já tem, se estiver regular e no prazo. A regra está no Ato Conjunto 17/2026."
+  ],
+  "muda": [
+   "Sim, para empresas que usam o drawback na modalidade suspensão: há uma etapa a menos.",
+   "As outras exigências do benefício continuam valendo.",
+   "Para quem não exporta, nada muda."
+  ],
+  "paraQuem": [
+   "Empresas exportadoras",
+   "Indústria",
+   "Contadores"
+  ],
+  "quando": "Vale de 17 de dezembro de 2026 a 30 de junho de 2027. A partir de 1º de julho, a autorização extra passa a ser exigida, se a dispensa não for prorrogada.",
+  "fazer": [
+   "Confira se a sua autorização de drawback está regular e dentro do prazo.",
+   "Combine com o seu contador ou despachante a preparação para julho de 2027."
+  ]
  }
 }
