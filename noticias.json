@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T21:52:02.951Z",
+ "atualizado": "2026-12-22T22:44:07.886Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -27,7 +27,7 @@
   "PGFN": "ok: 1 (reforma) / 4 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
   "Agência Sebrae": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
-  "Agência Brasil": "ok: 3 (reforma) / 3 (linha do tempo) de 10",
+  "Agência Brasil": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
   "Banco Central": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
   "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 25",
@@ -43,9 +43,9 @@
   "CNN Brasil": "ok: 1 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 10 | Banco Central: texto da fonte curto demais | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Metrópoles: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Metrópoles: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 76,
+ "total": 83,
  "itens": [
   {
    "titulo": "Acordo por adiamento da reforma tributária segue válido até que novo julgamento seja marcado por Fachin",
@@ -61,6 +61,32 @@
    "destaque": false
   },
   {
+   "titulo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
+   "data": "2026-12-22",
+   "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
+   "credito": "Fonte: Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "O órgão que vai administrar o IBS (novo imposto de estados e municípios) criou sua Comissão de Ética. É um assunto interno e nada muda de imediato para as empresas.",
+   "destaque": false
+  },
+  {
+   "titulo": "Contabilidade ganha voz no STF: CFC e Fenacon integram debate sobre a Reforma Tributária",
+   "data": "2026-12-22",
+   "fonte": "Conselho Federal de Contabilidade",
+   "tipo": "oficial",
+   "credito": "Fonte: Conselho Federal de Contabilidade",
+   "link": "https://cfc.org.br/noticias/stf-admite-cfc-e-fenacon-em-acao-sobre-a-reforma-tributaria/",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "Entidades dos contadores vão participar da ação no STF sobre a reforma tributária. A cobrança dos novos impostos segue marcada para 1º de março de 2027, até a decisão final.",
+   "destaque": false
+  },
+  {
    "titulo": "Pequenos negócios ganham mais tempo para se preparar para a Reforma Tributária",
    "data": "2026-12-22",
    "fonte": "Agência Sebrae",
@@ -71,6 +97,19 @@
     "Reforma"
    ],
    "resumo": "A Agência Sebrae informou que o Supremo Tribunal Federal (STF) homologou um acordo que adia o início da cobrança das novas regras da Reforma Tributária para 1º de março de 2027. A decisão individual do ministro Dias Toffoli atende a um entendimento entre o governo federal e o setor produtivo e vigora até a análise presencial pelo plenário da Corte. Com isso, os meses de janeiro e fevereiro de 2027 funcionarão como período de testes e adaptação técnica para as empresas.",
+   "destaque": false
+  },
+  {
+   "titulo": "Perdão de dívidas do MEI pela PGFN será automático, sem solicitação e sem pagar qualquer taxa",
+   "data": "2026-12-22",
+   "fonte": "Ministério da Fazenda",
+   "tipo": "oficial",
+   "credito": "Fonte: Ministério da Fazenda",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa",
+   "assuntos": [
+    "MEI"
+   ],
+   "resumo": "Dívidas de contribuição ao INSS do MEI, vencidas até 13 de outubro de 2026, serão perdoadas a partir de 1º de janeiro de 2027. É automático e de graça.",
    "destaque": false
   },
   {
@@ -219,6 +258,19 @@
    "destaque": false
   },
   {
+   "titulo": "IBS e CBS por fora: como recalcular preço e margem",
+   "data": "2026-12-20",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "Os novos impostos serão somados ao preço, e não embutidos nele. Quem mantiver o mesmo preço final sem refazer a conta pode ganhar menos.",
+   "destaque": false
+  },
+  {
    "titulo": "Simples Nacional: prazo para cancelar opções de IBS e CBS termina domingo",
    "data": "2026-12-20",
    "fonte": "g1",
@@ -260,6 +312,19 @@
    "destaque": false
   },
   {
+   "titulo": "CFC e Fenacon reforçam articulação institucional e apoiam extensão de prazo na implementação da Reforma Tributária",
+   "data": "2026-12-19",
+   "fonte": "Conselho Federal de Contabilidade",
+   "tipo": "oficial",
+   "credito": "Fonte: Conselho Federal de Contabilidade",
+   "link": "https://cfc.org.br/noticias/cfc-e-fenacon-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "Entidades dos contadores apoiaram o adiamento da cobrança dos novos impostos para 1º de março de 2027. Dois dias depois, um ministro do STF aprovou o acordo, que ainda passará pelo plenário.",
+   "destaque": false
+  },
+  {
    "titulo": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
    "data": "2026-12-19",
    "fonte": "Conselho Federal de Contabilidade",
@@ -270,6 +335,19 @@
     "CBS e IBS"
    ],
    "resumo": "O Conselho Federal de Contabilidade (CFC) divulgou novas orientações técnicas para padronizar os registros contábeis da Reforma Tributária. Os documentos detalham como escriturar o Imposto sobre Bens e Serviços (IBS) e a Contribuição Social sobre Bens e Serviços (CBS) em microentidades e no setor financeiro. As diretrizes já consideram o período de transição que tem início no ano de 2026.",
+   "destaque": false
+  },
+  {
+   "titulo": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária",
+   "data": "2026-12-19",
+   "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
+   "credito": "Fonte: Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/mni",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "Governo federal, estados e municípios propuseram ao STF adiar a cobrança dos novos impostos para 1º de março de 2027. O acordo foi aprovado por um ministro em 21 de dezembro e ainda passará pelo plenário.",
    "destaque": false
   },
   {
@@ -322,6 +400,19 @@
     "CBS e IBS"
    ],
    "resumo": "A Receita Federal publicou um guia explicativo sobre as regras da Contribuição Social sobre Bens e Serviços (CBS), imposto que substituirá o PIS e a Cofins. O material esclarece o funcionamento da cobrança para as empresas e combate informações falsas sobre as novas alíquotas. As mudanças tributárias começam a valer oficialmente a partir do dia 1º de janeiro de 2027.",
+   "destaque": false
+  },
+  {
+   "titulo": "Drawback dispensa habilitação extra para IBS e CBS até 2027",
+   "data": "2026-12-18",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "Empresas que compram insumos para fabricar produtos de exportação terão menos burocracia até 30 de junho de 2027. Elas não precisarão de um cadastro extra para suspender os novos impostos.",
    "destaque": false
   },
   {
