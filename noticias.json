@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T11:02:16.747Z",
+ "atualizado": "2026-12-22T11:35:37.195Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -42,11 +42,50 @@
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 4 (reforma) / 3 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | CNN Brasil: The operation was aborted due to timeout | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 7 com erro, de 10 | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 67,
+ "total": 74,
  "itens": [
+  {
+   "titulo": "Acordo por adiamento da reforma tributária segue válido até que novo julgamento seja marcado por Fachin",
+   "data": "2026-12-22",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/acordo-por-adiamento-da-reforma-tributaria-segue-valido-ate-que-novo-julgamento-seja-marcado-por-fachin/",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "O adiamento da cobrança dos novos impostos para 1º de março de 2027 continua valendo, mesmo com o julgamento interrompido no STF. Falta a decisão final, ainda sem data.",
+   "destaque": false
+  },
+  {
+   "titulo": "Reforma tributária não é neutra e CBS vai arrecadar R$ 65 bilhões a mais, diz Bichara",
+   "data": "2026-12-22",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/reforma-tributaria-nao-e-neutra-e-cbs-vai-arrecadar-r-65-bilhoes-a-mais-diz-bichara/",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "Um advogado tributarista afirma que a CBS (novo imposto federal sobre o consumo) vai arrecadar R$ 65 bilhões a mais que os tributos que substitui. É a opinião dele; nenhuma regra mudou por causa disso.",
+   "destaque": false
+  },
+  {
+   "titulo": "Balanço de 2026: mudanças que afetam empresas e trabalhadores",
+   "data": "2026-12-21",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/80369/balanco-de-2026-mudancas-que-afetam-empresas-e-trabalhadores/",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "Um resumo do que mudou em 2026 para empresas e trabalhadores: Imposto de Renda, lucros, salário mínimo, saúde no trabalho e preparação para a reforma tributária.",
+   "destaque": false
+  },
   {
    "titulo": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
    "data": "2026-12-21",
@@ -58,6 +97,60 @@
     "Reforma"
    ],
    "resumo": "A Agência Brasil informou que o ministro Flávio Dino pediu destaque no julgamento virtual do Supremo Tribunal Federal (STF) sobre o adiamento da cobrança dos tributos da reforma tributária. Com isso, a análise será reiniciada no plenário presencial da Corte, mas a prorrogação para 1º de março de 2027 segue em vigor provisoriamente.",
+   "destaque": false
+  },
+  {
+   "titulo": "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária",
+   "data": "2026-12-21",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "O ministro Luiz Fux votou a favor de adiar a cobrança dos novos impostos para 1º de março de 2027. Depois desse voto, o julgamento foi interrompido e será refeito em sessão presencial.",
+   "destaque": false
+  },
+  {
+   "titulo": "Simples Nacional e MEI em 2027: o que muda com a Reforma Tributária",
+   "data": "2026-12-21",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81660/simples-nacional-e-mei-em-2027-o-que-muda-com-a-reforma-tributaria/",
+   "assuntos": [
+    "CBS e IBS",
+    "MEI",
+    "Simples Nacional"
+   ],
+   "resumo": "O Simples Nacional e o MEI continuam existindo com a reforma. A partir de 1º de janeiro de 2027, o MEI deve emitir nota também para pessoa física, segundo a regra citada na reportagem.",
+   "destaque": false
+  },
+  {
+   "titulo": "Toffoli homologa acordo e adia cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo para 1º de março",
+   "data": "2026-12-21",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "Vendas feitas até 28 de fevereiro de 2027 seguem as regras de impostos de dezembro de 2026. A cobrança dos novos tributos começa em 1º de março.",
+   "destaque": false
+  },
+  {
+   "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+   "data": "2026-12-21",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "O ministro Dias Toffoli, do STF, aprovou o adiamento da cobrança dos novos impostos de 1º de janeiro para 1º de março de 2027. A decisão já vale, mas o plenário ainda vai analisá-la.",
    "destaque": false
   },
   {
