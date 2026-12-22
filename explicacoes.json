@@ -5548,5 +5548,11 @@
  },
  "https://g1.globo.com/economia/noticia/2026/12/22/dolar-ibovespa.ghtml": {
   "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81301/ferias-coletivas-regras-prazos-e-pagamento-previstos-na-clt/": {
+  "falhas": 1
+ },
+ "https://www.metropoles.com/brasil/ibovespa-hoje-22-12": {
+  "falhas": 1
  }
 }
