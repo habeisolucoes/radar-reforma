@@ -5554,5 +5554,93 @@
  },
  "https://www.metropoles.com/brasil/ibovespa-hoje-22-12": {
   "falhas": 1
+ },
+ "https://www.cnnbrasil.com.br/infra/reforma-tributaria-e-infraestrutura-a-falta-de-planejamento-pode-comprometer-a-competitividade-das-empresas/": {
+  "resumo": "Segundo análise veiculada pela CNN Brasil, os impactos da reforma tributária exigem adaptações imediatas das empresas na gestão financeira, precificação e logística. O processo de transição prevê a extinção do PIS e da Cofins em 2027, com a implementação da CBS, e encerramento geral em 2033. Especialistas alertam que a falta de planejamento prévio pode corroer margens de lucro e prejudicar a competitividade.",
+  "explicacao": [
+   "A substituição gradual de tributos como PIS, Cofins, ICMS e ISS pela Contribuição sobre Bens e Serviços (CBS) e pelo Imposto sobre Bens e Serviços (IBS) trará impactos que vão muito além da escrituração contábil. Uma pesquisa da PwC citada aponta que 70% das empresas preveem mudanças em tecnologia e 55% na administração financeira, demonstrando que o reflexo atingirá a rotina de múltiplos setores.",
+   "A estrutura de custos sofrerá diferenciações marcantes conforme a atividade econômica. Enquanto indústrias que utilizam muitos insumos podem aproveitar melhor os créditos tributários da cadeia, empresas do setor de serviços tendem a enfrentar desafios maiores, uma vez que despesas com folha de pagamento não dão direito a créditos de IBS e CBS.",
+   "Outro ponto de virada envolve a logística e a localização dos empreendimentos. Como a tributação passará a ser arrecadada no local de consumo dos bens ou serviços, a concessão de incentivos fiscais por estados e municípios perderá relevância, transferindo o peso das decisões de instalação para a proximidade do cliente e a qualidade das vias de transporte."
+  ],
+  "muda": [
+   "Aproveitamento de créditos: gastos com folha de pagamento não geram créditos de IBS e CBS, pressionando negócios com equipes volumosas.",
+   "Fluxo de caixa: o mecanismo de 'split payment' reterá os tributos diretamente no momento da liquidação financeira da venda, alterando o capital de giro disponível.",
+   "Localização e logística: incentivos fiscais regionais perdem relevância competitiva em relação a custos de frete, infraestrutura e proximidade do mercado consumidor.",
+   "Margens e preços: mudanças no custo tributário demandam revisão completa de preços de venda, sobretudo em setores onde repasses ao consumidor são inviáveis."
+  ],
+  "paraQuem": [
+   "Indústrias que compram insumos e maquinários",
+   "Empresas do setor de serviços com folha de pagamento pesada",
+   "Comércios e distribuidores dependentes de malha logística",
+   "Empresas que atualmente utilizam incentivos fiscais estaduais ou municipais"
+  ],
+  "quando": "Fase de testes em 2026; extinção do PIS e da Cofins com avanço da CBS em 2027; conclusão final da transição em 2033.",
+  "fazer": [
+   "Simular com o contador o impacto do fim dos créditos sobre a folha e estimar o efeito do split payment no capital de giro.",
+   "Reavaliar a precificação de mercadorias e contratos vigentes para proteger as margens de lucro do negócio.",
+   "Analisar a cadeia de suprimentos e os custos logísticos atuais frente ao novo modelo de tributação no destino."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-22"
+ },
+ "https://agenciasebrae.com.br/economia-e-politica/pequenos-negocios-ganham-mais-tempo-para-se-preparar-para-a-reforma-tributaria/": {
+  "resumo": "A Agência Sebrae informou que o Supremo Tribunal Federal (STF) homologou um acordo que adia o início da cobrança das novas regras da Reforma Tributária para 1º de março de 2027. A decisão individual do ministro Dias Toffoli atende a um entendimento entre o governo federal e o setor produtivo e vigora até a análise presencial pelo plenário da Corte. Com isso, os meses de janeiro e fevereiro de 2027 funcionarão como período de testes e adaptação técnica para as empresas.",
+  "explicacao": [
+   "A mudança adia a cobrança integral da Contribuição sobre Bens e Serviços (CBS), do Imposto sobre Bens e Serviços (IBS) e do Imposto Seletivo (IS). Até o dia 28 de fevereiro de 2027, as empresas continuam recolhendo os tributos federais tradicionais do modelo vigente, como PIS, Cofins, IPI e IOF-Seguros.",
+   "O julgamento estava em sessão virtual, mas foi suspenso após pedido de destaque do ministro Flávio Dino. O processo será retomado no plenário físico do STF, que retorna aos trabalhos a partir de 1º de fevereiro de 2027. Até a deliberação dos demais ministros, a decisão de Toffoli segue válida.",
+   "Para quem aderir ao chamado Simples Híbrido, a migração e as obrigações operacionais também passam a valer apenas em março de 2027. A expectativa é que o Comitê Gestor do Simples Nacional (CGSN) publique normas nos próximos dias para formalizar o novo calendário e definir regras sobre empresas optantes pelo regime de caixa."
+  ],
+  "muda": [
+   "Cobrança adiada: CBS, IBS e Imposto Seletivo só começam a ser exigidos para valer a partir de 1º de março de 2027.",
+   "Tributos atuais mantidos: PIS, Cofins, IPI e IOF-Seguros devem ser pagos normalmente durante janeiro e fevereiro de 2027.",
+   "Etapa de testes: os dois primeiros meses de 2027 servirão para ajustes e testes técnicos nos emissores de documentos fiscais, com alíquota de teste de 1% para negócios fora do Simples Nacional.",
+   "Simples Híbrido: a transição operacional e as novas regras para esse grupo também foram empurradas para março de 2027."
+  ],
+  "paraQuem": [
+   "Micro e pequenas empresas",
+   "Empresas optantes pelo Simples Nacional (especialmente o modelo Híbrido)",
+   "Empresas tributadas pelo Lucro Presumido ou Lucro Real",
+   "Desenvolvedores de sistemas de gestão fiscal e ERP"
+  ],
+  "quando": "Decisão publicada em 21 de dezembro de 2026; período de testes ocorre de 1º de janeiro a 28 de fevereiro de 2027; cobrança efetiva começa em 1º de março de 2027; julgamento presencial no STF a partir de 1º de fevereiro de 2027.",
+  "fazer": [
+   "Manter o planejamento de adequação de sistemas de gestão (ERP) e processos internos, aproveitando a janela de janeiro e fevereiro para treinamentos.",
+   "Alinhar com o profissional de contabilidade a apuração dos tributos atuais nos primeiros meses do ano e acompanhar as próximas publicações do CGSN."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-22"
+ },
+ "https://www.infomoney.com.br/economia/receita-e-cgibs-publicam-5-atos-para-operacionalizar-reforma-tributaria/": {
+  "resumo": "De acordo com o InfoMoney, a Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) publicaram cinco atos conjuntos para regulamentar a reforma tributária do consumo. As regras foram divulgadas logo após o Supremo Tribunal Federal (STF) homologar o adiamento da cobrança dos novos tributos para 1º de março de 2027.",
+  "explicacao": [
+   "A Receita Federal e o CGIBS detalharam o funcionamento prático da Contribuição Social sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS). As normas saíram em edição extra do Diário Oficial da União e atingem operações de comércio exterior, mercado imobiliário, seguros e venda de veículos.",
+   "Entre as medidas, os órgãos definiram a base de cálculo para importações e para contratos de seguros de ramos elementares e de pessoas. No setor imobiliário, foram fixadas regras de aproveitamento e recálculo de créditos em loteamentos e incorporações. Também foram definidos os requisitos de laudos médicos para assegurar alíquota zero na venda de automóveis a pessoas com deficiência ou autismo.",
+   "As regulamentações foram publicadas após decisão do STF que adiou o início dos novos impostos de 1º de janeiro para 1º de março de 2027. O intervalo foi concedido para aprimorar os sistemas das administrações fiscais e permitir o ajuste das empresas, mantendo 2027 focado na conformidade assistida e em orientações."
+  ],
+  "muda": [
+   "Automóveis: fixadas as regras do laudo médico para obter a alíquota zero de CBS e IBS na venda a pessoas com deficiência ou autismo.",
+   "Importação de bens materiais: especificados os componentes que formam a base de cálculo dos novos tributos na entrada dessas mercadorias.",
+   "Incorporação imobiliária e loteamento: estabelecidas regras para apropriação e recálculo de créditos tributários sobre as unidades comercializadas.",
+   "Seguros: determinados os critérios de apuração da base de cálculo para coberturas de ramos elementares e de pessoas sem sobrevivência."
+  ],
+  "paraQuem": [
+   "Empresas importadoras de mercadorias",
+   "Incorporadoras imobiliárias e loteadoras",
+   "Seguradoras",
+   "Concessionárias e revendedoras de veículos"
+  ],
+  "quando": "A cobrança dos tributos começará em 1º de março de 2027, sendo o ano de 2027 focado em adaptação operacional.",
+  "fazer": [
+   "Avaliar com a contabilidade se o seu setor é atingido pelas novas normas de cálculo ou aproveitamento de créditos.",
+   "Utilizar o prazo estendido até março de 2027 para planejar os ajustes operacionais e fiscais da empresa."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-22"
+ },
+ "https://www.cnnbrasil.com.br/branded-content/nacional/serasa-experian-lanca-app-de-gestao-financeira-para-pmes/": {
+  "falhas": 1
  }
 }
