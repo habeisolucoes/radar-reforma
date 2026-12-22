@@ -5129,19 +5129,125 @@
   "em": "2026-12-21"
  },
  "https://www.contabeis.com.br/noticias/81660/simples-nacional-e-mei-em-2027-o-que-muda-com-a-reforma-tributaria/": {
-  "falhas": 1
+  "resumo": "O Simples Nacional e o MEI continuam existindo com a reforma. A partir de 1º de janeiro de 2027, o MEI deve emitir nota também para pessoa física, segundo a regra citada na reportagem.",
+  "explicacao": [
+   "No Simples Nacional, a empresa pode pagar os novos impostos (CBS, federal, e IBS, de estados e municípios) dentro do DAS, a guia única mensal. Ou pode pagar esses dois por fora, com regras próprias. Essa segunda forma é chamada de Simples híbrido.",
+   "O MEI (microempreendedor individual) não precisa fazer essa escolha e segue com a guia de valor fixo. Ele também não precisa destacar CBS e IBS na nota. A reportagem não trata do efeito do adiamento para março sobre cada um desses prazos."
+  ],
+  "muda": [
+   "Sim, para o MEI: a nota passa a ser exigida nas vendas e nos serviços, inclusive para pessoa física.",
+   "Sim, para micro e pequenas empresas do Simples: a receita passa a contar, em regra, quando a nota é emitida, e não quando o dinheiro entra.",
+   "A exigência de CBS e IBS nas notas do Simples começa em janeiro para alguns casos e em março para os demais, como NF-e e NFC-e.",
+   "O teto do MEI de R$ 110 mil por ano ainda depende de uma condição ligada ao Orçamento de 2027. Não está confirmado."
+  ],
+  "paraQuem": [
+   "MEI",
+   "Simples Nacional",
+   "Comércio",
+   "Prestadores de serviço",
+   "Contadores"
+  ],
+  "quando": "Novas regras a partir de 1º de janeiro de 2027. O prazo para cancelar a escolha do Simples híbrido terminou em 20 de dezembro de 2026. Nova chance de escolher: de 1º a 31 de março, com efeito de julho a dezembro.",
+  "fazer": [
+   "MEI: teste agora a emissão de nota para não ser pego de surpresa em janeiro.",
+   "Simples: confirme com o contador qual opção de CBS e IBS está registrada para a sua empresa.",
+   "Separe com o contador as vendas de 2026 que ainda não foram recebidas, para não pagar imposto duas vezes."
+  ]
  },
  "https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/": {
-  "falhas": 1
+  "resumo": "Vendas feitas até 28 de fevereiro de 2027 seguem as regras de impostos de dezembro de 2026. A cobrança dos novos tributos começa em 1º de março.",
+  "explicacao": [
+   "O ministro Dias Toffoli, do STF (Supremo Tribunal Federal), aprovou o acordo que adia três cobranças: a CBS (novo imposto federal), as novas alíquotas do IBS (de estados e municípios) e o Imposto Seletivo. A decisão vale para todos e já produz efeito.",
+   "O que conta é a data da operação. Uma venda feita em fevereiro continua com os tributos antigos. Os testes com CBS e IBS seguem nesse período, e adiar a cobrança não significa que as exigências da nota fiscal foram suspensas."
+  ],
+  "muda": [
+   "Sim, para empresas em geral: PIS, Cofins, IPI, ICMS e ISS seguem as regras de dezembro em janeiro e fevereiro.",
+   "Os dois meses servem para ajustar o sistema às operações de março.",
+   "Em 2027, o fisco deve priorizar a orientação e a correção de erros, mas os impostos devidos continuam sendo cobrados."
+  ],
+  "paraQuem": [
+   "Empresas em geral",
+   "Comércio",
+   "Indústria",
+   "Prestadores de serviço",
+   "Contadores"
+  ],
+  "quando": "Regras atuais de 1º de janeiro a 28 de fevereiro de 2027; cobrança nova em 1º de março. O plenário do STF ainda precisa confirmar, sem data definida.",
+  "fazer": [
+   "Antes de mudar impostos no sistema de vendas, confirme com o contador a regra de janeiro e fevereiro.",
+   "Pergunte ao fornecedor do sistema quais campos da nota continuam obrigatórios nesse período."
+  ]
  },
  "https://www.contabeis.com.br/noticias/80369/balanco-de-2026-mudancas-que-afetam-empresas-e-trabalhadores/": {
-  "falhas": 1
+  "resumo": "Um resumo do que mudou em 2026 para empresas e trabalhadores: Imposto de Renda, lucros, salário mínimo, saúde no trabalho e preparação para a reforma tributária.",
+  "explicacao": [
+   "O Portal Contábeis reuniu as principais mudanças do ano. Uma delas zerou o Imposto de Renda de quem tem rendimento tributável de até R$ 5 mil por mês. Entre R$ 5.000,01 e R$ 7.350, há um desconto que vai diminuindo.",
+   "Outra atinge donos de empresas. Se a mesma empresa paga à mesma pessoa mais de R$ 50 mil de lucros no mesmo mês, há retenção de 10% de Imposto de Renda sobre o total. A lei prevê exceções, inclusive para certos lucros apurados até 2025."
+  ],
+  "muda": [
+   "Sim, para quem tem empregados ou retira lucros da empresa, mas são regras que já estavam valendo em 2026.",
+   "O salário mínimo de 2026 é de R$ 1.621.",
+   "A NR-1 (norma de segurança no trabalho) passou a citar riscos psicossociais, ligados à organização e às relações no trabalho. A empresa deve incluí-los na prevenção.",
+   "O Simples Nacional teve regras ajustadas para a reforma, com efeito principalmente a partir de 2027."
+  ],
+  "paraQuem": [
+   "Empregadores",
+   "Sócios que recebem lucros",
+   "Simples Nacional",
+   "MEI",
+   "Contadores"
+  ],
+  "quando": "Imposto de Renda, lucros e salário mínimo: desde janeiro de 2026. NR-1: desde 26 de maio de 2026.",
+  "fazer": [
+   "Faça com o contador uma conferência de fim de ano: folha, lucros pagos e obrigações entregues.",
+   "Verifique se os riscos psicossociais já entraram na avaliação de segurança da empresa."
+  ]
  },
  "https://www.infomoney.com.br/minhas-financas/fim-da-escala-6x1-pode-reduzir-vr-va-e-vale-transporte-advogados-respondem/": {
-  "falhas": 1
+  "resumo": "Com um dia a menos de trabalho por semana, o vale-refeição pago por dia e o vale-transporte podem diminuir. O corte não é automático: depende do contrato e do acordo coletivo.",
+  "explicacao": [
+   "Desde 16 de dezembro de 2026, a jornada máxima caiu de 44 para 42 horas por semana, com dois dias de descanso pagos. O salário não pode baixar. A dúvida era se os vales também ficam protegidos.",
+   "Advogados ouvidos pelo InfoMoney explicam que esses vales, em regra, não são salário. O que é calculado por dia trabalhado pode acompanhar os dias trabalhados. O que foi combinado como valor fixo por mês não pode ser cortado só por causa da nova escala."
+  ],
+  "muda": [
+   "Sim, para quem tem empregados que passaram de seis para cinco dias de trabalho.",
+   "Vale-refeição (VR) pago por dia pode cair. No exemplo da reportagem, R$ 30 por dia dão R$ 780 em 26 dias e R$ 660 em 22 dias.",
+   "Vale-alimentação (VA) costuma ter valor mensal fixo. Nesse caso, a redução tende a ser vista como prejuízo ao empregado.",
+   "Vale-transporte pode ser recalculado pelo número de viagens. O desconto no salário também precisa ser revisto: vai até 6% do salário básico e não pode passar do custo do transporte."
+  ],
+  "paraQuem": [
+   "Empregadores",
+   "Comércio",
+   "Prestadores de serviço",
+   "Trabalhadores com carteira assinada"
+  ],
+  "quando": "A jornada de 42 horas vale desde 16 de dezembro de 2026. O limite cai para 40 horas em 16 de dezembro de 2027.",
+  "fazer": [
+   "Antes de mexer em qualquer vale, leia o acordo ou a convenção coletiva, os contratos e as regras internas.",
+   "Se houver ajuste, avise os empregados por escrito e mostre como o cálculo foi feito.",
+   "Confirme com o seu contador ou com um advogado trabalhista."
+  ]
  },
  "https://www.cnnbrasil.com.br/economia/money/macroeconomia/reforma-tributaria-nao-e-neutra-e-cbs-vai-arrecadar-r-65-bilhoes-a-mais-diz-bichara/": {
-  "falhas": 1
+  "resumo": "Um advogado tributarista afirma que a CBS (novo imposto federal sobre o consumo) vai arrecadar R$ 65 bilhões a mais que os tributos que substitui. É a opinião dele; nenhuma regra mudou por causa disso.",
+  "explicacao": [
+   "A promessa da reforma é ser \"neutra\", ou seja, trocar os impostos sem aumentar a arrecadação total. Em entrevista à CNN, o advogado Luiz Gustavo Bichara disse que os números do governo mostram outra coisa.",
+   "Pela conta dele, a CBS renderia R$ 120 bilhões a mais que o PIS e a Cofins, os tributos federais que ela substitui. Sem o crescimento normal da economia, sobrariam R$ 65 bilhões. Ele também acha que dois meses de adiamento são pouco para as empresas se adaptarem."
+  ],
+  "muda": [
+   "Não, nada muda de imediato: é a análise de um especialista, não uma regra nova.",
+   "O calendário em vigor continua sendo o da decisão do ministro Dias Toffoli: cobrança a partir de 1º de março de 2027.",
+   "O efeito no preço e no imposto varia de empresa para empresa."
+  ],
+  "paraQuem": [
+   "Empresas em geral",
+   "Contadores"
+  ],
+  "quando": "Início da cobrança em 1º de março de 2027. O plenário do STF (Supremo Tribunal Federal) ainda vai julgar esse adiamento, sem data marcada.",
+  "fazer": [
+   "Peça ao seu contador uma simulação para o seu caso, em vez de se guiar pela média do país.",
+   "Aproveite janeiro e fevereiro para ajustar cadastro de produtos, sistema e preços."
+  ]
  },
  "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico": {
   "resumo": "A Agência Brasil informou que o ministro Flávio Dino pediu destaque no julgamento virtual do Supremo Tribunal Federal (STF) sobre o adiamento da cobrança dos tributos da reforma tributária. Com isso, a análise será reiniciada no plenário presencial da Corte, mas a prorrogação para 1º de março de 2027 segue em vigor provisoriamente.",
@@ -5193,15 +5299,245 @@
   "em": "2026-12-22"
  },
  "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria": {
-  "falhas": 1
+  "resumo": "O ministro Luiz Fux votou a favor de adiar a cobrança dos novos impostos para 1º de março de 2027. Depois desse voto, o julgamento foi interrompido e será refeito em sessão presencial.",
+  "explicacao": [
+   "O STF (Supremo Tribunal Federal) analisava o acordo que adia o início da cobrança de 1º de janeiro para 1º de março. Fux foi o segundo ministro a apoiar o adiamento. Ele avisou que ainda não decidiu se as regras contestadas respeitam a Constituição.",
+   "O adiamento atinge a CBS (novo imposto federal), o IBS (novo imposto de estados e municípios) e o Imposto Seletivo, cobrado de produtos que fazem mal à saúde ou ao meio ambiente. Mais tarde, no mesmo dia, o ministro Flávio Dino levou o caso para o plenário presencial."
+  ],
+  "muda": [
+   "Não, este voto sozinho não muda nada: os votos dados pela internet serão refeitos na sessão presencial.",
+   "O adiamento continua valendo pela decisão do ministro Dias Toffoli.",
+   "Adiar não é deixar de pagar: até 28 de fevereiro seguem os tributos atuais."
+  ],
+  "paraQuem": [
+   "Empresas em geral",
+   "Comércio",
+   "Indústria",
+   "Prestadores de serviço"
+  ],
+  "quando": "Cobrança prevista para 1º de março de 2027. A decisão final do STF está pendente, sem data.",
+  "fazer": [
+   "Continue apurando e pagando os tributos atuais normalmente.",
+   "Use os dois meses extras para testar o sistema e revisar os cadastros com o seu contador."
+  ]
  },
  "https://www.cnnbrasil.com.br/agro/terra-santa-fecha-acordo-tributario-com-desconto-de-65-sobre-divida-de-r-636-milhoes/": {
   "falhas": 1
  },
  "https://www.cnnbrasil.com.br/economia/money/macroeconomia/acordo-por-adiamento-da-reforma-tributaria-segue-valido-ate-que-novo-julgamento-seja-marcado-por-fachin/": {
-  "falhas": 1
+  "resumo": "O adiamento da cobrança dos novos impostos para 1º de março de 2027 continua valendo, mesmo com o julgamento interrompido no STF. Falta a decisão final, ainda sem data.",
+  "explicacao": [
+   "O ministro Dias Toffoli, do STF (Supremo Tribunal Federal), aprovou o acordo entre o governo e entidades empresariais que adia a cobrança em dois meses. Os colegas começaram a votar pela internet, e o placar estava em 3 a 0 a favor.",
+   "O ministro Flávio Dino então pediu que o caso fosse julgado em sessão presencial. Ele criticou a mudança rápida de posição e a falta de participação do Congresso. A votação recomeçará do zero, mas até lá vale a decisão de Toffoli."
+  ],
+  "muda": [
+   "Sim, para empresas que se preparavam para a cobrança em 1º de janeiro: a data em vigor agora é 1º de março.",
+   "Em janeiro e fevereiro continuam os tributos de hoje, como PIS, Cofins, IPI, ICMS e ISS.",
+   "A data ainda pode mudar, porque o plenário do STF não deu a palavra final."
+  ],
+  "paraQuem": [
+   "Empresas em geral",
+   "Comércio",
+   "Indústria",
+   "Prestadores de serviço",
+   "Contadores"
+  ],
+  "quando": "Cobrança a partir de 1º de março de 2027, pela decisão em vigor. O novo julgamento depende do presidente do STF, Edson Fachin, e ainda não tem data.",
+  "fazer": [
+   "Não pare a preparação: o adiamento é curto e ainda será julgado.",
+   "Pergunte ao fornecedor do seu sistema como ficam as notas em janeiro e fevereiro.",
+   "Acompanhe com o seu contador as orientações da Receita Federal."
+  ]
  },
  "https://www.poder360.com.br/poder-congresso/motta-confirma-que-simples-nacional-e-pl-da-misoginia-ficam-para-2027/": {
-  "falhas": 1
+  "resumo": "O aumento do limite do Simples Nacional não será votado em 2026. O presidente da Câmara, Hugo Motta, disse que o projeto fica para 2027.",
+  "explicacao": [
+   "O projeto (PLP 108/2021) deve elevar para até R$ 7 milhões por ano o faturamento permitido no Simples Nacional, o regime de imposto simplificado das pequenas empresas. Também propõe mudanças para o MEI (microempreendedor individual).",
+   "A votação travou por causa do custo. O governo fala em perda de R$ 50 bilhões na arrecadação e quer saber de onde virá a compensação. O relator calcula um valor bem menor, de R$ 20 bilhões."
+  ],
+  "muda": [
+   "Não, nada muda de imediato para quem é do Simples Nacional ou MEI: o projeto não foi aprovado.",
+   "Os R$ 7 milhões são apenas uma proposta. Não use esse número para planejar o faturamento.",
+   "O texto ainda pode ser alterado antes da votação."
+  ],
+  "paraQuem": [
+   "Simples Nacional",
+   "MEI",
+   "Contadores"
+  ],
+  "quando": "Votação pendente, prevista para 2027 e sem data marcada.",
+  "fazer": [
+   "Acompanhe o seu faturamento pelo limite que está em vigor hoje.",
+   "Se a empresa está perto do limite, converse logo com o seu contador."
+  ]
+ },
+ "https://www.cnnbrasil.com.br/economia/money/macroeconomia/stf-julga-acordo-que-adia-reforma-tributaria-para-marco-de-2027/": {
+  "resumo": "Três ministros do STF votaram para manter o adiamento dos novos impostos até 1º de março de 2027. Um pedido do ministro Flávio Dino zerou a votação, mas o adiamento segue em vigor.",
+  "explicacao": [
+   "Dias Toffoli, Luiz Fux e André Mendonça apoiaram o acordo entre governo e entidades empresariais. Dino pediu julgamento presencial no STF (Supremo Tribunal Federal), e por isso esses três votos deixam de contar.",
+   "Toffoli escreveu que o adiamento é único e não pode ser repetido. Ele apontou que parte das regras saiu a poucos dias do início da cobrança, o que atrapalhou o planejamento das empresas."
+  ],
+  "muda": [
+   "Sim, para empresas em geral: a cobrança dos novos impostos passou de janeiro para março, pela decisão em vigor.",
+   "Todo o ano de 2027 terá prioridade para orientar e corrigir erros. Isso não dispensa o pagamento dos impostos devidos.",
+   "A decisão diz que não haverá segundo adiamento."
+  ],
+  "paraQuem": [
+   "Empresas em geral",
+   "Comércio",
+   "Indústria",
+   "Prestadores de serviço",
+   "Contadores"
+  ],
+  "quando": "Regras atuais até 28 de fevereiro e cobrança nova a partir de 1º de março de 2027. O julgamento final no STF ainda não tem data.",
+  "fazer": [
+   "Trate 1º de março como prazo de verdade para ter sistema e cadastros prontos.",
+   "Combine com o seu contador uma revisão das notas emitidas em janeiro e fevereiro."
+  ]
+ },
+ "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses": {
+  "resumo": "O ministro Dias Toffoli, do STF, aprovou o adiamento da cobrança dos novos impostos de 1º de janeiro para 1º de março de 2027. A decisão já vale, mas o plenário ainda vai analisá-la.",
+  "explicacao": [
+   "Governo e entidades empresariais fizeram um acordo porque muitas empresas não estavam prontas. Segundo dados citados na decisão, 43% dos contribuintes fora do Simples Nacional ainda não informavam a CBS (novo imposto federal) em todas as notas até 17 de dezembro.",
+   "Com isso, a fase de testes da CBS e do IBS (imposto de estados e municípios) ganha dois meses. O Imposto Seletivo, conhecido como \"imposto do pecado\", também fica para março. Dias antes, o próprio STF (Supremo Tribunal Federal) havia negado o adiamento."
+  ],
+  "muda": [
+   "Sim, para empresas em geral: a cobrança dos novos impostos não começa mais em janeiro.",
+   "Os impostos atuais continuam sendo cobrados em janeiro e fevereiro.",
+   "A troca completa para o novo sistema continua prevista para 2033."
+  ],
+  "paraQuem": [
+   "Empresas em geral",
+   "Comércio",
+   "Indústria",
+   "Prestadores de serviço",
+   "Contadores"
+  ],
+  "quando": "Cobrança a partir de 1º de março de 2027. O caso irá ao plenário presencial do STF, em data ainda não definida.",
+  "fazer": [
+   "Confira se as suas notas já saem com os campos de CBS e IBS, quando exigidos.",
+   "Peça ao fornecedor do sistema a data em que a versão para março estará pronta.",
+   "Confirme com o seu contador o que vale para o seu regime de imposto."
+  ]
+ },
+ "https://www.cnnbrasil.com.br/nacional/brasil/lojas-falsas-pix-e-boletos-levantamento-aponta-principais-golpes-no-fim-de-ano/": {
+  "resumo": "Golpes com Pix, boletos e cobranças cresceram após a Black Friday, segundo levantamento de uma empresa de cibersegurança. Lojas e promoções falsas ainda lideram as suspeitas.",
+  "explicacao": [
+   "A empresa Exa analisou conversas de pessoas que pediram ajuda para verificar possíveis golpes. As suspeitas com Pix, boletos e cobranças passaram de 11% em novembro para 15% no início de dezembro. Lojas e promoções falsas somaram 34%.",
+   "Uma hipótese é o movimento de fim de ano, com 13º salário e compras de Natal. Muitos golpes chegam como presente ou brinde e pedem só o pagamento do frete. Os números mostram sinais de fraude, não golpes confirmados um a um."
+  ],
+  "muda": [
+   "Não, não há regra nova. É um alerta para quem paga contas, compra ou vende pela internet.",
+   "Entre os links encurtados enviados para verificação, 93% tinham sinais de fraude.",
+   "Sites com finais pouco comuns, como .buzz, .site e .xyz, também pedem atenção: foram 94%."
+  ],
+  "paraQuem": [
+   "Comércio",
+   "MEI",
+   "Quem vende pela internet",
+   "Setor financeiro das empresas",
+   "Consumidores"
+  ],
+  "quando": "Dados de 1º a 10 de dezembro de 2026, comparados com novembro. Não há prazo a cumprir.",
+  "fazer": [
+   "Antes de pagar um Pix ou boleto, confira o nome de quem vai receber.",
+   "Não clique em links recebidos por mensagem: digite o endereço da loja ou use o aplicativo oficial.",
+   "Oriente a equipe a confirmar cobranças inesperadas por um telefone que a empresa já conhece."
+  ]
+ },
+ "https://www.cnnbrasil.com.br/agro/abrafrigo-alerta-para-risco-de-falencias-no-setor-frigorifico-com-reforma-tributaria/": {
+  "resumo": "A associação dos frigoríficos diz que a reforma pode apertar o caixa de quem vende carne no Brasil. Ela pede que o Congresso mude a regra; por enquanto, é só um pedido.",
+  "explicacao": [
+   "Pela nova regra, frigoríficos que exportam a maior parte da produção podem adiar o pagamento da CBS (novo imposto federal) na compra do gado. Quem vende principalmente no Brasil teria de pagar já na compra, segundo a Abrafrigo.",
+   "A carne bovina está na cesta básica, com imposto zero na venda. Por isso, o frigorífico pagaria antes e ficaria com crédito para recuperar depois, o que pode levar meses. A entidade teme falências, sobretudo entre os pequenos e médios."
+  ],
+  "muda": [
+   "Não, nada muda de imediato: é o alerta de uma entidade do setor.",
+   "Se o projeto PLP 342/2026 for aprovado, mais empresas poderão deixar o imposto para uma etapa seguinte.",
+   "O receio da entidade é que o aperto chegue também ao produtor rural e ao consumidor."
+  ],
+  "paraQuem": [
+   "Frigoríficos",
+   "Pecuaristas e produtores rurais",
+   "Açougues e supermercados",
+   "Contadores"
+  ],
+  "quando": "O projeto passou no Senado e ainda depende da Câmara dos Deputados, sem data. A cobrança dos novos impostos está marcada para 1º de março de 2027.",
+  "fazer": [
+   "Frigoríficos: calculem com o contador quanto dinheiro ficaria parado em créditos.",
+   "Produtores e açougues: acompanhem a votação antes de mudar contratos ou preços."
+  ]
+ },
+ "https://www.infomoney.com.br/politica/reforma-tributaria-o-que-ainda-falta-definir-para-a-cobranca-dos-novos-impostos/": {
+  "resumo": "A alíquota da CBS (novo imposto federal) já foi fixada em 10,5%, mas vários pontos da reforma seguem sem resposta. Faltam regras para agronegócio, remédios e fundos, entre outros.",
+  "explicacao": [
+   "O InfoMoney listou o que ainda está em aberto. Um ponto é o cálculo do ICMS, o imposto estadual: a lei não diz com clareza se os novos impostos entram na conta dele. Isso pode gerar disputa e mudar o valor pago.",
+   "Outros pontos já têm resposta parcial. A Receita Federal aceita usar certos créditos antigos de PIS e Cofins para pagar a CBS. Mas não aceita, por exemplo, usar valores pagos a mais e reconhecidos pela Justiça."
+  ],
+  "muda": [
+   "Sim, para quem compra de pequeno produtor rural ou contrata caminhoneiro autônomo: já saíram os percentuais de crédito, e o custo precisa ser recalculado.",
+   "Quem tem crédito acumulado de PIS e Cofins precisa saber quais valores poderá usar.",
+   "Farmácias ainda esperavam a lista oficial de remédios com imposto zero.",
+   "Para os demais pontos, nada muda até as regras saírem."
+  ],
+  "paraQuem": [
+   "Comércio",
+   "Indústria",
+   "Farmácias",
+   "Agronegócio",
+   "Transportadoras",
+   "Contadores"
+  ],
+  "quando": "Cobrança a partir de 1º de março de 2027, por decisão do STF (Supremo Tribunal Federal) que ainda será julgada em plenário. As regras pendentes não têm data definida.",
+  "fazer": [
+   "Peça ao contador um levantamento dos créditos de PIS e Cofins da empresa.",
+   "Deixe espaço nos contratos e na tabela de preços para rever valores quando as regras saírem."
+  ]
+ },
+ "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiar-reforma-tributaria-pode-ter-impacto-de-ate-r-113-bi-segundo-governo/": {
+  "resumo": "O governo calcula que adiar a reforma por dois meses custa entre R$ 8,8 bilhões e R$ 11,3 bilhões aos cofres federais. A conta é do governo, não um novo imposto para as empresas.",
+  "explicacao": [
+   "A estimativa foi enviada ao STF (Supremo Tribunal Federal) pela AGU, que defende o governo na Justiça. A União deixaria de receber entre R$ 14,4 bilhões e R$ 16,9 bilhões. Parte seria compensada com repasses menores a fundos criados pela reforma.",
+   "Quando a reportagem saiu, o acordo ainda esperava aprovação. No mesmo dia, 21 de dezembro, o ministro Dias Toffoli aprovou o adiamento, que está em vigor. O plenário do STF ainda vai julgar o caso."
+  ],
+  "muda": [
+   "Não, esse cálculo não muda nada no dia a dia da empresa.",
+   "O que muda é a data: a cobrança dos novos impostos passou de janeiro para março de 2027.",
+   "PIS, Cofins, IPI e IOF sobre seguros continuam sendo cobrados até 28 de fevereiro."
+  ],
+  "paraQuem": [
+   "Empresas em geral",
+   "Contadores"
+  ],
+  "quando": "Cobrança nova a partir de 1º de março de 2027, pela decisão em vigor. Julgamento final no STF sem data definida.",
+  "fazer": [
+   "Mantenha o pagamento dos impostos atuais em janeiro e fevereiro.",
+   "Confirme com o seu contador o calendário que vale para a sua empresa."
+  ]
+ },
+ "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/portaria-da-pgfn-suspende-prazos-de-manifestacao-administrativa-relacionados-a-divida-ativa-da-uniao-e-do-fgts": {
+  "resumo": "Quem discute dívida com a União ou com o FGTS na PGFN (que cobra essas dívidas) ganhou uma pausa nos prazos de defesa, de 20 de dezembro a 20 de janeiro de 2027. Parcelas e boletos vencem normalmente.",
+  "explicacao": [
+   "A PGFN, Procuradoria-Geral da Fazenda Nacional, parou a contagem dos prazos para apresentar defesas, recursos, pedidos de revisão e documentos. Vale para dívidas já inscritas em dívida ativa, a lista oficial de quem deve à União, e para o FGTS.",
+   "O prazo que já estava correndo para e depois continua de onde parou. Quem for avisado durante a pausa só começa a contar o prazo depois dela. Quem quiser pode enviar documentos antes, porque o atendimento segue funcionando."
+  ],
+  "muda": [
+   "Sim, para quem tem defesa, recurso ou documento a entregar à PGFN: há mais tempo.",
+   "Não muda o pagamento: parcelas de acordos e guias devem ser pagas na data de sempre.",
+   "A data final para aderir a programas de negociação de dívidas também não muda.",
+   "As notificações continuam chegando pelo portal Regularize."
+  ],
+  "paraQuem": [
+   "Empresas com dívida ativa",
+   "MEI e Simples Nacional com dívida na PGFN",
+   "Empregadores com dívida de FGTS",
+   "Contadores e advogados"
+  ],
+  "quando": "Pausa de 20 de dezembro de 2026 a 20 de janeiro de 2027. A contagem volta no primeiro dia útil depois de 20 de janeiro.",
+  "fazer": [
+   "Não deixe de pagar as parcelas que vencem nesse período.",
+   "Entre no portal Regularize e veja se há mensagens ou exigências abertas.",
+   "Confirme com o seu contador ou advogado a nova data final de cada prazo."
+  ]
  }
 }
