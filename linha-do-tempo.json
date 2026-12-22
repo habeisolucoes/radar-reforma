@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T23:48:26.897Z",
+ "atualizado": "2026-12-22T01:21:34.514Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,12 +84,12 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 29
+   "n": 25
   },
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 9
+   "n": 6
   },
   {
    "tema": "MEI",
@@ -99,17 +99,17 @@
   {
    "tema": "Simples Nacional",
    "q": "Simples",
-   "n": 4
+   "n": 3
   },
   {
    "tema": "Nota fiscal",
    "q": "nota",
-   "n": 4
+   "n": 3
   },
   {
    "tema": "Produtor rural",
    "q": "produtor",
-   "n": 4
+   "n": 3
   }
  ],
  "fontes": {
@@ -136,17 +136,17 @@
   "CFC": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "Agência Brasil (justiça)": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
+  "Agência Brasil (justiça)": "ok: 3 (reforma) / 3 (linha do tempo) de 10",
   "Contábeis": "ok: 10 (reforma) / 9 (linha do tempo) de 30",
-  "Agência Brasil (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Agência Brasil (últimas)": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
   "g1 Economia": "ok: 9 (reforma) / 11 (linha do tempo) de 100",
   "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 2 (reforma) / 2 (linha do tempo) de 60",
+  "CNN Brasil": "ok: 2 (reforma) / 3 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Agência Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Agência Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 183,
+ "total": 185,
  "itens": [
   {
    "id": "20261220-frigorifico-de-sc-anuncia-encerramento-das-atividades-e",
@@ -413,6 +413,42 @@
    }
   },
   {
+   "id": "20261220-adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias",
+   "titulo": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
+   "data": "2026-12-20",
+   "hora": "00:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Segundo o portal g1, o governo federal decidiu propor ao Supremo Tribunal Federal (STF) o adiamento do início da cobrança da reforma tributária de 1º de janeiro para 1º de março de 2027. A iniciativa atende a pedidos de entidades empresariais para dar mais fôlego à adaptação dos negócios. A mudança ainda depende da homologação do STF.",
+    "explicacao": [
+     "O Ministério da Fazenda, junto com a Advocacia-Geral da União (AGU) e o Comitê Gestor do IBS, acolheu a solicitação das confederações nacionais para estender o período de testes das novas regras tributárias. Caso a proposta seja validada pela Justiça, a cobrança plena da Contribuição sobre Bens e Serviços (CBS), do Imposto sobre Bens e Serviços (IBS) com alíquota marginal e do Imposto Seletivo passará a valer a partir de março de 2027.",
+     "Até que a nova fase comece, os tributos tradicionais continuam vigorando normalmente. De acordo com o governo federal, PIS, Cofins, IPI e IOF-Seguros permanecem cobrados até o dia 28 de fevereiro de 2027, garantindo que não haja interrupção na arrecadação durante a fase ampliada de testes.",
+     "Entidades que representam o comércio (CNC), a indústria (CNI), o agro (CNA) e os transportes (CNT) manifestaram apoio à prorrogação. Segundo as confederações, esses 60 dias extras ajudam principalmente os pequenos e médios empresários a atualizar sistemas internos e processos operacionais sem comprometer as atividades produtivas."
+    ],
+    "muda": [
+     "Início da nova tributação: a cobrança da CBS, do IBS marginal e do Imposto Seletivo é adiada de janeiro para 1º de março de 2027, se o STF aprovar o acordo.",
+     "Regras atuais mantidas: tributos como PIS, Cofins, IPI e IOF-Seguros seguem sendo cobrados normalmente até 28 de fevereiro de 2027.",
+     "Mais tempo para testes: as empresas ganham dois meses adicionais para ajustar sistemas de emissão fiscal e rotinas contábeis."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes dos setores de comércio, serviços, indústria, agronegócio e transportes",
+     "Pequenas e médias empresas em fase de adequação às novas regras fiscais"
+    ],
+    "quando": "Proposta prevê prorrogação dos testes até 28 de fevereiro de 2027 e início da cobrança em 1º de março de 2027, dependendo de aprovação do STF.",
+    "fazer": [
+     "Acompanhar a decisão final do STF sobre a homologação do acordo proposto pelo governo.",
+     "Aproveitar o prazo adicional para revisar sistemas emissores e alinhar com a assessoria contábil as rotinas exigidas pelos novos impostos."
+    ]
+   }
+  },
+  {
    "id": "20261220-escala-5x2-no-agronegocio-pode-criar-300-mil-novos-postos",
    "titulo": "Escala 5x2 no agronegócio pode criar 300 mil novos postos de trabalho e aumentar custos de produção, diz estudo",
    "data": "2026-12-20",
@@ -481,6 +517,41 @@
      "Fazer uma revisão detalhada do fluxo de caixa e renegociar pendências com bancos e fornecedores antes de o débito virar negativação.",
      "Consultar a situação cadastral do CNPJ junto aos órgãos de proteção ao crédito para identificar e sanar restrições.",
      "Acompanhar de perto a pontualidade dos recebimentos de clientes para evitar que a inadimplência externa afete os pagamentos próprios."
+    ]
+   }
+  },
+  {
+   "id": "20261219-setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo",
+   "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
+   "data": "2026-12-19",
+   "hora": "18:20",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "A Agência Brasil informou que o governo federal concordou em adiar por 60 dias o início da cobrança dos novos impostos da reforma tributária. Caso o Supremo Tribunal Federal homologue o acordo, a cobrança da Contribuição sobre Bens e Serviços (CBS), do Imposto sobre Bens e Serviços (IBS) e do Imposto Seletivo começará em 1º de março de 2027.",
+    "explicacao": [
+     "A decisão foi comunicada pelo Ministério da Fazenda após entidades empresariais da indústria, comércio, agricultura e transporte apontarem que parte das empresas não teve prazo suficiente para se adaptar às novas obrigações fiscais. Anteriormente, o Supremo Tribunal Federal (STF) havia rejeitado um pedido dessas entidades e mantido a data original de 1º de janeiro de 2027.",
+     "Com a nova proposta encaminhada ao tribunal, os meses de janeiro e fevereiro de 2027 serão destinados a testes operacionais. Durante esse intervalo, os tributos federais antigos continuarão sendo exigidos normalmente, sem suspensão de cobrança.",
+     "A substituição definitiva dos tributos federais, estaduais e municipais pelos novos modelos seguirá um cronograma gradual com previsão de término em 2033."
+    ],
+    "muda": [
+     "Início da cobrança adiado: a exigência de recolhimento da CBS, do IBS e do Imposto Seletivo fica prevista para 1º de março de 2027, dependendo do aval do STF.",
+     "Impostos atuais em vigor: o Programa de Integração Social (PIS), a Contribuição para o Financiamento da Seguridade Social (Cofins), o Imposto sobre Produtos Industrializados (IPI) e o IOF-Seguros continuam valendo até 28 de fevereiro de 2027.",
+     "Período de testes ampliado: as empresas ganham dois meses a mais, entre janeiro e fevereiro de 2027, para homologar sistemas e rotinas sem o início imediato dos novos tributos."
+    ],
+    "paraQuem": [
+     "Empresas do comércio, serviços, indústria, agropecuária e transporte que lidam com impostos sobre o consumo."
+    ],
+    "quando": "Início da cobrança proposto para 1º de março de 2027; tributos antigos válidos até 28 de fevereiro de 2027; transição completa até 2033.",
+    "fazer": [
+     "Acompanhar a validação final do acordo junto ao Supremo Tribunal Federal.",
+     "Utilizar o prazo extra de testes nos sistemas de faturamento e emissão de notas fiscais com orientação do contador."
     ]
    }
   },
@@ -6972,24 +7043,36 @@
  ],
  "pendentes": [
   {
-   "titulo": "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária",
+   "titulo": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
    "data": "2026-12-21",
-   "hora": "20:02",
+   "hora": "21:41",
    "fonte": "Agência Brasil",
    "tipo": "oficial",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
    ]
   },
   {
-   "titulo": "Saiba o que muda com o adiamento da reforma tributária",
+   "titulo": "Adiamento da reforma tributária para março foi uma boa decisão? Advogada avalia",
    "data": "2026-12-21",
-   "hora": "19:03",
-   "fonte": "Poder360",
+   "hora": "21:34",
+   "fonte": "CNN Brasil",
    "tipo": "portal",
-   "link": "https://www.poder360.com.br/poder-economia/saiba-o-que-muda-com-o-adiamento-da-reforma-tributaria/",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-para-marco-foi-uma-boa-decisao-advogada-avalia/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária",
+   "data": "2026-12-21",
+   "hora": "20:02",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
@@ -7104,6 +7187,19 @@
    ]
   },
   {
+   "titulo": "Simples Nacional e MEI em 2027: o que muda com a Reforma Tributária",
+   "data": "2026-12-21",
+   "hora": "12:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81660/simples-nacional-e-mei-em-2027-o-que-muda-com-a-reforma-tributaria/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "MEI e Simples"
+   ]
+  },
+  {
    "titulo": "Abrafrigo alerta para risco de falências no setor frigorífico com reforma tributária",
    "data": "2026-12-21",
    "hora": "11:40",
@@ -7146,6 +7242,18 @@
    "fonte": "CNN Brasil",
    "tipo": "portal",
    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiar-reforma-tributaria-pode-ter-impacto-de-ate-r-113-bi-segundo-governo/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Dólar e Ibovespa sobem com possível adiamento da reforma tributária no radar",
+   "data": "2026-12-21",
+   "hora": "09:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/21/dolar-ibovespa.ghtml",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
@@ -7271,6 +7379,18 @@
    "editoria": "Trabalho e eSocial",
    "tags": [
     "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária",
+   "data": "2026-12-19",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
+   "link": "https://www.cgibs.gov.br/mni",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
    ]
   },
   {
@@ -8197,28 +8317,12 @@
    "link": "https://www.infomoney.com.br/business/adiamento-da-reforma-tributaria-veja-o-que-muda-para-as-empresas/",
    "editoria": "Reforma Tributária"
   },
-  "20261220-adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias": {
-   "titulo": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
-   "data": "2026-12-20",
-   "hora": "00:00",
-   "fonte": "g1",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml",
-   "editoria": "Reforma Tributária"
-  },
   "20261219-adiamento-da-reforma-tributaria-vai-ajudar-a-organizar": {
    "titulo": "Adiamento da reforma tributária vai ajudar a organizar transição, diz tributarista",
    "data": "2026-12-19",
    "hora": "20:51",
    "fonte": "CNN Brasil",
    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-vai-ajudar-a-organizar-transicao-diz-tributarista/",
-   "editoria": "Reforma Tributária"
-  },
-  "20261219-setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo": {
-   "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
-   "data": "2026-12-19",
-   "hora": "18:20",
-   "fonte": "Agência Brasil",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
    "editoria": "Reforma Tributária"
   },
   "20261219-governo-propoe-acordo-para-adiar-novos-impostos-da-reforma": {
