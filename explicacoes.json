@@ -5307,7 +5307,7 @@
   ]
  },
  "https://www.cnnbrasil.com.br/agro/terra-santa-fecha-acordo-tributario-com-desconto-de-65-sobre-divida-de-r-636-milhoes/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.cnnbrasil.com.br/economia/money/macroeconomia/acordo-por-adiamento-da-reforma-tributaria-segue-valido-ate-que-novo-julgamento-seja-marcado-por-fachin/": {
   "resumo": "O adiamento da cobrança dos novos impostos para 1º de março de 2027 continua valendo, mesmo com o julgamento interrompido no STF. Falta a decisão final, ainda sem data.",
@@ -5526,7 +5526,7 @@
   ]
  },
  "https://www.metropoles.com/brasil/cotacao-dolar-hoje-22-12": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.poder360.com.br/poder-brasil/receita-federal-abre-consulta-a-lote-da-malha-fina-do-imposto-de-renda/": {
   "falhas": 2
@@ -5535,7 +5535,7 @@
   "falhas": 2
  },
  "https://www.metropoles.com/brasil/ibovespa-hoje-22-12": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.cnnbrasil.com.br/infra/reforma-tributaria-e-infraestrutura-a-falta-de-planejamento-pode-comprometer-a-competitividade-das-empresas/": {
   "resumo": "Segundo análise veiculada pela CNN Brasil, os impactos da reforma tributária exigem adaptações imediatas das empresas na gestão financeira, precificação e logística. O processo de transição prevê a extinção do PIS e da Cofins em 2027, com a implementação da CBS, e encerramento geral em 2033. Especialistas alertam que a falta de planejamento prévio pode corroer margens de lucro e prejudicar a competitividade.",
@@ -5891,6 +5891,9 @@
   "falhas": 1
  },
  "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml": {
+  "falhas": 1
+ },
+ "https://www.metropoles.com/brasil/congresso-encerra-ano-marcado-por-embates-sobre-6x1-ia-e-ajustes-fiscais": {
   "falhas": 1
  }
 }
