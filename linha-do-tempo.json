@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T11:58:37.741Z",
+ "atualizado": "2026-12-23T13:20:14.365Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -117,7 +117,7 @@
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "Agência Câmara (últimas)": "ok: 0 (reforma) / 3 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 17 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
@@ -131,23 +131,63 @@
   "Agência Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Banco Central": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 25",
+  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 26",
   "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "CFC": "ok: 3 (reforma) / 3 (linha do tempo) de 10",
+  "CFC": "erro: The operation was aborted due to timeout",
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 3 (reforma) / 3 (linha do tempo) de 10",
-  "Contábeis": "ok: 8 (reforma) / 10 (linha do tempo) de 30",
+  "Contábeis": "ok: 7 (reforma) / 9 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "g1 Economia": "ok: 9 (reforma) / 11 (linha do tempo) de 100",
-  "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "g1 Economia": "ok: 10 (reforma) / 12 (linha do tempo) de 100",
+  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
-  "Metrópoles": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 7 com erro, de 10 | Metrópoles: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Poder360: The operation was aborted due to timeout | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "InfoMoney": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 7 com erro, de 10 | Agência Câmara: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Agência Câmara: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Agência Câmara: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 216,
  "itens": [
+  {
+   "id": "20261223-vespera-de-natal-e-feriado-veja-o-que-diz-a-lei-sobre-a",
+   "titulo": "Véspera de Natal é feriado? Veja o que diz a lei sobre a folga no dia 24",
+   "data": "2026-12-23",
+   "hora": "10:00",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "credito": "Fonte: InfoMoney",
+   "link": "https://www.infomoney.com.br/brasil/24-dezembro-e-feriado/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "Segundo o InfoMoney, o dia 24 de dezembro não é feriado por lei, o que permite às empresas manterem o expediente regular de trabalho. Já o dia 25 de dezembro é feriado nacional obrigatório, exigindo folga ou pagamento em dobro para quem for escalado, salvo regras específicas de cada categoria.",
+    "explicacao": [
+     "A véspera de Natal costuma gerar dúvidas entre empregadores e trabalhadores, mas a legislação não estabelece descanso obrigatório para a data. Pontos facultativos decretados por órgãos públicos valem apenas para servidores e não se estendem automaticamente ao setor privado. Dessa forma, liberar os empregados mais cedo ou conceder folga no dia 24 é uma decisão exclusiva de cada empresa ou fruto de acordos coletivos.",
+     "Caso o negócio funcione normalmente no dia 24 e o colaborador falte sem apresentar justificativa legal, a empresa tem o direito de descontar o dia de trabalho, o valor referente ao descanso semanal remunerado e até a remuneração do feriado de Natal.",
+     "Para o dia 25, a folga é garantida por lei para a maioria das atividades com carteira assinada. O trabalho no comércio em feriados depende de permissão em convenção coletiva e normas municipais, enquanto setores com autorização permanente, como hotelaria e alimentação, precisam conceder folga compensatória em outro dia ou pagar a jornada trabalhada em dobro."
+    ],
+    "muda": [
+     "Expediente no dia 24: a empresa pode exigir trabalho normal, pois a data não é feriado oficial.",
+     "Faltas injustificadas na véspera: ausências sem motivo legal permitem o desconto do salário, do descanso remunerado e do feriado.",
+     "Trabalho no dia 25: quem atuar no feriado de Natal tem direito a folga em outra data ou a receber o pagamento em dobro, exceto na escala de 12 por 36 horas.",
+     "Comércio geral: a abertura no feriado exige previsão expressa em convenção coletiva e autorização da legislação da cidade."
+    ],
+    "paraQuem": [
+     "Empresas do comércio varejista e atacadista",
+     "Bares, restaurantes e hotéis",
+     "Empresas de serviços e indústrias com jornadas contínuas",
+     "Empregadores em geral que contratam sob regime da CLT"
+    ],
+    "quando": "Regras aplicáveis para os dias 24 e 25 de dezembro.",
+    "fazer": [
+     "Consultar a convenção coletiva do sindicato da categoria para verificar se há regras específicas sobre a véspera ou o feriado de Natal.",
+     "Comunicar a equipe com antecedência sobre o funcionamento, escalas e horários adotados no dia 24 de dezembro.",
+     "Organizar previamente as folgas compensatórias ou o pagamento dobrado com o setor contábil para os funcionários que trabalharem no dia 25."
+    ]
+   }
+  },
   {
    "id": "20261222-2027-sera-um-grande-ano-para-fortalecer-ainda-mais-o",
    "titulo": "“2027 será um grande ano para fortalecer ainda mais o empreendedorismo”, diz presidente do Sebrae",
@@ -2283,46 +2323,6 @@
     "fazer": [
      "Verificar com o contador se o seu faturamento ou atividade física se enquadra nos limites da nova regra.",
      "Acessar gratuitamente o portal da Receita Federal para efetuar o cadastro antecipadamente, caso esteja obrigado."
-    ]
-   }
-  },
-  {
-   "id": "20261217-vespera-de-natal-e-feriado-veja-o-que-diz-a-lei-sobre-a",
-   "titulo": "Véspera de Natal é feriado? Veja o que diz a lei sobre a folga no dia 24",
-   "data": "2026-12-17",
-   "hora": "11:00",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "credito": "Fonte: InfoMoney",
-   "link": "https://www.infomoney.com.br/brasil/24-dezembro-e-feriado/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1"
-   ],
-   "exp": {
-    "resumo": "Segundo o InfoMoney, o dia 24 de dezembro não é feriado por lei, o que permite às empresas manterem o expediente regular de trabalho. Já o dia 25 de dezembro é feriado nacional obrigatório, exigindo folga ou pagamento em dobro para quem for escalado, salvo regras específicas de cada categoria.",
-    "explicacao": [
-     "A véspera de Natal costuma gerar dúvidas entre empregadores e trabalhadores, mas a legislação não estabelece descanso obrigatório para a data. Pontos facultativos decretados por órgãos públicos valem apenas para servidores e não se estendem automaticamente ao setor privado. Dessa forma, liberar os empregados mais cedo ou conceder folga no dia 24 é uma decisão exclusiva de cada empresa ou fruto de acordos coletivos.",
-     "Caso o negócio funcione normalmente no dia 24 e o colaborador falte sem apresentar justificativa legal, a empresa tem o direito de descontar o dia de trabalho, o valor referente ao descanso semanal remunerado e até a remuneração do feriado de Natal.",
-     "Para o dia 25, a folga é garantida por lei para a maioria das atividades com carteira assinada. O trabalho no comércio em feriados depende de permissão em convenção coletiva e normas municipais, enquanto setores com autorização permanente, como hotelaria e alimentação, precisam conceder folga compensatória em outro dia ou pagar a jornada trabalhada em dobro."
-    ],
-    "muda": [
-     "Expediente no dia 24: a empresa pode exigir trabalho normal, pois a data não é feriado oficial.",
-     "Faltas injustificadas na véspera: ausências sem motivo legal permitem o desconto do salário, do descanso remunerado e do feriado.",
-     "Trabalho no dia 25: quem atuar no feriado de Natal tem direito a folga em outra data ou a receber o pagamento em dobro, exceto na escala de 12 por 36 horas.",
-     "Comércio geral: a abertura no feriado exige previsão expressa em convenção coletiva e autorização da legislação da cidade."
-    ],
-    "paraQuem": [
-     "Empresas do comércio varejista e atacadista",
-     "Bares, restaurantes e hotéis",
-     "Empresas de serviços e indústrias com jornadas contínuas",
-     "Empregadores em geral que contratam sob regime da CLT"
-    ],
-    "quando": "Regras aplicáveis para os dias 24 e 25 de dezembro.",
-    "fazer": [
-     "Consultar a convenção coletiva do sindicato da categoria para verificar se há regras específicas sobre a véspera ou o feriado de Natal.",
-     "Comunicar a equipe com antecedência sobre o funcionamento, escalas e horários adotados no dia 24 de dezembro.",
-     "Organizar previamente as folgas compensatórias ou o pagamento dobrado com o setor contábil para os funcionários que trabalharem no dia 25."
     ]
    }
   },
@@ -8211,6 +8211,57 @@
  ],
  "pendentes": [
   {
+   "titulo": "Retrospectiva 2026: Aprovado o fim da escala 6x1, com redução de jornada e sem diminuição do salário",
+   "data": "2026-12-23",
+   "hora": "10:06",
+   "fonte": "Agência Câmara",
+   "tipo": "oficial",
+   "link": "https://www.camara.leg.br/noticias/1332206-retrospectiva-2026-aprovado-o-fim-da-escala-6x1-com-reducao-de-jornada-e-sem-diminuicao-do-salario",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Retrospectiva 2026: Câmara aprova lei de incentivo a fábricas de fertilizantes no Brasil",
+   "data": "2026-12-23",
+   "hora": "09:54",
+   "fonte": "Agência Câmara",
+   "tipo": "oficial",
+   "link": "https://www.camara.leg.br/noticias/1332204-retrospectiva-2026-camara-aprova-lei-de-incentivo-a-fabricas-de-fertilizantes-no-brasil",
+   "editoria": "Crédito e dívidas",
+   "tags": [
+    "Crédito e dívidas",
+    "Agro"
+   ]
+  },
+  {
+   "titulo": "Retrospectiva 2026: Câmara aprovou exame obrigatório para novos médicos e direitos para pessoas com diabetes tipo 1",
+   "data": "2026-12-23",
+   "hora": "09:45",
+   "fonte": "Agência Câmara",
+   "tipo": "oficial",
+   "link": "https://www.camara.leg.br/noticias/1332175-retrospectiva-2026-camara-aprovou-exame-obrigatorio-para-novos-medicos-e-direitos-para-pessoas-com-diabetes-tipo-1",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Dólar tem volatilidade, com inflação e anúncio da equipe econômica no radar; Ibovespa cai",
+   "data": "2026-12-23",
+   "hora": "09:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
    "titulo": "Veja como fica o funcionamento do comércio e dos bancos durante o Natal",
    "data": "2026-12-23",
    "hora": "07:52",
@@ -9313,6 +9364,7 @@
   "https://www.metropoles.com/entretenimento/procon-notifica-empresa-apos-cancelamento-de-show-de-shakira"
  ],
  "apelidos": {
+  "20261217-vespera-de-natal-e-feriado-veja-o-que-diz-a-lei-sobre-a": "20261223-vespera-de-natal-e-feriado-veja-o-que-diz-a-lei-sobre-a",
   "20261219-stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de": "20261218-stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de",
   "20261214-reforma-tributaria-receita-federal-e-comite-gestor-do-ibs": "20261215-reforma-tributaria-ato-reune-regras-de-18-documentos",
   "20261218-por-7-a-3-stf-mantem-inicio-da-reforma-tributaria-em-1-de": "20261218-stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de",
