@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T21:52:29.886Z",
+ "atualizado": "2026-12-23T22:55:10.634Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -125,7 +125,7 @@
   "Ministério da Fazenda": "ok: 6 (reforma) / 4 (linha do tempo) de 30",
   "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
-  "PGFN": "ok: 1 (reforma) / 3 (linha do tempo) de 29",
+  "PGFN": "ok: 2 (reforma) / 4 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
   "Agência Sebrae": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
   "Agência Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
@@ -140,11 +140,11 @@
   "Contábeis": "ok: 7 (reforma) / 8 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 9 (reforma) / 11 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Metrópoles: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 0 redigidas, 1 descartadas (não são de empresa), 9 com erro, de 10 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 216,
  "itens": [
@@ -8211,17 +8211,15 @@
  ],
  "pendentes": [
   {
-   "titulo": "Reginaldo Lopes é anunciado como ministro da Secom no Lula 4; veja perfil",
+   "titulo": "Adiamento da reforma vale mesmo com destaque de Dino, diz governo",
    "data": "2026-12-23",
-   "hora": "17:09",
-   "fonte": "Metrópoles",
+   "hora": "19:18",
+   "fonte": "Poder360",
    "tipo": "portal",
-   "link": "https://www.metropoles.com/brasil/quem-e-reginaldo-lopes-anunciado-como-ministro-da-secom-no-lula-4",
+   "link": "https://www.poder360.com.br/poder-economia/adiamento-da-reforma-vale-mesmo-com-destaque-de-dino-diz-governo/",
    "editoria": "Reforma Tributária",
    "tags": [
-    "Reforma Tributária",
-    "Escala 6x1",
-    "Trabalho e eSocial"
+    "Reforma Tributária"
    ]
   },
   {
@@ -8343,6 +8341,18 @@
    "fonte": "Comitê Gestor do IBS",
    "tipo": "oficial",
    "link": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "PGFN reafirma segurança jurídica e pleno cumprimento da decisão do STF sobre o cronograma da Reforma Tributária do Consumo",
+   "data": "2026-12-23",
+   "hora": "",
+   "fonte": "PGFN",
+   "tipo": "oficial",
+   "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
@@ -9424,7 +9434,8 @@
   "https://www.metropoles.com/colunas/mirelle-pinheiro/lulinha-diz-que-eustaquio-pediu-pix-e-usou-invasao-para-fins-eleitorais",
   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fux-homologa-acordo-entre-uniao-e-gdf-para-socorrer-o-brb/",
   "https://www.cnnbrasil.com.br/pop/procon-sc-notifica-empresas-apos-cancelamento-de-show-de-shakira/",
-  "https://www.metropoles.com/entretenimento/procon-notifica-empresa-apos-cancelamento-de-show-de-shakira"
+  "https://www.metropoles.com/entretenimento/procon-notifica-empresa-apos-cancelamento-de-show-de-shakira",
+  "https://www.metropoles.com/brasil/quem-e-reginaldo-lopes-anunciado-como-ministro-da-secom-no-lula-4"
  ],
  "apelidos": {
   "20261206-cooperativas-ganham-prazo-ate": "20261204-cooperativas-ganham-prazo-ate",

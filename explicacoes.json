@@ -5913,5 +5913,10 @@
  },
  "https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml": {
   "falhas": 1
+ },
+ "https://www.metropoles.com/brasil/quem-e-reginaldo-lopes-anunciado-como-ministro-da-secom-no-lula-4": {
+  "descartar": true,
+  "por": "ia",
+  "em": "2026-12-23"
  }
 }
