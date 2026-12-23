@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T14:19:11.754Z",
+ "atualizado": "2026-12-23T15:59:52.709Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -128,10 +128,10 @@
   "PGFN": "ok: 1 (reforma) / 3 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
   "Agência Sebrae": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
-  "Agência Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Agência Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Banco Central": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 26",
+  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 27",
   "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "CFC": "ok: 3 (reforma) / 3 (linha do tempo) de 10",
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
@@ -139,12 +139,12 @@
   "Agência Brasil (justiça)": "ok: 3 (reforma) / 3 (linha do tempo) de 10",
   "Contábeis": "ok: 7 (reforma) / 9 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "g1 Economia": "ok: 10 (reforma) / 12 (linha do tempo) de 100",
+  "g1 Economia": "ok: 9 (reforma) / 11 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 10 | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Câmara: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Agência Câmara: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 216,
  "itens": [
@@ -8210,6 +8210,19 @@
   }
  ],
  "pendentes": [
+  {
+   "titulo": "Simples Nacional: Resolução CGSN nº 199 define quando ajustar a apuração de IBS e CBS",
+   "data": "2026-12-23",
+   "hora": "11:30",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "MEI e Simples"
+   ]
+  },
   {
    "titulo": "Demissão no fim do ano: veja os direitos do trabalhador",
    "data": "2026-12-23",
