@@ -5529,10 +5529,10 @@
   "falhas": 1
  },
  "https://www.poder360.com.br/poder-brasil/receita-federal-abre-consulta-a-lote-da-malha-fina-do-imposto-de-renda/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://g1.globo.com/economia/noticia/2026/12/22/dolar-ibovespa.ghtml": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.metropoles.com/brasil/ibovespa-hoje-22-12": {
   "falhas": 1
@@ -5885,6 +5885,12 @@
   "em": "2026-12-22"
  },
  "https://www.infomoney.com.br/mercados/taxas-longas-dos-dis-caem-de-olho-em-pesquisa-focus/": {
+  "falhas": 1
+ },
+ "https://www.cnnbrasil.com.br/economia/juros-futuros-21-dezembro-2027/": {
+  "falhas": 1
+ },
+ "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml": {
   "falhas": 1
  }
 }
