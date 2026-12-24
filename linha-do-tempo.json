@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T01:21:08.412Z",
+ "atualizado": "2026-12-24T10:08:02.495Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -144,10 +144,48 @@
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | Poder360: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Portal Contábeis: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Metrópoles: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 216,
+ "total": 215,
  "itens": [
+  {
+   "id": "20261223-demissao-no-fim-do-ano-veja-os-direitos-do",
+   "titulo": "Demissão no fim do ano: veja os direitos do trabalhador",
+   "data": "2026-12-23",
+   "hora": "11:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/80608/demissao-no-fim-do-ano-veja-os-direitos-do-trabalhador/",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "De acordo com o Portal Contábeis, as demissões realizadas no encerramento do ano seguem as mesmas normas trabalhistas dos demais períodos, com prazo legal de quitação fixado em até dez dias corridos. O Ministério do Trabalho e Emprego (MTE) reforça que o cálculo das verbas rescisórias depende da modalidade do encerramento contratual e exige atenção aos adiantamentos salariais.",
+    "explicacao": [
+     "O encerramento do ano não modifica os procedimentos e os direitos trabalhistas aplicáveis aos desligamentos. Os valores finais devidos ao profissional variam se o término ocorreu por demissão sem justa causa, dispensa com justa causa, pedido do empregado ou por acordo mútuo firmado entre as partes, conforme a Consolidação das Leis do Trabalho (CLT).",
+     "Entre os pontos de atenção para as rescisões feitas nos meses finais do calendário está o cálculo do 13º salário proporcional. Se a primeira parcela do benefício já tiver sido adiantada ao trabalhador, a empresa deve lançar esse valor no acerto rescisório para não incorrer em pagamento duplicado.",
+     "O prazo de pagamento das verbas devidas é de até dez dias corridos a partir do término do contrato de trabalho. Essa exigência legal se aplica de forma idêntica tanto para os casos em que o aviso prévio é trabalhado quanto para as situações de aviso prévio indenizado."
+    ],
+    "muda": [
+     "Prazo de pagamento: deve ocorrer obrigatoriamente em até dez dias corridos após o encerramento do vínculo, tanto no aviso prévio trabalhado quanto no indenizado.",
+     "Abatimento do 13º salário: eventuais adiantamentos da primeira parcela quitados antes da rescisão devem ser descontados no cálculo final do 13º proporcional.",
+     "Rescisão por acordo: no encerramento consensual (artigo 484-A da CLT), a empresa paga pela metade a indenização do Fundo de Garantia do Tempo de Serviço (FGTS) e o aviso prévio indenizado.",
+     "Composição das verbas: o total a desembolsar varia conforme o motivo da dispensa, incluindo saldo de salários, férias vencidas ou proporcionais com um terço e eventual multa rescisória de 40% do FGTS."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes com empregados com carteira assinada",
+     "Empregadores do Simples Nacional, comércio, serviços e indústria",
+     "Microempreendedores Individuais (MEI) que possuem funcionário contratado"
+    ],
+    "quando": "Prazo de até dez dias corridos contados a partir da data de término do contrato de trabalho.",
+    "fazer": [
+     "Checar com o contador ou setor de departamento pessoal os valores já adiantados do 13º salário para evitar duplicidade de pagamento no termo de rescisão.",
+     "Organizar o fluxo financeiro para garantir a liquidação de todas as verbas rescisórias dentro do limite legal de dez dias corridos."
+    ]
+   }
+  },
   {
    "id": "20261223-vespera-de-natal-e-feriado-veja-o-que-diz-a-lei-sobre-a",
    "titulo": "Véspera de Natal é feriado? Veja o que diz a lei sobre a folga no dia 24",
@@ -5901,41 +5939,6 @@
    }
   },
   {
-   "id": "20261209-nota-tecnica-2025002-v161",
-   "titulo": "Nota Técnica 2025.002 v1.61 - RTC",
-   "data": "2026-12-09",
-   "hora": "",
-   "fonte": "Portal da NF-e (SVRS)",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NF-e (SVRS)",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
-   ],
-   "exp": {
-    "resumo": "Saiu a versão 1.61 da Nota Técnica 2025.002, com novas regras de validação da NF-e para IBS, CBS e Imposto Seletivo. É uma atualização técnica para quem faz sistemas emissores.",
-    "explicacao": [
-     "Notas Técnicas são documentos que explicam como os sistemas devem montar e enviar a nota fiscal eletrônica. A NT 2025.002 trata dos campos da Reforma Tributária na NF-e e na NFC-e.",
-     "A versão 1.61 cria e ajusta regras de validação, que são as checagens automáticas feitas pela Sefaz antes de autorizar a nota. Quem usa sistema de gestão não precisa fazer nada sozinho: o ajuste cabe ao fornecedor do software."
-    ],
-    "muda": [
-     "Novas regras de validação para os campos de IBS, CBS e Imposto Seletivo na NF-e/NFC-e.",
-     "Sistemas emissores precisam ser atualizados para evitar rejeição de notas."
-    ],
-    "paraQuem": [
-     "Desenvolvedores de sistemas emissores de NF-e/NFC-e",
-     "Empresas que emitem nota fiscal de produto",
-     "Contadores"
-    ],
-    "quando": "Publicada em 9/12/2026. As datas de vigência de cada regra estão no próprio documento técnico.",
-    "fazer": [
-     "Pergunte ao fornecedor do sistema se a versão 1.61 já está prevista nas atualizações.",
-     "Mantenha o sistema emissor sempre atualizado."
-    ]
-   }
-  },
-  {
    "id": "20261209-credito-rural-para-a-agricultura-empresarial-soma-r-1822",
    "titulo": "Crédito rural para a agricultura empresarial soma R$ 182,2 bilhões nos cinco primeiros meses da safra 2026/2027",
    "data": "2026-12-09",
@@ -6364,40 +6367,6 @@
     "quando": "Pendente. Ainda passa pela Comissão de Constituição e Justiça e depois pelo Senado.",
     "fazer": [
      "Acompanhe a tramitação; nada precisa ser feito agora."
-    ]
-   }
-  },
-  {
-   "id": "20261207-nota-tecnica-2026011-v100-eventos",
-   "titulo": "Nota Técnica 2026.011 v1.00 - Eventos RTC",
-   "data": "2026-12-07",
-   "hora": "",
-   "fonte": "Portal da NF-e (SVRS)",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NF-e (SVRS)",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
-   ],
-   "exp": {
-    "resumo": "Nota técnica de 7/12/2026 que define os eventos da reforma tributária na NF-e e na NFC-e. É uma atualização técnica para quem faz sistemas emissores.",
-    "explicacao": [
-     "NF-e é a nota fiscal de produtos e NFC-e é a nota do consumidor, usada no varejo. Esta nota técnica descreve os novos eventos ligados à reforma tributária. Evento é um registro enviado depois da nota, ligado a ela.",
-     "É um documento para programadores. Os prazos de teste e de uso obrigatório não aparecem na listagem do portal."
-    ],
-    "muda": [
-     "Não, para quem só emite notas nada muda diretamente: quem precisa se adaptar é o fornecedor do sistema.",
-     "Os sistemas emissores vão precisar enviar esses novos eventos."
-    ],
-    "paraQuem": [
-     "Desenvolvedores de sistemas",
-     "Comércio e indústria (de forma indireta)",
-     "Contadores"
-    ],
-    "quando": "Publicada em 7/12/2026. Prazos de implantação: ainda não informados na listagem.",
-    "fazer": [
-     "Pergunte ao fornecedor do seu sistema se ele está acompanhando as notas técnicas da reforma."
     ]
    }
   },
@@ -7162,41 +7131,6 @@
    }
   },
   {
-   "id": "20261202-nota-tecnica-2026005-v101-rtc-simples",
-   "titulo": "Nota Técnica 2026.005 v1.01 - RTC - Simples Nacional",
-   "data": "2026-12-02",
-   "hora": "",
-   "fonte": "Portal da NF-e (SVRS)",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NF-e (SVRS)",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal",
-    "MEI e Simples"
-   ],
-   "exp": {
-    "resumo": "Nova nota técnica explica como as empresas do Simples Nacional devem preencher IBS e CBS na NF-e e na NFC-e a partir de 2027.",
-    "explicacao": [
-     "A Nota Técnica 2026.005 traz as regras de preenchimento da nota fiscal eletrônica para quem está no Simples Nacional, já com os campos da Reforma Tributária.",
-     "É um documento para quem faz os sistemas de emissão. Para o empresário, a mudança chega com a atualização do sistema de notas."
-    ],
-    "muda": [
-     "As notas de empresas do Simples terão informações de IBS e CBS no formato definido pela nota técnica.",
-     "Sistemas desatualizados podem ter notas rejeitadas."
-    ],
-    "paraQuem": [
-     "Simples Nacional",
-     "Comércio e indústria que emitem NF-e e NFC-e",
-     "Desenvolvedores de sistemas"
-    ],
-    "quando": "Versão 1.01 publicada em 02/12/2026, para a emissão a partir de 2027.",
-    "fazer": [
-     "Pergunte ao fornecedor do sistema se a versão para o Simples Nacional já está prevista."
-    ]
-   }
-  },
-  {
    "id": "20261202-nota-tecnica-2026006-v102-rtc-vinculacao",
    "titulo": "Nota Técnica 2026.006 v1.02 - RTC - Vinculação Pagamento",
    "data": "2026-12-02",
@@ -7259,6 +7193,41 @@
     "quando": "Versão 1.02 publicada em 02/12/2026.",
     "fazer": [
      "Mantenha o sistema emissor sempre atualizado."
+    ]
+   }
+  },
+  {
+   "id": "20261202-nota-tecnica-2026005-v101-rtc-simples",
+   "titulo": "Nota Técnica 2026.005 v1.01 - RTC - Simples Nacional",
+   "data": "2026-12-02",
+   "hora": "",
+   "fonte": "Portal da NF-e (SVRS)",
+   "tipo": "oficial",
+   "credito": "Fonte: Portal da NF-e (SVRS)",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal",
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "Nova nota técnica explica como as empresas do Simples Nacional devem preencher IBS e CBS na NF-e e na NFC-e a partir de 2027.",
+    "explicacao": [
+     "A Nota Técnica 2026.005 traz as regras de preenchimento da nota fiscal eletrônica para quem está no Simples Nacional, já com os campos da Reforma Tributária.",
+     "É um documento para quem faz os sistemas de emissão. Para o empresário, a mudança chega com a atualização do sistema de notas."
+    ],
+    "muda": [
+     "As notas de empresas do Simples terão informações de IBS e CBS no formato definido pela nota técnica.",
+     "Sistemas desatualizados podem ter notas rejeitadas."
+    ],
+    "paraQuem": [
+     "Simples Nacional",
+     "Comércio e indústria que emitem NF-e e NFC-e",
+     "Desenvolvedores de sistemas"
+    ],
+    "quando": "Versão 1.01 publicada em 02/12/2026, para a emissão a partir de 2027.",
+    "fazer": [
+     "Pergunte ao fornecedor do sistema se a versão para o Simples Nacional já está prevista."
     ]
    }
   },
@@ -8248,18 +8217,6 @@
    ]
   },
   {
-   "titulo": "Demissão no fim do ano: veja os direitos do trabalhador",
-   "data": "2026-12-23",
-   "hora": "11:00",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/80608/demissao-no-fim-do-ano-veja-os-direitos-do-trabalhador/",
-   "editoria": "Trabalho e eSocial",
-   "tags": [
-    "Trabalho e eSocial"
-   ]
-  },
-  {
    "titulo": "Retrospectiva 2026: Aprovado o fim da escala 6x1, com redução de jornada e sem diminuição do salário",
    "data": "2026-12-23",
    "hora": "10:06",
@@ -8344,6 +8301,30 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Nota Técnica 2026.011 v1.01 - Eventos RTC",
+   "data": "2026-12-23",
+   "hora": "",
+   "fonte": "Portal da NF-e (SVRS)",
+   "tipo": "oficial",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ]
+  },
+  {
+   "titulo": "Nota Técnica 2025.002 v1.62 - RTC",
+   "data": "2026-12-23",
+   "hora": "",
+   "fonte": "Portal da NF-e (SVRS)",
+   "tipo": "oficial",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
    ]
   },
   {
@@ -9463,6 +9444,22 @@
   "20261209-audio-reforma-tributaria-vai-ao-plenario-cbs-de-105-a": "20261209-reforma-tributaria-senado-aprova-cbs-de-105-para"
  },
  "arquivo": {
+  "20261209-nota-tecnica-2025002-v161": {
+   "titulo": "Nota Técnica 2025.002 v1.61 - RTC",
+   "data": "2026-12-09",
+   "hora": "",
+   "fonte": "Portal da NF-e (SVRS)",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "editoria": "Nota fiscal"
+  },
+  "20261207-nota-tecnica-2026011-v100-eventos": {
+   "titulo": "Nota Técnica 2026.011 v1.00 - Eventos RTC",
+   "data": "2026-12-07",
+   "hora": "",
+   "fonte": "Portal da NF-e (SVRS)",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "editoria": "Nota fiscal"
+  },
   "20261221-stf-deve-analisar-adiamento-da-reforma-tributaria-apos": {
    "titulo": "STF deve analisar adiamento da Reforma Tributária após acordo com confederações",
    "data": "2026-12-21",

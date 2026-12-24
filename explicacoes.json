@@ -5918,5 +5918,38 @@
   "descartar": true,
   "por": "ia",
   "em": "2026-12-23"
+ },
+ "https://www.contabeis.com.br/noticias/80608/demissao-no-fim-do-ano-veja-os-direitos-do-trabalhador/": {
+  "resumo": "De acordo com o Portal Contábeis, as demissões realizadas no encerramento do ano seguem as mesmas normas trabalhistas dos demais períodos, com prazo legal de quitação fixado em até dez dias corridos. O Ministério do Trabalho e Emprego (MTE) reforça que o cálculo das verbas rescisórias depende da modalidade do encerramento contratual e exige atenção aos adiantamentos salariais.",
+  "explicacao": [
+   "O encerramento do ano não modifica os procedimentos e os direitos trabalhistas aplicáveis aos desligamentos. Os valores finais devidos ao profissional variam se o término ocorreu por demissão sem justa causa, dispensa com justa causa, pedido do empregado ou por acordo mútuo firmado entre as partes, conforme a Consolidação das Leis do Trabalho (CLT).",
+   "Entre os pontos de atenção para as rescisões feitas nos meses finais do calendário está o cálculo do 13º salário proporcional. Se a primeira parcela do benefício já tiver sido adiantada ao trabalhador, a empresa deve lançar esse valor no acerto rescisório para não incorrer em pagamento duplicado.",
+   "O prazo de pagamento das verbas devidas é de até dez dias corridos a partir do término do contrato de trabalho. Essa exigência legal se aplica de forma idêntica tanto para os casos em que o aviso prévio é trabalhado quanto para as situações de aviso prévio indenizado."
+  ],
+  "muda": [
+   "Prazo de pagamento: deve ocorrer obrigatoriamente em até dez dias corridos após o encerramento do vínculo, tanto no aviso prévio trabalhado quanto no indenizado.",
+   "Abatimento do 13º salário: eventuais adiantamentos da primeira parcela quitados antes da rescisão devem ser descontados no cálculo final do 13º proporcional.",
+   "Rescisão por acordo: no encerramento consensual (artigo 484-A da CLT), a empresa paga pela metade a indenização do Fundo de Garantia do Tempo de Serviço (FGTS) e o aviso prévio indenizado.",
+   "Composição das verbas: o total a desembolsar varia conforme o motivo da dispensa, incluindo saldo de salários, férias vencidas ou proporcionais com um terço e eventual multa rescisória de 40% do FGTS."
+  ],
+  "paraQuem": [
+   "Empresas de todos os portes com empregados com carteira assinada",
+   "Empregadores do Simples Nacional, comércio, serviços e indústria",
+   "Microempreendedores Individuais (MEI) que possuem funcionário contratado"
+  ],
+  "quando": "Prazo de até dez dias corridos contados a partir da data de término do contrato de trabalho.",
+  "fazer": [
+   "Checar com o contador ou setor de departamento pessoal os valores já adiantados do 13º salário para evitar duplicidade de pagamento no termo de rescisão.",
+   "Organizar o fluxo financeiro para garantir a liquidação de todas as verbas rescisórias dentro do limite legal de dez dias corridos."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-24"
+ },
+ "20261223-nota-tecnica-2026011-v101-eventos": {
+  "falhas": 1
+ },
+ "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-pressao-sobre-acoes-de-tecnologia-e-temor-sobre-ia/": {
+  "falhas": 1
  }
 }
