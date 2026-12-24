@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T15:06:20.363Z",
+ "atualizado": "2026-12-24T15:59:50.886Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -119,7 +119,7 @@
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 0 (reforma) / 3 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 18 (linha do tempo) de 20",
-  "Portal da NF-e": "ok: 20 (reforma) / 12 (linha do tempo) de 58",
+  "Portal da NF-e": "ok: 21 (reforma) / 13 (linha do tempo) de 59",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
   "Ministério da Fazenda": "ok: 6 (reforma) / 4 (linha do tempo) de 30",
@@ -137,16 +137,16 @@
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
-  "Contábeis": "ok: 5 (reforma) / 9 (linha do tempo) de 30",
+  "Contábeis": "ok: 6 (reforma) / 9 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 9 (reforma) / 11 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 1 (reforma) / 2 (linha do tempo) de 60",
+  "CNN Brasil": "ok: 2 (reforma) / 2 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "InfoMoney": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 10 | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 216,
+ "total": 215,
  "itens": [
   {
    "id": "20261223-demissao-no-fim-do-ano-veja-os-direitos-do",
@@ -7801,38 +7801,6 @@
    }
   },
   {
-   "id": "20261030-nota-tecnica-2026007",
-   "titulo": "Nota Técnica 2026.007 v1.11",
-   "data": "2026-10-30",
-   "hora": "",
-   "fonte": "Portal da NF-e (SVRS)",
-   "tipo": "oficial",
-   "credito": "Fonte: Portal da NF-e (SVRS)",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
-   ],
-   "exp": {
-    "resumo": "Saiu a versão 1.11 da Nota Técnica 2026.007 da NF-e. É um documento técnico para quem desenvolve os sistemas de nota fiscal.",
-    "explicacao": [
-     "As notas técnicas definem o formato e as regras de validação da NF-e e da NFC-e. Cada nova versão corrige ou detalha pontos das anteriores.",
-     "Para o empresário, a mudança chega pela atualização do sistema emissor."
-    ],
-    "muda": [
-     "Sistemas emissores precisam acompanhar a nova versão."
-    ],
-    "paraQuem": [
-     "Desenvolvedores de sistemas",
-     "Empresas que emitem NF-e e NFC-e"
-    ],
-    "quando": "Publicada em 30/10/2026.",
-    "fazer": [
-     "Mantenha o sistema de notas atualizado."
-    ]
-   }
-  },
-  {
    "id": "20261029-nfse-informa-diretrizes-sobre-a-obrigatoriedade-da-emissao",
    "titulo": "NFS-e informa: diretrizes sobre a Obrigatoriedade da Emissão da NFS-e Nacional para Optantes do Simples Nacional",
    "data": "2026-10-29",
@@ -8215,6 +8183,19 @@
  ],
  "pendentes": [
   {
+   "titulo": "SP terá ônibus sem cobradores aos sábados e domingos por causa da escala 5×2",
+   "data": "2026-12-24",
+   "hora": "12:19",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "link": "https://www.infomoney.com.br/brasil/sp-tera-onibus-sem-cobradores-aos-sabados-e-domingos-por-causa-da-escala-5x2/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
    "titulo": "Presente de Natal para funcionários gera encargos?",
    "data": "2026-12-24",
    "hora": "11:00",
@@ -8286,6 +8267,18 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Nota Técnica 2026.007 v1.12",
+   "data": "2026-12-24",
+   "hora": "",
+   "fonte": "Portal da NF-e (SVRS)",
+   "tipo": "oficial",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
    ]
   },
   {
@@ -9541,6 +9534,14 @@
   "20261209-audio-reforma-tributaria-vai-ao-plenario-cbs-de-105-a": "20261209-reforma-tributaria-senado-aprova-cbs-de-105-para"
  },
  "arquivo": {
+  "20261030-nota-tecnica-2026007": {
+   "titulo": "Nota Técnica 2026.007 v1.11",
+   "data": "2026-10-30",
+   "hora": "",
+   "fonte": "Portal da NF-e (SVRS)",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "editoria": "Nota fiscal"
+  },
   "20261209-nota-tecnica-2025002-v161": {
    "titulo": "Nota Técnica 2025.002 v1.61 - RTC",
    "data": "2026-12-09",
