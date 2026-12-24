@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T10:08:02.495Z",
+ "atualizado": "2026-12-24T12:03:45.243Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -127,7 +127,7 @@
   "Ministério do Trabalho": "ok: 0 (reforma) / 3 (linha do tempo) de 30",
   "PGFN": "ok: 2 (reforma) / 4 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
-  "Agência Sebrae": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
+  "Agência Sebrae": "ok: 3 (reforma) / 3 (linha do tempo) de 10",
   "Agência Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Banco Central": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
@@ -140,13 +140,13 @@
   "Contábeis": "ok: 7 (reforma) / 8 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 9 (reforma) / 11 (linha do tempo) de 100",
-  "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
+  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | Poder360: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Portal Contábeis: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Metrópoles: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | Agência Sebrae: The operation was aborted due to timeout | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Poder360: The operation was aborted due to timeout"
  },
- "total": 215,
+ "total": 216,
  "itens": [
   {
    "id": "20261223-demissao-no-fim-do-ano-veja-os-direitos-do",
@@ -223,6 +223,41 @@
      "Consultar a convenção coletiva do sindicato da categoria para verificar se há regras específicas sobre a véspera ou o feriado de Natal.",
      "Comunicar a equipe com antecedência sobre o funcionamento, escalas e horários adotados no dia 24 de dezembro.",
      "Organizar previamente as folgas compensatórias ou o pagamento dobrado com o setor contábil para os funcionários que trabalharem no dia 25."
+    ]
+   }
+  },
+  {
+   "id": "20261223-veja-como-fica-o-funcionamento-do-comercio-e-dos-bancos",
+   "titulo": "Veja como fica o funcionamento do comércio e dos bancos durante o Natal",
+   "data": "2026-12-23",
+   "hora": "07:52",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/distrito-federal/veja-como-fica-o-funcionamento-do-comercio-e-dos-bancos-durante-o-natal",
+   "editoria": "Pix e pagamentos",
+   "tags": [
+    "Pix e pagamentos"
+   ],
+   "exp": {
+    "resumo": "Segundo o Metrópoles, os estabelecimentos comerciais e supermercados do Distrito Federal terão jornadas especiais durante o feriado de Natal. As determinações constam na Convenção Coletiva de Trabalho firmada pelo sindicato laboral da categoria.",
+    "explicacao": [
+     "O Sindicato dos Empregados do Comércio do DF (Sindicom-DF) divulgou as regras acordadas em Convenção Coletiva de Trabalho (CCT) para o expediente natalino no Distrito Federal. As normas afetam diferentes segmentos do varejo local.",
+     "De acordo com as diretrizes, empresas dos ramos de vestuário, calçados, acessórios, móveis e eletrodomésticos devem encerrar o atendimento ao público até as 19h do dia 24 de dezembro. No dia de Natal, 25 de dezembro, esses pontos comerciais não poderão abrir.",
+     "Para o setor supermercadista, o limite de encerramento das atividades na véspera, dia 24 de dezembro, foi estabelecido para as 20h. Da mesma forma que as demais lojas, as unidades deverão fechar as portas na sexta-feira de Natal."
+    ],
+    "muda": [
+     "Comércio varejista: lojas de móveis, eletrodomésticos, roupas e calçados devem encerrar o expediente até 19h no dia 24 e não abrem no dia 25.",
+     "Supermercados: ficam autorizados a operar até 20h na véspera de Natal, precisando manter as portas fechadas no dia 25."
+    ],
+    "paraQuem": [
+     "Lojistas do comércio varejista no Distrito Federal",
+     "Supermercados situados no Distrito Federal"
+    ],
+    "quando": "24 e 25 de dezembro",
+    "fazer": [
+     "Ajustar as escalas dos empregados para respeitar o horário limite de encerramento no dia 24.",
+     "Planejar o fechamento total do estabelecimento durante o feriado de 25 de dezembro."
     ]
    }
   },
@@ -8180,6 +8215,31 @@
  ],
  "pendentes": [
   {
+   "titulo": "Quase 8 em cada 10 MEIs devem sentir menos os efeitos da Reforma Tributária",
+   "data": "2026-12-24",
+   "hora": "08:00",
+   "fonte": "Agência Sebrae",
+   "tipo": "oficial",
+   "link": "https://agenciasebrae.com.br/dados/quase-8-em-cada-10-meis-devem-sentir-menos-os-efeitos-da-reforma-tributaria/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "MEI e Simples"
+   ]
+  },
+  {
+   "titulo": "Remessas expressas: o que precisa avançar para o Brasil ganhar mais competitividade em 2027",
+   "data": "2026-12-24",
+   "hora": "07:00",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "link": "https://www.cnnbrasil.com.br/infra/remessas-expressas-o-que-precisa-avancar-para-o-brasil-ganhar-mais-competitividade-em-2027/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
    "titulo": "Adiamento da reforma vale mesmo com destaque de Dino, diz governo",
    "data": "2026-12-23",
    "hora": "19:18",
@@ -8265,18 +8325,6 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Veja como fica o funcionamento do comércio e dos bancos durante o Natal",
-   "data": "2026-12-23",
-   "hora": "07:52",
-   "fonte": "Metrópoles",
-   "tipo": "portal",
-   "link": "https://www.metropoles.com/distrito-federal/veja-como-fica-o-funcionamento-do-comercio-e-dos-bancos-durante-o-natal",
-   "editoria": "Pix e pagamentos",
-   "tags": [
-    "Pix e pagamentos"
    ]
   },
   {

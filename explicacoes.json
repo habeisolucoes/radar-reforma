@@ -5909,7 +5909,7 @@
   "falhas": 1
  },
  "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml": {
   "falhas": 1
@@ -5951,5 +5951,38 @@
  },
  "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-pressao-sobre-acoes-de-tecnologia-e-temor-sobre-ia/": {
   "falhas": 1
+ },
+ "https://agenciasebrae.com.br/dados/quase-8-em-cada-10-meis-devem-sentir-menos-os-efeitos-da-reforma-tributaria/": {
+  "falhas": 1
+ },
+ "https://www.poder360.com.br/poder-economia/adiamento-da-reforma-vale-mesmo-com-destaque-de-dino-diz-governo/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/80607/recesso-de-fim-de-ano-empresa-pode-convocar-funcionarios/": {
+  "falhas": 1
+ },
+ "https://www.metropoles.com/distrito-federal/veja-como-fica-o-funcionamento-do-comercio-e-dos-bancos-durante-o-natal": {
+  "resumo": "Segundo o Metrópoles, os estabelecimentos comerciais e supermercados do Distrito Federal terão jornadas especiais durante o feriado de Natal. As determinações constam na Convenção Coletiva de Trabalho firmada pelo sindicato laboral da categoria.",
+  "explicacao": [
+   "O Sindicato dos Empregados do Comércio do DF (Sindicom-DF) divulgou as regras acordadas em Convenção Coletiva de Trabalho (CCT) para o expediente natalino no Distrito Federal. As normas afetam diferentes segmentos do varejo local.",
+   "De acordo com as diretrizes, empresas dos ramos de vestuário, calçados, acessórios, móveis e eletrodomésticos devem encerrar o atendimento ao público até as 19h do dia 24 de dezembro. No dia de Natal, 25 de dezembro, esses pontos comerciais não poderão abrir.",
+   "Para o setor supermercadista, o limite de encerramento das atividades na véspera, dia 24 de dezembro, foi estabelecido para as 20h. Da mesma forma que as demais lojas, as unidades deverão fechar as portas na sexta-feira de Natal."
+  ],
+  "muda": [
+   "Comércio varejista: lojas de móveis, eletrodomésticos, roupas e calçados devem encerrar o expediente até 19h no dia 24 e não abrem no dia 25.",
+   "Supermercados: ficam autorizados a operar até 20h na véspera de Natal, precisando manter as portas fechadas no dia 25."
+  ],
+  "paraQuem": [
+   "Lojistas do comércio varejista no Distrito Federal",
+   "Supermercados situados no Distrito Federal"
+  ],
+  "quando": "24 e 25 de dezembro",
+  "fazer": [
+   "Ajustar as escalas dos empregados para respeitar o horário limite de encerramento no dia 24.",
+   "Planejar o fechamento total do estabelecimento durante o feriado de 25 de dezembro."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-24"
  }
 }
