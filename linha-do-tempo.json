@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T23:50:19.954Z",
+ "atualizado": "2026-12-24T01:21:08.412Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -82,24 +82,24 @@
  ],
  "emAlta": [
   {
-   "tema": "Escala 6x1",
-   "q": "6x1",
-   "n": 20
-  },
-  {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 12
+   "n": 11
+  },
+  {
+   "tema": "Escala 6x1",
+   "q": "6x1",
+   "n": 6
   },
   {
    "tema": "Simples Nacional",
    "q": "Simples",
-   "n": 5
+   "n": 4
   },
   {
    "tema": "MEI",
    "q": "MEI",
-   "n": 5
+   "n": 3
   },
   {
    "tema": "Produtor rural",
@@ -119,7 +119,7 @@
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 0 (reforma) / 3 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 18 (linha do tempo) de 20",
-  "Portal da NF-e": "ok: 22 (reforma) / 12 (linha do tempo) de 58",
+  "Portal da NF-e": "ok: 20 (reforma) / 12 (linha do tempo) de 58",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
   "Ministério da Fazenda": "ok: 6 (reforma) / 4 (linha do tempo) de 30",
