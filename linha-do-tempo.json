@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T22:57:54.316Z",
+ "atualizado": "2026-12-24T23:49:44.999Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -113,38 +113,38 @@
   }
  ],
  "fontes": {
-  "Receita Federal": "erro: fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)",
+  "Receita Federal": "ok: 4 (reforma) / 5 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-  "Agência Câmara": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-  "Agência Câmara (últimas)": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Agência Senado": "ok: 1 (reforma) / 0 (linha do tempo) de 15",
+  "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Agência Câmara (últimas)": "ok: 0 (reforma) / 3 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 18 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 21 (reforma) / 13 (linha do tempo) de 59",
-  "Portal da NFS-e": "erro: fetch failed (ETIMEDOUT)",
+  "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
-  "Ministério da Fazenda": "erro: fetch failed (ETIMEDOUT)",
-  "eSocial": "erro: fetch failed (ETIMEDOUT)",
-  "Ministério do Trabalho": "erro: fetch failed (ETIMEDOUT)",
-  "PGFN": "erro: fetch failed (ETIMEDOUT)",
-  "Ministério da Agricultura": "erro: fetch failed (ETIMEDOUT)",
+  "Ministério da Fazenda": "ok: 6 (reforma) / 4 (linha do tempo) de 30",
+  "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
+  "Ministério do Trabalho": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
+  "PGFN": "ok: 2 (reforma) / 4 (linha do tempo) de 29",
+  "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
   "Agência Sebrae": "ok: 4 (reforma) / 5 (linha do tempo) de 10",
   "Agência Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Banco Central": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "INSS": "erro: fetch failed (ETIMEDOUT)",
-  "Previdência Social": "erro: fetch failed (ETIMEDOUT)",
+  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "CFC": "ok: 3 (reforma) / 3 (linha do tempo) de 10",
-  "ITI (certificado digital)": "erro: fetch failed (ETIMEDOUT)",
-  "Ministério da Justiça": "erro: fetch failed (ETIMEDOUT)",
+  "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
+  "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 6 (reforma) / 9 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 9 (reforma) / 11 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
-  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "Metrópoles": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Metrópoles: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 219,
  "itens": [
@@ -8338,6 +8338,18 @@
   }
  ],
  "pendentes": [
+  {
+   "titulo": "Na TV, Lula faz balanço do ano e destaca fim da 6x1 e proibição das bets",
+   "data": "2026-12-24",
+   "hora": "20:38",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "link": "https://www.metropoles.com/brasil/pronunciamento-natal-lula",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ]
+  },
   {
    "titulo": "Contribuição previdenciária do MEI será de R$ 87,15 em 2027",
    "data": "2026-12-24",
