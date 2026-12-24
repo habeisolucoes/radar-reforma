@@ -5987,5 +5987,65 @@
  },
  "https://www.contabeis.com.br/noticias/80752/presente-de-natal-para-funcionarios-gera-encargos/": {
   "falhas": 1
+ },
+ "https://www.cnnbrasil.com.br/economia/money/macroeconomia/eleicoes-e-fim-da-escala-6x1-pesaram-para-adiar-reforma-tributaria-avalia-appy/": {
+  "resumo": "Segundo a CNN Brasil, a cobrança dos primeiros tributos da reforma tributária foi postergada de janeiro para 1º de março de 2027. O ex-secretário extraordinário Bernard Appy explicou que a decisão buscou dar prazo para as empresas adaptarem seus sistemas à Receita Federal e evitar a paralisação de vendas.",
+  "explicacao": [
+   "A alteração no cronograma ocorreu porque a regulamentação detalhada e as plataformas digitais foram liberadas recentemente pelo governo federal. Segundo o ex-secretário, a falta de prazo para testes em sistemas integrados representava um risco elevado de travar a emissão de notas fiscais e interromper as atividades de faturamento do mercado.",
+   "Além do atraso na infraestrutura técnica, discussões políticas como as eleições e a tramitação do fim da jornada de trabalho 6x1 pesaram na prorrogação. Appy destacou que esse período extra de dois meses é fundamental para solucionar a maior parte dos entraves operacionais, demandando esforço especial de orientação aos pequenos negócios.",
+   "Com a postergação de janeiro para março de 2027, as empresas continuarão recolhendo o PIS e a Cofins por mais dois meses. O adiamento causará uma perda temporária de arrecadação estimada pela equipe econômica em até R$ 11,3 bilhões para o ano de 2027."
+  ],
+  "muda": [
+   "Fumo: passa a ser tributado pelo novo Imposto Seletivo a partir de 1º de março de 2027.",
+   "Bebidas alcoólicas: passam a recolher o Imposto Seletivo a partir de 1º de março de 2027.",
+   "Bebidas açucaradas: entram na cobrança do Imposto Seletivo a partir de 1º de março de 2027.",
+   "Veículos: incluídos na incidência do Imposto Seletivo a partir de 1º de março de 2027.",
+   "Empresas em geral: passam a pagar a CBS com alíquota inicial de 10,5% e o IBS em alíquota teste de 0,1% somente a partir de março de 2027."
+  ],
+  "paraQuem": [
+   "Empresas do comércio, indústria e serviços de todos os portes",
+   "Fabricantes e revendedores de cigarros, bebidas alcoólicas, bebidas com açúcar e veículos"
+  ],
+  "quando": "1º de março de 2027 para a estreia da CBS, do IBS (0,1%) e do Imposto Seletivo; transição de ICMS e ISS de 2029 a 2032; vigência plena do modelo em 2033.",
+  "fazer": [
+   "Utilizar o prazo extra para homologar a integração dos sistemas emissores com os padrões da Receita Federal.",
+   "Consultar a contabilidade para checar se os produtos comercializados estarão sujeitos ao Imposto Seletivo a partir de março de 2027."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-24"
+ },
+ "https://www.infomoney.com.br/brasil/sp-tera-onibus-sem-cobradores-aos-sabados-e-domingos-por-causa-da-escala-5x2/": {
+  "descartar": true,
+  "por": "ia",
+  "em": "2026-12-24"
+ },
+ "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria": {
+  "resumo": "A Receita Federal e o Comitê Gestor do IBS informaram que o início definitivo da incidência e recolhimento da CBS, do IBS e do Imposto Seletivo foi transferido para 1º de março de 2027. Até 28 de fevereiro de 2027, as regras e tributos atuais seguem em vigor normalmente. A prorrogação decorre de acordo judicial homologado no Supremo Tribunal Federal.",
+  "explicacao": [
+   "A cobrança prática dos novos tributos sobre o consumo foi prorrogada por dois meses após acordo judicial entre a União, o comitê gestor e entidades setoriais. O tempo extra servirá para que companhias e administrações tributárias concluam as adaptações tecnológicas e operacionais exigidas pela nova legislação.",
+   "Durante janeiro e fevereiro de 2027, nada muda na rotina de pagamento de PIS, Cofins, IPI e IOF sobre seguros, que continuam com as mesmas escriturações e obrigações atuais. As rotinas ligadas ao ICMS estadual e ao ISS municipal também permanecem sem alterações nesses dois meses.",
+   "O preenchimento de CBS e IBS nas notas fiscais continuará em ambiente de testes até o encerramento de fevereiro de 2027, sem gerar tributo a pagar. A partir de janeiro de 2027, os documentos em teste devem apontar as alíquotas de 10,4% para CBS e 0,1% para IBS, mas os erros não serão penalizados dentro do programa de conformidade."
+  ],
+  "muda": [
+   "Recolhimento financeiro: cobrança de CBS, IBS e Imposto Seletivo passa a valer apenas a partir de 1º de março de 2027.",
+   "Tributos atuais mantidos: PIS/Cofins e IPI continuam sendo apurados e pagos nos moldes vigentes em janeiro e fevereiro de 2027.",
+   "Destaque em notas: emissão com CBS e IBS segue em teste sem gerar cobrança até 28 de fevereiro de 2027, trazendo as alíquotas reais de 10,4% e 0,1% a partir de janeiro.",
+   "Simples Nacional: empresas desse regime que não optarem pelas regras gerais de CBS e IBS ficam dispensadas de incluir esses tributos em seus documentos fiscais até 28 de fevereiro de 2027."
+  ],
+  "paraQuem": [
+   "Micro, pequenas, médias e grandes empresas dos setores de comércio, serviços e indústria",
+   "Optantes pelo Simples Nacional",
+   "Importadores e comerciais exportadoras"
+  ],
+  "quando": "Até 28 de fevereiro de 2027 segue a legislação atual com notas em fase de teste; cobrança definitiva dos novos tributos inicia em 1º de março de 2027.",
+  "fazer": [
+   "Manter as escriturações e apurações habituais de PIS, Cofins e IPI referentes aos meses de janeiro e fevereiro de 2027.",
+   "Utilizar os sistemas piloto e de homologação disponibilizados para testar as conexões de emissão fiscal e apuração antes do prazo definitivo.",
+   "Alinhar com o profissional de contabilidade as rotinas da sua empresa e confirmar o enquadramento no Simples Nacional quanto ao destaque nas notas."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-24"
  }
 }

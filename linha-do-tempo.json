@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T19:54:10.932Z",
+ "atualizado": "2026-12-24T20:57:05.732Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,12 +84,12 @@
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 11
+   "n": 12
   },
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 6
+   "n": 7
   },
   {
    "tema": "Simples Nacional",
@@ -136,18 +136,57 @@
   "CFC": "ok: 3 (reforma) / 3 (linha do tempo) de 10",
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "Agência Brasil (justiça)": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
+  "Agência Brasil (justiça)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 6 (reforma) / 9 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 9 (reforma) / 11 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 2 (reforma) / 2 (linha do tempo) de 60",
-  "Metrópoles": "ok: 1 (reforma) / 0 (linha do tempo) de 20",
+  "CNN Brasil": "ok: 2 (reforma) / 1 (linha do tempo) de 60",
+  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 2 redigidas, 1 descartadas (não são de empresa), 7 com erro, de 10 | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 215,
+ "total": 217,
  "itens": [
+  {
+   "id": "20261224-eleicoes-e-fim-da-escala-61-pesaram-para-adiar-reforma",
+   "titulo": "Eleições e fim da escala 6×1 pesaram para adiar reforma tributária, avalia Appy",
+   "data": "2026-12-24",
+   "hora": "15:15",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/eleicoes-e-fim-da-escala-6x1-pesaram-para-adiar-reforma-tributaria-avalia-appy/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Segundo a CNN Brasil, a cobrança dos primeiros tributos da reforma tributária foi postergada de janeiro para 1º de março de 2027. O ex-secretário extraordinário Bernard Appy explicou que a decisão buscou dar prazo para as empresas adaptarem seus sistemas à Receita Federal e evitar a paralisação de vendas.",
+    "explicacao": [
+     "A alteração no cronograma ocorreu porque a regulamentação detalhada e as plataformas digitais foram liberadas recentemente pelo governo federal. Segundo o ex-secretário, a falta de prazo para testes em sistemas integrados representava um risco elevado de travar a emissão de notas fiscais e interromper as atividades de faturamento do mercado.",
+     "Além do atraso na infraestrutura técnica, discussões políticas como as eleições e a tramitação do fim da jornada de trabalho 6x1 pesaram na prorrogação. Appy destacou que esse período extra de dois meses é fundamental para solucionar a maior parte dos entraves operacionais, demandando esforço especial de orientação aos pequenos negócios.",
+     "Com a postergação de janeiro para março de 2027, as empresas continuarão recolhendo o PIS e a Cofins por mais dois meses. O adiamento causará uma perda temporária de arrecadação estimada pela equipe econômica em até R$ 11,3 bilhões para o ano de 2027."
+    ],
+    "muda": [
+     "Fumo: passa a ser tributado pelo novo Imposto Seletivo a partir de 1º de março de 2027.",
+     "Bebidas alcoólicas: passam a recolher o Imposto Seletivo a partir de 1º de março de 2027.",
+     "Bebidas açucaradas: entram na cobrança do Imposto Seletivo a partir de 1º de março de 2027.",
+     "Veículos: incluídos na incidência do Imposto Seletivo a partir de 1º de março de 2027.",
+     "Empresas em geral: passam a pagar a CBS com alíquota inicial de 10,5% e o IBS em alíquota teste de 0,1% somente a partir de março de 2027."
+    ],
+    "paraQuem": [
+     "Empresas do comércio, indústria e serviços de todos os portes",
+     "Fabricantes e revendedores de cigarros, bebidas alcoólicas, bebidas com açúcar e veículos"
+    ],
+    "quando": "1º de março de 2027 para a estreia da CBS, do IBS (0,1%) e do Imposto Seletivo; transição de ICMS e ISS de 2029 a 2032; vigência plena do modelo em 2033.",
+    "fazer": [
+     "Utilizar o prazo extra para homologar a integração dos sistemas emissores com os padrões da Receita Federal.",
+     "Consultar a contabilidade para checar se os produtos comercializados estarão sujeitos ao Imposto Seletivo a partir de março de 2027."
+    ]
+   }
+  },
   {
    "id": "20261223-demissao-no-fim-do-ano-veja-os-direitos-do",
    "titulo": "Demissão no fim do ano: veja os direitos do trabalhador",
@@ -258,6 +297,45 @@
     "fazer": [
      "Ajustar as escalas dos empregados para respeitar o horário limite de encerramento no dia 24.",
      "Planejar o fechamento total do estabelecimento durante o feriado de 25 de dezembro."
+    ]
+   }
+  },
+  {
+   "id": "20261223-comite-gestor-do-ibs-e-receita-federal-emitem-comunicado",
+   "titulo": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
+   "data": "2026-12-23",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
+   "credito": "Fonte: Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "A Receita Federal e o Comitê Gestor do IBS informaram que o início definitivo da incidência e recolhimento da CBS, do IBS e do Imposto Seletivo foi transferido para 1º de março de 2027. Até 28 de fevereiro de 2027, as regras e tributos atuais seguem em vigor normalmente. A prorrogação decorre de acordo judicial homologado no Supremo Tribunal Federal.",
+    "explicacao": [
+     "A cobrança prática dos novos tributos sobre o consumo foi prorrogada por dois meses após acordo judicial entre a União, o comitê gestor e entidades setoriais. O tempo extra servirá para que companhias e administrações tributárias concluam as adaptações tecnológicas e operacionais exigidas pela nova legislação.",
+     "Durante janeiro e fevereiro de 2027, nada muda na rotina de pagamento de PIS, Cofins, IPI e IOF sobre seguros, que continuam com as mesmas escriturações e obrigações atuais. As rotinas ligadas ao ICMS estadual e ao ISS municipal também permanecem sem alterações nesses dois meses.",
+     "O preenchimento de CBS e IBS nas notas fiscais continuará em ambiente de testes até o encerramento de fevereiro de 2027, sem gerar tributo a pagar. A partir de janeiro de 2027, os documentos em teste devem apontar as alíquotas de 10,4% para CBS e 0,1% para IBS, mas os erros não serão penalizados dentro do programa de conformidade."
+    ],
+    "muda": [
+     "Recolhimento financeiro: cobrança de CBS, IBS e Imposto Seletivo passa a valer apenas a partir de 1º de março de 2027.",
+     "Tributos atuais mantidos: PIS/Cofins e IPI continuam sendo apurados e pagos nos moldes vigentes em janeiro e fevereiro de 2027.",
+     "Destaque em notas: emissão com CBS e IBS segue em teste sem gerar cobrança até 28 de fevereiro de 2027, trazendo as alíquotas reais de 10,4% e 0,1% a partir de janeiro.",
+     "Simples Nacional: empresas desse regime que não optarem pelas regras gerais de CBS e IBS ficam dispensadas de incluir esses tributos em seus documentos fiscais até 28 de fevereiro de 2027."
+    ],
+    "paraQuem": [
+     "Micro, pequenas, médias e grandes empresas dos setores de comércio, serviços e indústria",
+     "Optantes pelo Simples Nacional",
+     "Importadores e comerciais exportadoras"
+    ],
+    "quando": "Até 28 de fevereiro de 2027 segue a legislação atual com notas em fase de teste; cobrança definitiva dos novos tributos inicia em 1º de março de 2027.",
+    "fazer": [
+     "Manter as escriturações e apurações habituais de PIS, Cofins e IPI referentes aos meses de janeiro e fevereiro de 2027.",
+     "Utilizar os sistemas piloto e de homologação disponibilizados para testar as conexões de emissão fiscal e apuração antes do prazo definitivo.",
+     "Alinhar com o profissional de contabilidade as rotinas da sua empresa e confirmar o enquadramento no Simples Nacional quanto ao destaque nas notas."
     ]
    }
   },
@@ -8183,19 +8261,6 @@
  ],
  "pendentes": [
   {
-   "titulo": "Eleições e fim da escala 6×1 pesaram para adiar reforma tributária, avalia Appy",
-   "data": "2026-12-24",
-   "hora": "15:15",
-   "fonte": "CNN Brasil",
-   "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/eleicoes-e-fim-da-escala-6x1-pesaram-para-adiar-reforma-tributaria-avalia-appy/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Reforma Tributária"
-   ]
-  },
-  {
    "titulo": "Contribuição previdenciária do MEI será de R$ 87,15 em 2027",
    "data": "2026-12-24",
    "hora": "13:01",
@@ -8205,19 +8270,6 @@
    "editoria": "MEI e Simples",
    "tags": [
     "MEI e Simples",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "SP terá ônibus sem cobradores aos sábados e domingos por causa da escala 5×2",
-   "data": "2026-12-24",
-   "hora": "12:19",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/brasil/sp-tera-onibus-sem-cobradores-aos-sabados-e-domingos-por-causa-da-escala-5x2/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
     "Trabalho e eSocial"
    ]
   },
@@ -8402,18 +8454,6 @@
    "fonte": "Poder360",
    "tipo": "portal",
    "link": "https://www.poder360.com.br/poder-economia/governo-usa-brecha-na-lei-para-postergar-perda-de-r-113-bi/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
-   "data": "2026-12-23",
-   "hora": "",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "link": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
@@ -9532,7 +9572,8 @@
   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fux-homologa-acordo-entre-uniao-e-gdf-para-socorrer-o-brb/",
   "https://www.cnnbrasil.com.br/pop/procon-sc-notifica-empresas-apos-cancelamento-de-show-de-shakira/",
   "https://www.metropoles.com/entretenimento/procon-notifica-empresa-apos-cancelamento-de-show-de-shakira",
-  "https://www.metropoles.com/brasil/quem-e-reginaldo-lopes-anunciado-como-ministro-da-secom-no-lula-4"
+  "https://www.metropoles.com/brasil/quem-e-reginaldo-lopes-anunciado-como-ministro-da-secom-no-lula-4",
+  "https://www.infomoney.com.br/brasil/sp-tera-onibus-sem-cobradores-aos-sabados-e-domingos-por-causa-da-escala-5x2/"
  ],
  "apelidos": {
   "20261206-cooperativas-ganham-prazo-ate": "20261204-cooperativas-ganham-prazo-ate",
