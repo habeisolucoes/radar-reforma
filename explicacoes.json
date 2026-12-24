@@ -6047,5 +6047,63 @@
   "autor": "ia",
   "ia": "Gemini",
   "em": "2026-12-24"
+ },
+ "https://www.cnnbrasil.com.br/economia/governo-publica-decreto-e-novo-salario-minimo-passara-a-valer-a-partir-de-1o-de-janeiro-de-2027/": {
+  "resumo": "De acordo com a CNN Brasil, o governo federal publicou um decreto que define o salário mínimo em R$ 1.743 a partir de 1º de janeiro de 2027. O reajuste representa um avanço de 7,5% frente ao valor anterior de R$ 1.621. A nova quantia considera a inflação e a evolução da economia nacional.",
+  "explicacao": [
+   "A atualização do piso salarial nacional teve como base a variação de 4,89% do Índice Nacional de Preços ao Consumidor (INPC) acumulada em 12 meses até novembro, somada a um ganho real de 2,5% referente ao Produto Interno Bruto (PIB) de 2025. Esse acréscimo real atinge o teto estipulado pelas regras fiscais vigentes.",
+   "Com a definição, a remuneração diária passa a ser de R$ 58,10. O valor por hora trabalhada começará em R$ 8,30 no início de janeiro e subirá para R$ 8,72 em 16 de dezembro de 2027, momento em que o cálculo considerará a carga de 40 horas semanais.",
+   "O montante também serve de base para benefícios e recolhimentos. Para os microempreendedores individuais, a cota mensal destinada à Previdência Social sofrerá reajuste automático em decorrência do novo piso."
+  ],
+  "muda": [
+   "Piso da folha: funcionários que recebem o salário mínimo passam a ter como remuneração base R$ 1.743 a partir de janeiro de 2027.",
+   "Valor hora: o pagamento por hora será de R$ 8,30 a partir de janeiro, subindo para R$ 8,72 a partir de 16 de dezembro de 2027.",
+   "Guia do MEI: a contribuição previdenciária de 5% do Microempreendedor Individual sobe de R$ 81,05 para R$ 87,15, fora os tributos de cada atividade."
+  ],
+  "paraQuem": [
+   "Empresas com empregados que recebem o piso nacional",
+   "Microempreendedores Individuais (MEI)",
+   "Negócios que contratam trabalhadores horistas ou diaristas"
+  ],
+  "quando": "1º de janeiro de 2027 para a entrada em vigor do novo mínimo e hora a R$ 8,30; 16 de dezembro de 2027 para o valor da hora passar a R$ 8,72.",
+  "fazer": [
+   "Revisar o planejamento da folha de pagamento para incluir o novo valor de R$ 1.743 a partir de janeiro de 2027.",
+   "Atualizar os cálculos de pagamentos por dia ou por hora conforme as etapas previstas.",
+   "Consultar a contabilidade para alinhar os encargos trabalhistas e o novo valor das guias de arrecadação."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-24"
+ },
+ "https://www.contabeis.com.br/noticias/81323/fim-de-ano-exige-atencao-das-empresas-a-direitos-trabalhistas-e-prazos/": {
+  "resumo": "De acordo com o Portal Contábeis, as empresas precisam intensificar os controles do departamento pessoal no fim de ano para cumprir prazos legais e evitar passivos trabalhistas. O período concentra a quitação do 13º salário, gestão de escalas de férias, contratações temporárias e transmissão de dados ao FGTS Digital. Falhas nos cálculos ou atrasos na folha podem acarretar penalidades financeiras e questionamentos judiciais.",
+  "explicacao": [
+   "O encerramento do exercício exige planejamento financeiro e operacional dos empregadores. O 13º salário deve ser quitado em parcela única até o fim de novembro ou dividido em duas vezes, sendo a primeira até 30 de novembro e a segunda até 20 de dezembro. O cálculo precisa embutir adicionais como horas extras e comissões habituais, além da incidência do Fundo de Garantia do Tempo de Serviço (FGTS) e dos descontos de previdência e imposto de renda retido na última parcela.",
+   "A contratação de profissionais temporários para suprir o movimento sazonal também exige atenção. Mesmo com período pré-fixado, esses trabalhadores têm direito ao descanso semanal remunerado, depósito de FGTS e recebimento proporcional de férias e gratificação natalina, demandando envio correto das informações ao eSocial.",
+   "Outro ponto de cuidado envolve a concessão de férias, cujo valor com o adicional de um terço deve ser pago até dois dias antes do afastamento. A empresa deve monitorar o período concessivo para não pagar a remuneração em dobro. Por fim, itens como cestas de Natal e bônus não constam na legislação geral, tornando-se obrigatórios apenas se previstos em convenções coletivas de trabalho ou regulamentos internos."
+  ],
+  "muda": [
+   "13º salário: precisa ser quitado até 30 de novembro (parcela 1) e até 20 de dezembro (parcela 2), com reflexos de comissões e horas extras.",
+   "Férias dos funcionários: pagamento deve ser antecipado em até dois dias antes do início do descanso para não gerar pagamento em dobro.",
+   "Equipes temporárias: exigem controle rígido de admissão e rescisão, com recolhimento de encargos e verbas proporcionais.",
+   "Benefícios natalinos: gratificações e cestas só são obrigatórias se houver previsão em norma coletiva da categoria ou na política da empresa."
+  ],
+  "paraQuem": [
+   "Empresas de comércio, serviços e indústria com funcionários sob regime CLT",
+   "Negócios que contratam mão de obra temporária no fim de ano",
+   "Micro e pequenas empresas optantes pelo Simples Nacional com equipe contratada"
+  ],
+  "quando": "Primeira parcela do 13º salário até 30 de novembro; segunda parcela até 20 de dezembro; pagamento de férias até dois dias antes do início do descanso.",
+  "fazer": [
+   "Revisar com o contador a apuração das variáveis da folha de pagamento e o envio dos encargos pelo FGTS Digital.",
+   "Checar os acordos e convenções coletivas da categoria para verificar cláusulas de reajuste salarial ou benefícios de fim de ano.",
+   "Mapear os períodos concessivos de férias da equipe para evitar o pagamento em dobro por atraso."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-24"
+ },
+ "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo": {
+  "falhas": 1
  }
 }
