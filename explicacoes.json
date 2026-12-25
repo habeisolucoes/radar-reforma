@@ -5900,10 +5900,60 @@
   "falhas": 1
  },
  "https://www.camara.leg.br/noticias/1332206-retrospectiva-2026-aprovado-o-fim-da-escala-6x1-com-reducao-de-jornada-e-sem-diminuicao-do-salario": {
-  "falhas": 1
+  "resumo": "A Agência Câmara informou a aprovação da Emenda Constitucional 141, que determina o fim da escala 6x1 e estabelece a jornada semanal em 40 horas sem redução salarial. O novo formato fixa cinco dias de trabalho por dois de descanso remunerado, adotando um período de transição escalonado.",
+  "explicacao": [
+   "De acordo com a Agência Câmara, as novas regras trabalhistas começam a vigorar em etapas. Dois meses após a promulgação, a jornada dos empregados sob o regime da Consolidação das Leis do Trabalho (CLT) passa a ser de 42 horas semanais, já valendo os dois dias de descanso por semana, preferencialmente aos domingos.",
+   "Após 14 meses contados a partir da promulgação, a carga máxima atinge em definitivo o limite de 40 horas semanais. A norma abre espaço para que leis ordinárias tratem de regimes diferenciados e autoriza turnos ininterruptos de revezamento de seis horas, além de um sistema de compensação mensal de folgas para serviços essenciais, como saúde e transporte.",
+   "A publicação também informou a aprovação do Estatuto do Aprendiz na Câmara, com envio para sanção. A proposta torna facultativa a admissão de jovens aprendizes por micro e pequenas empresas, optantes pelo Simples Nacional e negócios que tenham menos de sete funcionários."
+  ],
+  "muda": [
+   "Jornada semanal: passa a 42 horas após dois meses da emenda e chega a 40 horas após 14 meses, sem diminuir os salários dos funcionários.",
+   "Descanso remunerado: trabalhadores sob a CLT passam a ter direito a dois dias de folga por semana, com preferência aos domingos.",
+   "Regime em serviços essenciais: setores como saúde, transporte e segurança poderão compensar os dias de descanso ao longo do mês-calendário.",
+   "Cota de aprendizagem: microempresas, empresas de pequeno porte e locais com menos de sete empregados ficam dispensados da obrigatoriedade de contratar aprendizes."
+  ],
+  "paraQuem": [
+   "Empregadores em geral com funcionários contratados sob a CLT",
+   "Empresas dos setores de comércio, serviços e indústria que operam na escala 6x1",
+   "Microempresas e empresas de pequeno porte",
+   "Prestadores de serviços essenciais, como transporte, saúde e segurança"
+  ],
+  "quando": "Dois dias de repouso e 42 horas semanais valem 2 meses após a promulgação; jornada de 40 horas vigora em 14 meses; Estatuto do Aprendiz aguarda sanção presidencial.",
+  "fazer": [
+   "Mapear as escalas atuais da equipe para planejar a adequação dos turnos às etapas de transição.",
+   "Consultar a contabilidade para avaliar a necessidade de novas contratações ou ajustes na distribuição de horas.",
+   "Verificar o enquadramento do negócio nas regras facultativas do novo Estatuto do Aprendiz."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-25"
  },
  "https://www.camara.leg.br/noticias/1332204-retrospectiva-2026-camara-aprova-lei-de-incentivo-a-fabricas-de-fertilizantes-no-brasil": {
-  "falhas": 1
+  "resumo": "A Câmara dos Deputados concluiu a aprovação de leis que criam incentivos para a produção de fertilizantes nacionais, regras para renegociar dívidas rurais e melhorias no seguro agrícola. As medidas foram convertidas em legislação federal em 2026 e já trazem impactos diretos para o agronegócio e a indústria de insumos.",
+  "explicacao": [
+   "A Agência Câmara informou que a Lei 15.496/26 estabeleceu incentivos ao setor de adubos por meio do Programa de Desenvolvimento da Indústria de Fertilizantes (Profert). O texto autoriza o governo federal a abrir linhas de crédito para erguer novas unidades fabris, recuperar plantas desativadas, investir em tecnologia e estruturar a logística de transporte de matérias-primas.",
+   "Para apoiar a agropecuária atingida por adversidades climáticas, a Lei 15.577/26 liberou a repactuação de débitos rurais acumulados devido a perdas produtivas ocorridas de 2019 a 2025. O parcelamento terá taxas de juros estabelecidas entre 6% e 12% ao ano, exigindo comprovação técnica da queda de faturamento.",
+   "O Congresso também converteu em norma a Lei 15.526/26, que reorganizou o seguro rural no país. O novo arranjo garante taxas mais baixas e atendimento prioritário em operações de financiamento rural para quem contratar essa proteção, contando com um fundo público garantidor cujos repasses de subvenção não poderão sofrer bloqueios orçamentários."
+  ],
+  "muda": [
+   "Fertilizantes comercializados: empresas do setor precisarão incluir compulsoriamente uma fatia de adubos nacionais nas vendas, começando com proporção de 2% em volume e crescendo gradualmente até atingir 10% em 2037.",
+   "Dívidas do agro: agricultores e cooperativas que tiveram perda mínima de 30% da renda bruta (ou 25% nas áreas de atuação da Sudam, Sudene e Sudeco) por secas, geadas ou tempestades podem refinanciar contratos com juros entre 6% e 12% ao ano mediante apresentação de laudo.",
+   "Crédito agrícola com seguro: produtores rurais que contratarem apólices com cobertura do fundo público terão acesso facilitado ao crédito rural e cobrança reduzida de juros."
+  ],
+  "paraQuem": [
+   "Produtores rurais e cooperativas agropecuárias",
+   "Fabricantes, importadores e distribuidores de fertilizantes e adubos",
+   "Pequenos e médios agricultores ligados ao Pronaf e ao Pronamp"
+  ],
+  "quando": "Leis aprovadas e em vigor em 2026; renegociação abrange eventos de 2019 a 2025; meta de mistura de fertilizantes avança até 2037.",
+  "fazer": [
+   "Verificar com o agrônomo ou responsável técnico a emissão de laudo de perdas climáticas para acessar as linhas de renegociação de dívidas rurais.",
+   "Distribuidoras e misturadoras de fertilizantes devem revisar seus contratos de fornecimento para assegurar a reserva inicial de 2% de insumos nacionais.",
+   "Consultar as instituições financeiras sobre as novas condições de juros reduzidos para operações de crédito atreladas ao seguro rural reformulado."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-25"
  },
  "https://www.camara.leg.br/noticias/1332175-retrospectiva-2026-camara-aprovou-exame-obrigatorio-para-novos-medicos-e-direitos-para-pessoas-com-diabetes-tipo-1": {
   "falhas": 1
@@ -5981,7 +6031,31 @@
   "falhas": 1
  },
  "https://www.contabeis.com.br/noticias/80607/recesso-de-fim-de-ano-empresa-pode-convocar-funcionarios/": {
-  "falhas": 1
+  "resumo": "Segundo o Portal Contábeis, as empresas têm permissão para manter equipes trabalhando durante o recesso de fim de ano, desde que esses funcionários não tenham sido formalmente dispensados. Por ser uma liberalidade do empregador e não uma previsão da lei, a pausa exige cuidados específicos na comunicação e na gestão da folha de pagamento.",
+  "explicacao": [
+   "Diferente das férias coletivas, o recesso de fim de ano não está expressamente previsto na Consolidação das Leis do Trabalho (CLT). A pausa é considerada uma dispensa remunerada concedida por decisão do próprio negócio, permitindo que a empresa decida se vai parar totalmente ou se deixará alguns setores em atividade.",
+   "Caso o empregador convoque funcionários para trabalhar, é preciso ter atenção aos avisos já emitidos. Se a dispensa já tiver sido informada, mudar as regras exige consentimento mútuo e não pode trazer prejuízos ao empregado, conforme determina o artigo 468 da CLT. Por outro lado, manter áreas essenciais operando enquanto outros setores pausam é permitido se isso for alinhado com antecedência.",
+   "O portal também destaca que os dias de recesso não podem ser abatidos das férias anuais nem descontados do salário dos funcionários. O período também não pode ser lançado de forma automática como horas negativas no banco de horas, salvo se houver acordo válido dentro das regras legais."
+  ],
+  "muda": [
+   "Convocação de equipes: a empresa pode escalar setores específicos para trabalhar no fim de ano, mas se já tiver comunicado a dispensa, não pode cancelar a folha do trabalhador de forma unilateral.",
+   "Descontos proibidos: os dias de recesso concedidos por iniciativa da empresa não podem ser descontados do salário nem do saldo de férias do empregado.",
+   "Regras para banco de horas: horas não trabalhadas no recesso não vão automaticamente para saldo negativo; a compensação exige acordo formal individual ou coletivo.",
+   "Diferença das férias coletivas: o recesso dispensa o pagamento do adicional de um terço e o aviso prévio de 15 dias ao Ministério do Trabalho e Emprego (MTE) e sindicatos, obrigações exclusivas das férias coletivas."
+  ],
+  "paraQuem": [
+   "Empresas de todos os portes com funcionários contratados pela CLT",
+   "Comércio, serviços e indústrias que organizam escalas ou pausas de fim de ano"
+  ],
+  "quando": "Sem data definida na fonte",
+  "fazer": [
+   "Formalizar e divulgar claramente com antecedência quais setores e trabalhadores permanecerão em atividade e quais entrarão em recesso.",
+   "Evitar descontos em folha ou no saldo de férias pelos dias concedidos por decisão da empresa.",
+   "Consultar convenções coletivas e confirmar com o contador como tratar eventuais compensações de jornada de forma segura."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-25"
  },
  "https://www.metropoles.com/distrito-federal/veja-como-fica-o-funcionamento-do-comercio-e-dos-bancos-durante-o-natal": {
   "resumo": "Segundo o Metrópoles, os estabelecimentos comerciais e supermercados do Distrito Federal terão jornadas especiais durante o feriado de Natal. As determinações constam na Convenção Coletiva de Trabalho firmada pelo sindicato laboral da categoria.",
@@ -6156,7 +6230,7 @@
   "falhas": 1
  },
  "https://www.metropoles.com/brasil/pronunciamento-natal-lula": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-fica-para-marco-de-2027-saiba-o-que-muda-para-sua-empresa/": {
   "resumo": "De acordo com a Agência Sebrae, a cobrança das regras da Reforma Tributária foi transferida para 1º de março de 2027, após acordo homologado pelo Supremo Tribunal Federal (STF). A Receita Federal e o Comitê Gestor do IBS confirmaram que os tributos atuais seguem em vigor normalmente durante janeiro e fevereiro de 2027.",
@@ -6290,5 +6364,11 @@
   "autor": "ia",
   "ia": "Gemini",
   "em": "2026-12-25"
+ },
+ "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027": {
+  "falhas": 1
+ },
+ "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs": {
+  "falhas": 1
  }
 }

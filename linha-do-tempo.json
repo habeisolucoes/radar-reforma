@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T10:05:42.227Z",
+ "atualizado": "2026-12-25T11:06:19.725Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,12 +84,12 @@
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 10
+   "n": 9
   },
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 5
+   "n": 6
   },
   {
    "tema": "Simples Nacional",
@@ -113,29 +113,29 @@
   }
  ],
  "fontes": {
-  "Receita Federal": "erro: fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)",
+  "Receita Federal": "ok: 6 (reforma) / 7 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-  "Agência Câmara": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-  "Agência Câmara (últimas)": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Agência Senado": "ok: 1 (reforma) / 0 (linha do tempo) de 15",
+  "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Agência Câmara (últimas)": "ok: 0 (reforma) / 3 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 18 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 21 (reforma) / 13 (linha do tempo) de 59",
-  "Portal da NFS-e": "erro: fetch failed (ETIMEDOUT)",
+  "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
-  "Ministério da Fazenda": "erro: fetch failed (ETIMEDOUT)",
-  "eSocial": "erro: fetch failed (ETIMEDOUT)",
-  "Ministério do Trabalho": "erro: fetch failed (ETIMEDOUT)",
-  "PGFN": "erro: fetch failed (ETIMEDOUT)",
-  "Ministério da Agricultura": "erro: fetch failed (ETIMEDOUT)",
+  "Ministério da Fazenda": "ok: 6 (reforma) / 4 (linha do tempo) de 30",
+  "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
+  "Ministério do Trabalho": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
+  "PGFN": "ok: 2 (reforma) / 4 (linha do tempo) de 29",
+  "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
   "Agência Sebrae": "ok: 4 (reforma) / 5 (linha do tempo) de 10",
   "Agência Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Banco Central": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "INSS": "erro: fetch failed (ETIMEDOUT)",
-  "Previdência Social": "erro: fetch failed (ETIMEDOUT)",
+  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "CFC": "ok: 3 (reforma) / 3 (linha do tempo) de 10",
-  "ITI (certificado digital)": "erro: fetch failed (ETIMEDOUT)",
-  "Ministério da Justiça": "erro: fetch failed (ETIMEDOUT)",
+  "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
+  "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 6 (reforma) / 9 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
@@ -144,9 +144,9 @@
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 7 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 10 | Agência Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Metrópoles: The operation was aborted due to timeout | Agência Sebrae: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Redação (IA)": "[Gemini] ok: 3 redigidas, 0 descartadas (não são de empresa), 7 com erro, de 10 | Agência Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Receita Federal: The operation was aborted due to timeout | Receita Federal: The operation was aborted due to timeout"
  },
- "total": 226,
+ "total": 228,
  "itens": [
   {
    "id": "20261224-eleicoes-e-fim-da-escala-61-pesaram-para-adiar-reforma",
@@ -455,6 +455,44 @@
    }
   },
   {
+   "id": "20261223-recesso-de-fim-de-ano-empresa-pode-convocar",
+   "titulo": "Recesso de fim de ano: empresa pode convocar funcionários?",
+   "data": "2026-12-23",
+   "hora": "15:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/80607/recesso-de-fim-de-ano-empresa-pode-convocar-funcionarios/",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Segundo o Portal Contábeis, as empresas têm permissão para manter equipes trabalhando durante o recesso de fim de ano, desde que esses funcionários não tenham sido formalmente dispensados. Por ser uma liberalidade do empregador e não uma previsão da lei, a pausa exige cuidados específicos na comunicação e na gestão da folha de pagamento.",
+    "explicacao": [
+     "Diferente das férias coletivas, o recesso de fim de ano não está expressamente previsto na Consolidação das Leis do Trabalho (CLT). A pausa é considerada uma dispensa remunerada concedida por decisão do próprio negócio, permitindo que a empresa decida se vai parar totalmente ou se deixará alguns setores em atividade.",
+     "Caso o empregador convoque funcionários para trabalhar, é preciso ter atenção aos avisos já emitidos. Se a dispensa já tiver sido informada, mudar as regras exige consentimento mútuo e não pode trazer prejuízos ao empregado, conforme determina o artigo 468 da CLT. Por outro lado, manter áreas essenciais operando enquanto outros setores pausam é permitido se isso for alinhado com antecedência.",
+     "O portal também destaca que os dias de recesso não podem ser abatidos das férias anuais nem descontados do salário dos funcionários. O período também não pode ser lançado de forma automática como horas negativas no banco de horas, salvo se houver acordo válido dentro das regras legais."
+    ],
+    "muda": [
+     "Convocação de equipes: a empresa pode escalar setores específicos para trabalhar no fim de ano, mas se já tiver comunicado a dispensa, não pode cancelar a folha do trabalhador de forma unilateral.",
+     "Descontos proibidos: os dias de recesso concedidos por iniciativa da empresa não podem ser descontados do salário nem do saldo de férias do empregado.",
+     "Regras para banco de horas: horas não trabalhadas no recesso não vão automaticamente para saldo negativo; a compensação exige acordo formal individual ou coletivo.",
+     "Diferença das férias coletivas: o recesso dispensa o pagamento do adicional de um terço e o aviso prévio de 15 dias ao Ministério do Trabalho e Emprego (MTE) e sindicatos, obrigações exclusivas das férias coletivas."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes com funcionários contratados pela CLT",
+     "Comércio, serviços e indústrias que organizam escalas ou pausas de fim de ano"
+    ],
+    "quando": "Sem data definida na fonte",
+    "fazer": [
+     "Formalizar e divulgar claramente com antecedência quais setores e trabalhadores permanecerão em atividade e quais entrarão em recesso.",
+     "Evitar descontos em folha ou no saldo de férias pelos dias concedidos por decisão da empresa.",
+     "Consultar convenções coletivas e confirmar com o contador como tratar eventuais compensações de jornada de forma segura."
+    ]
+   }
+  },
+  {
    "id": "20261223-demissao-no-fim-do-ano-veja-os-direitos-do",
    "titulo": "Demissão no fim do ano: veja os direitos do trabalhador",
    "data": "2026-12-23",
@@ -489,6 +527,47 @@
     "fazer": [
      "Checar com o contador ou setor de departamento pessoal os valores já adiantados do 13º salário para evitar duplicidade de pagamento no termo de rescisão.",
      "Organizar o fluxo financeiro para garantir a liquidação de todas as verbas rescisórias dentro do limite legal de dez dias corridos."
+    ]
+   }
+  },
+  {
+   "id": "20261223-retrospectiva-2026-aprovado-o-fim-da-escala-6x1-com-reducao",
+   "titulo": "Retrospectiva 2026: Aprovado o fim da escala 6x1, com redução de jornada e sem diminuição do salário",
+   "data": "2026-12-23",
+   "hora": "10:06",
+   "fonte": "Agência Câmara",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Câmara",
+   "link": "https://www.camara.leg.br/noticias/1332206-retrospectiva-2026-aprovado-o-fim-da-escala-6x1-com-reducao-de-jornada-e-sem-diminuicao-do-salario",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "A Agência Câmara informou a aprovação da Emenda Constitucional 141, que determina o fim da escala 6x1 e estabelece a jornada semanal em 40 horas sem redução salarial. O novo formato fixa cinco dias de trabalho por dois de descanso remunerado, adotando um período de transição escalonado.",
+    "explicacao": [
+     "De acordo com a Agência Câmara, as novas regras trabalhistas começam a vigorar em etapas. Dois meses após a promulgação, a jornada dos empregados sob o regime da Consolidação das Leis do Trabalho (CLT) passa a ser de 42 horas semanais, já valendo os dois dias de descanso por semana, preferencialmente aos domingos.",
+     "Após 14 meses contados a partir da promulgação, a carga máxima atinge em definitivo o limite de 40 horas semanais. A norma abre espaço para que leis ordinárias tratem de regimes diferenciados e autoriza turnos ininterruptos de revezamento de seis horas, além de um sistema de compensação mensal de folgas para serviços essenciais, como saúde e transporte.",
+     "A publicação também informou a aprovação do Estatuto do Aprendiz na Câmara, com envio para sanção. A proposta torna facultativa a admissão de jovens aprendizes por micro e pequenas empresas, optantes pelo Simples Nacional e negócios que tenham menos de sete funcionários."
+    ],
+    "muda": [
+     "Jornada semanal: passa a 42 horas após dois meses da emenda e chega a 40 horas após 14 meses, sem diminuir os salários dos funcionários.",
+     "Descanso remunerado: trabalhadores sob a CLT passam a ter direito a dois dias de folga por semana, com preferência aos domingos.",
+     "Regime em serviços essenciais: setores como saúde, transporte e segurança poderão compensar os dias de descanso ao longo do mês-calendário.",
+     "Cota de aprendizagem: microempresas, empresas de pequeno porte e locais com menos de sete empregados ficam dispensados da obrigatoriedade de contratar aprendizes."
+    ],
+    "paraQuem": [
+     "Empregadores em geral com funcionários contratados sob a CLT",
+     "Empresas dos setores de comércio, serviços e indústria que operam na escala 6x1",
+     "Microempresas e empresas de pequeno porte",
+     "Prestadores de serviços essenciais, como transporte, saúde e segurança"
+    ],
+    "quando": "Dois dias de repouso e 42 horas semanais valem 2 meses após a promulgação; jornada de 40 horas vigora em 14 meses; Estatuto do Aprendiz aguarda sanção presidencial.",
+    "fazer": [
+     "Mapear as escalas atuais da equipe para planejar a adequação dos turnos às etapas de transição.",
+     "Consultar a contabilidade para avaliar a necessidade de novas contratações ou ajustes na distribuição de horas.",
+     "Verificar o enquadramento do negócio nas regras facultativas do novo Estatuto do Aprendiz."
     ]
    }
   },
@@ -533,6 +612,45 @@
    }
   },
   {
+   "id": "20261223-retrospectiva-2026-camara-aprova-lei-de-incentivo-a",
+   "titulo": "Retrospectiva 2026: Câmara aprova lei de incentivo a fábricas de fertilizantes no Brasil",
+   "data": "2026-12-23",
+   "hora": "09:54",
+   "fonte": "Agência Câmara",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Câmara",
+   "link": "https://www.camara.leg.br/noticias/1332204-retrospectiva-2026-camara-aprova-lei-de-incentivo-a-fabricas-de-fertilizantes-no-brasil",
+   "editoria": "Crédito e dívidas",
+   "tags": [
+    "Crédito e dívidas",
+    "Agro"
+   ],
+   "exp": {
+    "resumo": "A Câmara dos Deputados concluiu a aprovação de leis que criam incentivos para a produção de fertilizantes nacionais, regras para renegociar dívidas rurais e melhorias no seguro agrícola. As medidas foram convertidas em legislação federal em 2026 e já trazem impactos diretos para o agronegócio e a indústria de insumos.",
+    "explicacao": [
+     "A Agência Câmara informou que a Lei 15.496/26 estabeleceu incentivos ao setor de adubos por meio do Programa de Desenvolvimento da Indústria de Fertilizantes (Profert). O texto autoriza o governo federal a abrir linhas de crédito para erguer novas unidades fabris, recuperar plantas desativadas, investir em tecnologia e estruturar a logística de transporte de matérias-primas.",
+     "Para apoiar a agropecuária atingida por adversidades climáticas, a Lei 15.577/26 liberou a repactuação de débitos rurais acumulados devido a perdas produtivas ocorridas de 2019 a 2025. O parcelamento terá taxas de juros estabelecidas entre 6% e 12% ao ano, exigindo comprovação técnica da queda de faturamento.",
+     "O Congresso também converteu em norma a Lei 15.526/26, que reorganizou o seguro rural no país. O novo arranjo garante taxas mais baixas e atendimento prioritário em operações de financiamento rural para quem contratar essa proteção, contando com um fundo público garantidor cujos repasses de subvenção não poderão sofrer bloqueios orçamentários."
+    ],
+    "muda": [
+     "Fertilizantes comercializados: empresas do setor precisarão incluir compulsoriamente uma fatia de adubos nacionais nas vendas, começando com proporção de 2% em volume e crescendo gradualmente até atingir 10% em 2037.",
+     "Dívidas do agro: agricultores e cooperativas que tiveram perda mínima de 30% da renda bruta (ou 25% nas áreas de atuação da Sudam, Sudene e Sudeco) por secas, geadas ou tempestades podem refinanciar contratos com juros entre 6% e 12% ao ano mediante apresentação de laudo.",
+     "Crédito agrícola com seguro: produtores rurais que contratarem apólices com cobertura do fundo público terão acesso facilitado ao crédito rural e cobrança reduzida de juros."
+    ],
+    "paraQuem": [
+     "Produtores rurais e cooperativas agropecuárias",
+     "Fabricantes, importadores e distribuidores de fertilizantes e adubos",
+     "Pequenos e médios agricultores ligados ao Pronaf e ao Pronamp"
+    ],
+    "quando": "Leis aprovadas e em vigor em 2026; renegociação abrange eventos de 2019 a 2025; meta de mistura de fertilizantes avança até 2037.",
+    "fazer": [
+     "Verificar com o agrônomo ou responsável técnico a emissão de laudo de perdas climáticas para acessar as linhas de renegociação de dívidas rurais.",
+     "Distribuidoras e misturadoras de fertilizantes devem revisar seus contratos de fornecimento para assegurar a reserva inicial de 2% de insumos nacionais.",
+     "Consultar as instituições financeiras sobre as novas condições de juros reduzidos para operações de crédito atreladas ao seguro rural reformulado."
+    ]
+   }
+  },
+  {
    "id": "20261223-veja-como-fica-o-funcionamento-do-comercio-e-dos-bancos",
    "titulo": "Veja como fica o funcionamento do comércio e dos bancos durante o Natal",
    "data": "2026-12-23",
@@ -564,45 +682,6 @@
     "fazer": [
      "Ajustar as escalas dos empregados para respeitar o horário limite de encerramento no dia 24.",
      "Planejar o fechamento total do estabelecimento durante o feriado de 25 de dezembro."
-    ]
-   }
-  },
-  {
-   "id": "20261223-comite-gestor-do-ibs-e-receita-federal-emitem-comunicado",
-   "titulo": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
-   "data": "2026-12-23",
-   "hora": "",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "credito": "Fonte: Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "exp": {
-    "resumo": "A Receita Federal e o Comitê Gestor do IBS informaram que o início definitivo da incidência e recolhimento da CBS, do IBS e do Imposto Seletivo foi transferido para 1º de março de 2027. Até 28 de fevereiro de 2027, as regras e tributos atuais seguem em vigor normalmente. A prorrogação decorre de acordo judicial homologado no Supremo Tribunal Federal.",
-    "explicacao": [
-     "A cobrança prática dos novos tributos sobre o consumo foi prorrogada por dois meses após acordo judicial entre a União, o comitê gestor e entidades setoriais. O tempo extra servirá para que companhias e administrações tributárias concluam as adaptações tecnológicas e operacionais exigidas pela nova legislação.",
-     "Durante janeiro e fevereiro de 2027, nada muda na rotina de pagamento de PIS, Cofins, IPI e IOF sobre seguros, que continuam com as mesmas escriturações e obrigações atuais. As rotinas ligadas ao ICMS estadual e ao ISS municipal também permanecem sem alterações nesses dois meses.",
-     "O preenchimento de CBS e IBS nas notas fiscais continuará em ambiente de testes até o encerramento de fevereiro de 2027, sem gerar tributo a pagar. A partir de janeiro de 2027, os documentos em teste devem apontar as alíquotas de 10,4% para CBS e 0,1% para IBS, mas os erros não serão penalizados dentro do programa de conformidade."
-    ],
-    "muda": [
-     "Recolhimento financeiro: cobrança de CBS, IBS e Imposto Seletivo passa a valer apenas a partir de 1º de março de 2027.",
-     "Tributos atuais mantidos: PIS/Cofins e IPI continuam sendo apurados e pagos nos moldes vigentes em janeiro e fevereiro de 2027.",
-     "Destaque em notas: emissão com CBS e IBS segue em teste sem gerar cobrança até 28 de fevereiro de 2027, trazendo as alíquotas reais de 10,4% e 0,1% a partir de janeiro.",
-     "Simples Nacional: empresas desse regime que não optarem pelas regras gerais de CBS e IBS ficam dispensadas de incluir esses tributos em seus documentos fiscais até 28 de fevereiro de 2027."
-    ],
-    "paraQuem": [
-     "Micro, pequenas, médias e grandes empresas dos setores de comércio, serviços e indústria",
-     "Optantes pelo Simples Nacional",
-     "Importadores e comerciais exportadoras"
-    ],
-    "quando": "Até 28 de fevereiro de 2027 segue a legislação atual com notas em fase de teste; cobrança definitiva dos novos tributos inicia em 1º de março de 2027.",
-    "fazer": [
-     "Manter as escriturações e apurações habituais de PIS, Cofins e IPI referentes aos meses de janeiro e fevereiro de 2027.",
-     "Utilizar os sistemas piloto e de homologação disponibilizados para testar as conexões de emissão fiscal e apuração antes do prazo definitivo.",
-     "Alinhar com o profissional de contabilidade as rotinas da sua empresa e confirmar o enquadramento no Simples Nacional quanto ao destaque nas notas."
     ]
    }
   },
@@ -8640,6 +8719,30 @@
    ]
   },
   {
+   "titulo": "Receita Federal abre canal para receber manifestações técnicas de conformidade no âmbito do PNCT 2027",
+   "data": "2026-12-24",
+   "hora": "11:40",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS",
+   "data": "2026-12-24",
+   "hora": "07:30",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
    "titulo": "Adiamento da reforma vale mesmo com destaque de Dino, diz governo",
    "data": "2026-12-23",
    "hora": "19:18",
@@ -8649,18 +8752,6 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Recesso de fim de ano: empresa pode convocar funcionários?",
-   "data": "2026-12-23",
-   "hora": "15:00",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/80607/recesso-de-fim-de-ano-empresa-pode-convocar-funcionarios/",
-   "editoria": "Trabalho e eSocial",
-   "tags": [
-    "Trabalho e eSocial"
    ]
   },
   {
@@ -8674,32 +8765,6 @@
    "tags": [
     "Reforma Tributária",
     "MEI e Simples"
-   ]
-  },
-  {
-   "titulo": "Retrospectiva 2026: Aprovado o fim da escala 6x1, com redução de jornada e sem diminuição do salário",
-   "data": "2026-12-23",
-   "hora": "10:06",
-   "fonte": "Agência Câmara",
-   "tipo": "oficial",
-   "link": "https://www.camara.leg.br/noticias/1332206-retrospectiva-2026-aprovado-o-fim-da-escala-6x1-com-reducao-de-jornada-e-sem-diminuicao-do-salario",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Retrospectiva 2026: Câmara aprova lei de incentivo a fábricas de fertilizantes no Brasil",
-   "data": "2026-12-23",
-   "hora": "09:54",
-   "fonte": "Agência Câmara",
-   "tipo": "oficial",
-   "link": "https://www.camara.leg.br/noticias/1332204-retrospectiva-2026-camara-aprova-lei-de-incentivo-a-fabricas-de-fertilizantes-no-brasil",
-   "editoria": "Crédito e dívidas",
-   "tags": [
-    "Crédito e dívidas",
-    "Agro"
    ]
   },
   {
@@ -9857,6 +9922,14 @@
   "20261209-audio-reforma-tributaria-vai-ao-plenario-cbs-de-105-a": "20261209-reforma-tributaria-senado-aprova-cbs-de-105-para"
  },
  "arquivo": {
+  "20261223-comite-gestor-do-ibs-e-receita-federal-emitem-comunicado": {
+   "titulo": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
+   "data": "2026-12-23",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+   "editoria": "Reforma Tributária"
+  },
   "20261030-nota-tecnica-2026007": {
    "titulo": "Nota Técnica 2026.007 v1.11",
    "data": "2026-10-30",
