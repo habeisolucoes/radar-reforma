@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T01:23:22.932Z",
+ "atualizado": "2026-12-25T10:05:42.227Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -102,46 +102,51 @@
    "n": 3
   },
   {
+   "tema": "Nota fiscal",
+   "q": "nota",
+   "n": 3
+  },
+  {
    "tema": "eSocial e FGTS",
    "q": "eSocial",
    "n": 2
   }
  ],
  "fontes": {
-  "Receita Federal": "ok: 4 (reforma) / 5 (linha do tempo) de 45",
+  "Receita Federal": "erro: fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 1 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 0 (reforma) / 3 (linha do tempo) de 20",
+  "Agência Senado": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Agência Câmara": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Agência Câmara (últimas)": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 18 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 21 (reforma) / 13 (linha do tempo) de 59",
-  "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
+  "Portal da NFS-e": "erro: fetch failed (ETIMEDOUT)",
   "Receita no GitHub": "ok: 9 (reforma) / 6 (linha do tempo) de 9",
-  "Ministério da Fazenda": "ok: 6 (reforma) / 4 (linha do tempo) de 30",
-  "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
-  "Ministério do Trabalho": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
-  "PGFN": "ok: 2 (reforma) / 4 (linha do tempo) de 29",
-  "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
+  "Ministério da Fazenda": "erro: fetch failed (ETIMEDOUT)",
+  "eSocial": "erro: fetch failed (ETIMEDOUT)",
+  "Ministério do Trabalho": "erro: fetch failed (ETIMEDOUT)",
+  "PGFN": "erro: fetch failed (ETIMEDOUT)",
+  "Ministério da Agricultura": "erro: fetch failed (ETIMEDOUT)",
   "Agência Sebrae": "ok: 4 (reforma) / 5 (linha do tempo) de 10",
   "Agência Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Banco Central": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
-  "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "INSS": "erro: fetch failed (ETIMEDOUT)",
+  "Previdência Social": "erro: fetch failed (ETIMEDOUT)",
   "CFC": "ok: 3 (reforma) / 3 (linha do tempo) de 10",
-  "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
-  "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "ITI (certificado digital)": "erro: fetch failed (ETIMEDOUT)",
+  "Ministério da Justiça": "erro: fetch failed (ETIMEDOUT)",
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 6 (reforma) / 9 (linha do tempo) de 30",
-  "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Agência Brasil (últimas)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
   "g1 Economia": "ok: 9 (reforma) / 11 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
-  "Metrópoles": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
+  "Poder360": "ok: 1 (reforma) / 0 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
+  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 10 | Metrópoles: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: The operation was aborted due to timeout | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 7 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 10 | Agência Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Metrópoles: The operation was aborted due to timeout | Agência Sebrae: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 219,
+ "total": 226,
  "itens": [
   {
    "id": "20261224-eleicoes-e-fim-da-escala-61-pesaram-para-adiar-reforma",
@@ -179,6 +184,44 @@
     "fazer": [
      "Utilizar o prazo extra para homologar a integração dos sistemas emissores com os padrões da Receita Federal.",
      "Consultar a contabilidade para checar se os produtos comercializados estarão sujeitos ao Imposto Seletivo a partir de março de 2027."
+    ]
+   }
+  },
+  {
+   "id": "20261224-presente-de-natal-para-funcionarios-gera",
+   "titulo": "Presente de Natal para funcionários gera encargos?",
+   "data": "2026-12-24",
+   "hora": "11:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/80752/presente-de-natal-para-funcionarios-gera-encargos/",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Segundo o Portal Contábeis, a entrega de presentes ou valores de fim de ano aos funcionários pode gerar encargos trabalhistas e previdenciários dependendo de como o benefício for concedido. A legislação trabalhista e regras da Receita Federal exigem critérios específicos para que os itens não entrem no cálculo de tributos como INSS e FGTS. A definição do formato deve ser feita antes de fechar a folha de pagamento de dezembro.",
+    "explicacao": [
+     "A entrega de cestas de alimentos típicos da ceia de Natal é considerada auxílio-alimentação e não entra no salário, ficando livre de encargos como a contribuição previdenciária e o Fundo de Garantia do Tempo de Serviço (FGTS), desde que não haja repasse de dinheiro vivo.",
+     "Por outro lado, valores depositados diretamente na conta do colaborador ou cartões-presente de livre utilização trazem riscos de serem tratados como remuneração comum. A Consolidação das Leis do Trabalho (CLT) só permite isenção para prêmios concedidos por liberalidade e vinculados a um desempenho acima do esperado, o que não se aplica a bonificações gerais dadas indistintamente a toda a equipe.",
+     "A Receita Federal reforçou esse entendimento em 2026, exigindo que o negócio comprove com dados objetivos qual era a meta esperada e de que forma o trabalhador a superou. Caso contrário, além das contribuições trabalhistas e previdenciárias, o valor pode sofrer desconto do Imposto de Renda Retido na Fonte (IRRF)."
+    ],
+    "muda": [
+     "Cesta natalina física de alimentos: não gera INSS nem FGTS, desde que respeite as regras de auxílio-alimentação e não seja paga em espécie.",
+     "Dinheiro na conta ou cartão-presente: pode ser considerado remuneração normal, atraindo encargos previdenciários, trabalhistas e desconto de IRRF.",
+     "Bonificação geral distribuída à equipe: não pode ser chamada de prêmio para fugir de impostos se não houver comprovação objetiva de desempenho superior."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes com empregados sob o regime da CLT",
+     "Comércio, serviços e indústrias que distribuem agrados no fim de ano",
+     "Micro e pequenas empresas com folha de pagamento ativa"
+    ],
+    "quando": "Antes do fechamento da folha de pagamento de dezembro",
+    "fazer": [
+     "Consultar convenções e acordos coletivos de trabalho da categoria antes de pagar qualquer valor ou comprar brindes.",
+     "Documentar formalmente a entrega dos itens e arquivar comprovantes de metas batidas se o valor for classificado como prêmio de desempenho.",
+     "Confirmar com a contabilidade qual é a melhor forma de conceder o agrado natalino para evitar custos inesperados na folha."
     ]
    }
   },
@@ -222,6 +265,45 @@
    }
   },
   {
+   "id": "20261224-reforma-tributaria-fica-para-marco-de-2027-saiba-o-que-muda",
+   "titulo": "Reforma Tributária fica para março de 2027; saiba o que muda para sua empresa",
+   "data": "2026-12-24",
+   "hora": "10:10",
+   "fonte": "Agência Sebrae",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Sebrae",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-fica-para-marco-de-2027-saiba-o-que-muda-para-sua-empresa/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "De acordo com a Agência Sebrae, a cobrança das regras da Reforma Tributária foi transferida para 1º de março de 2027, após acordo homologado pelo Supremo Tribunal Federal (STF). A Receita Federal e o Comitê Gestor do IBS confirmaram que os tributos atuais seguem em vigor normalmente durante janeiro e fevereiro de 2027.",
+    "explicacao": [
+     "A prorrogação foi validada pelo ministro Dias Toffoli, do STF, atendendo a um acordo entre o governo federal e entidades representativas do setor produtivo. Com a decisão, tributos como PIS/Pasep, Cofins, IPI, IOF-Seguros, ICMS e ISS continuam sendo recolhidos em suas regras tradicionais e com escrituração regular até o encerramento de fevereiro de 2027.",
+     "Durante esse intervalo adicional de adaptação, o apontamento da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) nos documentos fiscais funcionará apenas como fase de testes. A partir de janeiro de 2027, os emissores devem informar as alíquotas de 10,4% de CBS e 0,1% de IBS sem recolhimento efetivo desses valores, e erros de preenchimento não serão penalizados dentro das diretrizes de conformidade.",
+     "As empresas optantes pelo regime comum do Simples Nacional não são obrigadas a destacar CBS e IBS em suas notas fiscais até o fim de fevereiro de 2027. Além disso, a estreia do Imposto Seletivo também foi deslocada para março, preservando a sistemática do IPI nas notas e declarações do primeiro bimestre."
+    ],
+    "muda": [
+     "Cobrança dos impostos atuais: PIS/Cofins, IPI, ICMS e ISS continuam sendo calculados, pagos e escriturados pelas regras vigentes até o fim de fevereiro de 2027.",
+     "Testes da CBS e IBS: a marcação das alíquotas reais de 10,4% e 0,1% nas notas fiscais passa a valer em janeiro, mas serve apenas para homologação técnica e não gera recolhimento financeiro.",
+     "Simples Nacional dispensado temporariamente: micro e pequenas empresas que permanecem no Simples padrão não precisam destacar CBS e IBS em suas notas fiscais até 28 de fevereiro de 2027.",
+     "Imposto Seletivo adiado: o destaque e a cobrança do novo tributo passam para 1º de março de 2027, mantendo-se a obrigatoriedade exclusiva do IPI até essa data."
+    ],
+    "paraQuem": [
+     "Micro e pequenas empresas optantes pelo Simples Nacional",
+     "Empresas de comércio, indústria e serviços tributadas por Lucro Presumido ou Lucro Real",
+     "Importadores e empresas comerciais exportadoras"
+    ],
+    "quando": "Início da cobrança da Reforma Tributária em 1º de março de 2027. Período de testes e regras atuais prorrogados até 28 de fevereiro de 2027.",
+    "fazer": [
+     "Continuar com a emissão e a escrituração normal dos impostos vigentes em janeiro e fevereiro de 2027.",
+     "Utilizar os sistemas e ambientes de teste da Receita Federal para simular a emissão de documentos fiscais e verificar parametrizações de software.",
+     "Alinhar com a assessoria contábil o cronograma de transição para o uso de créditos de PIS/Cofins a partir de março de 2027."
+    ]
+   }
+  },
+  {
    "id": "20261224-fim-de-ano-exige-atencao-das-empresas-a-direitos",
    "titulo": "Fim de ano exige atenção das empresas a direitos trabalhistas e prazos",
    "data": "2026-12-24",
@@ -257,6 +339,118 @@
      "Revisar com o contador a apuração das variáveis da folha de pagamento e o envio dos encargos pelo FGTS Digital.",
      "Checar os acordos e convenções coletivas da categoria para verificar cláusulas de reajuste salarial ou benefícios de fim de ano.",
      "Mapear os períodos concessivos de férias da equipe para evitar o pagamento em dobro por atraso."
+    ]
+   }
+  },
+  {
+   "id": "20261224-quase-8-em-cada-10-meis-devem-sentir-menos-os-efeitos-da",
+   "titulo": "Quase 8 em cada 10 MEIs devem sentir menos os efeitos da Reforma Tributária",
+   "data": "2026-12-24",
+   "hora": "08:00",
+   "fonte": "Agência Sebrae",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Sebrae",
+   "link": "https://agenciasebrae.com.br/dados/quase-8-em-cada-10-meis-devem-sentir-menos-os-efeitos-da-reforma-tributaria/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "O Sebrae informou que quase 8 em cada 10 microempreendedores individuais (MEIs) devem sentir menos os efeitos da Reforma Tributária. A constatação faz parte da 14ª edição da Pesquisa Pulso dos Pequenos Negócios e considera a fase de implementação do novo modelo que começa em 2027.",
+    "explicacao": [
+     "Segundo levantamento realizado pelo Sebrae entre novembro e dezembro, 76% dos microempreendedores individuais vendem predominantemente para pessoas físicas. Apenas 19% têm empresas como principais compradoras e 2% atendem o setor público.",
+     "A nova sistemática tributária permitirá a transferência de créditos do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS). Companhias médias e grandes podem priorizar parceiros comerciais que gerem esses abatimentos, mas essa exigência não afeta o consumidor final, preservando a competitividade da maior parte dos MEIs.",
+     "Além disso, a legislação garantiu a manutenção do modelo simplificado de pagamento para a categoria. A cobrança continua sendo feita de maneira unificada e em valor fixo mensal, por meio do Documento de Arrecadação do Simples Nacional (DAS)."
+    ],
+    "muda": [
+     "MEIs com foco em consumidor final: preservam a competitividade no varejo e nos serviços diretos, já que pessoas físicas não demandam créditos fiscais.",
+     "MEIs que atendem empresas: podem sofrer maior pressão de clientes corporativos interessados no aproveitamento de créditos de IBS e CBS.",
+     "Forma de tributação do MEI: segue inalterada, mantendo o recolhimento fixo mensal por meio do DAS."
+    ],
+    "paraQuem": [
+     "Microempreendedores individuais (MEIs)",
+     "Micro e pequenas empresas (MPEs)"
+    ],
+    "quando": "Nova fase de implementação da Reforma Tributária prevista para iniciar em 2027",
+    "fazer": [
+     "Identificar qual percentual do seu faturamento depende de vendas diretas para outras empresas.",
+     "Consultar o contador ou os canais de atendimento do Sebrae para avaliar a competitividade do seu negócio durante o período de transição tributária."
+    ]
+   }
+  },
+  {
+   "id": "20261224-remessas-expressas-o-que-precisa-avancar-para-o-brasil",
+   "titulo": "Remessas expressas: o que precisa avançar para o Brasil ganhar mais competitividade em 2027",
+   "data": "2026-12-24",
+   "hora": "07:00",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/infra/remessas-expressas-o-que-precisa-avancar-para-o-brasil-ganhar-mais-competitividade-em-2027/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "De acordo com a CNN Brasil, o setor de transporte internacional expresso de cargas aponta que a chegada de 2027 exigirá adaptações operacionais com o avanço da Reforma Tributária e das regras alfandegárias. A categoria busca evitar aumento de impostos e garantir que o envio rápido de insumos e peças continue ágil para as empresas.",
+    "explicacao": [
+     "A Associação Brasileira das Empresas de Transporte Internacional Expresso de Cargas (Abraec) manifestou preocupação com a entrada da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS). A entidade defende que a nova legislação respeite o Regime de Tributação Simplificada, definindo bases de cálculo e obrigações sem elevar a carga fiscal de encomendas internacionais.",
+     "Outro ponto em debate envolve as novas exigências da Declaração de Importação de Remessa e o desenvolvimento do futuro Programa Remessa Conforme 2.0. As mudanças visam melhorar a fiscalização da Receita Federal, mas exigem integração entre sistemas privados e públicos para evitar retenções de cargas e retrabalho fora das plataformas comuns de comércio eletrônico.",
+     "O setor ressalta que essas entregas rápidas são fundamentais para micro, pequenas e médias empresas que precisam repor com urgência insumos, tecnologias e componentes industriais. A entidade também cobra investimentos na infraestrutura de armazenagem em aeroportos e a classificação do transporte expresso como atividade essencial."
+    ],
+    "muda": [
+     "Regras aduaneiras: a Declaração de Importação de Remessa exigirá dados mais detalhados, demandando maior cuidado no registro de encomendas.",
+     "Tributação simplificada: a integração da CBS e do IBS no comércio exterior deve alterar o cálculo de tributos sobre fretes e mercadorias importadas.",
+     "Fluxo operacional: a evolução para o Remessa Conforme 2.0 busca agilizar liberações, mas falhas de integração entre sistemas ainda podem causar paradas na alfândega."
+    ],
+    "paraQuem": [
+     "Empresas que importam peças, insumos ou equipamentos via frete aéreo expresso",
+     "Micro, pequenas e médias empresas integradas a cadeias produtivas globais",
+     "Empreendimentos de comércio eletrônico com operações internacionais"
+    ],
+    "quando": "Mudanças previstas para entrar em vigor ao longo de 2027.",
+    "fazer": [
+     "Mapear quais mercadorias ou insumos críticos a sua operação compra por transporte expresso internacional.",
+     "Conversar com seu contador para entender como a chegada de CBS e IBS pode impactar o custo dessas remessas.",
+     "Checar com os prestadores de transporte se os cadastros e dados de envio atendem às exigências alfandegárias para evitar retenções."
+    ]
+   }
+  },
+  {
+   "id": "20261224-nota-tecnica-2026007",
+   "titulo": "Nota Técnica 2026.007 v1.12",
+   "data": "2026-12-24",
+   "hora": "",
+   "fonte": "Portal da NF-e (SVRS)",
+   "tipo": "oficial",
+   "credito": "Fonte: Portal da NF-e (SVRS)",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ],
+   "exp": {
+    "resumo": "O Portal da NF-e informou a publicação de uma nova Nota Técnica que altera as regras de emissão de documentos fiscais para vendas presenciais e à distância. As medidas cumprem determinações do Conselho Nacional de Política Fazendária (CONFAZ) para a Nota Fiscal Eletrônica (NF-e) e a Nota Fiscal de Consumidor Eletrônica (NFC-e).",
+    "explicacao": [
+     "De acordo com o comunicado oficial, as mudanças foram estabelecidas para atender aos Ajustes SINIEF números 32/25 e 13/26 do CONFAZ. O objetivo é atualizar os padrões técnicos adotados pelos emissores fiscais em todo o país.",
+     "Entre as novidades, passa a ser permitida a emissão de NF-e com o chamado Documento Auxiliar da Nota Fiscal Eletrônica (DANFE) Simplificado Tipo 2 em transações que antes demandavam NFC-e. A regra vale tanto para atendimentos presenciais quanto para vendas não presenciais, prevendo inclusive o funcionamento em contingência sem internet e posterior envio.",
+     "O texto também traz restrições operacionais: não será mais permitido gerar uma NF-e de saída vinculada a uma NFC-e ou a um Cupom Fiscal Eletrônico (CF-e), salvo em casos de nota complementar. Além disso, o sistema emitirá alertas quando o comprador identificado por CNPJ estiver com pendências cadastrais."
+    ],
+    "muda": [
+     "DANFE Simplificado Tipo 2: passa a ser aceito na NF-e para operações antes atendidas apenas por NFC-e, inclusive com opção de impressão sob as regras vigentes.",
+     "Vínculo entre notas fiscais: fica proibido emitir NF-e de saída referenciando NFC-e ou CF-e (modelo 59), com exceção exclusiva para emissão complementar.",
+     "Aviso de CNPJ irregular: a NFC-e (modelo 65) passará a ser autorizada com alerta quando a empresa compradora apresentar situação irregular no momento da compra.",
+     "Contingência sem internet: fica regulamentada a emissão off-line para a NF-e com DANFE Simplificado Tipo 2, exigindo transmissão posterior para validação."
+    ],
+    "paraQuem": [
+     "Empresas do comércio que realizam vendas presenciais ou entregas",
+     "Empreendimentos que emitem NF-e (modelo 55) ou NFC-e (modelo 65)"
+    ],
+    "quando": "Sem data definida na fonte",
+    "fazer": [
+     "Avisar a equipe ou fornecedor de software emissor para atualizar os sistemas conforme a nova Nota Técnica.",
+     "Conversar com o contador para verificar como essas regras afetam a rotina de emissão e cancelamento de notas do negócio."
     ]
    }
   },
@@ -409,6 +603,42 @@
      "Manter as escriturações e apurações habituais de PIS, Cofins e IPI referentes aos meses de janeiro e fevereiro de 2027.",
      "Utilizar os sistemas piloto e de homologação disponibilizados para testar as conexões de emissão fiscal e apuração antes do prazo definitivo.",
      "Alinhar com o profissional de contabilidade as rotinas da sua empresa e confirmar o enquadramento no Simples Nacional quanto ao destaque nas notas."
+    ]
+   }
+  },
+  {
+   "id": "20261223-nota-tecnica-2025002-v162",
+   "titulo": "Nota Técnica 2025.002 v1.62 - RTC",
+   "data": "2026-12-23",
+   "hora": "",
+   "fonte": "Portal da NF-e (SVRS)",
+   "tipo": "oficial",
+   "credito": "Fonte: Portal da NF-e (SVRS)",
+   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ],
+   "exp": {
+    "resumo": "O Portal da NF-e (SVRS) divulgou a publicação da Nota Técnica 2026.002 v.1.0, que atualiza regras de emissão de notas fiscais para atender decisões do CONFAZ. A norma traz novidades para o uso da NF-e em substituição à nota de consumidor e restringe o faturamento referenciado a cupons.",
+    "explicacao": [
+     "A nova nota técnica adequa os sistemas de emissão aos Ajustes SINIEF nº 32/25 e nº 13/26, definidos pelo Conselho Nacional de Política Fazendária (CONFAZ). As diretrizes tratam do fluxo de documentos fiscais eletrônicos em vendas de mercadorias tanto no balcão quanto à distância.",
+     "Com a atualização, os estabelecimentos poderão utilizar a NF-e (modelo 55) com o DANFE Simplificado Tipo 2 em operações que antes demandavam a NFC-e (modelo 65). O texto também oficializa a operação em contingência off-line para esse formato, exigindo a transmissão posterior para autorização do Fisco.",
+     "Outra mudança relevante barra a prática de emitir NF-e de saída referenciando cupom fiscal eletrônico (CF-e) ou NFC-e emitidos anteriormente, abrindo exceção unicamente para notas complementares. O documento prevê ainda que a NFC-e emitida para cliente com CNPJ em situação cadastral irregular será autorizada com aviso de alerta."
+    ],
+    "muda": [
+     "Uso do DANFE Simplificado Tipo 2: passa a ser permitido emitir NF-e com formato simplificado em transações presenciais e remotas no lugar da NFC-e, inclusive em contingência off-line.",
+     "Proibição de NF-e vinculada a cupom: empresas não poderão mais emitir NF-e de saída que referencie NFC-e ou CF-e anteriores, exceto nos casos de emissão de nota complementar.",
+     "Alerta para CNPJ irregular: a nota fiscal de consumidor destinada a pessoa jurídica com pendência cadastral será autorizada pelo sistema com uma sinalização de alerta."
+    ],
+    "paraQuem": [
+     "Comércios varejistas e atacadistas que emitem NF-e e NFC-e",
+     "Empresas que realizam vendas presenciais ou não presenciais de mercadorias"
+    ],
+    "quando": "Sem data definida na fonte",
+    "fazer": [
+     "Contatar a empresa responsável pelo sistema de gestão e emissão fiscal para programar os ajustes previstos na nota técnica.",
+     "Rever com o contador os procedimentos internos de venda, especialmente em relação à troca de cupom por nota fiscal de saída."
     ]
    }
   },
@@ -1276,6 +1506,44 @@
     "fazer": [
      "Frigoríficos: calculem com o contador quanto dinheiro ficaria parado em créditos.",
      "Produtores e açougues: acompanhem a votação antes de mudar contratos ou preços."
+    ]
+   }
+  },
+  {
+   "id": "20261221-tesouro-direto-taxas-sobem-com-focus-e-reforma-tributaria",
+   "titulo": "Tesouro Direto: taxas sobem com Focus e reforma tributária no radar",
+   "data": "2026-12-21",
+   "hora": "11:28",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "credito": "Fonte: InfoMoney",
+   "link": "https://www.infomoney.com.br/onde-investir/tesouro-direto-taxas-sobem-com-focus-e-reforma-tributaria-no-radar/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Segundo o InfoMoney, as taxas de juros dos títulos do Tesouro Direto registraram alta nesta segunda-feira (21), impulsionadas por novas projeções de inflação e fatores fiscais. O movimento reflete a piora nas expectativas do IPCA para 2027 e o anúncio de um acordo que amplia em dois meses o período de testes da reforma tributária. O adiamento dos testes pode gerar um impacto de até R$ 11,3 bilhões para a União em 2027.",
+    "explicacao": [
+     "O mercado financeiro começou a semana com aumento nas taxas de remuneração de todos os papéis prefixados e corrigidos pelo IPCA (Índice Nacional de Preços ao Consumidor Amplo). A alta ocorreu na esteira da publicação do Boletim Focus, que elevou a expectativa da inflação oficial de 2027 de 5,32% para 5,38%.",
+     "No cenário tributário e das contas públicas, o Ministério da Fazenda, a Advocacia-Geral da União (AGU) e o Comitê Gestor do IBS fecharam um consenso com confederações empresariais. O acordo estabelece a prorrogação por mais dois meses na etapa de testes práticos do novo sistema tributário.",
+     "A mudança de prazo no cronograma da reforma tributária foi comunicada ao Supremo Tribunal Federal. Pelos cálculos apresentados pelo Poder Executivo ao tribunal, esse adiamento da fase de transição poderá representar uma perda de arrecadação de até R$ 11,3 bilhões em 2027."
+    ],
+    "muda": [
+     "Período de testes da reforma: As empresas ganham mais dois meses de prazo na fase de testes das regras do novo imposto (IBS).",
+     "Rendimento de investimentos conservadores: Papéis públicos de renda fixa passam a oferecer retornos nominais e taxas reais mais altas para a reserva financeira do negócio.",
+     "Pressão no custo do crédito: A elevação nas projeções de inflação para 2027 e nos juros dos títulos públicos sinaliza manutenção de custo elevado para financiamentos futuros."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes que acompanham o calendário de transição da reforma tributária",
+     "Empresários que mantêm capital de giro ou reservas aplicados em títulos de renda fixa",
+     "Gestores que planejam tomada de crédito ou empréstimos de médio e longo prazo"
+    ],
+    "quando": "Válido a partir de 21 de dezembro de 2026; prazo de testes da reforma estendido em dois meses e reflexos fiscais projetados para 2027.",
+    "fazer": [
+     "Acompanhar com o contador as orientações práticas sobre o cronograma de testes do IBS.",
+     "Revisar a estratégia de alocação de caixa da empresa para aproveitar taxas mais atrativas em renda fixa.",
+     "Considerar o cenário de inflação e juros mais altos ao elaborar o orçamento financeiro dos próximos anos."
     ]
    }
   },
@@ -8334,6 +8602,19 @@
  ],
  "pendentes": [
   {
+   "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
+   "data": "2026-12-24",
+   "hora": "21:25",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ]
+  },
+  {
    "titulo": "Na TV, Lula admite custo de vida alto e comemora fim da 6x1 e das bets",
    "data": "2026-12-24",
    "hora": "20:38",
@@ -8356,67 +8637,6 @@
    "tags": [
     "MEI e Simples",
     "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Presente de Natal para funcionários gera encargos?",
-   "data": "2026-12-24",
-   "hora": "11:00",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/80752/presente-de-natal-para-funcionarios-gera-encargos/",
-   "editoria": "Trabalho e eSocial",
-   "tags": [
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Reforma Tributária fica para março de 2027; saiba o que muda para sua empresa",
-   "data": "2026-12-24",
-   "hora": "10:10",
-   "fonte": "Agência Sebrae",
-   "tipo": "oficial",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-fica-para-marco-de-2027-saiba-o-que-muda-para-sua-empresa/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Quase 8 em cada 10 MEIs devem sentir menos os efeitos da Reforma Tributária",
-   "data": "2026-12-24",
-   "hora": "08:00",
-   "fonte": "Agência Sebrae",
-   "tipo": "oficial",
-   "link": "https://agenciasebrae.com.br/dados/quase-8-em-cada-10-meis-devem-sentir-menos-os-efeitos-da-reforma-tributaria/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária",
-    "MEI e Simples"
-   ]
-  },
-  {
-   "titulo": "Remessas expressas: o que precisa avançar para o Brasil ganhar mais competitividade em 2027",
-   "data": "2026-12-24",
-   "hora": "07:00",
-   "fonte": "CNN Brasil",
-   "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/infra/remessas-expressas-o-que-precisa-avancar-para-o-brasil-ganhar-mais-competitividade-em-2027/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Nota Técnica 2026.007 v1.12",
-   "data": "2026-12-24",
-   "hora": "",
-   "fonte": "Portal da NF-e (SVRS)",
-   "tipo": "oficial",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
    ]
   },
   {
@@ -8521,18 +8741,6 @@
   },
   {
    "titulo": "Nota Técnica 2026.011 v1.01 - Eventos RTC",
-   "data": "2026-12-23",
-   "hora": "",
-   "fonte": "Portal da NF-e (SVRS)",
-   "tipo": "oficial",
-   "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
-   ]
-  },
-  {
-   "titulo": "Nota Técnica 2025.002 v1.62 - RTC",
    "data": "2026-12-23",
    "hora": "",
    "fonte": "Portal da NF-e (SVRS)",
@@ -8671,18 +8879,6 @@
    "fonte": "CNN Brasil",
    "tipo": "portal",
    "link": "https://www.cnnbrasil.com.br/economia/juros-futuros-21-dezembro-2027/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Tesouro Direto: taxas sobem com Focus e reforma tributária no radar",
-   "data": "2026-12-21",
-   "hora": "11:28",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/onde-investir/tesouro-direto-taxas-sobem-com-focus-e-reforma-tributaria-no-radar/",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
