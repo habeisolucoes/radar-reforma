@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T23:49:44.999Z",
+ "atualizado": "2026-12-25T01:23:22.932Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,26 +84,21 @@
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 12
+   "n": 10
   },
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 7
+   "n": 5
   },
   {
    "tema": "Simples Nacional",
    "q": "Simples",
-   "n": 4
+   "n": 3
   },
   {
    "tema": "MEI",
    "q": "MEI",
-   "n": 3
-  },
-  {
-   "tema": "Produtor rural",
-   "q": "produtor",
    "n": 3
   },
   {
@@ -144,7 +139,7 @@
   "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Metrópoles: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 10 | Metrópoles: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: The operation was aborted due to timeout | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 219,
  "itens": [
@@ -8339,7 +8334,7 @@
  ],
  "pendentes": [
   {
-   "titulo": "Na TV, Lula faz balanço do ano e destaca fim da 6x1 e proibição das bets",
+   "titulo": "Na TV, Lula admite custo de vida alto e comemora fim da 6x1 e das bets",
    "data": "2026-12-24",
    "hora": "20:38",
    "fonte": "Metrópoles",
