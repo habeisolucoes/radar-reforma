@@ -5897,7 +5897,29 @@
   "falhas": 1
  },
  "https://www.poder360.com.br/poder-economia/governo-usa-brecha-na-lei-para-postergar-perda-de-r-113-bi/": {
-  "falhas": 1
+  "resumo": "De acordo com o portal Poder360, uma decisão do Supremo Tribunal Federal adiou a cobrança dos novos tributos da reforma tributária para 1º de março de 2027. Com o acordo homologado, os impostos atuais continuam valendo durante janeiro e fevereiro de 2027.",
+  "explicacao": [
+   "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou um acordo entre o governo federal e confederações empresariais para adiar o início da Contribuição sobre Bens e Serviços (CBS), do Imposto sobre Bens e Serviços (IBS) e do Imposto Seletivo (IS). A data inicial de cobrança, prevista para 1º de janeiro de 2027, passou para 1º de março de 2027 de forma classificada como excepcional e improrrogável.",
+   "Na prática, a decisão judicial prorroga por mais dois meses o sistema tributário atual. Dessa forma, tributos como PIS (Programa de Integração Social), Cofins (Contribuição para o Financiamento da Seguridade Social), IPI, ICMS e ISS continuam sendo cobrados normalmente nos primeiros meses do ano.",
+   "A medida gerou divergência entre tributaristas sobre a necessidade de aval do Congresso Nacional para manter tributos cuja extinção estava prevista, além de impactar as contas públicas. O julgamento da liminar no plenário virtual foi interrompido e o tema ainda será avaliado pelo plenário físico do STF, mas a decisão de Toffoli já está em vigor."
+  ],
+  "muda": [
+   "PIS e Cofins: permanecem em cobrança regular durante janeiro e fevereiro de 2027, em vez de serem extintos no primeiro dia do ano.",
+   "CBS, IBS e Imposto Seletivo: o começo da exigência dessas novas cobranças foi adiado para 1º de março de 2027.",
+   "ICMS, ISS, IPI e IOF-Seguros: seguem sob as regras vigentes em 31 de dezembro de 2026 durante o período de prorrogação."
+  ],
+  "paraQuem": [
+   "Empresas de comércio, indústria e serviços que recolhem tributos federais, estaduais e municipais",
+   "Empreendedores que estavam adaptando seus sistemas para a troca tributária em janeiro de 2027"
+  ],
+  "quando": "Decisão homologada em 21 de dezembro de 2026; prorroga regras atuais em janeiro e fevereiro de 2027, fixando o início dos novos tributos em 1º de março de 2027.",
+  "fazer": [
+   "Manter o cálculo e pagamento normal de PIS, Cofins e tributos atuais nos meses de janeiro e fevereiro de 2027.",
+   "Confirmar com o contador da empresa os ajustes no cronograma de emissão de notas e transição para a CBS e o IBS."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-25"
  },
  "https://www.camara.leg.br/noticias/1332206-retrospectiva-2026-aprovado-o-fim-da-escala-6x1-com-reducao-de-jornada-e-sem-diminuicao-do-salario": {
   "resumo": "A Agência Câmara informou a aprovação da Emenda Constitucional 141, que determina o fim da escala 6x1 e estabelece a jornada semanal em 40 horas sem redução salarial. O novo formato fixa cinco dias de trabalho por dois de descanso remunerado, adotando um período de transição escalonado.",
@@ -5956,7 +5978,7 @@
   "em": "2026-12-25"
  },
  "https://www.camara.leg.br/noticias/1332175-retrospectiva-2026-camara-aprovou-exame-obrigatorio-para-novos-medicos-e-direitos-para-pessoas-com-diabetes-tipo-1": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/": {
   "falhas": 2
@@ -6028,7 +6050,32 @@
   "em": "2026-12-25"
  },
  "https://www.poder360.com.br/poder-economia/adiamento-da-reforma-vale-mesmo-com-destaque-de-dino-diz-governo/": {
-  "falhas": 1
+  "resumo": "Segundo o Poder360, o governo federal confirmou que o início da cobrança da CBS, do IBS e do Imposto Seletivo foi adiado para 1º de março de 2027. A decisão individual do Supremo Tribunal Federal segue válida para a Fazenda Nacional, mantendo as regras tributárias atuais em vigor até o final de fevereiro de 2027.",
+  "explicacao": [
+   "A Procuradoria-Geral da Fazenda Nacional (PGFN) e a Receita Federal esclareceram que a transição para a reforma tributária continuará em fase de adaptação durante janeiro e fevereiro de 2027. O pedido de destaque feito no Supremo Tribunal Federal (STF) não suspendeu a prorrogação homologada anteriormente.",
+   "Com isso, tributos como PIS/Pasep, Cofins, IPI, ICMS e ISS continuam sendo recolhidos normalmente até 28 de fevereiro de 2027, mantendo-se todas as obrigações acessórias já conhecidas pelos empresários.",
+   "Durante os dois primeiros meses do ano, a emissão de notas fiscais com destaque da CBS (Contribuição sobre Bens e Serviços) e do IBS (Imposto sobre Bens e Serviços) ocorrerá apenas para testes, sem cobrança financeira desses novos tributos e sem aplicação de penalidades para as empresas inscritas no programa de conformidade."
+  ],
+  "muda": [
+   "Cobrança adiada: a incidência real da CBS, do IBS e do Imposto Seletivo só começa em 1º de março de 2027, continuando a valer as regras e guias tributárias atuais até fevereiro.",
+   "Simples Nacional: os negócios optantes pelo regime simplificado que não aderiram ao modelo regular não precisam alterar seus procedimentos de emissão até o final de fevereiro de 2027.",
+   "Aproveitamento de créditos: os valores de créditos de PIS e Cofins gerados em janeiro e fevereiro de 2027 poderão ser utilizados para abater a apuração da CBS a partir de março.",
+   "Testes sem multas: a indicação de alíquotas da CBS (10,4%) e do IBS (0,1%) nas notas fiscais servirá apenas para testes práticos e não gerará pagamento nem penalidades durante a fase de adaptação."
+  ],
+  "paraQuem": [
+   "Empresas do Simples Nacional",
+   "Micro e pequenas empresas",
+   "Empresas de comércio, indústria e serviços em geral"
+  ],
+  "quando": "Regime tributário atual mantido até 28 de fevereiro de 2027; cobrança dos novos impostos inicia em 1º de março de 2027.",
+  "fazer": [
+   "Manter o recolhimento habitual dos tributos atuais (PIS, Cofins, ICMS, ISS e IPI) nos meses de janeiro e fevereiro de 2027.",
+   "Utilizar o período até o fim de fevereiro para realizar os testes de emissão de notas fiscais com as alíquotas simuladas.",
+   "Alinhar com a contabilidade como será feita a compensação dos créditos de PIS e Cofins apurados no início do ano para uso a partir de março."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-25"
  },
  "https://www.contabeis.com.br/noticias/80607/recesso-de-fim-de-ano-empresa-pode-convocar-funcionarios/": {
   "resumo": "Segundo o Portal Contábeis, as empresas têm permissão para manter equipes trabalhando durante o recesso de fim de ano, desde que esses funcionários não tenham sido formalmente dispensados. Por ser uma liberalidade do empregador e não uma previsão da lei, a pausa exige cuidados específicos na comunicação e na gestão da folha de pagamento.",
@@ -6227,7 +6274,7 @@
   "falhas": 1
  },
  "https://agenciasebrae.com.br/economia-e-politica/contribuicao-previdenciaria-do-mei-sera-de-r-8715-em-2027/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.metropoles.com/brasil/pronunciamento-natal-lula": {
   "falhas": 2
@@ -6366,9 +6413,89 @@
   "em": "2026-12-25"
  },
  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027": {
-  "falhas": 1
+  "resumo": "A Receita Federal informou que disponibilizou um canal digital para receber manifestações técnicas sobre a legislação da CBS, a Contribuição sobre Bens e Serviços. A medida faz parte do Programa Nacional de Conformidade Tributária, o PNCT 2027, voltado à transição da Reforma Tributária. O formulário específico já pode ser acessado no portal do órgão.",
+  "explicacao": [
+   "A iniciativa permite o envio de questionamentos técnicos sobre a interpretação e a aplicação prática das regras da CBS. O objetivo da administração tributária é esclarecer dúvidas centrais antes da plena vigência dos novos tributos, buscando diminuir litígios e padronizar o entendimento fiscal.",
+   "O envio das manifestações não é aberto diretamente a contribuintes individuais. O canal foi estruturado para receber apontamentos do Conselho Federal de Contabilidade (CFC) e de entidades representativas de classes econômicas que indicam membros para os órgãos de julgamento administrativo da CBS e do Imposto sobre Bens e Serviços (IBS).",
+   "Os questionamentos devem ser protocolados por processo digital, direcionados à Receita Federal ou ao Comitê Gestor do IBS (CGIBS). O conteúdo reunido servirá de base para a publicação de normas complementares, procedimentos interpretativos e orientações oficiais voltadas ao mercado."
+  ],
+  "muda": [
+   "Dúvidas operacionais sobre a CBS serão canalizadas por meio de associações de classe e conselhos contábeis, que levarão os pontos de atrito ao Fisco.",
+   "Empresas ganham um caminho indireto para influenciar a edição de futuras normas e manuais interpretativos da Reforma Tributária.",
+   "A padronização das regras visa dar maior segurança jurídica e reduzir autuações fiscais durante a fase de transição dos tributos."
+  ],
+  "paraQuem": [
+   "Empresas de todos os setores que se preparam para a transição para a CBS e IBS",
+   "Entidades representativas de setores econômicos",
+   "Profissionais e escritórios de contabilidade"
+  ],
+  "quando": "Publicado em 24 de dezembro de 2026, com formulário já disponível.",
+  "fazer": [
+   "Levar dúvidas complexas sobre a aplicação da CBS à associação do seu setor ou ao Conselho de Contabilidade para que sejam incluídas nas manifestações técnicas.",
+   "Acompanhar com o contador a publicação de futuras orientações e normas da Receita Federal derivadas desse canal de conformidade."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-25"
  },
  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs": {
+  "resumo": "A Receita Federal e o Comitê Gestor do IBS anunciaram o adiamento do início da cobrança da CBS, do IBS e do Imposto Seletivo para 1º de março de 2027. A decisão decorre de acordo judicial homologado no Supremo Tribunal Federal com entidades representativas dos setores econômicos. Até o fim de fevereiro de 2027, continuam valendo integralmente as regras atuais de PIS/Cofins, IPI e IOF-Seguros.",
+  "explicacao": [
+   "A Receita Federal informou que a cobrança efetiva dos novos tributos da Reforma Tributária foi adiada por dois meses. O acordo judicial prevê que esse prazo adicional seja utilizado pelas empresas e pelas administrações tributárias para finalizar os preparativos técnicos antes da entrada definitiva do novo sistema em março de 2027.",
+   "Apesar do adiamento financeiro, o cronograma de emissão de notas fiscais segue ativo. A partir de 1º de janeiro de 2027, as empresas obrigadas devem preencher os documentos fiscais informando as alíquotas reais de 10,4% para a CBS (Contribuição sobre Bens e Serviços) e de 0,1% para o IBS (Imposto sobre Bens e Serviços), porém esses registros continuam valendo apenas como teste, sem recolhimento de valores.",
+   "O Programa de Conformidade também foi estendido até 28 de fevereiro de 2027, garantindo que não haverá punição para erros de preenchimento nesse intervalo de transição. Além disso, as empresas do Simples Nacional que não optarem pelo regime regular dos novos tributos estão dispensadas de fazer esse destaque até o final de fevereiro."
+  ],
+  "muda": [
+   "Cobrança adiada: o pagamento de CBS, IBS e Imposto Seletivo passa a valer apenas a partir de 1º de março de 2027.",
+   "Tributos antigos prorrogados: PIS/Cofins, IPI e IOF-Seguros continuam sendo apurados, declarados e pagos normalmente até 28 de fevereiro de 2027.",
+   "Destaque em teste: notas fiscais emitidas a partir de 1º de janeiro de 2027 devem constar as alíquotas de 10,4% de CBS e 0,1% de IBS apenas para fins de teste, sem cobrança financeira.",
+   "Simples Nacional: optantes pelo regime simplificado tradicional não precisam destacar CBS e IBS nas notas fiscais até 28 de fevereiro de 2027."
+  ],
+  "paraQuem": [
+   "Empresas tributadas pelo Lucro Real ou Lucro Presumido",
+   "Micro e pequenas empresas optantes pelo Simples Nacional",
+   "Indústrias, comércios e prestadores de serviços emissores de documentos fiscais",
+   "Empresas importadoras e comerciais exportadoras"
+  ],
+  "quando": "Início da cobrança oficial em 1º de março de 2027; testes com alíquotas reais a partir de 1º de janeiro de 2027; regras atuais vigentes até 28 de fevereiro de 2027.",
+  "fazer": [
+   "Ajuste os sistemas emissores de notas fiscais para incluir as alíquotas informativas da CBS e do IBS a partir de janeiro, mantendo as apurações de PIS/Cofins e IPI.",
+   "Utilize os ambientes de testes disponibilizados pela Receita Federal para homologar integrações e procedimentos antes da cobrança definitiva.",
+   "Consulte seu contador para alinhar a rotina de emissão e acompanhar as escriturações fiscais relativas a janeiro e fevereiro."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-25"
+ },
+ "https://www.poder360.com.br/poder-agro/planos-safra-somam-r-18-trilhao-no-3o-mandato-de-lula/": {
   "falhas": 1
+ },
+ "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets": {
+  "resumo": "A Agência Brasil informou que o presidente Luiz Inácio Lula da Silva destacou, em pronunciamento oficial, a aprovação da escala de trabalho de cinco dias por dois de descanso e o veto às apostas digitais no país. O anúncio também apontou a previsão de desoneração fiscal para itens essenciais de alimentação no ano seguinte.",
+  "explicacao": [
+   "Durante discurso transmitido em rede nacional, o governo apontou o encerramento da jornada de trabalho de seis por um como uma das principais mudanças laborais consolidadas. A alteração estabelece o formato de cinco dias de atividade para dois dias de folga.",
+   "Além do tema trabalhista, a fala oficial citou a proibição das operações de plataformas de apostas eletrônicas no Brasil e relembrou a continuidade dos reajustes do salário mínimo com correção acima da inflação.",
+   "Para o período seguinte, o governo indicou novas medidas com impacto na economia, incluindo o fim da cobrança de impostos sobre os alimentos da cesta básica e a criação de tarifa zero no transporte coletivo aos finais de semana."
+  ],
+  "muda": [
+   "Escala de trabalho: fim do modelo 6x1 com a consolidação da jornada 5x2, exigindo revisão na escala de descanso dos trabalhadores.",
+   "Apostas on-line: bloqueio completo e proibição do funcionamento das empresas de apostas eletrônicas no país.",
+   "Cesta básica: previsão de eliminação de impostos sobre os alimentos que integram o grupo básico a partir do próximo ano.",
+   "Salário mínimo: continuidade da política de reajuste com ganho real acima da inflação oficial."
+  ],
+  "paraQuem": [
+   "Comércio e serviços que utilizavam escalas de trabalho em regime de seis por um",
+   "Supermercados, distribuidores e produtores de itens da cesta básica",
+   "Empresas e prestadores de serviços ligados ao setor de apostas on-line",
+   "Empregadores em geral que possuem colaboradores remunerados pelo piso nacional"
+  ],
+  "quando": "Pronunciamento realizado em 24/12/2026; medidas tributárias da cesta básica foram anunciadas para o ano seguinte.",
+  "fazer": [
+   "Rever o planejamento de escalas e turnos das equipes para se adequar ao regime de cinco dias de trabalho por dois de descanso.",
+   "Consultar a equipe contábil sobre o impacto dos novos índices do salário mínimo na folha de pagamento e monitorar a regulamentação da alíquota zero para alimentos."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-25"
  }
 }

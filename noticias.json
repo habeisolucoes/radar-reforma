@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T11:06:19.743Z",
+ "atualizado": "2026-12-25T12:01:34.056Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -39,14 +39,27 @@
   "Contábeis": "ok: 6 (reforma) / 9 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
   "g1 Economia": "ok: 9 (reforma) / 11 (linha do tempo) de 100",
-  "Poder360": "ok: 1 (reforma) / 0 (linha do tempo) de 10",
+  "Poder360": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 3 redigidas, 0 descartadas (não são de empresa), 7 com erro, de 10 | Agência Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Receita Federal: The operation was aborted due to timeout | Receita Federal: The operation was aborted due to timeout"
+  "Redação (IA)": "[Gemini] ok: 5 redigidas, 0 descartadas (não são de empresa), 5 com erro, de 10 | Poder360: The operation was aborted due to timeout | Agência Sebrae: The operation was aborted due to timeout | Agência Câmara: The operation was aborted due to timeout"
  },
- "total": 86,
+ "total": 88,
  "itens": [
+  {
+   "titulo": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS",
+   "data": "2026-12-24",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "credito": "Fonte: Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "A Receita Federal e o Comitê Gestor do IBS anunciaram o adiamento do início da cobrança da CBS, do IBS e do Imposto Seletivo para 1º de março de 2027. A decisão decorre de acordo judicial homologado no Supremo Tribunal Federal com entidades representativas dos setores econômicos. Até o fim de fevereiro de 2027, continuam valendo integralmente as regras atuais de PIS/Cofins, IPI e IOF-Seguros.",
+   "destaque": false
+  },
   {
    "titulo": "Eleições e fim da escala 6×1 pesaram para adiar reforma tributária, avalia Appy",
    "data": "2026-12-24",
@@ -71,6 +84,19 @@
     "MEI"
    ],
    "resumo": "O Sebrae informou que quase 8 em cada 10 microempreendedores individuais (MEIs) devem sentir menos os efeitos da Reforma Tributária. A constatação faz parte da 14ª edição da Pesquisa Pulso dos Pequenos Negócios e considera a fase de implementação do novo modelo que começa em 2027.",
+   "destaque": false
+  },
+  {
+   "titulo": "Receita Federal abre canal para receber manifestações técnicas de conformidade no âmbito do PNCT 2027",
+   "data": "2026-12-24",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "credito": "Fonte: Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "A Receita Federal informou que disponibilizou um canal digital para receber manifestações técnicas sobre a legislação da CBS, a Contribuição sobre Bens e Serviços. A medida faz parte do Programa Nacional de Conformidade Tributária, o PNCT 2027, voltado à transição da Reforma Tributária. O formulário específico já pode ser acessado no portal do órgão.",
    "destaque": false
   },
   {
