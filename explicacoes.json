@@ -6508,12 +6508,39 @@
   "falhas": 1
  },
  "https://www.cnnbrasil.com.br/economia/money/negocios/iptu-2027-como-consultar-valor-emitir-a-guia-e-pagar-com-desconto/": {
-  "falhas": 1
+  "descartar": true,
+  "por": "ia",
+  "em": "2026-12-25"
  },
  "https://www.metropoles.com/sao-paulo/com-escala-5x2-onibus-de-sp-vao-circular-sem-cobradores-nos-fins-de-semana": {
   "falhas": 1
  },
  "https://www.contabeis.com.br/noticias/81455/banco-de-horas-no-fim-do-ano-permite-folgar-no-natal-e-ano-novo/": {
   "falhas": 1
+ },
+ "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027": {
+  "resumo": "A Agência Brasil informou que cerca de 4 milhões de microempreendedores individuais terão dívidas previdenciárias perdoadas a partir de 1º de janeiro de 2027. A Procuradoria-Geral da Fazenda Nacional confirmou que o cancelamento de débitos do INSS vencidos até 13 de outubro de 2026 será automático e sem custo. Para garantir o benefício, os empreendedores com CNPJ ativo precisarão manter os pagamentos em dia no primeiro semestre de 2027.",
+  "explicacao": [
+   "A medida abrange os débitos federais com o Instituto Nacional do Seguro Social (INSS), alcançando valores já inscritos na Dívida Ativa da União e também pendências ainda em cobrança pela Receita Federal. O perdão inclui o valor principal, multas e juros acumulados.",
+   "Para manter a anistia, o profissional que continuar com o cadastro ativo deve pagar rigorosamente em dia as guias mensais do Documento de Arrecadação do Simples Nacional (DAS-MEI) entre janeiro e junho de 2027. O atraso em qualquer parcela desse período cancela o benefício e reativa a cobrança do passivo anterior.",
+   "Quem possui débitos em discussão judicial precisará abrir mão da ação para ter direito à anulação, sem necessidade de arcar com honorários advocatícios. O órgão oficial também alertou contra fraudes, reforçando que o procedimento não exige pagamento de taxas nem contratação de intermediários."
+  ],
+  "muda": [
+   "Cancelamento automático de débitos previdenciários e encargos vencidos até 13 de outubro de 2026.",
+   "Obrigação de quitar pontualmente o DAS-MEI de janeiro a junho de 2027 para não perder o perdão concedido.",
+   "Necessidade de desistência formal de processos judiciais em andamento para liberar a anistia do débito contestado."
+  ],
+  "paraQuem": [
+   "Microempreendedores Individuais (MEIs) com pendências previdenciárias federais acumuladas"
+  ],
+  "quando": "Início do cancelamento em 1º de janeiro de 2027; consulta liberada no portal a partir de 10 de janeiro de 2027; exigência de pontualidade no DAS-MEI de janeiro a junho de 2027.",
+  "fazer": [
+   "Acessar o portal Regularize ou o portal da Receita Federal a partir de 10 de janeiro de 2027 para checar se o saldo devedor foi zerado.",
+   "Programar o pagamento rigoroso em dia de todas as guias do DAS-MEI de janeiro a junho de 2027 para não perder o abatimento.",
+   "Desconsiderar cobranças de intermediários, links suspeitos ou pedidos de pagamento de taxas para liberar o benefício."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-25"
  }
 }
