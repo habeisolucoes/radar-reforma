@@ -5528,9 +5528,6 @@
  "https://www.metropoles.com/brasil/cotacao-dolar-hoje-22-12": {
   "falhas": 2
  },
- "https://www.poder360.com.br/poder-brasil/receita-federal-abre-consulta-a-lote-da-malha-fina-do-imposto-de-renda/": {
-  "falhas": 2
- },
  "https://g1.globo.com/economia/noticia/2026/12/22/dolar-ibovespa.ghtml": {
   "falhas": 2
  },
@@ -5893,9 +5890,6 @@
  "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml": {
   "falhas": 1
  },
- "https://www.metropoles.com/brasil/congresso-encerra-ano-marcado-por-embates-sobre-6x1-ia-e-ajustes-fiscais": {
-  "falhas": 1
- },
  "https://www.poder360.com.br/poder-economia/governo-usa-brecha-na-lei-para-postergar-perda-de-r-113-bi/": {
   "resumo": "De acordo com o portal Poder360, uma decisão do Supremo Tribunal Federal adiou a cobrança dos novos tributos da reforma tributária para 1º de março de 2027. Com o acordo homologado, os impostos atuais continuam valendo durante janeiro e fevereiro de 2027.",
   "explicacao": [
@@ -5977,12 +5971,6 @@
   "ia": "Gemini",
   "em": "2026-12-25"
  },
- "https://www.camara.leg.br/noticias/1332175-retrospectiva-2026-camara-aprovou-exame-obrigatorio-para-novos-medicos-e-direitos-para-pessoas-com-diabetes-tipo-1": {
-  "falhas": 2
- },
- "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/": {
-  "falhas": 2
- },
  "https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml": {
   "falhas": 1
  },
@@ -6017,9 +6005,6 @@
   "autor": "ia",
   "ia": "Gemini",
   "em": "2026-12-24"
- },
- "20261223-nota-tecnica-2026011-v101-eventos": {
-  "falhas": 1
  },
  "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-pressao-sobre-acoes-de-tecnologia-e-temor-sobre-ia/": {
   "falhas": 1
@@ -6270,15 +6255,6 @@
   "ia": "Gemini",
   "em": "2026-12-24"
  },
- "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo": {
-  "falhas": 1
- },
- "https://agenciasebrae.com.br/economia-e-politica/contribuicao-previdenciaria-do-mei-sera-de-r-8715-em-2027/": {
-  "falhas": 2
- },
- "https://www.metropoles.com/brasil/pronunciamento-natal-lula": {
-  "falhas": 2
- },
  "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-fica-para-marco-de-2027-saiba-o-que-muda-para-sua-empresa/": {
   "resumo": "De acordo com a Agência Sebrae, a cobrança das regras da Reforma Tributária foi transferida para 1º de março de 2027, após acordo homologado pelo Supremo Tribunal Federal (STF). A Receita Federal e o Comitê Gestor do IBS confirmaram que os tributos atuais seguem em vigor normalmente durante janeiro e fevereiro de 2027.",
   "explicacao": [
@@ -6467,9 +6443,6 @@
   "ia": "Gemini",
   "em": "2026-12-25"
  },
- "https://www.poder360.com.br/poder-agro/planos-safra-somam-r-18-trilhao-no-3o-mandato-de-lula/": {
-  "falhas": 1
- },
  "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets": {
   "resumo": "A Agência Brasil informou que o presidente Luiz Inácio Lula da Silva destacou, em pronunciamento oficial, a aprovação da escala de trabalho de cinco dias por dois de descanso e o veto às apostas digitais no país. O anúncio também apontou a previsão de desoneração fiscal para itens essenciais de alimentação no ano seguinte.",
   "explicacao": [
@@ -6498,25 +6471,10 @@
   "ia": "Gemini",
   "em": "2026-12-25"
  },
- "https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/": {
-  "falhas": 1
- },
- "https://www.metropoles.com/distrito-federal/ganhou-algo-no-natal-e-nao-gostou-saiba-o-que-a-lei-diz-sobre-trocas": {
-  "falhas": 1
- },
- "https://www.contabeis.com.br/noticias/81310/empresa-pode-contratar-trabalhador-temporario-diretamente/": {
-  "falhas": 1
- },
  "https://www.cnnbrasil.com.br/economia/money/negocios/iptu-2027-como-consultar-valor-emitir-a-guia-e-pagar-com-desconto/": {
   "descartar": true,
   "por": "ia",
   "em": "2026-12-25"
- },
- "https://www.metropoles.com/sao-paulo/com-escala-5x2-onibus-de-sp-vao-circular-sem-cobradores-nos-fins-de-semana": {
-  "falhas": 1
- },
- "https://www.contabeis.com.br/noticias/81455/banco-de-horas-no-fim-do-ano-permite-folgar-no-natal-e-ano-novo/": {
-  "falhas": 1
  },
  "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027": {
   "resumo": "A Agência Brasil informou que cerca de 4 milhões de microempreendedores individuais terão dívidas previdenciárias perdoadas a partir de 1º de janeiro de 2027. A Procuradoria-Geral da Fazenda Nacional confirmou que o cancelamento de débitos do INSS vencidos até 13 de outubro de 2026 será automático e sem custo. Para garantir o benefício, os empreendedores com CNPJ ativo precisarão manter os pagamentos em dia no primeiro semestre de 2027.",
@@ -6542,5 +6500,358 @@
   "autor": "ia",
   "ia": "Gemini",
   "em": "2026-12-25"
+ },
+ "https://www.contabeis.com.br/noticias/81149/empresa-pode-escolher-quando-o-funcionario-tira-ferias/": {
+  "resumo": "Sim: em regra, é a empresa que define a época das férias, inclusive no Natal e no Ano-Novo. Mas precisa avisar por escrito com 30 dias de antecedência e pagar até dois dias antes do descanso.",
+  "explicacao": [
+   "O Portal Contábeis explicou o que diz a CLT (a lei que rege o emprego com carteira assinada). A data das férias é decidida pelo patrão, conforme a necessidade do negócio. Não é preciso o funcionário concordar.",
+   "Há exceções. Quem tem menos de 18 anos e estuda pode tirar férias junto com as da escola. Pessoas da mesma família que trabalham na mesma empresa podem pedir férias no mesmo período, se isso não atrapalhar o serviço."
+  ],
+  "muda": [
+   "Não, a regra não é nova. Ela vale para quem tem funcionário com carteira assinada.",
+   "Dividir as férias em até três partes só com o acordo do funcionário. Uma parte precisa ter 14 dias ou mais, e as outras, pelo menos 5 dias cada.",
+   "As férias não podem começar nos dois dias antes de feriado ou da folga semanal.",
+   "Férias coletivas podem ter até dois períodos no ano, com pelo menos 10 dias cada. É preciso avisar o Ministério do Trabalho e o sindicato 15 dias antes."
+  ],
+  "paraQuem": [
+   "Empregadores",
+   "Comércio",
+   "Prestadores de serviço",
+   "Trabalhadores com carteira assinada"
+  ],
+  "quando": "Já está valendo. As férias devem ser dadas em até 12 meses depois que o funcionário completa um ano de trabalho. Passou disso, a empresa pode ter de pagar em dobro.",
+  "fazer": [
+   "Liste quando vence o prazo de férias de cada funcionário.",
+   "Faça o aviso por escrito, com 30 dias de antecedência.",
+   "Confirme datas e cálculos com o seu contador."
+  ]
+ },
+ "https://www.metropoles.com/distrito-federal/ganhou-algo-no-natal-e-nao-gostou-saiba-o-que-a-lei-diz-sobre-trocas": {
+  "resumo": "Loja física não é obrigada a trocar presente só porque a pessoa não gostou. Na compra pela internet, o cliente tem 7 dias após receber para devolver. Produto com defeito segue outra regra.",
+  "explicacao": [
+   "Depois do Natal, aumenta a procura por trocas. O Metrópoles lembrou o que diz o Código de Defesa do Consumidor. Na loja física, a troca por gosto ou tamanho é uma cortesia. Quem oferece define as condições, como prazo, etiqueta e nota fiscal, e deve informá-las na hora da venda.",
+   "Com defeito é diferente, em loja física ou pela internet. O cliente tem 30 dias para reclamar de produto não durável, como alimento, e 90 dias para durável, como eletrodoméstico."
+  ],
+  "muda": [
+   "Não, a lei continua a mesma. Mas quem vende precisa conhecer a regra para atender bem nestes dias.",
+   "Se a loja promete troca, vale o que ela informou ao cliente na compra.",
+   "Na venda pela internet, o frete da devolução dentro dos 7 dias é por conta do vendedor.",
+   "Com defeito, o fornecedor tem 30 dias para resolver. Se não resolver, o cliente escolhe: outro produto, o dinheiro de volta corrigido ou um desconto."
+  ],
+  "paraQuem": [
+   "Comércio",
+   "Lojas virtuais",
+   "MEI que vende produtos",
+   "Consumidores"
+  ],
+  "quando": "Já está valendo. Não há data nova.",
+  "fazer": [
+   "Deixe a regra de troca escrita e visível no caixa, na etiqueta ou no cupom.",
+   "Oriente a equipe sobre a diferença entre troca por gosto e produto com defeito.",
+   "Em caso de dúvida, consulte o Procon da sua cidade."
+  ]
+ },
+ "https://www.contabeis.com.br/noticias/81310/empresa-pode-contratar-trabalhador-temporario-diretamente/": {
+  "resumo": "Não. O trabalhador temporário precisa ser contratado por uma empresa de trabalho temporário registrada no Ministério do Trabalho. Contratar direto, com data para acabar, é outro tipo de contrato, com regras próprias.",
+  "explicacao": [
+   "Muita loja reforça a equipe no fim do ano e chama isso de \"temporário\". Para a lei, temporário é quem é contratado por uma empresa especializada, que o coloca para trabalhar no seu negócio. É ela quem registra e recolhe FGTS e INSS.",
+   "Isso só vale em dois casos: para substituir alguém afastado, como em férias ou licença, ou para atender um aumento passageiro de movimento. O motivo precisa estar explicado no contrato."
+  ],
+  "muda": [
+   "Não, a regra não mudou. Ela interessa a quem reforça a equipe em épocas de movimento.",
+   "O temporário pode ficar até 180 dias, com uma única prorrogação de até 90 dias, se o motivo continuar existindo.",
+   "Quem contrata direto pode usar o contrato por prazo determinado, em regra de até 2 anos, só nos casos que a CLT (lei do trabalho) permite.",
+   "Usar empresa sem registro, ou o contrato errado, pode fazer a Justiça reconhecer emprego direto com a sua empresa."
+  ],
+  "paraQuem": [
+   "Empregadores",
+   "Comércio",
+   "Indústria",
+   "Prestadores de serviço"
+  ],
+  "quando": "Já está valendo. Para voltar como temporário na mesma empresa após o prazo máximo, é preciso esperar 90 dias.",
+  "fazer": [
+   "Antes de fechar, confira se a empresa de trabalho temporário tem registro no Ministério do Trabalho.",
+   "Descreva no contrato o motivo real do reforço, com período e setor.",
+   "Confirme com o seu contador qual contrato serve para o seu caso."
+  ]
+ },
+ "https://www.contabeis.com.br/noticias/81455/banco-de-horas-no-fim-do-ano-permite-folgar-no-natal-e-ano-novo/": {
+  "resumo": "O banco de horas pode virar folga no fim do ano, mas não é automático. Depende do acordo que existe na empresa, do saldo de horas e da combinação da data.",
+  "explicacao": [
+   "Banco de horas é a troca de horas trabalhadas a mais por folga ou por dias mais curtos. O Portal Contábeis explicou como isso funciona nas festas. O funcionário não pode escolher a data sozinho, e a empresa precisa seguir o que foi combinado.",
+   "Se a empresa decide fechar no recesso, precisa dizer o que é aquele período: folga paga, férias coletivas ou compensação de horas. Cada um tem efeito diferente."
+  ],
+  "muda": [
+   "Não, a regra é a mesma. Ela interessa a quem tem funcionários e usa banco de horas.",
+   "Acordo individual por escrito: as horas devem ser compensadas em até 6 meses. Acordo com o sindicato: em até 1 ano.",
+   "Horas não compensadas no prazo devem, em regra, ser pagas como extras.",
+   "Não existe autorização geral para descontar do salário o saldo negativo. Depende do acordo e do caso."
+  ],
+  "paraQuem": [
+   "Empregadores",
+   "Comércio",
+   "Prestadores de serviço",
+   "Trabalhadores com carteira assinada"
+  ],
+  "quando": "Já está valendo. O prazo para compensar depende do tipo de acordo: 6 meses ou 1 ano.",
+  "fazer": [
+   "Confira o acordo de banco de horas e o saldo de cada funcionário.",
+   "Combine as folgas por escrito e registre as horas usadas.",
+   "Antes de descontar horas do salário, confirme com o seu contador."
+  ]
+ },
+ "https://www.metropoles.com/sao-paulo/com-escala-5x2-onibus-de-sp-vao-circular-sem-cobradores-nos-fins-de-semana": {
+  "resumo": "A cidade de São Paulo autorizou ônibus sem cobrador nos fins de semana a partir de 26/12/2026. O motivo é a adaptação à escala 5x2, de cinco dias de trabalho e dois de folga.",
+  "explicacao": [
+   "A prefeitura paulistana liberou as empresas de ônibus para rodar sem cobrador em 340 linhas aos sábados. Aos domingos, a regra vale para toda a frota, já que as viagens são gratuitas. Aos sábados, 337 linhas seguem com cobrador.",
+   "A mudança reorganiza o trabalho depois do fim da escala 6x1. A prefeitura diz que ninguém será demitido e calcula economia de R$ 191,5 milhões por ano. Quem não tiver o cartão de transporte terá a catraca liberada pelo motorista."
+  ],
+  "muda": [
+   "Não, nada muda de imediato para quem está fora da cidade de São Paulo.",
+   "Para quem usa ônibus na capital paulista, haverá viagens sem cobrador nos fins de semana.",
+   "O caso mostra como um setor que abre todos os dias está refazendo as escalas."
+  ],
+  "paraQuem": [
+   "Passageiros da cidade de São Paulo",
+   "Empresas de transporte",
+   "Empregadores que abrem no fim de semana"
+  ],
+  "quando": "A partir de sábado, 26/12/2026. A troca será aos poucos, conforme cada empresa de ônibus.",
+  "fazer": [
+   "Se você usa ônibus em São Paulo, leve o Bilhete Único.",
+   "Se o seu negócio abre no fim de semana, revise a escala da equipe com o seu contador."
+  ]
+ },
+ "https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/": {
+  "resumo": "O DANFE, a versão impressa ou em PDF da nota fiscal de produtos, ganhou espaços para os novos impostos da Reforma Tributária. O novo modelo vale desde 1º/12/2026.",
+  "explicacao": [
+   "O novo desenho veio na Nota Técnica 2026.010. Ele mostra o IBS (novo imposto de estados e municípios), a CBS (novo imposto federal) e o Imposto Seletivo (cobrado de produtos nocivos à saúde ou ao meio ambiente). Os valores aparecem no total e em cada produto.",
+   "O DANFE não é a nota em si. A nota que vale é o arquivo eletrônico, chamado XML, autorizado pela Secretaria da Fazenda. O papel só mostra o que está nesse arquivo."
+  ],
+  "muda": [
+   "Sim, para quem emite NF-e (nota fiscal de produtos, modelo 55): o impresso fica diferente e com mais informações.",
+   "Não para o cupom da NFC-e (nota do consumidor): ela tem regras próprias de impressão.",
+   "Nem todos os campos vão aparecer em toda nota. Depende da venda e do que está no arquivo eletrônico.",
+   "Se o PDF estiver diferente do arquivo eletrônico, vale o arquivo. O PDF não deve ser corrigido à mão."
+  ],
+  "paraQuem": [
+   "Comércio e indústria que emitem NF-e",
+   "Simples Nacional",
+   "Contadores",
+   "Fornecedores de sistemas"
+  ],
+  "quando": "O novo modelo está em uso desde 1º/12/2026. Isso não significa que todos os novos impostos já sejam cobrados desde essa data.",
+  "fazer": [
+   "Pergunte ao fornecedor do seu sistema se o DANFE já segue a Nota Técnica 2026.010.",
+   "Emita uma nota com vários itens e veja se nada sai cortado ou sobreposto.",
+   "Guarde sempre o XML e confirme com o seu contador os códigos de imposto dos produtos."
+  ]
+ },
+ "https://www.poder360.com.br/poder-agro/planos-safra-somam-r-18-trilhao-no-3o-mandato-de-lula/": {
+  "resumo": "Os Planos Safra anunciados de 2023 a 2026 para a agricultura empresarial somam R$ 1,8 trilhão, segundo o Ministério da Agricultura. É um balanço: não abre crédito novo.",
+  "explicacao": [
+   "Plano Safra é o pacote anual de crédito do governo para o campo. O valor anunciado para médios e grandes produtores passou de R$ 364,2 bilhões, na safra 2023/2024, para R$ 525,1 bilhões, na safra 2026/2027. A alta de 44,2% não desconta a inflação.",
+   "Já o seguro rural com ajuda do governo encolheu. O número de contratos caiu de 138,1 mil, em 2024, para 61,3 mil, em 2025. Uma lei de setembro de 2026 mudou as regras desse seguro e fixou prazos para avaliar perdas e pagar indenizações."
+  ],
+  "muda": [
+   "Não, nada muda de imediato. A notícia é um balanço dos últimos anos.",
+   "Para o produtor rural, o ponto de atenção é o seguro: menos contratos tiveram apoio do governo em 2025.",
+   "A nova lei do seguro rural ainda precisa de regulamento, previsto como prioridade para 2027."
+  ],
+  "paraQuem": [
+   "Produtor rural",
+   "Cooperativas",
+   "Comércio que vende para o campo"
+  ],
+  "quando": "O balanço saiu em 11/12/2026. A data do regulamento do seguro rural: ainda não definida.",
+  "fazer": [
+   "Se você produz, pergunte ao seu banco ou cooperativa quais linhas da safra 2026/2027 ainda têm recursos.",
+   "Antes de contratar crédito ou seguro, compare custos e confirme com o seu contador."
+  ]
+ },
+ "https://www.metropoles.com/brasil/pronunciamento-natal-lula": {
+  "resumo": "No discurso de Natal, em 24/12/2026, o presidente Lula fez um balanço do ano. Para as empresas, o dado prático é o salário mínimo de R$ 1.743 a partir de 1º/1/2027.",
+  "explicacao": [
+   "O presidente falou em rede nacional de rádio e TV. Citou o fim da escala 6x1 (seis dias de trabalho para um de folga) e a proibição das bets, as apostas pela internet. Também reconheceu que o custo de vida ainda está alto.",
+   "No mesmo dia, foi publicado o decreto do novo salário mínimo. O valor sobe R$ 122: passa de R$ 1.621 para R$ 1.743. O presidente disse ainda que a Reforma Tributária vai baratear alimentos, com o fim do imposto sobre a cesta básica. Isso é uma previsão do governo."
+  ],
+  "muda": [
+   "Não, o discurso em si não cria regra nova.",
+   "Sim, para quem paga salário mínimo: o novo valor vale a partir de janeiro e muda a folha de pagamento.",
+   "Aposentadorias, pensões e o BPC (benefício para idosos e pessoas com deficiência de baixa renda) também acompanham o reajuste."
+  ],
+  "paraQuem": [
+   "Empregadores",
+   "MEI",
+   "Trabalhadores",
+   "Aposentados e pensionistas"
+  ],
+  "quando": "O salário mínimo de R$ 1.743 vale a partir de 1º/1/2027.",
+  "fazer": [
+   "Refaça a conta da folha de janeiro com o novo valor.",
+   "Confirme com o seu contador se há piso da categoria ou do estado acima do mínimo."
+  ]
+ },
+ "https://agenciasebrae.com.br/economia-e-politica/contribuicao-previdenciaria-do-mei-sera-de-r-8715-em-2027/": {
+  "resumo": "A parte do INSS na guia mensal do MEI sobe de R$ 81,05 para R$ 87,15 em 2027. O novo valor aparece na guia de janeiro, que vence em fevereiro.",
+  "explicacao": [
+   "O MEI (microempreendedor individual) paga ao INSS 5% do salário mínimo. Como o mínimo passa de R$ 1.621 para R$ 1.743, a contribuição sobe R$ 6,10 por mês. Ela é paga no DAS, a guia única mensal.",
+   "Somando os impostos fixos de hoje, a guia fica em R$ 88,15 para comércio e indústria, R$ 92,15 para serviços e R$ 93,15 para quem faz os dois. Para o MEI caminhoneiro, que paga 12% do mínimo, fica entre R$ 209,16 e R$ 215,16."
+  ],
+  "muda": [
+   "Sim, para todo MEI: a guia mensal fica R$ 6,10 mais cara. Para o MEI caminhoneiro, a parte do INSS sobe de R$ 194,52 para R$ 209,16.",
+   "A Reforma Tributária também prevê valores fixos de CBS (novo imposto federal) e IBS (novo imposto de estados e municípios) para o MEI. O início foi adiado para 1º/3/2027.",
+   "O pagamento continua obrigatório mesmo no mês sem vendas. O atraso gera multa e juros e pode prejudicar benefícios do INSS."
+  ],
+  "paraQuem": [
+   "MEI",
+   "MEI caminhoneiro"
+  ],
+  "quando": "A guia que vence em 20/1/2027 ainda usa o valor antigo. O novo valor começa na guia de janeiro, paga em fevereiro. O vencimento é todo dia 20.",
+  "fazer": [
+   "Separe o novo valor no seu orçamento a partir de fevereiro.",
+   "Emita a guia de graça no Portal do Empreendedor ou no aplicativo MEI.",
+   "Em caso de dúvida, fale com o seu contador ou com o Sebrae (0800 570 0800)."
+  ]
+ },
+ "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/": {
+  "resumo": "Uma nova regra diz quando a empresa do Simples terá de corrigir a conta dos novos impostos. Isso acontece se a nota fiscal faltar ou tiver dados errados. Vale a partir de 1º/1/2027.",
+  "explicacao": [
+   "O Comitê Gestor do Simples Nacional publicou a Resolução nº 199 em 22/12/2026. Ela trata do IBS (novo imposto de estados e municípios) e da CBS (novo imposto federal). A conta desses impostos será montada com base nas notas eletrônicas.",
+   "Se a nota não existir, ou tiver informação faltando, errada ou divergente, a empresa terá de ajustar a conta. A regra também cria um cálculo provisório para quem deixar de ser MEI em 2027 e continuar no Simples."
+  ],
+  "muda": [
+   "Sim, para micro e pequenas empresas do Simples: nota mal preenchida vai gerar trabalho de correção.",
+   "Quem sair do MEI em 2027 e ficar no Simples usa, no começo, a primeira faixa da tabela da sua atividade. Depois, ajusta a conta com os dados completos de vendas e salários.",
+   "O cálculo provisório também vale para quem tiver a entrada no Simples confirmada com data retroativa."
+  ],
+  "paraQuem": [
+   "Simples Nacional",
+   "MEI que vai virar microempresa",
+   "Contadores"
+  ],
+  "quando": "A resolução vale a partir de 1º/1/2027. O acesso com a conta gov.br, também previsto nela, passa a ser exigido em 5/4/2027. A cobrança da CBS e do IBS com as novas alíquotas foi adiada para 1º/3/2027.",
+  "fazer": [
+   "Revise o cadastro dos produtos e serviços para a nota sair com os dados certos.",
+   "Emita nota de todas as vendas.",
+   "Se você vai deixar de ser MEI, confirme com o seu contador como será a conta nos primeiros meses."
+  ]
+ },
+ "https://www.camara.leg.br/noticias/1332175-retrospectiva-2026-camara-aprovou-exame-obrigatorio-para-novos-medicos-e-direitos-para-pessoas-com-diabetes-tipo-1": {
+  "resumo": "A Câmara listou o que aprovou na área da saúde em 2026. Para as empresas, o ponto principal já é lei: quem tem diabetes tipo 1 pode levar e usar seus aparelhos e a insulina no trabalho.",
+  "explicacao": [
+   "A Lei 15.439/26 protege pessoas com diabetes tipo 1 na escola e no trabalho. Elas podem portar e usar medidor de glicose, insulina, bomba de insulina e outros itens do tratamento.",
+   "Outro projeto fixa em até 30 horas por semana a jornada dos psicólogos do setor privado, sem reduzir o salário. Ele ainda vai ao Senado. A Câmara também aprovou a prova obrigatória para novos médicos, que já virou lei."
+  ],
+  "muda": [
+   "Sim, para quem tem funcionário com diabetes tipo 1: a empresa deve permitir o uso dos aparelhos e da medicação no local de trabalho.",
+   "A pessoa com diabetes tipo 1 só é considerada pessoa com deficiência se cumprir os critérios do Estatuto da Pessoa com Deficiência.",
+   "Para clínicas com psicólogos contratados, nada muda por enquanto: o projeto das 30 horas não é lei."
+  ],
+  "paraQuem": [
+   "Empregadores",
+   "Escolas",
+   "Clínicas",
+   "Pessoas com diabetes tipo 1",
+   "Estudantes de medicina"
+  ],
+  "quando": "A lei sobre diabetes tipo 1 já foi aprovada e virou norma em 2026. A jornada dos psicólogos está pendente de votação no Senado. A prova vale para quem entrou em medicina a partir de 19/6/2026.",
+  "fazer": [
+   "Oriente a equipe a respeitar o uso de insulina e aparelhos no trabalho.",
+   "Se você contrata psicólogos, acompanhe a votação e confirme com o seu contador antes de mudar contratos."
+  ]
+ },
+ "20261223-nota-tecnica-2026011-v101-eventos": {
+  "resumo": "Saiu em 23/12/2026 uma nova versão (1.01) da nota técnica sobre os eventos da Reforma Tributária na NF-e e na NFC-e. É uma atualização técnica para quem faz sistemas emissores.",
+  "explicacao": [
+   "NF-e é a nota fiscal de produtos e NFC-e é a nota do consumidor, usada no varejo. Evento é um registro enviado depois da nota e ligado a ela. Este documento descreve os eventos criados por causa da Reforma Tributária.",
+   "A versão anterior, 1.00, é do começo de dezembro. A página do portal não resume o que mudou de uma para a outra."
+  ],
+  "muda": [
+   "Não, para quem só emite notas: quem precisa se adaptar é o fornecedor do sistema.",
+   "Os programas emissores terão de seguir a versão mais nova do documento."
+  ],
+  "paraQuem": [
+   "Fornecedores de sistemas",
+   "Comércio e indústria, de forma indireta",
+   "Contadores"
+  ],
+  "quando": "Publicada em 23/12/2026. A listagem do portal não informa os prazos de uso.",
+  "fazer": [
+   "Mantenha o seu sistema emissor atualizado.",
+   "Pergunte ao fornecedor se ele já acompanha a versão 1.01."
+  ]
+ },
+ "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo": {
+  "resumo": "A PGFN (órgão que cobra as dívidas com a União) confirmou: a cobrança dos novos impostos da Reforma começa em 1º/3/2027. Até 28/2/2027, seguem valendo os impostos atuais.",
+  "explicacao": [
+   "Em 21/12/2026, o ministro Dias Toffoli, do STF (Supremo Tribunal Federal), aprovou um acordo que adia a mudança por dois meses. O adiamento vale para a CBS (novo imposto federal), as novas alíquotas do IBS (novo imposto de estados e municípios) e o Imposto Seletivo (sobre produtos nocivos).",
+   "A decisão ainda será julgada por todos os ministros. Esse julgamento foi interrompido por um pedido do ministro Flávio Dino. Segundo a PGFN, isso não suspende a decisão, que já está valendo."
+  ],
+  "muda": [
+   "Sim, para quase todas as empresas: em janeiro e fevereiro de 2027, continuam PIS, Cofins, IPI, ICMS e ISS como hoje.",
+   "A nova cobrança começa em 1º/3/2027. A PGFN afirma que essa data não será adiada de novo.",
+   "Detalhes sobre sistemas e notas emitidas em teste serão explicados pela Receita Federal e pelo Comitê Gestor do IBS."
+  ],
+  "paraQuem": [
+   "Comércio",
+   "Indústria",
+   "Prestadores de serviço",
+   "Simples Nacional",
+   "Contadores"
+  ],
+  "quando": "Impostos atuais até 28/2/2027. Novos impostos a partir de 1º/3/2027. A decisão final de todos os ministros do STF está pendente.",
+  "fazer": [
+   "Use os dois meses a mais para revisar cadastros e testar o sistema de notas.",
+   "Pergunte ao fornecedor do sistema se ele já ajustou as datas.",
+   "Confirme com o seu contador como ficam os impostos de janeiro e fevereiro."
+  ]
+ },
+ "https://www.metropoles.com/brasil/congresso-encerra-ano-marcado-por-embates-sobre-6x1-ia-e-ajustes-fiscais": {
+  "resumo": "O Congresso encerrou os trabalhos de 2026 em 21/12. Aprovou o fim da escala 6x1 e o ajuste das contas públicas. A lei sobre inteligência artificial ficou sem votação.",
+  "explicacao": [
+   "A reportagem faz um resumo do ano. O fim da escala 6x1 (seis dias de trabalho para um de folga) foi aprovado. O ajuste fiscal, que limita gastos do governo quando a dívida pública cresce, virou a Emenda Constitucional nº 143. Ela também voltou a permitir que empresas doem para campanhas eleitorais.",
+   "Não houve acordo sobre as regras para a inteligência artificial. Já o projeto sobre os serviços de vídeo pela internet passou no Senado e aguarda a assinatura do presidente."
+  ],
+  "muda": [
+   "Não, a reportagem é um balanço e não traz regra nova.",
+   "Para quem tem funcionários, o tema que mais pesa é a nova jornada, que já está valendo.",
+   "Quem usa inteligência artificial no negócio continua sem uma lei específica sobre o assunto."
+  ],
+  "paraQuem": [
+   "Empregadores",
+   "Comércio",
+   "Prestadores de serviço",
+   "Empresas de tecnologia"
+  ],
+  "quando": "O balanço é de 22/12/2026. A votação da lei de inteligência artificial: ainda sem data definida. Os limites para doações de empresas a campanhas também dependem de regulamento.",
+  "fazer": [
+   "Confirme com o seu contador se a escala da sua equipe já segue a nova jornada.",
+   "Acompanhe as votações de 2027 antes de tomar decisões com base em projetos."
+  ]
+ },
+ "https://www.poder360.com.br/poder-brasil/receita-federal-abre-consulta-a-lote-da-malha-fina-do-imposto-de-renda/": {
+  "resumo": "A Receita Federal liberou em 22/12/2026 a consulta às restituições de quem saiu da malha fina. O pagamento será em 30/12/2026.",
+  "explicacao": [
+   "Malha fina é a conferência feita quando a declaração do Imposto de Renda tem algum erro ou dúvida. Este lote é para quem já resolveu a pendência e inclui valores de anos anteriores. São 141.594 pessoas e R$ 498,5 milhões.",
+   "O dinheiro cai na conta ou na chave Pix do tipo CPF informada na declaração. Se a conta estiver desativada, o valor fica guardado no Banco do Brasil por até um ano."
+  ],
+  "muda": [
+   "Sim, para quem caiu na malha fina e corrigiu a declaração: a restituição pode estar neste lote.",
+   "Não para as empresas: o lote é do Imposto de Renda das pessoas físicas.",
+   "Quem não aparece na lista pode ter pendência. Dá para corrigir a declaração e esperar os próximos lotes."
+  ],
+  "paraQuem": [
+   "Pessoas físicas que declaram Imposto de Renda",
+   "Donos de empresa, na declaração pessoal",
+   "Contadores"
+  ],
+  "quando": "Consulta aberta desde 22/12/2026. Pagamento em 30/12/2026.",
+  "fazer": [
+   "Consulte no site ou no aplicativo da Receita Federal, em \"Meu Imposto de Renda\".",
+   "Se não estiver na lista, veja o extrato da declaração no e-CAC (o atendimento da Receita pela internet).",
+   "Se houver pendência, fale com o seu contador antes de corrigir."
+  ]
  }
 }
