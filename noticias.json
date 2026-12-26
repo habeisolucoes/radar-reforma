@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T16:50:08.290Z",
+ "atualizado": "2026-12-26T17:44:43.012Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -29,7 +29,7 @@
   "Agência Sebrae": "ok: 4 (reforma) / 5 (linha do tempo) de 10",
   "Agência Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Banco Central": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
-  "Banco Central (notas)": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
+  "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
   "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "CFC": "ok: 3 (reforma) / 3 (linha do tempo) de 10",
