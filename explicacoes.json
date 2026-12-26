@@ -5972,7 +5972,7 @@
   "em": "2026-12-25"
  },
  "https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.metropoles.com/brasil/quem-e-reginaldo-lopes-anunciado-como-ministro-da-secom-no-lula-4": {
   "descartar": true,
@@ -6007,7 +6007,7 @@
   "em": "2026-12-24"
  },
  "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-pressao-sobre-acoes-de-tecnologia-e-temor-sobre-ia/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://agenciasebrae.com.br/dados/quase-8-em-cada-10-meis-devem-sentir-menos-os-efeitos-da-reforma-tributaria/": {
   "resumo": "O Sebrae informou que quase 8 em cada 10 microempreendedores individuais (MEIs) devem sentir menos os efeitos da Reforma Tributária. A constatação faz parte da 14ª edição da Pesquisa Pulso dos Pequenos Negócios e considera a fase de implementação do novo modelo que começa em 2027.",
@@ -6858,6 +6858,9 @@
   "falhas": 1
  },
  "https://www.infomoney.com.br/minhas-financas/fim-da-escala-6x1-e-pejotizacao-devem-marcar-agenda-trabalhista-de-2027/": {
+  "falhas": 1
+ },
+ "https://www.infomoney.com.br/minhas-financas/perdao-de-dividas-do-mei-veja-quais-debitos-serao-zerados-em-2027/": {
   "falhas": 1
  }
 }
