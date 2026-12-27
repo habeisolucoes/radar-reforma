@@ -5167,7 +5167,7 @@
   "falhas": 1
  },
  "https://www.poder360.com.br/poder-economia/com-5-x-2-e-reforma-tributaria-2027-sera-um-desastre-diz-sachsida/": {
-  "falhas": 2
+  "falhas": 3
  },
  "https://www.poder360.com.br/poder-governo/lula-diz-lamentar-acoes-de-empresarios-para-adiar-o-fim-da-6-x-1/": {
   "resumo": "De acordo com o Poder360, o Supremo Tribunal Federal (STF) decidiu manter o início da transição do fim da escala 6x1, rejeitando os pedidos de entidades empresariais para adiar a medida. A primeira fase da alteração entrou em vigor em 16 de dezembro, reduzindo o limite semanal de 44 para 42 horas sem corte no salário. O governo federal declarou que o Ministério do Trabalho e Emprego está disponível para dialogar com segmentos que encontrem dificuldades de adaptação.",
@@ -7185,5 +7185,8 @@
    "Antes de pegar empréstimo, compare o CET (custo total, com juros e taxas).",
    "Confirme com o seu contador como ficam seus preços, notas e contratos em 2027."
   ]
+ },
+ "https://www.poder360.com.br/poder-economia/presidente-da-abrasel-diz-que-comer-vai-ficar-mais-caro-em-2027/": {
+  "falhas": 1
  }
 }
