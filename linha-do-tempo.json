@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T10:53:44.651Z",
+ "atualizado": "2026-12-27T11:56:16.296Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -115,7 +115,7 @@
  "fontes": {
   "Receita Federal": "ok: 6 (reforma) / 7 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 1 (reforma) / 0 (linha do tempo) de 15",
+  "Agência Senado": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 0 (reforma) / 3 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 18 (linha do tempo) de 20",
@@ -139,12 +139,12 @@
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 4 (reforma) / 10 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "g1 Economia": "ok: 7 (reforma) / 8 (linha do tempo) de 100",
+  "g1 Economia": "ok: 6 (reforma) / 7 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 10 com erro, de 10 | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | CNN Brasil: The operation was aborted due to timeout"
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 6 com erro, de 10 | CNN Brasil: The operation was aborted due to timeout | InfoMoney: The operation was aborted due to timeout | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
  "total": 249,
  "itens": [
@@ -9509,18 +9509,6 @@
    "fonte": "g1",
    "tipo": "portal",
    "link": "https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Dólar abre a R$ 5,67, com cenário fiscal e reforma tributária no radar",
-   "data": "2026-12-22",
-   "hora": "09:33",
-   "fonte": "Metrópoles",
-   "tipo": "portal",
-   "link": "https://www.metropoles.com/brasil/cotacao-dolar-hoje-22-12",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"

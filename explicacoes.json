@@ -5526,7 +5526,7 @@
   ]
  },
  "https://www.metropoles.com/brasil/cotacao-dolar-hoje-22-12": {
-  "falhas": 2
+  "falhas": 3
  },
  "https://g1.globo.com/economia/noticia/2026/12/22/dolar-ibovespa.ghtml": {
   "falhas": 2
@@ -6858,12 +6858,12 @@
   "falhas": 1
  },
  "https://www.infomoney.com.br/minhas-financas/fim-da-escala-6x1-e-pejotizacao-devem-marcar-agenda-trabalhista-de-2027/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.infomoney.com.br/minhas-financas/perdao-de-dividas-do-mei-veja-quais-debitos-serao-zerados-em-2027/": {
   "falhas": 3
  },
  "https://www.cnnbrasil.com.br/politica/tarifa-zero-marco-da-ia-e-supersalarios-as-prioridades-do-governo-no-congresso-em-2027/": {
-  "falhas": 1
+  "falhas": 2
  }
 }
