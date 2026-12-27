@@ -6858,7 +6858,32 @@
   "falhas": 1
  },
  "https://www.infomoney.com.br/minhas-financas/fim-da-escala-6x1-e-pejotizacao-devem-marcar-agenda-trabalhista-de-2027/": {
-  "falhas": 2
+  "resumo": "De acordo com o InfoMoney, as empresas brasileiras enfrentam um calendário de adaptações trabalhistas com a entrada em vigor da jornada semanal de 42 horas e o aumento da licença-paternidade para dez dias. A redução da jornada exige adequações contratuais imediatas e envio de dados atualizados ao governo. Além disso, o Supremo Tribunal Federal deve julgar temas centrais para a gestão de pessoal, como a contratação de profissionais como pessoa jurídica.",
+  "explicacao": [
+   "A Emenda Constitucional 141/2026 deu início à transição do fim da escala 6x1 ao reduzir o limite semanal de 44 para 42 horas sem redução de salário, com previsão de chegar a 40 horas em dezembro de 2027. Na ausência de negociação coletiva específica, a carga de 42 horas pode ser dividida em cinco dias de oito horas e 24 minutos diários, sem incidência de hora extra sobre esse tempo residual. Como o salário mensal é mantido, o custo do salário-hora sofreu um acréscimo estimado em 4,8%.",
+   "Outra mudança imediata é a ampliação da licença-paternidade, que dobra de cinco para dez dias a partir de 1º de janeiro de 2027 pela Lei 15.371/2026. O benefício passa a ser custeado como salário-paternidade pela Previdência Social e assegura estabilidade provisória ao trabalhador desde o início do afastamento até um mês após o retorno.",
+   "O cenário também traz atenção jurídica para as contratações por pejotização e autônomos. O STF liberou a retomada da fase de instrução e julgamento de processos em instâncias iniciais, mas a decisão final com repercussão geral sobre a validade desses contratos ainda está pendente, o que mantém o risco de reconhecimento de vínculo de emprego caso não haja real autonomia na prestação dos serviços."
+  ],
+  "muda": [
+   "Jornada semanal de 42 horas: limite semanal reduzido sem corte de salário, permitindo escala de 8h24min diárias em cinco dias úteis ou compensação conforme negociação.",
+   "Licença-paternidade ampliada: afastamento do empregado passa de cinco para dez dias corridos, com benefício pago pela Previdência e estabilidade de um mês após o término.",
+   "Custo do salário-hora: valor da hora trabalhada sobe cerca de 4,8% nesta primeira etapa, encarecendo eventuais horas extras e adicionais.",
+   "Contratos e acordos coletivos: cláusulas sindicais incompatíveis perderam efeito e empregadores têm 90 dias para renegociar termos com os sindicatos."
+  ],
+  "paraQuem": [
+   "Empresas de todos os portes com empregados contratados pela CLT",
+   "Comércio, serviços, indústrias e construção civil que operavam em escala 6x1",
+   "Empresas que contratam prestadores de serviços autônomos e pessoas jurídicas"
+  ],
+  "quando": "Redução para 42 horas em vigor desde 16 de dezembro de 2026; nova licença-paternidade válida em 1º de janeiro de 2027; envio das jornadas ao eSocial até 15 de janeiro de 2027; renegociação coletiva e critério de dupla visita do MTE em até 90 dias; corte para 40 horas previsto para 16 de dezembro de 2027.",
+  "fazer": [
+   "Atualizar os quadros de horários e cadastros de jornada dos funcionários no sistema do eSocial até o dia 15 de janeiro de 2027.",
+   "Ajustar as escalas internas de trabalho e consultar a contabilidade para recalcular a folha de pagamento com a nova base do salário-hora.",
+   "Revisar contratos de prestadores de serviços terceirizados ou pessoas jurídicas para garantir que a rotina real cumpra os requisitos de autonomia."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-27"
  },
  "https://www.infomoney.com.br/minhas-financas/perdao-de-dividas-do-mei-veja-quais-debitos-serao-zerados-em-2027/": {
   "falhas": 3

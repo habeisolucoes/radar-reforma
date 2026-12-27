@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T11:56:16.296Z",
+ "atualizado": "2026-12-27T13:09:00.058Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,7 +84,7 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 9
+   "n": 10
   },
   {
    "tema": "CBS e IBS",
@@ -115,7 +115,7 @@
  "fontes": {
   "Receita Federal": "ok: 6 (reforma) / 7 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 0 (reforma) / 3 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "ok: 20 (reforma) / 18 (linha do tempo) de 20",
@@ -137,17 +137,57 @@
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Contábeis": "ok: 4 (reforma) / 10 (linha do tempo) de 30",
+  "Contábeis": "ok: 4 (reforma) / 9 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "g1 Economia": "ok: 6 (reforma) / 7 (linha do tempo) de 100",
+  "g1 Economia": "ok: 6 (reforma) / 6 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 6 com erro, de 10 | CNN Brasil: The operation was aborted due to timeout | InfoMoney: The operation was aborted due to timeout | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 249,
+ "total": 250,
  "itens": [
+  {
+   "id": "20261226-fim-da-escala-61-e-pejotizacao-devem-marcar-agenda",
+   "titulo": "Fim da escala 6×1 e pejotização devem marcar agenda trabalhista de 2027",
+   "data": "2026-12-26",
+   "hora": "05:00",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "credito": "Fonte: InfoMoney",
+   "link": "https://www.infomoney.com.br/minhas-financas/fim-da-escala-6x1-e-pejotizacao-devem-marcar-agenda-trabalhista-de-2027/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "De acordo com o InfoMoney, as empresas brasileiras enfrentam um calendário de adaptações trabalhistas com a entrada em vigor da jornada semanal de 42 horas e o aumento da licença-paternidade para dez dias. A redução da jornada exige adequações contratuais imediatas e envio de dados atualizados ao governo. Além disso, o Supremo Tribunal Federal deve julgar temas centrais para a gestão de pessoal, como a contratação de profissionais como pessoa jurídica.",
+    "explicacao": [
+     "A Emenda Constitucional 141/2026 deu início à transição do fim da escala 6x1 ao reduzir o limite semanal de 44 para 42 horas sem redução de salário, com previsão de chegar a 40 horas em dezembro de 2027. Na ausência de negociação coletiva específica, a carga de 42 horas pode ser dividida em cinco dias de oito horas e 24 minutos diários, sem incidência de hora extra sobre esse tempo residual. Como o salário mensal é mantido, o custo do salário-hora sofreu um acréscimo estimado em 4,8%.",
+     "Outra mudança imediata é a ampliação da licença-paternidade, que dobra de cinco para dez dias a partir de 1º de janeiro de 2027 pela Lei 15.371/2026. O benefício passa a ser custeado como salário-paternidade pela Previdência Social e assegura estabilidade provisória ao trabalhador desde o início do afastamento até um mês após o retorno.",
+     "O cenário também traz atenção jurídica para as contratações por pejotização e autônomos. O STF liberou a retomada da fase de instrução e julgamento de processos em instâncias iniciais, mas a decisão final com repercussão geral sobre a validade desses contratos ainda está pendente, o que mantém o risco de reconhecimento de vínculo de emprego caso não haja real autonomia na prestação dos serviços."
+    ],
+    "muda": [
+     "Jornada semanal de 42 horas: limite semanal reduzido sem corte de salário, permitindo escala de 8h24min diárias em cinco dias úteis ou compensação conforme negociação.",
+     "Licença-paternidade ampliada: afastamento do empregado passa de cinco para dez dias corridos, com benefício pago pela Previdência e estabilidade de um mês após o término.",
+     "Custo do salário-hora: valor da hora trabalhada sobe cerca de 4,8% nesta primeira etapa, encarecendo eventuais horas extras e adicionais.",
+     "Contratos e acordos coletivos: cláusulas sindicais incompatíveis perderam efeito e empregadores têm 90 dias para renegociar termos com os sindicatos."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes com empregados contratados pela CLT",
+     "Comércio, serviços, indústrias e construção civil que operavam em escala 6x1",
+     "Empresas que contratam prestadores de serviços autônomos e pessoas jurídicas"
+    ],
+    "quando": "Redução para 42 horas em vigor desde 16 de dezembro de 2026; nova licença-paternidade válida em 1º de janeiro de 2027; envio das jornadas ao eSocial até 15 de janeiro de 2027; renegociação coletiva e critério de dupla visita do MTE em até 90 dias; corte para 40 horas previsto para 16 de dezembro de 2027.",
+    "fazer": [
+     "Atualizar os quadros de horários e cadastros de jornada dos funcionários no sistema do eSocial até o dia 15 de janeiro de 2027.",
+     "Ajustar as escalas internas de trabalho e consultar a contabilidade para recalcular a folha de pagamento com a nova base do salário-hora.",
+     "Revisar contratos de prestadores de serviços terceirizados ou pessoas jurídicas para garantir que a rotina real cumpra os requisitos de autonomia."
+    ]
+   }
+  },
   {
    "id": "20261225-perdao-de-dividas-do-mei-entenda-quais-debitos-serao",
    "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
@@ -9483,19 +9523,6 @@
    "fonte": "CNN Brasil",
    "tipo": "portal",
    "link": "https://www.cnnbrasil.com.br/politica/tarifa-zero-marco-da-ia-e-supersalarios-as-prioridades-do-governo-no-congresso-em-2027/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Fim da escala 6×1 e pejotização devem marcar agenda trabalhista de 2027",
-   "data": "2026-12-26",
-   "hora": "05:00",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/minhas-financas/fim-da-escala-6x1-e-pejotizacao-devem-marcar-agenda-trabalhista-de-2027/",
    "editoria": "Escala 6x1",
    "tags": [
     "Escala 6x1",
