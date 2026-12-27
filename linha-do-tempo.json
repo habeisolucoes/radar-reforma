@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T21:49:14.422Z",
+ "atualizado": "2026-12-27T22:49:33.549Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -140,11 +140,11 @@
   "Contábeis": "ok: 5 (reforma) / 10 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 1 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 5 (reforma) / 5 (linha do tempo) de 100",
-  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 4 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Poder360: The operation was aborted due to timeout | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 4 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 269,
  "itens": [
@@ -10211,6 +10211,31 @@
   }
  ],
  "pendentes": [
+  {
+   "titulo": "Adiamento da reforma prorroga CNPJ técnico para março",
+   "data": "2026-12-27",
+   "hora": "19:43",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "link": "https://www.poder360.com.br/poder-economia/adiamento-da-reforma-prorroga-cnpj-tecnico-para-marco/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Agro"
+   ]
+  },
+  {
+   "titulo": "Onix, Polo e Kwid podem perder IPI zero em janeiro; entenda",
+   "data": "2026-12-27",
+   "hora": "19:03",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "link": "https://www.infomoney.com.br/brasil/onix-polo-e-kwid-podem-perder-ipi-zero-em-janeiro-entenda/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
   {
    "titulo": "Confederações elogiam governo por propor adiar reforma tributária",
    "data": "2026-12-19",
