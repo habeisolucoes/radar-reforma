@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T19:51:43.827Z",
+ "atualizado": "2026-12-27T20:52:36.676Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -144,9 +144,9 @@
   "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | g1: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 1 descartadas (não são de empresa), 6 com erro, de 8 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 267,
+ "total": 268,
  "itens": [
   {
    "id": "20261227-documentos-fiscais-o-que-guardar-e-por-quanto",
@@ -4052,6 +4052,43 @@
     "fazer": [
      "Consultar o novo Anexo Único da Instrução Normativa RFB nº 2.353 para checar se os benefícios utilizados pelo negócio foram adicionados ou alterados.",
      "Alinhar com a contabilidade o calendário e a organização das informações fiscais para cumprir a entrega no início de 2027."
+    ]
+   }
+  },
+  {
+   "id": "20261217-simples-nacional-pode-anular-esforco-fiscal-do-governo",
+   "titulo": "Simples Nacional pode anular esforço fiscal do governo, avaliam líderes",
+   "data": "2026-12-17",
+   "hora": "21:23",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "credito": "Fonte: Poder360",
+   "link": "https://www.poder360.com.br/poder-congresso/simples-nacional-pode-anular-esforco-fiscal-do-governo-avaliam-lideres/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "De acordo com o portal Poder360, a proposta em tramitação no Congresso para subir o teto de faturamento do Simples Nacional para até R$ 7 milhões enfrenta resistência da equipe econômica. Líderes do governo alertam que a medida precisa de compensação financeira permanente para não comprometer o ajuste fiscal.",
+    "explicacao": [
+     "O Projeto de Lei Complementar (PLP) 108 de 2021 busca reajustar o limite de receita anual das empresas no regime simplificado. A equipe econômica do governo, no entanto, é contrária à proposta nos moldes atuais, calculando que a renúncia de receitas pode variar de R$ 50 bilhões a R$ 100 bilhões sem contrapartidas.",
+     "Para viabilizar a ampliação, parlamentares discutem fontes de receita adicionais. Uma das ideias apresentadas propõe taxar rendimentos elevados em até 20%, enquanto o relator do projeto defende compensar os custos combatendo a inadimplência e a pejotização irregular. O relator estima a perda em R$ 20 bilhões e afirma ter apoio parlamentar para aprovação.",
+     "Integrantes do governo sustentam que aprovar o texto sem compensação financeira permanente seria inconstitucional. O debate também coloca sob avaliação a fiscalização sobre o uso do Simples e do Microempreendedor Individual (MEI) em contratações de trabalho."
+    ],
+    "muda": [
+     "Limite de faturamento: o projeto propõe elevar o teto anual do Simples Nacional para até R$ 7 milhões, mas o texto ainda não foi aprovado.",
+     "Medidas de compensação: se o projeto avançar, poderá incluir regras mais rígidas contra a pejotização irregular ou nova tributação sobre rendas maiores.",
+     "Regras atuais mantidas: como se trata de uma proposta em discussão política e legislativa, não há alteração imediata para os negócios já enquadrados."
+    ],
+    "paraQuem": [
+     "Empresas optantes pelo Simples Nacional",
+     "Negócios próximos ao limite de faturamento que buscam permanecer no regime",
+     "Microempreendedores Individuais (MEI)"
+    ],
+    "quando": "Em debate no Congresso Nacional em dezembro de 2026, sem data de votação definida na fonte.",
+    "fazer": [
+     "Continuar acompanhando o faturamento da empresa com base no teto vigente do Simples Nacional.",
+     "Consultar o contador para acompanhar as discussões legislativas antes de planejar mudanças estruturais no negócio."
     ]
    }
   },
@@ -10137,18 +10174,6 @@
  ],
  "pendentes": [
   {
-   "titulo": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
-   "data": "2026-12-20",
-   "hora": "00:00",
-   "fonte": "g1",
-   "tipo": "portal",
-   "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/20/o-que-fazer-se-seus-dados-vazaram-em-ataque-hacker-a-empresas-online.ghtml",
-   "editoria": "Consumidor e dados",
-   "tags": [
-    "Consumidor e dados"
-   ]
-  },
-  {
    "titulo": "Confederações elogiam governo por propor adiar reforma tributária",
    "data": "2026-12-19",
    "hora": "16:29",
@@ -10182,43 +10207,6 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Simples Nacional pode anular esforço fiscal do governo, avaliam líderes",
-   "data": "2026-12-17",
-   "hora": "21:23",
-   "fonte": "Poder360",
-   "tipo": "portal",
-   "link": "https://www.poder360.com.br/poder-congresso/simples-nacional-pode-anular-esforco-fiscal-do-governo-avaliam-lideres/",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples"
-   ]
-  },
-  {
-   "titulo": "Imposto Seletivo terá regras transitórias em fevereiro",
-   "data": "2026-12-17",
-   "hora": "09:45",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81882/imposto-seletivo-tera-regras-transitorias-em-fevereiro/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Simples Nacional terá crédito de CBS sobre estoques em 2027",
-   "data": "2026-12-17",
-   "hora": "09:00",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81877/simples-nacional-tera-credito-de-cbs-sobre-estoques-em-2027/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária",
-    "MEI e Simples"
    ]
   },
   {
@@ -10917,6 +10905,7 @@
   "https://www.metropoles.com/colunas/mirelle-pinheiro/lulinha-diz-que-eustaquio-pediu-pix-e-usou-invasao-para-fins-eleitorais",
   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fux-homologa-acordo-entre-uniao-e-gdf-para-socorrer-o-brb/",
   "https://www.cnnbrasil.com.br/pop/procon-sc-notifica-empresas-apos-cancelamento-de-show-de-shakira/",
+  "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/20/o-que-fazer-se-seus-dados-vazaram-em-ataque-hacker-a-empresas-online.ghtml",
   "https://www.metropoles.com/entretenimento/procon-notifica-empresa-apos-cancelamento-de-show-de-shakira",
   "https://www.metropoles.com/brasil/quem-e-reginaldo-lopes-anunciado-como-ministro-da-secom-no-lula-4",
   "https://www.infomoney.com.br/brasil/sp-tera-onibus-sem-cobradores-aos-sabados-e-domingos-por-causa-da-escala-5x2/",

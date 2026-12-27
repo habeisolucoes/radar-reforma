@@ -3330,7 +3330,7 @@
   "falhas": 3
  },
  "https://www.contabeis.com.br/noticias/81882/imposto-seletivo-tera-regras-transitorias-em-fevereiro/": {
-  "falhas": 2
+  "falhas": 3
  },
  "https://www.poder360.com.br/poder-internacional/trabalhadores-protestam-contra-congelamento-de-salarios-na-volkswagen/": {
   "descartar": true,
@@ -3338,7 +3338,7 @@
   "em": "2026-12-17"
  },
  "https://www.contabeis.com.br/noticias/81877/simples-nacional-tera-credito-de-cbs-sobre-estoques-em-2027/": {
-  "falhas": 2
+  "falhas": 3
  },
  "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada": {
   "resumo": "A Agência Brasil informou que entrou em vigor a nova regra que reduz o limite máximo da jornada semanal de 44 para 42 horas, adotando a escala de cinco dias de trabalho por dois de descanso, sem redução salarial. O Ministério do Trabalho e Emprego ressaltou que a obrigação é imediata e que as horas que passarem desse teto devem ser remuneradas como extras.",
@@ -3696,7 +3696,30 @@
   "falhas": 1
  },
  "https://www.poder360.com.br/poder-congresso/simples-nacional-pode-anular-esforco-fiscal-do-governo-avaliam-lideres/": {
-  "falhas": 2
+  "resumo": "De acordo com o portal Poder360, a proposta em tramitação no Congresso para subir o teto de faturamento do Simples Nacional para até R$ 7 milhões enfrenta resistência da equipe econômica. Líderes do governo alertam que a medida precisa de compensação financeira permanente para não comprometer o ajuste fiscal.",
+  "explicacao": [
+   "O Projeto de Lei Complementar (PLP) 108 de 2021 busca reajustar o limite de receita anual das empresas no regime simplificado. A equipe econômica do governo, no entanto, é contrária à proposta nos moldes atuais, calculando que a renúncia de receitas pode variar de R$ 50 bilhões a R$ 100 bilhões sem contrapartidas.",
+   "Para viabilizar a ampliação, parlamentares discutem fontes de receita adicionais. Uma das ideias apresentadas propõe taxar rendimentos elevados em até 20%, enquanto o relator do projeto defende compensar os custos combatendo a inadimplência e a pejotização irregular. O relator estima a perda em R$ 20 bilhões e afirma ter apoio parlamentar para aprovação.",
+   "Integrantes do governo sustentam que aprovar o texto sem compensação financeira permanente seria inconstitucional. O debate também coloca sob avaliação a fiscalização sobre o uso do Simples e do Microempreendedor Individual (MEI) em contratações de trabalho."
+  ],
+  "muda": [
+   "Limite de faturamento: o projeto propõe elevar o teto anual do Simples Nacional para até R$ 7 milhões, mas o texto ainda não foi aprovado.",
+   "Medidas de compensação: se o projeto avançar, poderá incluir regras mais rígidas contra a pejotização irregular ou nova tributação sobre rendas maiores.",
+   "Regras atuais mantidas: como se trata de uma proposta em discussão política e legislativa, não há alteração imediata para os negócios já enquadrados."
+  ],
+  "paraQuem": [
+   "Empresas optantes pelo Simples Nacional",
+   "Negócios próximos ao limite de faturamento que buscam permanecer no regime",
+   "Microempreendedores Individuais (MEI)"
+  ],
+  "quando": "Em debate no Congresso Nacional em dezembro de 2026, sem data de votação definida na fonte.",
+  "fazer": [
+   "Continuar acompanhando o faturamento da empresa com base no teto vigente do Simples Nacional.",
+   "Consultar o contador para acompanhar as discussões legislativas antes de planejar mudanças estruturais no negócio."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-27"
  },
  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-esclarece-regras-cadastrais-para-produtores-rurais-de-sao-paulo-e-alagoas": {
   "resumo": "A Receita Federal informou que produtores rurais pessoas físicas de São Paulo e Alagoas já inscritos no CNPJ não precisam atualizar seus dados cadastrais. O esclarecimento foi feito após a expansão para todo o Brasil do serviço de cadastro nacional para a categoria, voltado aos contribuintes do IBS e da CBS.",
@@ -5083,7 +5106,9 @@
   "em": "2026-12-20"
  },
  "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/20/o-que-fazer-se-seus-dados-vazaram-em-ataque-hacker-a-empresas-online.ghtml": {
-  "falhas": 2
+  "descartar": true,
+  "por": "ia",
+  "em": "2026-12-27"
  },
  "https://www.infomoney.com.br/business/adiamento-da-reforma-tributaria-veja-o-que-muda-para-as-empresas/": {
   "resumo": "De acordo com o InfoMoney, o Ministério da Fazenda aceitou um acordo com entidades empresariais para adiar a cobrança efetiva dos novos tributos da reforma tributária de 1º de janeiro para 1º de março de 2027. O acerto amplia o período de testes por dois meses, mas ainda precisa ser homologado pelo Supremo Tribunal Federal (STF). Até que haja essa validação judicial, a data inicial de janeiro continua formalmente em vigor.",
