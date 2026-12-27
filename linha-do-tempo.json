@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T20:52:36.676Z",
+ "atualizado": "2026-12-27T21:49:14.422Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -144,9 +144,9 @@
   "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 1 redigidas, 1 descartadas (não são de empresa), 6 com erro, de 8 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 4 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Poder360: The operation was aborted due to timeout | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 268,
+ "total": 269,
  "itens": [
   {
    "id": "20261227-documentos-fiscais-o-que-guardar-e-por-quanto",
@@ -3938,6 +3938,44 @@
     "fazer": [
      "Confira se a sua autorização de drawback está regular e dentro do prazo.",
      "Combine com o seu contador ou despachante a preparação para julho de 2027."
+    ]
+   }
+  },
+  {
+   "id": "20261218-cnc-reafirma-preocupacao-com-prazos-da-reforma",
+   "titulo": "CNC reafirma preocupação com prazos da reforma tributária",
+   "data": "2026-12-18",
+   "hora": "12:55",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "credito": "Fonte: Poder360",
+   "link": "https://www.poder360.com.br/reforma-tributaria-2027/cnc-reafirma-preocupacao-com-prazos-da-reforma-tributaria/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Segundo o portal Poder360, a Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC) manifestou preocupação com o prazo de adaptação à reforma tributária após o Supremo Tribunal Federal (STF) manter o calendário oficial. A cobrança da nova Contribuição sobre Bens e Serviços (CBS) está prevista para iniciar em 1º de janeiro de 2027.",
+    "explicacao": [
+     "A manifestação da entidade ocorreu após o STF decidir pela continuidade do calendário da reforma. Segundo a confederação, a divulgação de regras perto da data de início restringe o tempo que as empresas têm para atualizar sistemas gerenciais, treinar equipes e realizar testes operacionais com segurança.",
+     "A entidade ressaltou que o impacto é maior nos pequenos negócios, que possuem estrutura financeira mais enxuta para arcar com despesas de adequação e precisam reavaliar estratégias de vendas e compras por causa das novas regras de crédito tributário.",
+     "Além disso, a organização apontou desequilíbrios setoriais: enquanto o comércio varejista pode ter vantagens no aproveitamento de créditos, setores que dependem fortemente de mão de obra direta não poderão abater despesas com salários na apuração dos tributos."
+    ],
+    "muda": [
+     "Varejo: pode se beneficiar com a maior facilidade de aproveitamento de créditos tributários sob as novas regras.",
+     "Hotelaria, bares, restaurantes e serviços: podem ter elevação de carga tributária, pois gastos com salários não geram créditos tributários.",
+     "Sistemas e gestão: negócios precisarão atualizar rotinas fiscais e softwares contábeis antes do início da nova tributação."
+    ],
+    "paraQuem": [
+     "Micro e pequenas empresas",
+     "Comércio varejista",
+     "Setor de hotelaria, bares e restaurantes",
+     "Empresas prestadoras de serviços"
+    ],
+    "quando": "1º de janeiro de 2027",
+    "fazer": [
+     "Procurar o contador para mapear como as regras de aproveitamento de créditos afetarão as contas do negócio.",
+     "Planejar junto aos fornecedores de software a atualização e os testes de emissores e sistemas fiscais."
     ]
    }
   },
@@ -10180,30 +10218,6 @@
    "fonte": "Poder360",
    "tipo": "portal",
    "link": "https://www.poder360.com.br/reforma-tributaria-2027/confederacoes-elogiam-governo-por-propor-adiar-reforma-tributaria/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "CNC reafirma preocupação com prazos da reforma tributária",
-   "data": "2026-12-18",
-   "hora": "12:55",
-   "fonte": "Poder360",
-   "tipo": "portal",
-   "link": "https://www.poder360.com.br/reforma-tributaria-2027/cnc-reafirma-preocupacao-com-prazos-da-reforma-tributaria/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Impostos e processos judiciais encarecem voos no Brasil, diz CEO da Latam",
-   "data": "2026-12-18",
-   "hora": "10:29",
-   "fonte": "Poder360",
-   "tipo": "portal",
-   "link": "https://www.poder360.com.br/poder-economia/impostos-e-processos-judiciais-encarecem-voos-no-brasil-diz-ceo-da-latam/",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"

@@ -4009,7 +4009,7 @@
   ]
  },
  "https://www.poder360.com.br/poder-economia/impostos-e-processos-judiciais-encarecem-voos-no-brasil-diz-ceo-da-latam/": {
-  "falhas": 2
+  "falhas": 3
  },
  "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/governo-lanca-plataforma-para-orientar-transicao-da-6x1-para-5x2.ghtml": {
   "falhas": 1
@@ -4047,7 +4047,31 @@
   "falhas": 1
  },
  "https://www.poder360.com.br/reforma-tributaria-2027/cnc-reafirma-preocupacao-com-prazos-da-reforma-tributaria/": {
-  "falhas": 2
+  "resumo": "Segundo o portal Poder360, a Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC) manifestou preocupação com o prazo de adaptação à reforma tributária após o Supremo Tribunal Federal (STF) manter o calendário oficial. A cobrança da nova Contribuição sobre Bens e Serviços (CBS) está prevista para iniciar em 1º de janeiro de 2027.",
+  "explicacao": [
+   "A manifestação da entidade ocorreu após o STF decidir pela continuidade do calendário da reforma. Segundo a confederação, a divulgação de regras perto da data de início restringe o tempo que as empresas têm para atualizar sistemas gerenciais, treinar equipes e realizar testes operacionais com segurança.",
+   "A entidade ressaltou que o impacto é maior nos pequenos negócios, que possuem estrutura financeira mais enxuta para arcar com despesas de adequação e precisam reavaliar estratégias de vendas e compras por causa das novas regras de crédito tributário.",
+   "Além disso, a organização apontou desequilíbrios setoriais: enquanto o comércio varejista pode ter vantagens no aproveitamento de créditos, setores que dependem fortemente de mão de obra direta não poderão abater despesas com salários na apuração dos tributos."
+  ],
+  "muda": [
+   "Varejo: pode se beneficiar com a maior facilidade de aproveitamento de créditos tributários sob as novas regras.",
+   "Hotelaria, bares, restaurantes e serviços: podem ter elevação de carga tributária, pois gastos com salários não geram créditos tributários.",
+   "Sistemas e gestão: negócios precisarão atualizar rotinas fiscais e softwares contábeis antes do início da nova tributação."
+  ],
+  "paraQuem": [
+   "Micro e pequenas empresas",
+   "Comércio varejista",
+   "Setor de hotelaria, bares e restaurantes",
+   "Empresas prestadoras de serviços"
+  ],
+  "quando": "1º de janeiro de 2027",
+  "fazer": [
+   "Procurar o contador para mapear como as regras de aproveitamento de créditos afetarão as contas do negócio.",
+   "Planejar junto aos fornecedores de software a atualização e os testes de emissores e sistemas fiscais."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-27"
  },
  "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-entenda-a-atualizacao-das-regras-para-o-simples-nacional/": {
   "resumo": "A Agência Sebrae informou que o Comitê Gestor do Simples Nacional (CGSN) publicou a Resolução nº 196/2026 para adaptar o regime à Reforma Tributária. As novas regras disciplinam a cobrança da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS). As exigências entram em vigor a partir de 1º de janeiro de 2027.",
