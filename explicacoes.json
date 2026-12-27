@@ -3077,7 +3077,7 @@
   "falhas": 1
  },
  "https://www.poder360.com.br/poder-justica/plenario-do-stf-saiba-quais-acoes-estao-na-pauta-desta-5a-feira-16/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.infomoney.com.br/business/jornada-menor-eleva-custos-e-desafia-empresas-as-vesperas-do-natal/": {
   "resumo": "De acordo com o InfoMoney, começou a valer a primeira etapa da redução da jornada semanal de 44 para 42 horas, com direito a dois dias de descanso remunerado e sem corte de salários. A medida, confirmada pelo Supremo Tribunal Federal (STF), altera o cálculo das horas de trabalho e pressiona a rotina operacional das empresas.",
@@ -3338,7 +3338,7 @@
   "em": "2026-12-17"
  },
  "https://www.contabeis.com.br/noticias/81877/simples-nacional-tera-credito-de-cbs-sobre-estoques-em-2027/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada": {
   "resumo": "A Agência Brasil informou que entrou em vigor a nova regra que reduz o limite máximo da jornada semanal de 44 para 42 horas, adotando a escala de cinco dias de trabalho por dois de descanso, sem redução salarial. O Ministério do Trabalho e Emprego ressaltou que a obrigação é imediata e que as horas que passarem desse teto devem ser remuneradas como extras.",
@@ -5620,7 +5620,7 @@
   "em": "2026-12-22"
  },
  "https://www.cnnbrasil.com.br/branded-content/nacional/serasa-experian-lanca-app-de-gestao-financeira-para-pmes/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.bcb.gov.br/detalhenoticia/21372/nota": {
   "falhas": 2
@@ -5888,7 +5888,7 @@
   "falhas": 1
  },
  "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.poder360.com.br/poder-economia/governo-usa-brecha-na-lei-para-postergar-perda-de-r-113-bi/": {
   "resumo": "De acordo com o portal Poder360, uma decisão do Supremo Tribunal Federal adiou a cobrança dos novos tributos da reforma tributária para 1º de março de 2027. Com o acordo homologado, os impostos atuais continuam valendo durante janeiro e fevereiro de 2027.",
@@ -6861,6 +6861,9 @@
   "falhas": 1
  },
  "https://www.infomoney.com.br/minhas-financas/perdao-de-dividas-do-mei-veja-quais-debitos-serao-zerados-em-2027/": {
-  "falhas": 2
+  "falhas": 3
+ },
+ "https://www.cnnbrasil.com.br/politica/tarifa-zero-marco-da-ia-e-supersalarios-as-prioridades-do-governo-no-congresso-em-2027/": {
+  "falhas": 1
  }
 }
