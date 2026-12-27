@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T14:49:26.731Z",
+ "atualizado": "2026-12-27T15:11:02.961Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -144,10 +144,125 @@
   "CNN Brasil": "ok: 1 (reforma) / 2 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 10 | Portal Contábeis: texto da fonte curto demais | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 10 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | g1: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 250,
+ "total": 265,
  "itens": [
+  {
+   "id": "20261227-documentos-fiscais-o-que-guardar-e-por-quanto",
+   "titulo": "Documentos fiscais: o que guardar e por quanto tempo?",
+   "data": "2026-12-27",
+   "hora": "11:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81545/documentos-fiscais-o-que-guardar-e-por-quanto-tempo/",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ],
+   "exp": {
+    "resumo": "Cinco anos é a referência mais usada para guardar documentos fiscais. Mas o Portal Contábeis alerta: alguns papéis precisam ficar guardados por mais tempo.",
+    "explicacao": [
+     "A reportagem reúne regras que já existem. O prazo de cinco anos não vale para tudo e não autoriza jogar os papéis fora de forma automática. Documentos que ainda produzem efeito devem ser mantidos, como os de máquinas, imóveis e perdas de estoque.",
+     "Na nota fiscal eletrônica, o que vale é o arquivo XML (o arquivo digital da nota). O DANFE, aquela folha impressa, não substitui o XML. Quem emite e quem recebe a nota devem guardar o arquivo."
+    ],
+    "muda": [
+     "Não, nenhuma regra nova foi criada. O alerta vale para toda empresa que emite ou recebe nota.",
+     "O prazo de 11 anos para guardar os XML é do Fisco. Segundo a reportagem, ele não cria uma obrigação geral para as empresas.",
+     "Contratos devem ser guardados enquanto tiverem efeito ou puderem ser questionados."
+    ],
+    "paraQuem": [
+     "Comércio",
+     "Prestadores de serviço",
+     "Simples Nacional",
+     "Contadores"
+    ],
+    "quando": "As regras já valem. Não há um prazo único: ele depende do tipo de documento e do caso.",
+    "fazer": [
+     "Guarde os arquivos XML das notas emitidas e recebidas, com cópia de segurança.",
+     "Antes de descartar qualquer documento, confirme o prazo com o seu contador."
+    ]
+   }
+  },
+  {
+   "id": "20261227-pmes-em-2027-juros-ainda-altos-e-novas-regras-pedem",
+   "titulo": "PMEs em 2027: juros ainda altos e novas regras pedem planejamento desde já",
+   "data": "2026-12-27",
+   "hora": "10:30",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/seu-bolso/empreendedorismo-e-trabalho/pmes-em-2027-juros-ainda-altos-e-novas-regras-pedem-planejamento-desde-ja/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples",
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "O ano de 2027 deve ter juros altos e economia mais fraca, segundo previsões do mercado. Para o MEI, o limite de faturamento sobe para R$ 110 mil por ano em 1º de janeiro.",
+    "explicacao": [
+     "A CNN Brasil reuniu previsões e conselhos para pequenas empresas. Economistas ouvidos pelo Banco Central esperam que a Selic (juro básico do país) termine 2027 em 12,75% ao ano. A previsão de inflação é de 5,38%, e a de crescimento da economia, de 0,60%.",
+     "A reportagem também mostra uma dificuldade comum. Em pesquisa com 1.300 empreendedores, só 19% disseram prever com precisão o caixa das próximas semanas."
+    ],
+    "muda": [
+     "Sim, para o MEI: o limite anual passa de R$ 81 mil para R$ 110 mil, e ele pode ter até dois empregados.",
+     "O novo limite não vale para trás: as vendas de 2026 seguem o teto de R$ 81 mil.",
+     "Para as demais empresas, os números são previsões. O crédito deve continuar caro."
+    ],
+    "paraQuem": [
+     "MEI",
+     "Simples Nacional",
+     "Comércio",
+     "Prestadores de serviço"
+    ],
+    "quando": "Novo limite do MEI a partir de 1º de janeiro de 2027. A cobrança dos novos impostos da Reforma começa em 1º de março de 2027, com decisão final do STF pendente.",
+    "fazer": [
+     "Anote o que entra e o que sai nas próximas semanas e separe a conta da empresa da pessoal.",
+     "Antes de pegar empréstimo, compare o CET (custo total, com juros e taxas).",
+     "Confirme com o seu contador como ficam seus preços, notas e contratos em 2027."
+    ]
+   }
+  },
+  {
+   "id": "20261227-tarifa-zero-marco-da-ia-e-supersalarios-as-prioridades-do",
+   "titulo": "Tarifa zero, marco da IA e supersalários: as prioridades do governo no Congresso em 2027",
+   "data": "2026-12-27",
+   "hora": "03:25",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/politica/tarifa-zero-marco-da-ia-e-supersalarios-as-prioridades-do-governo-no-congresso-em-2027/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "O Congresso volta em 1º de fevereiro de 2027 com temas como tarifa zero no transporte, regras para inteligência artificial e proibição das bets. A maior parte ainda depende de votação.",
+    "explicacao": [
+     "A CNN Brasil listou o que o governo quer votar em 2027. Entram na lista ônibus e metrô de graça nos fins de semana e uma lei para a inteligência artificial (IA). As votações devem ganhar ritmo só depois de 15 de fevereiro, após o Carnaval.",
+     "Outro tema é a medida provisória que proíbe apostas online, as bets. Ela já vale, mas perde a força em 4 de março de 2027 se não for aprovada pela Câmara e pelo Senado."
+    ],
+    "muda": [
+     "Não, nada muda de imediato: tarifa zero e regras para IA ainda são propostas.",
+     "O fim da escala 6x1 já está valendo. O limite atual é de 42 horas por semana, sem corte de salário, com dois dias de descanso.",
+     "Grandes plataformas digitais devem pagar uma nova cobrança de 5% sobre a receita. Ela só atinge gigantes, com faturamento mundial acima de 750 milhões de euros e de R$ 100 milhões no Brasil."
+    ],
+    "paraQuem": [
+     "Empregadores",
+     "Comércio",
+     "Prestadores de serviço",
+     "Empresas que usam inteligência artificial"
+    ],
+    "quando": "Volta do Congresso em 1º/02/2027. A medida das bets vence em 04/03/2027. A cobrança das plataformas está prevista para abril de 2027. Tarifa zero e IA: ainda não definido.",
+    "fazer": [
+     "Não mude nada na empresa por causa de propostas que ainda não foram votadas.",
+     "Se você tem empregados, confirme com o seu contador se a jornada já está dentro do novo limite."
+    ]
+   }
+  },
   {
    "id": "20261226-fim-da-escala-61-e-pejotizacao-devem-marcar-agenda",
    "titulo": "Fim da escala 6×1 e pejotização devem marcar agenda trabalhista de 2027",
@@ -1785,6 +1900,41 @@
    }
   },
   {
+   "id": "20261222-ibovespa-futuro-cai-com-pressao-sobre-acoes-de-tecnologia-e",
+   "titulo": "Ibovespa Futuro cai com pressão sobre ações de tecnologia e temor sobre IA",
+   "data": "2026-12-22",
+   "hora": "09:18",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "credito": "Fonte: InfoMoney",
+   "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-pressao-sobre-acoes-de-tecnologia-e-temor-sobre-ia/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "A bolsa brasileira começou o dia 22/12 em leve queda, com tensão entre Estados Unidos e China sobre chips. O dólar estava perto de R$ 5,66.",
+    "explicacao": [
+     "Segundo o InfoMoney, o Ibovespa Futuro (aposta do mercado para o índice da bolsa) caía 0,68% no começo do pregão. O motivo foi um projeto aprovado pela Câmara dos Estados Unidos. Ele limita a venda de tecnologia de chips para a China.",
+     "É uma notícia do dia a dia do mercado financeiro. Ela retrata aquele momento e não traz regra nova para empresas no Brasil."
+    ],
+    "muda": [
+     "Não, nada muda de imediato para o pequeno negócio.",
+     "Quem compra produto importado sente mais as variações do dólar.",
+     "A reportagem lembra que o adiamento da Reforma Tributária para março segue valendo."
+    ],
+    "paraQuem": [
+     "Importadores",
+     "Comércio que vende produtos importados"
+    ],
+    "quando": "Os números são da manhã de 22/12/2026 e mudam todo dia. O início da cobrança dos novos impostos da Reforma foi adiado para 1º de março de 2027, por decisão individual do ministro Dias Toffoli, do STF. O julgamento final ainda está pendente.",
+    "fazer": [
+     "Se você compra importados, confira a cotação do dia antes de fechar o pedido.",
+     "Não mude o plano da empresa por causa da oscilação de um único dia."
+    ]
+   }
+  },
+  {
    "id": "20261222-receita-e-cgibs-publicam-5-atos-para-operacionalizar",
    "titulo": "Receita e CGIBS publicam 5 atos para operacionalizar reforma tributária",
    "data": "2026-12-22",
@@ -2118,6 +2268,41 @@
    }
   },
   {
+   "id": "20261221-terra-santa-fecha-acordo-tributario-com-desconto-de-65",
+   "titulo": "Terra Santa fecha acordo tributário com desconto de 65% sobre dívida de R$ 63,6 milhões",
+   "data": "2026-12-21",
+   "hora": "18:32",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/agro/terra-santa-fecha-acordo-tributario-com-desconto-de-65-sobre-divida-de-r-636-milhoes/",
+   "editoria": "Crédito e dívidas",
+   "tags": [
+    "Crédito e dívidas"
+   ],
+   "exp": {
+    "resumo": "A empresa Terra Santa pediu um acordo para encerrar uma cobrança de imposto estimada em R$ 63,6 milhões. Com o desconto, o valor cai para R$ 22,3 milhões.",
+    "explicacao": [
+     "A Terra Santa Propriedades Agrícolas discutia com a Receita Federal uma cobrança de Imposto de Renda retido na fonte. Ela decidiu aderir à transação tributária, um acordo oferecido pelo governo para encerrar disputas. O desconto de 65% vale para multas, juros e encargos.",
+     "Parte será paga com créditos de prejuízos antigos. Outros R$ 4,7 milhões serão à vista e R$ 10,9 milhões em 12 parcelas, corrigidas pela Selic (juro básico do país). A Receita ainda precisa conferir os valores e os créditos."
+    ],
+    "muda": [
+     "Não, nada muda de imediato: o acordo é só dessa empresa e seguiu um edital sobre aquele tema.",
+     "O caso mostra que existem acordos com desconto para dívidas de imposto. As condições mudam conforme o edital."
+    ],
+    "paraQuem": [
+     "Empresas com dívidas ou disputas de impostos federais",
+     "Produtor rural",
+     "Contadores"
+    ],
+    "quando": "Notícia de 21/12/2026. A conclusão depende da Receita Federal e não tem data informada.",
+    "fazer": [
+     "Se a sua empresa tem dívida de imposto, pergunte ao seu contador se há acordo aberto para o seu caso.",
+     "Não conte com o mesmo desconto: cada edital tem regras próprias."
+    ]
+   }
+  },
+  {
    "id": "20261221-stf-tem-3-votos-para-manter-acordo-que-adia-reforma",
    "titulo": "STF tem 3 votos para manter acordo que adia reforma tributária para março de 2027",
    "data": "2026-12-21",
@@ -2152,6 +2337,42 @@
     "fazer": [
      "Trate 1º de março como prazo de verdade para ter sistema e cadastros prontos.",
      "Combine com o seu contador uma revisão das notas emitidas em janeiro e fevereiro."
+    ]
+   }
+  },
+  {
+   "id": "20261221-taxas-longas-dos-dis-caem-de-olho-em-pesquisa",
+   "titulo": "Taxas longas dos DIs caem de olho em pesquisa Focus",
+   "data": "2026-12-21",
+   "hora": "17:06",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "credito": "Fonte: InfoMoney",
+   "link": "https://www.infomoney.com.br/mercados/taxas-longas-dos-dis-caem-de-olho-em-pesquisa-focus/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "O mercado espera juros um pouco menores no fim de 2027: 12,75% ao ano. Hoje a Selic, o juro básico do país, está em 13,75%.",
+    "explicacao": [
+     "A previsão está na pesquisa Focus, em que o Banco Central ouve economistas. Antes, eles esperavam 13% no fim de 2027. Já a previsão de inflação para 2027 subiu de 5,32% para 5,38%, bem acima da meta de 3%.",
+     "No mesmo dia, 21/12, as taxas de juros de prazo mais longo caíram um pouco. O InfoMoney também informou que o STF validou o acordo que adia a cobrança da Reforma Tributária."
+    ],
+    "muda": [
+     "Não, nada muda de imediato: são previsões, e a Selic segue em 13,75% ao ano.",
+     "Empréstimo e capital de giro tendem a continuar caros nos próximos meses.",
+     "A cobrança dos novos impostos sobre o consumo passou de janeiro para março de 2027."
+    ],
+    "paraQuem": [
+     "Empresas que usam empréstimo ou capital de giro",
+     "Comércio que vende a prazo",
+     "Simples Nacional"
+    ],
+    "quando": "As previsões são para o fim de 2027 e podem mudar. O início da cobrança dos novos impostos da Reforma foi adiado para 1º de março de 2027, por decisão individual do ministro Dias Toffoli, do STF. O julgamento final ainda está pendente.",
+    "fazer": [
+     "Compare o custo total do crédito em mais de um banco antes de assinar.",
+     "Confirme com o seu contador o que muda na empresa em março de 2027."
     ]
    }
   },
@@ -2347,6 +2568,41 @@
    }
   },
   {
+   "id": "20261221-juros-futuros-oscilam-com-reforma-tributaria-e-expectativa",
+   "titulo": "Juros futuros oscilam com reforma tributária e expectativa de aumento da inflação no radar",
+   "data": "2026-12-21",
+   "hora": "13:45",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/juros-futuros-21-dezembro-2027/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Os juros negociados no mercado ficaram quase parados em 21/12, com a inflação prevista em alta. Naquele dia, o mercado também esperava a decisão do STF sobre adiar a Reforma Tributária.",
+    "explicacao": [
+     "Os juros futuros são as taxas que o mercado negocia para os próximos anos. Eles influenciam o preço dos empréstimos. Segundo a CNN Brasil, a previsão de inflação para 2027 subiu para 5,38%.",
+     "A reportagem saiu no começo da tarde, antes da decisão do STF. Ainda em 21/12, o ministro Dias Toffoli validou o acordo. Assim, a cobrança dos novos impostos passou de 1º de janeiro para 1º de março de 2027."
+    ],
+    "muda": [
+     "Não, nada muda de imediato no crédito: a Selic (juro básico do país) segue em 13,75% ao ano.",
+     "Sim, no calendário da Reforma: em janeiro e fevereiro de 2027 continuam os impostos atuais."
+    ],
+    "paraQuem": [
+     "Empresas que usam empréstimo ou capital de giro",
+     "Comércio",
+     "Prestadores de serviço"
+    ],
+    "quando": "Números de 21/12/2026. O início da cobrança dos novos impostos da Reforma foi adiado para 1º de março de 2027, por decisão individual do ministro Dias Toffoli, do STF. O julgamento final ainda está pendente.",
+    "fazer": [
+     "Use janeiro e fevereiro para testar a emissão de notas com o fornecedor do seu sistema.",
+     "Confirme com o seu contador as novas datas para a sua empresa."
+    ]
+   }
+  },
+  {
    "id": "20261221-simples-nacional-e-mei-em-2027-o-que-muda-com-a-reforma",
    "titulo": "Simples Nacional e MEI em 2027: o que muda com a Reforma Tributária",
    "data": "2026-12-21",
@@ -2534,6 +2790,41 @@
     "fazer": [
      "Mantenha o pagamento dos impostos atuais em janeiro e fevereiro.",
      "Confirme com o seu contador o calendário que vale para a sua empresa."
+    ]
+   }
+  },
+  {
+   "id": "20261221-serasa-experian-lanca-app-de-gestao-financeira-para",
+   "titulo": "Serasa Experian lança app de gestão financeira para PMEs",
+   "data": "2026-12-21",
+   "hora": "09:00",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/branded-content/nacional/serasa-experian-lanca-app-de-gestao-financeira-para-pmes/",
+   "editoria": "Crédito e dívidas",
+   "tags": [
+    "Crédito e dívidas"
+   ],
+   "exp": {
+    "resumo": "A Serasa Experian lançou um aplicativo para pequenas empresas acompanharem o CNPJ e negociarem dívidas. O texto é conteúdo pago pela própria Serasa, publicado na CNN Brasil.",
+    "explicacao": [
+     "O aplicativo se chama Serasa Empresas e pode ser baixado de graça, segundo a empresa. Ele mostra a situação do CNPJ e explica a nota de crédito do negócio. Essa nota é usada por bancos e fornecedores para decidir se vendem a prazo ou emprestam.",
+     "Também permite consultar CPF e CNPJ de clientes e ver ofertas para negociar dívidas. A Serasa diz que havia 9,4 milhões de CNPJs com contas atrasadas em setembro de 2026. Desses, 95,2% eram micro e pequenas empresas."
+    ],
+    "muda": [
+     "Não, nenhuma regra mudou: é a divulgação de um produto, e o uso é opcional.",
+     "O texto não informa as condições das ofertas de dívida, como juros, descontos e prazos."
+    ],
+    "paraQuem": [
+     "Micro e pequenas empresas",
+     "Empresas com dívidas em atraso",
+     "Comércio que vende a prazo"
+    ],
+    "quando": "Lançamento divulgado em 21/12/2026. Não há prazo.",
+    "fazer": [
+     "Antes de aceitar uma oferta de dívida, confira o valor total, os juros e quem está cobrando.",
+     "Baixe aplicativos só nas lojas oficiais e confira o nome da empresa responsável."
     ]
    }
   },
@@ -2946,6 +3237,42 @@
     "fazer": [
      "Calcular a estimativa de impacto do novo modelo nos gastos com pessoal e encargos trabalhistas.",
      "Reorganizar o cronograma e os turnos das equipes de acordo com o calendário de plantio e colheita da propriedade."
+    ]
+   }
+  },
+  {
+   "id": "20261219-adiar-reforma-tributaria-por-dois-meses-so-traz-prejuizos",
+   "titulo": "Adiar reforma tributária por dois meses só traz prejuízos, diz Hauly, do Podemos",
+   "data": "2026-12-19",
+   "hora": "20:09",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "credito": "Fonte: InfoMoney",
+   "link": "https://www.infomoney.com.br/politica/adiar-reforma-tributaria-por-dois-meses-so-traz-prejuizos-diz-hauly-do-podemos/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "O deputado Luiz Carlos Hauly criticou o adiamento de dois meses da Reforma Tributária. É a opinião dele: o adiamento foi validado no STF dois dias depois.",
+    "explicacao": [
+     "Hauly (Podemos-PR) é um dos idealizadores da Reforma no Congresso. Ele disse ao Estadão, em texto publicado pelo InfoMoney, que adiar só traz prejuízo. Para ele, a mudança deveria passar pelo Congresso, e não pelo STF.",
+     "O governo propôs o adiamento após pedido de entidades de empresários. Em 21/12, o ministro Dias Toffoli validou o acordo. A cobrança passou de 1º de janeiro para 1º de março de 2027."
+    ],
+    "muda": [
+     "Não, a fala do deputado não muda nada: é uma opinião.",
+     "O que vale hoje é o adiamento. Em janeiro e fevereiro de 2027, as empresas seguem com os impostos atuais."
+    ],
+    "paraQuem": [
+     "Comércio",
+     "Prestadores de serviço",
+     "Indústria",
+     "Contadores"
+    ],
+    "quando": "O início da cobrança dos novos impostos da Reforma foi adiado para 1º de março de 2027, por decisão individual do ministro Dias Toffoli, do STF. O julgamento final ainda está pendente.",
+    "fazer": [
+     "Use os dois meses extras para atualizar o sistema e o cadastro de produtos.",
+     "Confirme com o seu contador as datas que valem para a sua empresa."
     ]
    }
   },
@@ -3544,6 +3871,44 @@
    }
   },
   {
+   "id": "20261218-escala-5x2-como-calcular-vr-va-e-vt-na-primeira",
+   "titulo": "Escala 5x2: como calcular VR, VA e VT na primeira recarga",
+   "data": "2026-12-18",
+   "hora": "10:30",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81926/escala-5x2-como-calcular-vr-va-e-vt-na-primeira-recarga/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "Com a semana de cinco dias, o valor do vale-refeição e do vale-transporte pago por dia pode mudar. O benefício de valor fixo por mês não muda só por causa da nova escala.",
+    "explicacao": [
+     "A escala 5x2 (cinco dias de trabalho e dois de descanso) começou em 16 de dezembro de 2026. O Portal Contábeis explica como fazer a primeira recarga dos vales. A conta deve usar a escala que valia em cada parte do mês, sem aplicar a nova para trás.",
+     "Um exemplo do próprio texto: o vale-refeição é de R$ 30 por dia. Se os dias de trabalho caem de 24 para 22, o crédito passa de R$ 720 para R$ 660. Já um vale-alimentação fixo de R$ 400 por mês continua em R$ 400."
+    ],
+    "muda": [
+     "Sim, para quem tem empregados e paga vale por dia trabalhado: a quantidade de dias pode diminuir.",
+     "A nova escala não autoriza trocar um benefício mensal fixo por um valor por dia.",
+     "O que está no acordo ou na convenção do sindicato continua valendo, se combinar com as novas regras."
+    ],
+    "paraQuem": [
+     "Empregadores",
+     "Comércio",
+     "Prestadores de serviço",
+     "Contadores e departamento pessoal"
+    ],
+    "quando": "Vale para as recargas a partir da mudança de escala, em 16 de dezembro de 2026.",
+    "fazer": [
+     "Leia o que a convenção do sindicato diz sobre cada benefício antes de mudar valores.",
+     "Conte separadamente os dias de refeição e os dias de transporte, e guarde o cálculo.",
+     "Confirme a conta com o seu contador antes de fechar a folha."
+    ]
+   }
+  },
+  {
    "id": "20261218-cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e",
    "titulo": "Cartilha da Receita Federal tira dúvidas sobre a CBS e desmonta boatos sobre a Reforma Tributária",
    "data": "2026-12-18",
@@ -3658,6 +4023,43 @@
    }
   },
   {
+   "id": "20261217-reforma-tributaria-exige-analise-de-contratos",
+   "titulo": "Reforma Tributária exige análise de contratos públicos",
+   "data": "2026-12-17",
+   "hora": "17:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81913/reforma-tributaria-exige-analise-de-contratos-publicos/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Nota fiscal"
+   ],
+   "exp": {
+    "resumo": "Técnicos das finanças estaduais prepararam um guia sobre o efeito da Reforma Tributária nos contratos com o governo. Ele ajuda a avaliar quando o preço combinado pode ser revisto.",
+    "explicacao": [
+     "O Paraná participou da Nota Técnica 01/2026, feita por um grupo de gestores de finanças dos estados. O documento trata dos efeitos do IBS (novo imposto de estados e municípios) e da CBS (novo imposto federal). O foco são contratos de empresas com órgãos públicos.",
+     "A ideia é manter o equilíbrio do contrato quando o imposto muda o custo. O guia traz orientações sobre como comprovar esse efeito e modelos de cálculo."
+    ],
+    "muda": [
+     "Não, nada muda de imediato: é uma orientação técnica, não uma lei.",
+     "Para quem vende ao governo, o guia indica que a revisão do preço vai depender de provar o efeito do imposto no custo.",
+     "A reportagem não informa percentuais nem diz se o guia vale para municípios e União."
+    ],
+    "paraQuem": [
+     "Empresas que vendem ou prestam serviço ao governo",
+     "Quem participa de licitações",
+     "Contadores"
+    ],
+    "quando": "Sem prazo definido na reportagem. O início da cobrança dos novos impostos da Reforma foi adiado para 1º de março de 2027, por decisão individual do ministro Dias Toffoli, do STF. O julgamento final ainda está pendente.",
+    "fazer": [
+     "Se você tem contrato com órgão público, separe as planilhas de custo e os impostos usados no preço.",
+     "Converse com o seu contador antes de pedir revisão de preço."
+    ]
+   }
+  },
+  {
    "id": "20261217-prazo-para-cancelar-a-opcao-pelo-simples-nacional-ou-pelo",
    "titulo": "Prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular termina no domingo (20)",
    "data": "2026-12-17",
@@ -3692,6 +4094,153 @@
      "Avaliar com o contador as margens do negócio e a utilização de insumos para identificar o regime mais vantajoso.",
      "Acessar as ferramentas de simulação disponibilizadas pelo Sebrae antes de consolidar a escolha.",
      "Formalizar o cancelamento nos sistemas oficiais (gov.br ou Portal do Simples Nacional) até o domingo (20), se não desejar manter a opção registrada."
+    ]
+   }
+  },
+  {
+   "id": "20261217-contratacao-de-mei-pode-gerar-nova-contribuicao",
+   "titulo": "Contratação de MEI pode gerar nova contribuição previdenciária",
+   "data": "2026-12-17",
+   "hora": "15:15",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81898/contratacao-de-mei-pode-gerar-nova-contribuicao-previdenciaria/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "Um projeto na Câmara pode criar uma cobrança para empresas que contratam MEI em mais tipos de serviço. Ele ainda não foi votado e nada mudou até agora.",
+    "explicacao": [
+     "Hoje a empresa paga 20% de contribuição ao INSS só em alguns serviços feitos por MEI. São eles: hidráulica, eletricidade, pintura, alvenaria, carpintaria e conserto de veículos. O projeto PLP 108/2021 pode levar a cobrança a outras atividades.",
+     "Uma das opções em conversa é uma taxa de 10%, com valor menor para empresas do Simples Nacional. O dinheiro ajudaria a compensar o aumento dos limites do Simples. Também se discute impedir que a empresa demita um empregado e o contrate como MEI nos 18 meses seguintes."
+    ],
+    "muda": [
+     "Não, por enquanto nada muda: valem as regras atuais.",
+     "Se for aprovado, contratar MEI pode ficar mais caro para a empresa que contrata.",
+     "A reportagem não fala em nova cobrança para o próprio MEI: quem pagaria é a empresa contratante."
+    ],
+    "paraQuem": [
+     "Empresas que contratam MEI",
+     "MEI que presta serviço para empresas",
+     "Simples Nacional"
+    ],
+    "quando": "Pendente. Falta votação na Câmara e no Senado e a sanção do presidente. Não há data marcada, e a taxa ainda não está definida.",
+    "fazer": [
+     "Se você contrata MEI, liste os serviços e os valores pagos para saber o tamanho do impacto.",
+     "Confirme com o seu contador se algum serviço que você já contrata tem a cobrança de 20%."
+    ]
+   }
+  },
+  {
+   "id": "20261217-escala-5x2-feriado-conta-como-folga-veja-as",
+   "titulo": "Escala 5x2: feriado conta como folga? Veja as regras",
+   "data": "2026-12-17",
+   "hora": "15:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81888/escala-5x2-feriado-conta-como-folga-veja-as-regras/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "Na escala 5x2, o feriado não substitui uma das duas folgas da semana. Se ele cair em um dia que já era de folga, não gera outra folga automática.",
+    "explicacao": [
+     "Desde 16 de dezembro de 2026, o empregado tem direito a dois descansos pagos por semana. O limite atual é de 42 horas semanais, sem corte de salário. O Portal Contábeis explica como isso combina com os feriados.",
+     "Um exemplo é o Natal de 2026, em uma sexta-feira. Quem trabalha de segunda a sexta descansa no feriado e mantém a folga de sábado e domingo. Quem já folgava na sexta não ganha outro dia só por causa da coincidência."
+    ],
+    "muda": [
+     "Sim, para quem tem empregados: não dá para usar o feriado no lugar de uma das duas folgas da semana.",
+     "Feriado trabalhado, quando permitido, é pago em dobro, salvo se a empresa der outro dia de folga.",
+     "Os dias 24 e 31 de dezembro não são feriados nacionais. Veja o que dizem o sindicato e a lei da sua cidade."
+    ],
+    "paraQuem": [
+     "Empregadores",
+     "Comércio",
+     "Prestadores de serviço",
+     "Contadores e departamento pessoal"
+    ],
+    "quando": "Já vale desde 16/12/2026. O limite cai para 40 horas semanais em 16/12/2027.",
+    "fazer": [
+     "Confira a escala dos próximos feriados, a começar por 1º de janeiro de 2027, uma sexta-feira.",
+     "Veja na convenção do sindicato se há regra mais favorável ao empregado.",
+     "Confirme com o seu contador o pagamento de feriados trabalhados."
+    ]
+   }
+  },
+  {
+   "id": "20261217-desenrola-30-renegociacao-de-dividas-bancarias-do-mei-segue",
+   "titulo": "Desenrola 3.0: renegociação de dívidas bancárias do MEI segue para sanção do presidente da República",
+   "data": "2026-12-17",
+   "hora": "14:31",
+   "fonte": "Agência Sebrae",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Sebrae",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/desenrola-3-0-renegociacao-de-dividas-bancarias-do-mei-segue-para-sancao-do-presidente-da-republica/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples",
+    "Crédito e dívidas"
+   ],
+   "exp": {
+    "resumo": "O Congresso aprovou o Desenrola 3.0, que prevê renegociar dívidas atrasadas do MEI com desconto mínimo de 90%. Na data da notícia, 17/12/2026, faltava a sanção do presidente.",
+    "explicacao": [
+     "O programa trata de dívidas com bancos, comércio e prestadores de serviço. O governo federal poderá usar até R$ 15 bilhões para ajudar a comprar essas dívidas em leilão. Terá prioridade quem oferecer o maior desconto ao devedor.",
+     "Há limites. A dívida original deve ser de até R$ 10 mil. Em 25 de setembro de 2026, o atraso precisava ser de mais de 720 dias e menos de 1.645 dias."
+    ],
+    "muda": [
+     "Sim, para o MEI com dívida antiga de até R$ 10 mil, depois que o texto for sancionado e as regras de adesão saírem.",
+     "Dívidas mais novas ou acima desse valor ficam fora dos critérios informados.",
+     "O uso do dinheiro depende de haver verba no orçamento."
+    ],
+    "paraQuem": [
+     "MEI com dívidas em atraso",
+     "Comércio e prestadores de serviço que têm valores a receber de MEI"
+    ],
+    "quando": "Sanção pendente na data da notícia (17/12/2026). O programa está previsto até 30 de junho de 2028. Como aderir: ainda não definido na fonte.",
+    "fazer": [
+     "Liste suas dívidas com a data e o valor original para ver se elas cabem nos limites.",
+     "Desconfie de quem pedir pagamento antecipado para incluir você no programa.",
+     "Confirme as regras com o Sebrae ou com o seu contador antes de fechar acordo."
+    ]
+   }
+  },
+  {
+   "id": "20261217-senado-aprova-direitos-para-trabalhadores-de-cozinhas",
+   "titulo": "Senado aprova direitos para trabalhadores de cozinhas industriais",
+   "data": "2026-12-17",
+   "hora": "12:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81887/senado-aprova-direitos-para-trabalhadores-de-cozinhas-industriais/",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "O Senado aprovou regras próprias para quem trabalha em cozinhas industriais e refeitórios. Na data da notícia, 17/12/2026, o projeto ainda dependia da sanção do presidente.",
+    "explicacao": [
+     "O projeto PL 6.601/2025 trata de quem prepara e distribui refeições em grande escala. São cozinhas que atendem empresas, escolas e hospitais. O salário deve seguir o piso combinado com o sindicato. Se houver duas regras, vale a melhor para o empregado.",
+     "A jornada segue a CLT (lei do trabalho). O acordo com o sindicato não poderá prever menos de seis horas por dia. As empresas também terão de cuidar de riscos como calor, umidade e esforço físico."
+    ],
+    "muda": [
+     "Sim, para empresas de refeições coletivas, se o projeto for sancionado. Para os demais negócios, nada muda.",
+     "A empresa deverá considerar o volume de refeições, o esforço e o ambiente de trabalho.",
+     "O projeto não fixa valor de piso: ele vem do acordo com o sindicato."
+    ],
+    "paraQuem": [
+     "Cozinhas industriais",
+     "Empresas de refeições coletivas",
+     "Refeitórios de empresas, escolas e hospitais"
+    ],
+    "quando": "Sanção pendente na data da notícia (17/12/2026). A reportagem não informa quando as regras começam.",
+    "fazer": [
+     "Se você atua nesse ramo, confira o piso salarial no acordo do sindicato.",
+     "Confirme com o seu contador como ficam salários e adicionais se a lei for sancionada."
     ]
    }
   },
@@ -9517,18 +10066,6 @@
  ],
  "pendentes": [
   {
-   "titulo": "Documentos fiscais: o que guardar e por quanto tempo?",
-   "data": "2026-12-27",
-   "hora": "11:00",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81545/documentos-fiscais-o-que-guardar-e-por-quanto-tempo/",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
-   ]
-  },
-  {
    "titulo": "Presidente da Abrasel diz que “comer vai ficar mais caro” em 2027",
    "data": "2026-12-27",
    "hora": "10:31",
@@ -9538,33 +10075,6 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "PMEs em 2027: juros ainda altos e novas regras pedem planejamento desde já",
-   "data": "2026-12-27",
-   "hora": "10:30",
-   "fonte": "CNN Brasil",
-   "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/economia/seu-bolso/empreendedorismo-e-trabalho/pmes-em-2027-juros-ainda-altos-e-novas-regras-pedem-planejamento-desde-ja/",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples",
-    "Escala 6x1",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Tarifa zero, marco da IA e supersalários: as prioridades do governo no Congresso em 2027",
-   "data": "2026-12-27",
-   "hora": "03:25",
-   "fonte": "CNN Brasil",
-   "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/politica/tarifa-zero-marco-da-ia-e-supersalarios-as-prioridades-do-governo-no-congresso-em-2027/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
    ]
   },
   {
@@ -9580,18 +10090,6 @@
    ]
   },
   {
-   "titulo": "Ibovespa Futuro cai com pressão sobre ações de tecnologia e temor sobre IA",
-   "data": "2026-12-22",
-   "hora": "09:18",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-pressao-sobre-acoes-de-tecnologia-e-temor-sobre-ia/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
    "titulo": "Dólar fecha em leve queda, a R$ 5,65, com reforma tributária no radar; Ibovespa recua",
    "data": "2026-12-22",
    "hora": "09:00",
@@ -9601,54 +10099,6 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Terra Santa fecha acordo tributário com desconto de 65% sobre dívida de R$ 63,6 milhões",
-   "data": "2026-12-21",
-   "hora": "18:32",
-   "fonte": "CNN Brasil",
-   "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/agro/terra-santa-fecha-acordo-tributario-com-desconto-de-65-sobre-divida-de-r-636-milhoes/",
-   "editoria": "Crédito e dívidas",
-   "tags": [
-    "Crédito e dívidas"
-   ]
-  },
-  {
-   "titulo": "Taxas longas dos DIs caem de olho em pesquisa Focus",
-   "data": "2026-12-21",
-   "hora": "17:06",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/mercados/taxas-longas-dos-dis-caem-de-olho-em-pesquisa-focus/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Juros futuros oscilam com reforma tributária e expectativa de aumento da inflação no radar",
-   "data": "2026-12-21",
-   "hora": "13:45",
-   "fonte": "CNN Brasil",
-   "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/economia/juros-futuros-21-dezembro-2027/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Serasa Experian lança app de gestão financeira para PMEs",
-   "data": "2026-12-21",
-   "hora": "09:00",
-   "fonte": "CNN Brasil",
-   "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/branded-content/nacional/serasa-experian-lanca-app-de-gestao-financeira-para-pmes/",
-   "editoria": "Crédito e dívidas",
-   "tags": [
-    "Crédito e dívidas"
    ]
   },
   {
@@ -9674,18 +10124,6 @@
    "editoria": "Consumidor e dados",
    "tags": [
     "Consumidor e dados"
-   ]
-  },
-  {
-   "titulo": "Adiar reforma tributária por dois meses só traz prejuízos, diz Hauly, do Podemos",
-   "data": "2026-12-19",
-   "hora": "20:09",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/politica/adiar-reforma-tributaria-por-dois-meses-so-traz-prejuizos-diz-hauly-do-podemos/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
    ]
   },
   {
@@ -9725,18 +10163,6 @@
    ]
   },
   {
-   "titulo": "Escala 5x2: como calcular VR, VA e VT na primeira recarga",
-   "data": "2026-12-18",
-   "hora": "10:30",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81926/escala-5x2-como-calcular-vr-va-e-vt-na-primeira-recarga/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1"
-   ]
-  },
-  {
    "titulo": "Impostos e processos judiciais encarecem voos no Brasil, diz CEO da Latam",
    "data": "2026-12-18",
    "hora": "10:29",
@@ -9758,68 +10184,6 @@
    "editoria": "MEI e Simples",
    "tags": [
     "MEI e Simples"
-   ]
-  },
-  {
-   "titulo": "Reforma Tributária exige análise de contratos públicos",
-   "data": "2026-12-17",
-   "hora": "17:00",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81913/reforma-tributaria-exige-analise-de-contratos-publicos/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária",
-    "Nota fiscal"
-   ]
-  },
-  {
-   "titulo": "Contratação de MEI pode gerar nova contribuição previdenciária",
-   "data": "2026-12-17",
-   "hora": "15:15",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81898/contratacao-de-mei-pode-gerar-nova-contribuicao-previdenciaria/",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples"
-   ]
-  },
-  {
-   "titulo": "Escala 5x2: feriado conta como folga? Veja as regras",
-   "data": "2026-12-17",
-   "hora": "15:00",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81888/escala-5x2-feriado-conta-como-folga-veja-as-regras/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1"
-   ]
-  },
-  {
-   "titulo": "Desenrola 3.0: renegociação de dívidas bancárias do MEI segue para sanção do presidente da República",
-   "data": "2026-12-17",
-   "hora": "14:31",
-   "fonte": "Agência Sebrae",
-   "tipo": "oficial",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/desenrola-3-0-renegociacao-de-dividas-bancarias-do-mei-segue-para-sancao-do-presidente-da-republica/",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples",
-    "Crédito e dívidas"
-   ]
-  },
-  {
-   "titulo": "Senado aprova direitos para trabalhadores de cozinhas industriais",
-   "data": "2026-12-17",
-   "hora": "12:00",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81887/senado-aprova-direitos-para-trabalhadores-de-cozinhas-industriais/",
-   "editoria": "Trabalho e eSocial",
-   "tags": [
-    "Trabalho e eSocial"
    ]
   },
   {
