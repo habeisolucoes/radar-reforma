@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T10:01:51.344Z",
+ "atualizado": "2026-12-27T10:53:44.651Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -97,14 +97,14 @@
    "n": 4
   },
   {
-   "tema": "Nota fiscal",
-   "q": "nota",
+   "tema": "MEI",
+   "q": "MEI",
    "n": 4
   },
   {
-   "tema": "MEI",
-   "q": "MEI",
-   "n": 3
+   "tema": "Nota fiscal",
+   "q": "nota",
+   "n": 4
   },
   {
    "tema": "eSocial e FGTS",
@@ -139,15 +139,51 @@
   "Agência Brasil (justiça)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Contábeis": "ok: 4 (reforma) / 10 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "g1 Economia": "ok: 7 (reforma) / 9 (linha do tempo) de 100",
+  "g1 Economia": "ok: 7 (reforma) / 8 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 10 com erro, de 10 | CNN Brasil: The operation was aborted due to timeout | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 10 com erro, de 10 | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | CNN Brasil: The operation was aborted due to timeout"
  },
- "total": 248,
+ "total": 249,
  "itens": [
+  {
+   "id": "20261225-perdao-de-dividas-do-mei-entenda-quais-debitos-serao",
+   "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+   "data": "2026-12-25",
+   "hora": "17:05",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "A Agência Brasil informou que cerca de 4 milhões de microempreendedores individuais terão dívidas previdenciárias perdoadas a partir de 1º de janeiro de 2027. A Procuradoria-Geral da Fazenda Nacional confirmou que o cancelamento de débitos do INSS vencidos até 13 de outubro de 2026 será automático e sem custo. Para garantir o benefício, os empreendedores com CNPJ ativo precisarão manter os pagamentos em dia no primeiro semestre de 2027.",
+    "explicacao": [
+     "A medida abrange os débitos federais com o Instituto Nacional do Seguro Social (INSS), alcançando valores já inscritos na Dívida Ativa da União e também pendências ainda em cobrança pela Receita Federal. O perdão inclui o valor principal, multas e juros acumulados.",
+     "Para manter a anistia, o profissional que continuar com o cadastro ativo deve pagar rigorosamente em dia as guias mensais do Documento de Arrecadação do Simples Nacional (DAS-MEI) entre janeiro e junho de 2027. O atraso em qualquer parcela desse período cancela o benefício e reativa a cobrança do passivo anterior.",
+     "Quem possui débitos em discussão judicial precisará abrir mão da ação para ter direito à anulação, sem necessidade de arcar com honorários advocatícios. O órgão oficial também alertou contra fraudes, reforçando que o procedimento não exige pagamento de taxas nem contratação de intermediários."
+    ],
+    "muda": [
+     "Cancelamento automático de débitos previdenciários e encargos vencidos até 13 de outubro de 2026.",
+     "Obrigação de quitar pontualmente o DAS-MEI de janeiro a junho de 2027 para não perder o perdão concedido.",
+     "Necessidade de desistência formal de processos judiciais em andamento para liberar a anistia do débito contestado."
+    ],
+    "paraQuem": [
+     "Microempreendedores Individuais (MEIs) com pendências previdenciárias federais acumuladas"
+    ],
+    "quando": "Início do cancelamento em 1º de janeiro de 2027; consulta liberada no portal a partir de 10 de janeiro de 2027; exigência de pontualidade no DAS-MEI de janeiro a junho de 2027.",
+    "fazer": [
+     "Acessar o portal Regularize ou o portal da Receita Federal a partir de 10 de janeiro de 2027 para checar se o saldo devedor foi zerado.",
+     "Programar o pagamento rigoroso em dia de todas as guias do DAS-MEI de janeiro a junho de 2027 para não perder o abatimento.",
+     "Desconsiderar cobranças de intermediários, links suspeitos ou pedidos de pagamento de taxas para liberar o benefício."
+    ]
+   }
+  },
   {
    "id": "20261225-empresa-pode-escolher-quando-o-funcionario-tira",
    "titulo": "Empresa pode escolher quando o funcionário tira férias?",
@@ -9479,30 +9515,6 @@
    ]
   },
   {
-   "titulo": "BC comunica ocorrência em instituição",
-   "data": "2026-12-22",
-   "hora": "18:29",
-   "fonte": "Banco Central",
-   "tipo": "oficial",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21372/nota",
-   "editoria": "Pix e pagamentos",
-   "tags": [
-    "Pix e pagamentos"
-   ]
-  },
-  {
-   "titulo": "Ibovespa opera em queda de mais de 1% após adiamento da Reforma Tributária",
-   "data": "2026-12-22",
-   "hora": "10:57",
-   "fonte": "Metrópoles",
-   "tipo": "portal",
-   "link": "https://www.metropoles.com/brasil/ibovespa-hoje-22-12",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
    "titulo": "Dólar abre a R$ 5,67, com cenário fiscal e reforma tributária no radar",
    "data": "2026-12-22",
    "hora": "09:33",
@@ -10549,14 +10561,6 @@
   "20261209-audio-reforma-tributaria-vai-ao-plenario-cbs-de-105-a": "20261209-reforma-tributaria-senado-aprova-cbs-de-105-para"
  },
  "arquivo": {
-  "20261225-perdao-de-dividas-do-mei-entenda-quais-debitos-serao": {
-   "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
-   "data": "2026-12-25",
-   "hora": "17:05",
-   "fonte": "Agência Brasil",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
-   "editoria": "MEI e Simples"
-  },
   "20261030-nota-tecnica-2026007": {
    "titulo": "Nota Técnica 2026.007 v1.11",
    "data": "2026-10-30",
