@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T18:59:06.131Z",
+ "atualizado": "2026-12-27T19:51:43.855Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -37,15 +37,15 @@
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Contábeis": "ok: 5 (reforma) / 10 (linha do tempo) de 30",
-  "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Agência Brasil (últimas)": "ok: 1 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 5 (reforma) / 5 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 10 | Poder360: The operation was aborted due to timeout | g1: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | g1: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 8 com erro, de 10 | g1: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 93,
+ "total": 94,
  "itens": [
   {
    "titulo": "Documentos fiscais: o que guardar e por quanto tempo?",
@@ -229,6 +229,19 @@
     "Reforma"
    ],
    "resumo": "Entidades dos contadores vão participar da ação no STF sobre a reforma tributária. A cobrança dos novos impostos segue marcada para 1º de março de 2027, até a decisão final.",
+   "destaque": false
+  },
+  {
+   "titulo": "Dólar fecha em leve queda, a R$ 5,65, com reforma tributária no radar; Ibovespa recua",
+   "data": "2026-12-22",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/22/dolar-ibovespa.ghtml",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "De acordo com o portal g1, o início da cobrança dos tributos da reforma tributária foi transferido para 1º de março de 2027. A alteração foi homologada pelo Supremo Tribunal Federal (STF) a partir de um acordo entre o governo e entidades empresariais.",
    "destaque": false
   },
   {

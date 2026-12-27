@@ -3327,7 +3327,7 @@
   "falhas": 1
  },
  "https://www.contabeis.com.br/noticias/81889/plataforma-fim-da-6x1-sistema-do-governo-reune-regras-da-nova-jornada/": {
-  "falhas": 2
+  "falhas": 3
  },
  "https://www.contabeis.com.br/noticias/81882/imposto-seletivo-tera-regras-transitorias-em-fevereiro/": {
   "falhas": 2
@@ -3446,7 +3446,7 @@
   "em": "2026-12-21"
  },
  "https://www.contabeis.com.br/noticias/81890/fim-da-escala-6x1-tambem-reduz-jornada-de-quem-faz-5x2/": {
-  "falhas": 2
+  "falhas": 3
  },
  "https://agenciasebrae.com.br/economia-e-politica/desenrola-3-0-renegociacao-de-dividas-bancarias-do-mei-segue-para-sancao-do-presidente-da-republica/": {
   "resumo": "O Congresso aprovou o Desenrola 3.0, que prevê renegociar dívidas atrasadas do MEI com desconto mínimo de 90%. Na data da notícia, 17/12/2026, faltava a sanção do presidente.",
@@ -3544,7 +3544,7 @@
   ]
  },
  "https://www.contabeis.com.br/noticias/81891/escala-5x2-pode-mudar-valores-de-vr-va-e-vt/": {
-  "falhas": 2
+  "falhas": 3
  },
  "https://www.metropoles.com/colunas/rogerio-pagnan/cartel-de-remedios-diretor-de-licitacao-pediu-forcinha-a-empresario": {
   "descartar": true,
@@ -5684,7 +5684,29 @@
   "falhas": 3
  },
  "https://g1.globo.com/economia/noticia/2026/12/22/dolar-ibovespa.ghtml": {
-  "falhas": 2
+  "resumo": "De acordo com o portal g1, o início da cobrança dos tributos da reforma tributária foi transferido para 1º de março de 2027. A alteração foi homologada pelo Supremo Tribunal Federal (STF) a partir de um acordo entre o governo e entidades empresariais.",
+  "explicacao": [
+   "O ministro Dias Toffoli homologou o entendimento para estender o prazo de início da nova tributação, que estava previsto inicialmente para janeiro de 2027. As entidades do setor produtivo relataram entraves técnicos para adequar seus softwares e rotinas operacionais dentro do cronograma original.",
+   "Com essa prorrogação, os testes práticos do novo modelo continuam ao longo de janeiro e fevereiro de 2027. A exigência da Contribuição sobre Bens e Serviços (CBS), das novas alíquotas do Imposto sobre Bens e Serviços (IBS) e do Imposto Seletivo passa a contar apenas a partir de março.",
+   "A decisão do ministro segue em vigor até a análise definitiva no plenário físico do STF, solicitada pelo ministro Flávio Dino, o que deve ocorrer a partir de fevereiro de 2027, após o recesso do Judiciário."
+  ],
+  "muda": [
+   "Regras atuais prorrogadas: impostos como PIS, Cofins, IPI e IOF-Seguros seguem sendo cobrados normalmente até o dia 28 de fevereiro de 2027.",
+   "Início dos novos tributos: a cobrança da CBS, das alíquotas do IBS e do Imposto Seletivo foi remarcada para 1º de março de 2027.",
+   "Mais prazo de adaptação: as empresas ganham dois meses adicionais para ajustar rotinas operacionais e atualizar seus sistemas de faturamento."
+  ],
+  "paraQuem": [
+   "Empresas de comércio, indústria e serviços sujeitas à transição da reforma tributária",
+   "Empreendedores e negócios que emitem notas fiscais e utilizam sistemas de gestão tributária"
+  ],
+  "quando": "Novos tributos passam a ser cobrados em 1º de março de 2027; tributos vigentes continuam até 28 de fevereiro de 2027; julgamento presencial no STF previsto para depois do recesso, em fevereiro de 2027.",
+  "fazer": [
+   "Utilizar o período extra de janeiro e fevereiro para testar e atualizar os sistemas emissores e de gestão fiscal.",
+   "Conversar com o contador para planejar o encerramento da apuração dos tributos atuais e a virada para as novas regras em março."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-27"
  },
  "https://www.metropoles.com/brasil/ibovespa-hoje-22-12": {
   "falhas": 3
@@ -6098,7 +6120,28 @@
   ]
  },
  "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml": {
-  "falhas": 2
+  "resumo": "Segundo o g1, o governo federal e os estados pretendem propor ao Supremo Tribunal Federal (STF) o adiamento do início da cobrança plena dos novos tributos sobre o consumo para 1º de março de 2027. O acordo conjunto acolhe solicitações de entidades empresariais e depende de homologação judicial para passar a valer.",
+  "explicacao": [
+   "A proposta de acordo reúne o Ministério da Fazenda, a Advocacia-Geral da União (AGU) e o Comitê Gestor do Imposto sobre Bens e Serviços (IBS), entidade que representa os estados. O objetivo é encerrar ações judiciais que contestam a entrada em vigor das cobranças já em 1º de janeiro de 2027.",
+   "Caso a corte aprove os termos, a fase de testes da nova sistemática será mantida durante os meses de janeiro e fevereiro de 2027. A cobrança integral da Contribuição sobre Bens e Serviços (CBS), do IBS com alíquota marginal e do Imposto Seletivo passaria a vigorar somente no terceiro mês daquele ano.",
+   "O Ministério da Fazenda ressaltou que a medida não suspende a exigência de tributos no período. As empresas continuarão recolhendo o Programa de Integração Social (PIS), a Contribuição para o Financiamento da Seguridade Social (Cofins), o Imposto sobre Produtos Industrializados (IPI) e o IOF-Seguros até 28 de fevereiro de 2027."
+  ],
+  "muda": [
+   "Cobrança de CBS, IBS e Imposto Seletivo: pode começar plenamente apenas em 1º de março de 2027, se o STF homologar o acordo.",
+   "Tributos atuais mantidos: PIS, Cofins, IPI e IOF-Seguros permanecem em vigor até 28 de fevereiro de 2027, sem suspensão de pagamento de impostos.",
+   "Fase de testes: o período de adaptação e testes do novo modelo tributário ganha prorrogação durante os meses de janeiro e fevereiro de 2027."
+  ],
+  "paraQuem": [
+   "Empresas de todos os setores econômicos envolvidas na transição para os novos tributos sobre o consumo"
+  ],
+  "quando": "Proposta prevê início da cobrança plena em 1º de março de 2027 e vigência dos tributos atuais até 28 de fevereiro de 2027, caso haja homologação do STF",
+  "fazer": [
+   "Acompanhar os desdobramentos no STF para verificar se o acordo será aprovado e homologado.",
+   "Alinhar com a contabilidade o cronograma de adaptação dos sistemas de emissão e apuração fiscal."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-27"
  },
  "https://www.poder360.com.br/poder-economia/governo-usa-brecha-na-lei-para-postergar-perda-de-r-113-bi/": {
   "resumo": "De acordo com o portal Poder360, uma decisão do Supremo Tribunal Federal adiou a cobrança dos novos tributos da reforma tributária para 1º de março de 2027. Com o acordo homologado, os impostos atuais continuam valendo durante janeiro e fevereiro de 2027.",
