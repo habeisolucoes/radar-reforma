@@ -7667,9 +7667,59 @@
   "falhas": 3
  },
  "https://www.cnnbrasil.com.br/agro/escalada-de-tensao-entre-eua-e-cuba-pode-pressionar-custos-do-agro-brasileiro/": {
-  "falhas": 1
+  "resumo": "De acordo com a CNN Brasil, o aumento das tensões entre os Estados Unidos e Cuba pode elevar os custos de produção e frete no agronegócio brasileiro. A valorização do dólar e as oscilações no preço internacional do petróleo são os principais pontos de alerta apontados por especialistas para o setor.",
+  "explicacao": [
+   "A instabilidade geopolítica no exterior tende a fortalecer a moeda norte-americana, encarecendo itens essenciais para as lavouras, como fertilizantes e insumos importados. Embora a alta da moeda estrangeira aumente o faturamento bruto dos exportadores ao converter as vendas para reais, a elevação dos custos pode comprimir a rentabilidade final dos negócios rurais.",
+   "Outra preocupação relevante envolve o mercado de petróleo e a logística de navegação. Caso o conflito internacional interfira no abastecimento ou nas rotas marítimas, a cotação dos combustíveis pode subir, gerando aumento imediato nas despesas com óleo diesel e no transporte para escoamento das safras.",
+   "Para as empresas que já vendem alimentos diretamente ao mercado cubano, os impactos tendem a ser mais diretos. Nesses casos, os riscos abrangem eventuais atrasos nos cronogramas de entrega das cargas e dúvidas sobre a capacidade financeira dos compradores quitarem os compromissos."
+  ],
+  "muda": [
+   "Insumos agrícolas: fertilizantes e matérias-primas importadas podem ficar mais caros com a valorização cambial.",
+   "Frete e transporte: eventual pressão no preço do petróleo pode encarecer o óleo diesel e as tarifas logísticas.",
+   "Margem de lucro: o ganho cambial das vendas externas corre o risco de ser absorvido pelo encarecimento da produção.",
+   "Vendas diretas para Cuba: exportadores enfrentam maior risco de atraso em entregas e inadimplência de compradores."
+  ],
+  "paraQuem": [
+   "Produtores rurais de pequeno e médio porte",
+   "Empresas do agronegócio dependentes de adubos e insumos importados",
+   "Exportadores de alimentos que negociam com o mercado internacional ou Cuba",
+   "Transportadores e operadores logísticos de safras"
+  ],
+  "quando": "Sem data definida na fonte",
+  "fazer": [
+   "Calcular o impacto de uma eventual alta do dólar sobre o planejamento de compras de fertilizantes e defensivos.",
+   "Reavaliar prazos e garantias financeiras em contratos de fornecimento ativos para o mercado cubano.",
+   "Acompanhar as variações nos custos de combustíveis para ajustar as cotações de frete e margens operacionais."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-28"
  },
  "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/atencao-ao-vencimento-dos-boletos-na-ultima-semana-do-ano": {
-  "falhas": 1
+  "resumo": "A Procuradoria-Geral da Fazenda Nacional (PGFN) alertou que os boletos e documentos de arrecadação da última semana do ano devem ser pagos até 30 de dezembro de 2026. A medida decorre das alterações no expediente da rede bancária no encerramento do exercício.",
+  "explicacao": [
+   "Segundo o órgão oficial, a quarta-feira, 30 de dezembro, será a data limite para quitar as cobranças, pois marca o último dia com atendimento e operações bancárias ao público no ano.",
+   "Na quinta-feira, 31 de dezembro, o contribuinte não conseguirá aderir a editais, negociar novos parcelamentos ou emitir guias de arrecadação pelo sistema da Procuradoria.",
+   "Além da suspensão desses serviços digitais no dia 31, o atendimento presencial nas unidades da PGFN terá horário especial e funcionará apenas até as 13h."
+  ],
+  "muda": [
+   "Prazo de pagamento: guias como DARF, DAS, DAE e GPS precisam ser quitadas até 30 de dezembro de 2026 para evitar inconsistências bancárias.",
+   "Serviços suspensos no dia 31: emissão de documentos, novas adesões a editais e formalização de parcelamentos estarão indisponíveis.",
+   "Atendimento reduzido: agências da PGFN atenderão o público somente até as 13h no dia 31 de dezembro."
+  ],
+  "paraQuem": [
+   "Empresas com parcelamentos ou débitos administrados pela PGFN",
+   "Empresários que precisam recolher guias federais no fim do ano",
+   "Optantes pelo Simples Nacional e MEIs com pendências tributárias federais"
+  ],
+  "quando": "Pagamento de guias até 30 de dezembro de 2026; expediente reduzido e serviços indisponíveis em 31 de dezembro de 2026.",
+  "fazer": [
+   "Gerar com antecedência guias como DARF, DAS, DAE e GPS pelo portal do órgão.",
+   "Programar os pagamentos no banco para serem compensados até o dia 30 de dezembro.",
+   "Alinhar com a assessoria contábil para não deixar parcelamentos ou adesões para o último dia do ano."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-28"
  }
 }
