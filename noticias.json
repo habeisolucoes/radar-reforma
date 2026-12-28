@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T10:19:47.961Z",
+ "atualizado": "2026-12-28T11:02:09.645Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -43,10 +43,50 @@
   "CNN Brasil": "ok: 2 (reforma) / 2 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 6 com erro, de 6 | g1: The operation was aborted due to timeout | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 0 com erro, de 0"
  },
- "total": 94,
+ "total": 97,
  "itens": [
+  {
+   "titulo": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
+   "data": "2026-12-28",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "O Imposto Seletivo, apelidado de \"imposto do pecado\", começa a ser cobrado em 1º de março de 2027. Ele atinge cigarros, bebidas alcoólicas, bebidas açucaradas e carros, entre outros.",
+   "destaque": false
+  },
+  {
+   "titulo": "Empresas terão que destacar CBS e IBS em janeiro e fevereiro mesmo com adiamento da tributária",
+   "data": "2026-12-28",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/empresas-terao-que-destacar-cbs-e-ibs-em-janeiro-e-fevereiro-mesmo-com-adiamento-da-tributaria/",
+   "assuntos": [
+    "CBS e IBS",
+    "Nota fiscal"
+   ],
+   "resumo": "Mesmo com a reforma adiada, empresas fora do Simples devem mostrar CBS e IBS na nota a partir de 1º de janeiro de 2027. É só teste: nada é cobrado até 28 de fevereiro.",
+   "destaque": false
+  },
+  {
+   "titulo": "Entenda ponto a ponto do novo calendário da reforma tributária para 2027",
+   "data": "2026-12-28",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/entenda-ponto-a-ponto-do-novo-calendario-da-reforma-tributaria-para-2027/",
+   "assuntos": [
+    "CBS e IBS"
+   ],
+   "resumo": "Os novos impostos sobre o consumo só começam a ser cobrados em 1º de março de 2027. Janeiro e fevereiro serão meses de teste, com os impostos atuais valendo.",
+   "destaque": false
+  },
   {
    "titulo": "Documentos fiscais: o que guardar e por quanto tempo?",
    "data": "2026-12-27",

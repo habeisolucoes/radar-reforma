@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T10:19:47.937Z",
+ "atualizado": "2026-12-28T11:02:09.625Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -89,7 +89,7 @@
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 6
+   "n": 7
   },
   {
    "tema": "MEI",
@@ -144,10 +144,215 @@
   "CNN Brasil": "ok: 2 (reforma) / 2 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 6 com erro, de 6 | g1: The operation was aborted due to timeout | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 0 com erro, de 0"
  },
- "total": 269,
+ "total": 284,
  "itens": [
+  {
+   "id": "20261228-imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais",
+   "titulo": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
+   "data": "2026-12-28",
+   "hora": "05:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "O Imposto Seletivo, apelidado de \"imposto do pecado\", começa a ser cobrado em 1º de março de 2027. Ele atinge cigarros, bebidas alcoólicas, bebidas açucaradas e carros, entre outros.",
+    "explicacao": [
+     "A Lei nº 15.588/2026 definiu quanto cada produto vai pagar em 2027. O imposto quer desestimular o que faz mal à saúde ou ao meio ambiente. A cobrança começaria em fevereiro, mas foi adiada junto com a reforma.",
+     "Ele é cobrado uma única vez, sem se repetir em cada etapa da venda. As taxas foram pensadas para ficar perto do que já se paga de IPI (imposto sobre produtos industrializados). Por isso, a taxa não vira aumento de preço igual na prateleira."
+    ],
+    "muda": [
+     "Sim, para quem fabrica, importa ou vende esses produtos: o custo pode subir, cair ou ficar parecido.",
+     "Refrigerantes e outras bebidas açucaradas: 2,6%.",
+     "Cerveja de malte: 4,2%. Vinhos e espumantes: 8%, com exceções.",
+     "Cachaça e rum de cana: 20%. Uísque, vodca, gim e tequila: 24%.",
+     "Cigarros: 66,7% sobre 15% do preço, mais R$ 3,50 a cada 20 unidades.",
+     "Carros de passeio: taxa-base de 6,3%, que muda conforme o modelo. Táxis e carros para pessoas com deficiência têm taxa zero, com condições."
+    ],
+    "paraQuem": [
+     "Comércio",
+     "Bares e restaurantes",
+     "Supermercados e distribuidoras",
+     "Indústria",
+     "Revendas de veículos"
+    ],
+    "quando": "Cobrança a partir de 1º de março de 2027. A decisão do STF que adiou a cobrança já vale, mas o plenário ainda vai analisá-la. As taxas de 2028 ainda não foram definidas: o governo deve enviar a proposta ao Congresso até 31 de maio de 2027.",
+    "fazer": [
+     "Liste os produtos da sua loja que entram nesse imposto.",
+     "Pergunte aos fornecedores se a tabela de preços muda em março.",
+     "Confirme com o seu contador o efeito no seu preço de venda."
+    ]
+   }
+  },
+  {
+   "id": "20261228-entenda-ponto-a-ponto-do-novo-calendario-da-reforma",
+   "titulo": "Entenda ponto a ponto do novo calendário da reforma tributária para 2027",
+   "data": "2026-12-28",
+   "hora": "04:05",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/entenda-ponto-a-ponto-do-novo-calendario-da-reforma-tributaria-para-2027/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Os novos impostos sobre o consumo só começam a ser cobrados em 1º de março de 2027. Janeiro e fevereiro serão meses de teste, com os impostos atuais valendo.",
+    "explicacao": [
+     "A reforma troca impostos atuais por três novos: CBS (federal), IBS (de estados e municípios) e Imposto Seletivo (sobre produtos nocivos). A cobrança começaria em 1º de janeiro. Um acordo aprovado pelo ministro Dias Toffoli, do STF, passou a data para março.",
+     "Até 28 de fevereiro, a empresa segue pagando e declarando PIS, Cofins e IPI como hoje. A nota fiscal já mostra CBS e IBS, mas só como teste."
+    ],
+    "muda": [
+     "Sim, para empresas fora do Simples: a nota deve mostrar CBS de 10,4% e IBS de 0,1% já em janeiro, sem pagar esses valores.",
+     "Não, por enquanto, para o Simples Nacional que não optou por pagar CBS e IBS por fora: não é preciso destacar esses impostos até 28 de fevereiro.",
+     "Erros na nota nesses dois meses não geram punição, se a empresa cumprir os requisitos do Programa de Conformidade.",
+     "O cashback (devolução de imposto a famílias do CadÚnico) vale para compras feitas a partir de março."
+    ],
+    "paraQuem": [
+     "Empresas fora do Simples",
+     "Simples Nacional",
+     "Comércio",
+     "Prestadores de serviço",
+     "Importadores e exportadores",
+     "Contadores"
+    ],
+    "quando": "Testes até 28 de fevereiro de 2027 e cobrança a partir de 1º de março. O ambiente de testes da Receita reabre em 4 de janeiro. A decisão do STF que adiou a cobrança já vale, mas o plenário ainda vai analisá-la.",
+    "fazer": [
+     "Pergunte ao fornecedor do sistema se a nota já sai com os campos de CBS e IBS.",
+     "Use janeiro e fevereiro para testar e corrigir cadastros de produtos.",
+     "Confirme com o seu contador em qual regime a sua empresa está."
+    ]
+   }
+  },
+  {
+   "id": "20261228-empresas-terao-que-destacar-cbs-e-ibs-em-janeiro-e",
+   "titulo": "Empresas terão que destacar CBS e IBS em janeiro e fevereiro mesmo com adiamento da tributária",
+   "data": "2026-12-28",
+   "hora": "04:05",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/empresas-terao-que-destacar-cbs-e-ibs-em-janeiro-e-fevereiro-mesmo-com-adiamento-da-tributaria/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Nota fiscal"
+   ],
+   "exp": {
+    "resumo": "Mesmo com a reforma adiada, empresas fora do Simples devem mostrar CBS e IBS na nota a partir de 1º de janeiro de 2027. É só teste: nada é cobrado até 28 de fevereiro.",
+    "explicacao": [
+     "O adiamento mudou a data da cobrança, não a dos testes. A CBS (novo imposto federal) e o IBS (novo imposto de estados e municípios) continuam aparecendo na nota fiscal. A partir de janeiro, entram as taxas reais: 10,4% de CBS e 0,1% de IBS, com os descontos previstos para alguns produtos e serviços.",
+     "Enquanto isso, continuam sendo cobrados os impostos de hoje: PIS, Cofins, IPI, ICMS e ISS."
+    ],
+    "muda": [
+     "Sim, para empresas fora do Simples: a nota precisa sair com os dois impostos destacados, mas sem pagamento.",
+     "Não, até 28 de fevereiro, para quem está no Simples e não optou por pagar CBS e IBS por fora.",
+     "Quem errar o preenchimento nesse período não será punido, desde que cumpra o Programa de Conformidade.",
+     "O Imposto Seletivo só aparece na nota a partir de 1º de março."
+    ],
+    "paraQuem": [
+     "Empresas fora do Simples",
+     "Simples Nacional",
+     "Comércio",
+     "Prestadores de serviço",
+     "Contadores"
+    ],
+    "quando": "Destaque na nota a partir de 1º de janeiro de 2027. Cobrança a partir de 1º de março. A decisão do STF que adiou a cobrança já vale, mas o plenário ainda vai analisá-la.",
+    "fazer": [
+     "Emita uma nota de teste e veja se CBS e IBS aparecem com as taxas certas.",
+     "Se não aparecerem, fale com o fornecedor do sistema.",
+     "Confirme com o seu contador se a sua empresa precisa destacar esses impostos."
+    ]
+   }
+  },
+  {
+   "id": "20261227-adiamento-da-reforma-prorroga-cnpj-tecnico-para",
+   "titulo": "Adiamento da reforma prorroga CNPJ técnico para março",
+   "data": "2026-12-27",
+   "hora": "19:43",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "credito": "Fonte: Poder360",
+   "link": "https://www.poder360.com.br/poder-economia/adiamento-da-reforma-prorroga-cnpj-tecnico-para-marco/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Agro"
+   ],
+   "exp": {
+    "resumo": "Autônomos obrigados a ter o \"CNPJ técnico\" ganharam prazo até 28 de fevereiro de 2027. A exigência passa a valer em 1º de março.",
+    "explicacao": [
+     "O CNPJ técnico é um cadastro para a pessoa física que trabalha por conta própria e vai pagar os novos impostos, CBS e IBS. Ele não transforma a pessoa em empresa. O prazo terminaria em 31 de dezembro e foi adiado junto com a reforma.",
+     "Segundo o Poder360, a regra alcança autônomos que faturam mais de R$ 55 mil por ano, conforme o enquadramento na lei. Médicos, dentistas, advogados e psicólogos que atuam em nome próprio estão entre eles."
+    ],
+    "muda": [
+     "Sim, para autônomos e profissionais liberais enquadrados na regra: será preciso ter o cadastro a partir de março.",
+     "Não, para o MEI: ele continua com o CNPJ que já tem.",
+     "Não, em regra, para quem só tem carteira assinada ou é aposentado sem atividade própria.",
+     "Quem fatura até R$ 55 mil por ano como nanoempreendedor (autônomo de renda pequena) só terá a exigência em 2029. O mesmo prazo vale para produtor rural pessoa física e caminhoneiro autônomo que não optaram por pagar os novos impostos."
+    ],
+    "paraQuem": [
+     "Autônomos",
+     "Profissionais liberais",
+     "Nanoempreendedores",
+     "Produtor rural",
+     "Caminhoneiros autônomos",
+     "MEI"
+    ],
+    "quando": "Cadastro até 28 de fevereiro de 2027, com exigência a partir de 1º de março. Para os grupos com prazo maior, 1º de janeiro de 2029. Parte das regras do produtor rural ainda está sendo detalhada.",
+    "fazer": [
+     "Veja com o seu contador se você entra na regra.",
+     "Se entrar, faça o cadastro no serviço PFAE, no portal Gov.br. É preciso conta prata ou ouro.",
+     "Não deixe para os últimos dias de fevereiro."
+    ]
+   }
+  },
+  {
+   "id": "20261227-onix-polo-e-kwid-podem-perder-ipi-zero-em-janeiro",
+   "titulo": "Onix, Polo e Kwid podem perder IPI zero em janeiro; entenda",
+   "data": "2026-12-27",
+   "hora": "19:03",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "credito": "Fonte: InfoMoney",
+   "link": "https://www.infomoney.com.br/brasil/onix-polo-e-kwid-podem-perder-ipi-zero-em-janeiro-entenda/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "O desconto que zera o IPI de alguns carros populares vale até 31 de dezembro de 2026. Ainda não está definido o que acontece em janeiro e fevereiro.",
+    "explicacao": [
+     "O programa Carro Sustentável zerou o IPI (imposto sobre produtos industrializados) de versões de carros como Onix, Polo, Kwid, HB20 e Argo. O decreto que criou o desconto termina no fim do ano.",
+     "O IPI dos carros daria lugar ao Imposto Seletivo em janeiro, mas a troca ficou para 1º de março. Sobraram dois meses em que o IPI continua e o desconto pode não existir."
+    ],
+    "muda": [
+     "Sim, talvez, para quem vai comprar carro zero no começo de 2027: o preço pode subir se o IPI voltar.",
+     "O tamanho do aumento depende da taxa e da decisão de cada montadora.",
+     "A partir de março, carros com registro de versão sustentável no governo federal terão taxa zero no Imposto Seletivo.",
+     "Nem toda versão desses modelos tem direito ao desconto."
+    ],
+    "paraQuem": [
+     "Empresas que vão comprar veículos",
+     "Revendas de veículos",
+     "Motoristas de aplicativo",
+     "Consumidores"
+    ],
+    "quando": "Desconto até 31 de dezembro de 2026. Regra de janeiro e fevereiro de 2027: ainda não definida. Imposto Seletivo a partir de 1º de março de 2027.",
+    "fazer": [
+     "Se pretende comprar, peça à concessionária o preço por escrito e a data em que a nota será emitida.",
+     "Pergunte se a versão escolhida está no programa.",
+     "Se a compra for pela empresa, confirme os impostos com o seu contador."
+    ]
+   }
+  },
   {
    "id": "20261227-documentos-fiscais-o-que-guardar-e-por-quanto",
    "titulo": "Documentos fiscais: o que guardar e por quanto tempo?",
@@ -4735,6 +4940,316 @@
    }
   },
   {
+   "id": "20261216-desenrola-30-e-aprovado-com-inclusao-de-meis-na",
+   "titulo": "Desenrola 3.0 é aprovado com inclusão de MEIs na renegociação de dívidas",
+   "data": "2026-12-16",
+   "hora": "22:04",
+   "fonte": "Agência Senado",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Senado",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/desenrola-3-0-e-aprovado-com-inclusao-de-meis-na-renegociacao-de-dividas",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples",
+    "Crédito e dívidas"
+   ],
+   "exp": {
+    "resumo": "O Senado aprovou o Desenrola 3.0 com o MEI incluído. O programa prevê renegociar dívidas antigas com desconto.",
+    "explicacao": [
+     "O Desenrola é um programa federal para tirar pessoas do atraso. O governo poderá usar até R$ 15 bilhões para comprar dívidas atrasadas de bancos, lojas e prestadores de serviço. Terão prioridade os credores que derem os maiores descontos, de no mínimo 90%. Depois, o devedor paga à vista ou parcelado, com juros.",
+     "Em 16 de dezembro, o texto voltou à Câmara porque o Senado mudou um trecho sobre combustíveis. No dia seguinte, foi noticiado que o Congresso concluiu a votação e enviou o texto ao presidente."
+    ],
+    "muda": [
+     "Sim, para o MEI com dívida antiga: ele passa a poder participar, e não só a pessoa física.",
+     "Pela regra geral, entram dívidas de valor original abaixo de R$ 10 mil. O atraso, em 25 de setembro de 2026, devia ser de mais de 720 e menos de 1.645 dias.",
+     "Não é automático: a dívida só entra se o credor aderir e for selecionado.",
+     "O texto também facilita cancelar protestos antigos de valor baixo. Cancelar o protesto não apaga a dívida."
+    ],
+    "paraQuem": [
+     "MEI",
+     "Pessoas físicas com dívidas",
+     "Comércio com contas a receber",
+     "Postos de combustíveis"
+    ],
+    "quando": "O programa vai até 30 de junho de 2028. Em 17 de dezembro de 2026, faltava a sanção do presidente. A data para começar a renegociar não aparece na notícia.",
+    "fazer": [
+     "Liste as dívidas do seu MEI, com valor original e data de atraso.",
+     "Espere os canais oficiais e desconfie de quem cobra taxa para \"garantir vaga\".",
+     "Confirme com o seu contador se vale a pena no seu caso."
+    ]
+   }
+  },
+  {
+   "id": "20261216-senado-aprova-projeto-que-impede-aumento-de-tributos-sobre",
+   "titulo": "Senado aprova projeto que impede aumento de tributos sobre filantrópicas",
+   "data": "2026-12-16",
+   "hora": "21:49",
+   "fonte": "Agência Senado",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Senado",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-projeto-que-impede-aumento-de-tributos-sobre-filantropicas",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "O Senado aprovou um projeto para evitar que entidades filantrópicas paguem mais imposto com a reforma. Ainda falta a votação na Câmara.",
+    "explicacao": [
+     "Filantrópicas são entidades sem fins lucrativos, como Santas Casas, Apaes e escolas assistenciais. Elas não pagam imposto sobre o que fazem. Mas a regra atual não deixa aproveitar o imposto embutido no que compram, como remédios e equipamentos.",
+     "O projeto permite recuperar esse valor. Líderes do governo apontaram que falta calcular quanto isso custa aos cofres públicos."
+    ],
+    "muda": [
+     "Não, para a maioria das empresas: o projeto trata só de entidades sem fins lucrativos.",
+     "Para filantrópicas de saúde, educação e assistência social, inclusive ligadas a igrejas, o custo das compras pode cair se virar lei.",
+     "Enquanto não for aprovado, vale a regra atual, sem esse aproveitamento."
+    ],
+    "paraQuem": [
+     "Entidades filantrópicas",
+     "Santas Casas e hospitais sem fins lucrativos",
+     "Escolas assistenciais",
+     "Entidades ligadas a igrejas"
+    ],
+    "quando": "Aprovado no Senado em 16 de dezembro de 2026. Pendente de votação na Câmara dos Deputados, sem data na notícia.",
+    "fazer": [
+     "Se você dirige uma entidade, acompanhe a votação na Câmara.",
+     "Guarde as notas de tudo o que a entidade compra.",
+     "Confirme com o contador da entidade como tratar as compras em 2027."
+    ]
+   }
+  },
+  {
+   "id": "20261216-analise-escala-52-pode-elevar-custos-do-setor-de-servicos",
+   "titulo": "Análise: escala 5×2 pode elevar custos do setor de serviços em até 6,6%",
+   "data": "2026-12-16",
+   "hora": "21:00",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/analise-escala-5x2-pode-elevar-custos-do-setor-de-servicos-em-ate-66/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "Uma análise da CNN Brasil estima que a escala 5x2 pode aumentar em até 6,6% o custo das empresas de serviços. No comércio e na indústria, o efeito seria perto de 1%.",
+    "explicacao": [
+     "Desde 16 de dezembro, o empregado tem dois dias de folga por semana. A semana de trabalho caiu de 44 para 42 horas, sem corte de salário, e chegará a 40 horas.",
+     "A análise usou dados do Ipea (instituto de pesquisa do governo) e do Banco Safra. Serviços sentem mais porque dependem de gente. Uma empresa de vigilância 24 horas, por exemplo, não consegue trocar pessoas por máquinas com facilidade."
+    ],
+    "muda": [
+     "Sim, para quem tem empregados: a mesma equipe rende menos horas por semana, e o custo pode subir.",
+     "Serviços: até 6,6% a mais de custo, segundo a estimativa.",
+     "Comércio: pouco acima de 1%. Indústria: perto de 1%.",
+     "São estimativas gerais. O número da sua empresa pode ser bem diferente."
+    ],
+    "paraQuem": [
+     "Empregadores",
+     "Prestadores de serviço",
+     "Comércio",
+     "Indústria"
+    ],
+    "quando": "A regra já vale desde 16 de dezembro de 2026, com 42 horas semanais. O limite cai para 40 horas em dezembro de 2027.",
+    "fazer": [
+     "Some as horas da equipe antes e depois da mudança.",
+     "Veja em quais horários há menos clientes e ajuste as escalas.",
+     "Confirme com o seu contador o custo da folha antes de contratar ou mudar preços."
+    ]
+   }
+  },
+  {
+   "id": "20261216-sem-estimar-custo-tabata-propoe-auxilio-menopausa-e-licenca",
+   "titulo": "Sem estimar custo, Tabata propõe Auxílio Menopausa e licença na CLT",
+   "data": "2026-12-16",
+   "hora": "19:37",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "credito": "Fonte: Poder360",
+   "link": "https://www.poder360.com.br/poder-congresso/sem-estimar-custo-tabata-propoe-auxilio-menopausa-e-licenca-na-clt/",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Um projeto de lei quer criar um auxílio e até três faltas pagas por ano para mulheres na menopausa. É só uma proposta: nada muda de imediato.",
+    "explicacao": [
+     "A deputada Tabata Amaral apresentou o projeto em 7 de dezembro. Ele prevê ajuda com despesas ligadas à menopausa, com prioridade para mulheres de baixa renda. O valor não foi definido, nem quanto isso custaria ao governo.",
+     "O texto também muda a CLT (lei que rege o emprego com carteira assinada). A empregada poderia faltar para consultas e exames ligados ao tema sem perder salário."
+    ],
+    "muda": [
+     "Não, nada muda de imediato: o projeto ainda precisa ser votado no Congresso.",
+     "Se virar lei, a empregada poderá faltar até 3 dias a cada 12 meses, com comprovante.",
+     "A empresa poderia ajudar com essas despesas sem que o valor contasse como salário, dentro das condições da lei."
+    ],
+    "paraQuem": [
+     "Empregadores",
+     "Trabalhadoras com carteira assinada",
+     "Contadores"
+    ],
+    "quando": "Pendente de votação, sem data. Valor do auxílio e quem teria direito: ainda não definidos.",
+    "fazer": [
+     "Não é preciso mudar nada na empresa agora.",
+     "Em caso de falta por motivo de saúde, siga a regra atual e confirme com o seu contador."
+    ]
+   }
+  },
+  {
+   "id": "20261216-52-cenario-e-de-instabilidade-para-empresarios-diz",
+   "titulo": "5×2: Cenário é de instabilidade para empresários, diz FecomercioSP",
+   "data": "2026-12-16",
+   "hora": "19:08",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/5x2-cenario-e-de-instabilidade-para-empresarios-diz-fecomerciosp/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "A FecomercioSP diz que a escala 5x2 começou com muitas dúvidas para o comércio, em plena época de festas. A regra já vale, e a fiscalização começa com orientação.",
+    "explicacao": [
+     "A FecomercioSP representa o comércio de São Paulo. Para uma assessora jurídica da entidade, as regras saíram em vários atos diferentes e perto do prazo. Isso pesa mais no pequeno comerciante, que não tem setor jurídico nem de pessoal.",
+     "Há empresas usando contratos temporários e terceirização. Outras pensam em fechar um dia por semana ou adotar jornada parcial."
+    ],
+    "muda": [
+     "Sim, para quem tem empregados: a escala com duas folgas por semana já é obrigatória.",
+     "A notícia em si não traz regra nova. É a avaliação de uma entidade do comércio.",
+     "Nos primeiros 90 dias, a fiscalização usa a dupla visita: primeiro orienta, depois pode punir.",
+     "Ajustar ponto e folha leva tempo e pode aumentar custos."
+    ],
+    "paraQuem": [
+     "Empregadores",
+     "Comércio",
+     "Simples Nacional",
+     "Prestadores de serviço"
+    ],
+    "quando": "A escala vale desde 16 de dezembro de 2026. A fase de orientação citada na entrevista é de 90 dias.",
+    "fazer": [
+     "Veja os horários de maior movimento e monte a escala a partir deles.",
+     "Confira se o ponto e a folha já usam o limite de 42 horas.",
+     "Fale com o contador e com o sindicato antes de combinar compensação de horas."
+    ]
+   }
+  },
+  {
+   "id": "20261216-cortar-valealimentacao-com-fim-da-escala-61-seria",
+   "titulo": "Cortar vale-alimentação com fim da escala 6×1 seria “mesquinharia”, diz Marinho",
+   "data": "2026-12-16",
+   "hora": "18:55",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "credito": "Fonte: InfoMoney",
+   "link": "https://www.infomoney.com.br/politica/cortar-vale-alimentacao-com-fim-da-escala-6x1-seria-mesquinharia-diz-marinho/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "O ministro do Trabalho criticou empresas que queiram cortar o vale-alimentação por causa da escala 5x2. Se pode ou não cortar, depende do que está no acordo coletivo.",
+    "explicacao": [
+     "Luiz Marinho disse que não mexeria no vale-alimentação, mas que o vale-refeição pode ser discutido. É a opinião dele. Técnicos do ministério explicaram que vale o texto do acordo coletivo (combinado entre sindicato e empresas). Se o benefício for por dia trabalhado, pode diminuir.",
+     "O ministro também falou da jornada. Segundo ele, a empresa pode dividir as 42 horas em cinco dias de 8h24 sem novo acordo, durante a transição."
+    ],
+    "muda": [
+     "Sim, para quem paga vale aos empregados: antes de mexer no valor, é preciso ler o acordo coletivo.",
+     "Benefício pago por dia trabalhado pode cair com menos dias de trabalho, segundo os técnicos.",
+     "O dia de 8h24 é aceito no regime comum. Outros regimes de jornada têm regras próprias.",
+     "Regra melhor para o empregado, já prevista em acordo, só muda com novo acordo."
+    ],
+    "paraQuem": [
+     "Empregadores",
+     "Comércio",
+     "Prestadores de serviço",
+     "Trabalhadores com carteira assinada",
+     "Contadores"
+    ],
+    "quando": "As regras da escala 5x2 valem desde 16 de dezembro de 2026. O ministro disse que não há novas portarias previstas.",
+    "fazer": [
+     "Leia no acordo coletivo se o vale é por dia ou por mês.",
+     "Não corte benefício antes de confirmar com o seu contador ou com o sindicato."
+    ]
+   }
+  },
+  {
+   "id": "20261216-contratacao-pj-sazonal-exige-gestao",
+   "titulo": "Contratação PJ sazonal exige gestão organizada",
+   "data": "2026-12-16",
+   "hora": "18:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81831/contratacao-pj-sazonal-exige-gestao-organizada/",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ],
+   "exp": {
+    "resumo": "Contratar prestadores com CNPJ no fim do ano exige contrato, nota fiscal e controle de prazos. A notícia traz dicas de organização, sem regra nova.",
+    "explicacao": [
+     "PJ é a pessoa que presta serviço com CNPJ próprio, sem carteira assinada. Uma pesquisa da CNDL e do SPC Brasil estimou cerca de 130 mil vagas no comércio e nos serviços neste fim de ano. Os contratos PJ seriam 24% das contratações planejadas.",
+     "As dicas são do fundador de uma empresa que vende sistema de gestão de PJ. O alerta dele é que muitos negócios escolhem o profissional e esquecem os papéis."
+    ],
+    "muda": [
+     "Não, nada muda de imediato: não há lei nem prazo novo.",
+     "O contrato deve dizer o serviço, o valor, as responsabilidades e a data de término.",
+     "Cada pagamento precisa bater com a nota fiscal do prestador.",
+     "Contrato vencido que continua sem revisão vira problema."
+    ],
+    "paraQuem": [
+     "Comércio",
+     "Prestadores de serviço",
+     "MEI que presta serviço a empresas",
+     "Empregadores"
+    ],
+    "quando": "Sem prazo legal. As dicas valem para as contratações de fim de ano.",
+    "fazer": [
+     "Faça uma lista dos prestadores, com contrato, valor e data de término.",
+     "Só pague depois de conferir a nota fiscal.",
+     "Confirme com o seu contador se o caso é de PJ ou de carteira assinada."
+    ]
+   }
+  },
+  {
+   "id": "20261216-escala-5-x-2-faz-comercio-cortar-horario-de",
+   "titulo": "Escala 5 X 2 faz comércio cortar horário de funcionamento",
+   "data": "2026-12-16",
+   "hora": "18:00",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "credito": "Fonte: Poder360",
+   "link": "https://www.poder360.com.br/poder-economia/escala-5x2-faz-comercio-cortar-horario-de-funcionamento/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Lojas, padarias e restaurantes estão mudando o horário de atendimento por causa da escala 5x2. Alguns deixaram de abrir aos sábados.",
+    "explicacao": [
+     "Desde 16 de dezembro, a semana de trabalho tem no máximo 42 horas e duas folgas, sem corte de salário. O Poder360 visitou lojas em Brasília e São Paulo para ver a adaptação.",
+     "Uma padaria passou a abrir mais tarde e fechar mais cedo. Uma loja de doces manteve os dias e adotou turnos de 8h24. Uma loja de móveis juntou os turnos e gostou do resultado."
+    ],
+    "muda": [
+     "Sim, para quem tem empregados: talvez seja preciso rever o horário da loja ou os turnos.",
+     "Ninguém é obrigado a fechar mais cedo. O limite vale para cada empregado, não para a loja.",
+     "Em pesquisa do Banco Central com 339 empresas, 28,6% esperam reduzir o expediente em 2027. Outras 52,2% não preveem mudança relevante."
+    ],
+    "paraQuem": [
+     "Comércio",
+     "Bares, restaurantes e padarias",
+     "Empregadores",
+     "Prestadores de serviço"
+    ],
+    "quando": "Limite de 42 horas desde 16 de dezembro de 2026. Em dezembro de 2027, cai para 40 horas.",
+    "fazer": [
+     "Compare as vendas por dia e por hora antes de cortar horário.",
+     "Avise os clientes com antecedência, na porta e nas redes sociais.",
+     "Confirme com o seu contador se a nova escala respeita a lei e o acordo coletivo."
+    ]
+   }
+  },
+  {
    "id": "20261216-incertezas-sobre-fim-da-61-podem-adiar-investimentos-diz",
    "titulo": "Incertezas sobre fim da 6×1 podem adiar investimentos, diz CBIC",
    "data": "2026-12-16",
@@ -4769,6 +5284,83 @@
      "Acompanhar as orientações e cartilhas divulgadas pelas entidades de classe do setor da construção.",
      "Consultar o setor de recursos humanos ou o contador para verificar o enquadramento das faltas e escalas vigentes.",
      "Reavaliar o cronograma de obras e o orçamento operacional prevendo a necessidade de mão de obra extra."
+    ]
+   }
+  },
+  {
+   "id": "20261216-secretario-da-receita-federal-diz-que-o-governo-vai-ajudar",
+   "titulo": "Secretário da Receita Federal diz que o governo vai ajudar quem não estiver preparado para reforma tributária",
+   "data": "2026-12-16",
+   "hora": "16:48",
+   "fonte": "Agência Câmara",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Câmara",
+   "link": "https://www.camara.leg.br/noticias/1330418-secretario-da-receita-federal-diz-que-o-governo-vai-ajudar-quem-nao-estiver-preparado-para-reforma-tributaria",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "A Receita prometeu apoiar empresas que não conseguirem se preparar a tempo para a CBS. Depois dessa fala, a cobrança foi adiada de janeiro para 1º de março de 2027.",
+    "explicacao": [
+     "O secretário Robinson Barreirinhas falou a deputados em 16 de dezembro. A CBS é o novo imposto federal que substitui PIS e Cofins. Ele disse que a Receita vai considerar a boa-fé de quem errar e avisou que o sistema pode ficar lento no começo.",
+     "Na época, a cobrança estava marcada para janeiro. Em 21 de dezembro, o ministro Dias Toffoli, do STF, aprovou o adiamento para março. As datas citadas na audiência ficaram para trás."
+    ],
+    "muda": [
+     "Sim, para empresas que vão pagar a CBS: há mais dois meses para se preparar.",
+     "A promessa de apoio não dispensa ninguém de cumprir a regra. A notícia não detalha como será essa ajuda.",
+     "Produtos da cesta básica não pagarão CBS.",
+     "Famílias do CadÚnico terão parte do imposto de volta. Para isso, precisam pôr o CPF na nota."
+    ],
+    "paraQuem": [
+     "Empresas fora do Simples",
+     "Simples Nacional",
+     "Comércio",
+     "Prestadores de serviço",
+     "Contadores"
+    ],
+    "quando": "Cobrança a partir de 1º de março de 2027. A decisão do STF que adiou a cobrança já vale, mas o plenário ainda vai analisá-la.",
+    "fazer": [
+     "Teste a emissão de notas em janeiro e fevereiro.",
+     "Tenha um plano para dias em que o sistema estiver lento.",
+     "Confirme com o seu contador o que falta ajustar na sua empresa."
+    ]
+   }
+  },
+  {
+   "id": "20261216-simples-nacional-2027-prazo-para-conferir-e-informar",
+   "titulo": "Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro",
+   "data": "2026-12-16",
+   "hora": "16:08",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "credito": "Fonte: Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "Empresas que entram no Simples em 1º de janeiro de 2027 precisam informar à Receita o que faturaram antes. O primeiro prazo acabou em 20 de dezembro; o próximo é 20 de janeiro.",
+    "explicacao": [
+     "A taxa do Simples depende do faturamento dos meses anteriores. Por isso, a Receita pede a receita bruta (total das vendas) e a folha de salários de quem está entrando. Tudo é preenchido no PGDAS-D, o sistema que calcula a guia do Simples.",
+     "Se a empresa não conferir, o sistema usa os valores já preenchidos, se houver. Dá para corrigir depois. Mas um erro pode atrapalhar a nota fiscal e gerar imposto a mais para pagar."
+    ],
+    "muda": [
+     "Sim, para quem entra no Simples em janeiro e ficou fora dele em 2026, no ano todo ou em parte.",
+     "Sim, para quem deixou de ser MEI e passa a pagar pelo Simples em janeiro.",
+     "Não, para quem abriu em 2026 e ficou no Simples desde a abertura até 31 de dezembro."
+    ],
+    "paraQuem": [
+     "Simples Nacional",
+     "Ex-MEI",
+     "Contadores"
+    ],
+    "quando": "Dados de dezembro de 2025 a novembro de 2026: prazo encerrado em 20 de dezembro de 2026. Dados de dezembro de 2026: até 20 de janeiro de 2027.",
+    "fazer": [
+     "Pergunte ao seu contador se os dados já foram enviados.",
+     "Se perdeu o primeiro prazo, peça a ele para conferir e corrigir o quanto antes.",
+     "Separe as vendas e a folha de dezembro para enviar até 20 de janeiro."
     ]
    }
   },
@@ -10212,68 +10804,6 @@
  ],
  "pendentes": [
   {
-   "titulo": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
-   "data": "2026-12-28",
-   "hora": "05:00",
-   "fonte": "g1",
-   "tipo": "portal",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Entenda ponto a ponto do novo calendário da reforma tributária para 2027",
-   "data": "2026-12-28",
-   "hora": "04:05",
-   "fonte": "CNN Brasil",
-   "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/entenda-ponto-a-ponto-do-novo-calendario-da-reforma-tributaria-para-2027/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Empresas terão que destacar CBS e IBS em janeiro e fevereiro mesmo com adiamento da tributária",
-   "data": "2026-12-28",
-   "hora": "04:05",
-   "fonte": "CNN Brasil",
-   "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/empresas-terao-que-destacar-cbs-e-ibs-em-janeiro-e-fevereiro-mesmo-com-adiamento-da-tributaria/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária",
-    "Nota fiscal"
-   ]
-  },
-  {
-   "titulo": "Adiamento da reforma prorroga CNPJ técnico para março",
-   "data": "2026-12-27",
-   "hora": "19:43",
-   "fonte": "Poder360",
-   "tipo": "portal",
-   "link": "https://www.poder360.com.br/poder-economia/adiamento-da-reforma-prorroga-cnpj-tecnico-para-marco/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária",
-    "Agro"
-   ]
-  },
-  {
-   "titulo": "Onix, Polo e Kwid podem perder IPI zero em janeiro; entenda",
-   "data": "2026-12-27",
-   "hora": "19:03",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/brasil/onix-polo-e-kwid-podem-perder-ipi-zero-em-janeiro-entenda/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
    "titulo": "Plenário do STF: saiba quais ações estão na pauta desta 5ª feira",
    "data": "2026-12-17",
    "hora": "06:15",
@@ -10283,129 +10813,6 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Desenrola 3.0 é aprovado com inclusão de MEIs na renegociação de dívidas",
-   "data": "2026-12-16",
-   "hora": "22:04",
-   "fonte": "Agência Senado",
-   "tipo": "oficial",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/desenrola-3-0-e-aprovado-com-inclusao-de-meis-na-renegociacao-de-dividas",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples",
-    "Crédito e dívidas"
-   ]
-  },
-  {
-   "titulo": "Senado aprova projeto que impede aumento de tributos sobre filantrópicas",
-   "data": "2026-12-16",
-   "hora": "21:49",
-   "fonte": "Agência Senado",
-   "tipo": "oficial",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-projeto-que-impede-aumento-de-tributos-sobre-filantropicas",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Análise: escala 5×2 pode elevar custos do setor de serviços em até 6,6%",
-   "data": "2026-12-16",
-   "hora": "21:00",
-   "fonte": "CNN Brasil",
-   "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/analise-escala-5x2-pode-elevar-custos-do-setor-de-servicos-em-ate-66/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1"
-   ]
-  },
-  {
-   "titulo": "Sem estimar custo, Tabata propõe Auxílio Menopausa e licença na CLT",
-   "data": "2026-12-16",
-   "hora": "19:37",
-   "fonte": "Poder360",
-   "tipo": "portal",
-   "link": "https://www.poder360.com.br/poder-congresso/sem-estimar-custo-tabata-propoe-auxilio-menopausa-e-licenca-na-clt/",
-   "editoria": "Trabalho e eSocial",
-   "tags": [
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "5×2: Cenário é de instabilidade para empresários, diz FecomercioSP",
-   "data": "2026-12-16",
-   "hora": "19:08",
-   "fonte": "CNN Brasil",
-   "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/5x2-cenario-e-de-instabilidade-para-empresarios-diz-fecomerciosp/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1"
-   ]
-  },
-  {
-   "titulo": "Cortar vale-alimentação com fim da escala 6×1 seria “mesquinharia”, diz Marinho",
-   "data": "2026-12-16",
-   "hora": "18:55",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/politica/cortar-vale-alimentacao-com-fim-da-escala-6x1-seria-mesquinharia-diz-marinho/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Contratação PJ sazonal exige gestão organizada",
-   "data": "2026-12-16",
-   "hora": "18:00",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81831/contratacao-pj-sazonal-exige-gestao-organizada/",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
-   ]
-  },
-  {
-   "titulo": "Escala 5 X 2 faz comércio cortar horário de funcionamento",
-   "data": "2026-12-16",
-   "hora": "18:00",
-   "fonte": "Poder360",
-   "tipo": "portal",
-   "link": "https://www.poder360.com.br/poder-economia/escala-5x2-faz-comercio-cortar-horario-de-funcionamento/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Secretário da Receita Federal diz que o governo vai ajudar quem não estiver preparado para reforma tributária",
-   "data": "2026-12-16",
-   "hora": "16:48",
-   "fonte": "Agência Câmara",
-   "tipo": "oficial",
-   "link": "https://www.camara.leg.br/noticias/1330418-secretario-da-receita-federal-diz-que-o-governo-vai-ajudar-quem-nao-estiver-preparado-para-reforma-tributaria",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro",
-   "data": "2026-12-16",
-   "hora": "16:08",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples"
    ]
   },
   {
