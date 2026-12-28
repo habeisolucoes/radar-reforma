@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T11:02:09.625Z",
+ "atualizado": "2026-12-28T11:10:37.646Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -118,8 +118,8 @@
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 0 (reforma) / 3 (linha do tempo) de 20",
-  "Comitê Gestor do IBS": "ok: 20 (reforma) / 17 (linha do tempo) de 20",
-  "Portal da NF-e": "ok: 21 (reforma) / 12 (linha do tempo) de 59",
+  "Comitê Gestor do IBS": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Portal da NF-e": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 9 (reforma) / 3 (linha do tempo) de 9",
   "Ministério da Fazenda": "ok: 6 (reforma) / 4 (linha do tempo) de 30",
@@ -1693,6 +1693,45 @@
    }
   },
   {
+   "id": "20261223-pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da",
+   "titulo": "PGFN reafirma segurança jurídica e pleno cumprimento da decisão do STF sobre o cronograma da Reforma Tributária do Consumo",
+   "data": "2026-12-23",
+   "hora": "",
+   "fonte": "PGFN",
+   "tipo": "oficial",
+   "credito": "Fonte: PGFN",
+   "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "A PGFN (órgão que cobra as dívidas com a União) confirmou: a cobrança dos novos impostos da Reforma começa em 1º/3/2027. Até 28/2/2027, seguem valendo os impostos atuais.",
+    "explicacao": [
+     "Em 21/12/2026, o ministro Dias Toffoli, do STF (Supremo Tribunal Federal), aprovou um acordo que adia a mudança por dois meses. O adiamento vale para a CBS (novo imposto federal), as novas alíquotas do IBS (novo imposto de estados e municípios) e o Imposto Seletivo (sobre produtos nocivos).",
+     "A decisão ainda será julgada por todos os ministros. Esse julgamento foi interrompido por um pedido do ministro Flávio Dino. Segundo a PGFN, isso não suspende a decisão, que já está valendo."
+    ],
+    "muda": [
+     "Sim, para quase todas as empresas: em janeiro e fevereiro de 2027, continuam PIS, Cofins, IPI, ICMS e ISS como hoje.",
+     "A nova cobrança começa em 1º/3/2027. A PGFN afirma que essa data não será adiada de novo.",
+     "Detalhes sobre sistemas e notas emitidas em teste serão explicados pela Receita Federal e pelo Comitê Gestor do IBS."
+    ],
+    "paraQuem": [
+     "Comércio",
+     "Indústria",
+     "Prestadores de serviço",
+     "Simples Nacional",
+     "Contadores"
+    ],
+    "quando": "Impostos atuais até 28/2/2027. Novos impostos a partir de 1º/3/2027. A decisão final de todos os ministros do STF está pendente.",
+    "fazer": [
+     "Use os dois meses a mais para revisar cadastros e testar o sistema de notas.",
+     "Pergunte ao fornecedor do sistema se ele já ajustou as datas.",
+     "Confirme com o seu contador como ficam os impostos de janeiro e fevereiro."
+    ]
+   }
+  },
+  {
    "id": "20261223-nota-tecnica-2026011-v101-eventos",
    "titulo": "Nota Técnica 2026.011 v1.01 - Eventos RTC",
    "data": "2026-12-23",
@@ -1760,45 +1799,6 @@
     "fazer": [
      "Contatar a empresa responsável pelo sistema de gestão e emissão fiscal para programar os ajustes previstos na nota técnica.",
      "Rever com o contador os procedimentos internos de venda, especialmente em relação à troca de cupom por nota fiscal de saída."
-    ]
-   }
-  },
-  {
-   "id": "20261223-pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da",
-   "titulo": "PGFN reafirma segurança jurídica e pleno cumprimento da decisão do STF sobre o cronograma da Reforma Tributária do Consumo",
-   "data": "2026-12-23",
-   "hora": "",
-   "fonte": "PGFN",
-   "tipo": "oficial",
-   "credito": "Fonte: PGFN",
-   "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "exp": {
-    "resumo": "A PGFN (órgão que cobra as dívidas com a União) confirmou: a cobrança dos novos impostos da Reforma começa em 1º/3/2027. Até 28/2/2027, seguem valendo os impostos atuais.",
-    "explicacao": [
-     "Em 21/12/2026, o ministro Dias Toffoli, do STF (Supremo Tribunal Federal), aprovou um acordo que adia a mudança por dois meses. O adiamento vale para a CBS (novo imposto federal), as novas alíquotas do IBS (novo imposto de estados e municípios) e o Imposto Seletivo (sobre produtos nocivos).",
-     "A decisão ainda será julgada por todos os ministros. Esse julgamento foi interrompido por um pedido do ministro Flávio Dino. Segundo a PGFN, isso não suspende a decisão, que já está valendo."
-    ],
-    "muda": [
-     "Sim, para quase todas as empresas: em janeiro e fevereiro de 2027, continuam PIS, Cofins, IPI, ICMS e ISS como hoje.",
-     "A nova cobrança começa em 1º/3/2027. A PGFN afirma que essa data não será adiada de novo.",
-     "Detalhes sobre sistemas e notas emitidas em teste serão explicados pela Receita Federal e pelo Comitê Gestor do IBS."
-    ],
-    "paraQuem": [
-     "Comércio",
-     "Indústria",
-     "Prestadores de serviço",
-     "Simples Nacional",
-     "Contadores"
-    ],
-    "quando": "Impostos atuais até 28/2/2027. Novos impostos a partir de 1º/3/2027. A decisão final de todos os ministros do STF está pendente.",
-    "fazer": [
-     "Use os dois meses a mais para revisar cadastros e testar o sistema de notas.",
-     "Pergunte ao fornecedor do sistema se ele já ajustou as datas.",
-     "Confirme com o seu contador como ficam os impostos de janeiro e fevereiro."
     ]
    }
   },
@@ -2329,40 +2329,6 @@
    }
   },
   {
-   "id": "20261222-comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de",
-   "titulo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
-   "data": "2026-12-22",
-   "hora": "",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "credito": "Fonte: Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "exp": {
-    "resumo": "O órgão que vai administrar o IBS (novo imposto de estados e municípios) criou sua Comissão de Ética. É um assunto interno e nada muda de imediato para as empresas.",
-    "explicacao": [
-     "O Comitê Gestor do IBS instalou a comissão em 22 de dezembro. Ela reúne representantes de estados, do Distrito Federal e de municípios. O presidente é Carlos Frederico Pinto e Netto, de Contagem (MG).",
-     "A comissão vai orientar os integrantes do próprio órgão sobre conduta. Ela também deve propor um código de ética. Não trata de imposto, nota fiscal ou cobrança."
-    ],
-    "muda": [
-     "Não, nada muda de imediato para empresas, MEI ou consumidores.",
-     "A medida vale para quem trabalha no Comitê Gestor do IBS."
-    ],
-    "paraQuem": [
-     "Integrantes do Comitê Gestor do IBS",
-     "Contadores que acompanham a reforma"
-    ],
-    "quando": "Comissão instalada em 22 de dezembro de 2026, com mandato até 31 de março de 2027. A proposta do código de ética deve sair em até 90 dias.",
-    "fazer": [
-     "Não é preciso fazer nada por causa desta notícia.",
-     "Siga a preparação para a reforma com o seu contador."
-    ]
-   }
-  },
-  {
    "id": "20261222-perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem",
    "titulo": "Perdão de dívidas do MEI pela PGFN será automático, sem solicitação e sem pagar qualquer taxa",
    "data": "2026-12-22",
@@ -2397,6 +2363,40 @@
      "Veja o extrato no site oficial www.regularize.pgfn.gov.br. O código 1573 indica a dívida de INSS.",
      "Pague em dia as guias de janeiro a junho de 2027, se o seu MEI estiver ativo.",
      "Desconfie de quem cobrar taxa ou pedir dados para liberar o perdão. Em caso de dúvida, confirme com o seu contador."
+    ]
+   }
+  },
+  {
+   "id": "20261222-comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de",
+   "titulo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
+   "data": "2026-12-22",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
+   "credito": "Fonte: Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "O órgão que vai administrar o IBS (novo imposto de estados e municípios) criou sua Comissão de Ética. É um assunto interno e nada muda de imediato para as empresas.",
+    "explicacao": [
+     "O Comitê Gestor do IBS instalou a comissão em 22 de dezembro. Ela reúne representantes de estados, do Distrito Federal e de municípios. O presidente é Carlos Frederico Pinto e Netto, de Contagem (MG).",
+     "A comissão vai orientar os integrantes do próprio órgão sobre conduta. Ela também deve propor um código de ética. Não trata de imposto, nota fiscal ou cobrança."
+    ],
+    "muda": [
+     "Não, nada muda de imediato para empresas, MEI ou consumidores.",
+     "A medida vale para quem trabalha no Comitê Gestor do IBS."
+    ],
+    "paraQuem": [
+     "Integrantes do Comitê Gestor do IBS",
+     "Contadores que acompanham a reforma"
+    ],
+    "quando": "Comissão instalada em 22 de dezembro de 2026, com mandato até 31 de março de 2027. A proposta do código de ética deve sair em até 90 dias.",
+    "fazer": [
+     "Não é preciso fazer nada por causa desta notícia.",
+     "Siga a preparação para a reforma com o seu contador."
     ]
    }
   },
@@ -9266,6 +9266,47 @@
    }
   },
   {
+   "id": "20261206-cooperativas-ganham-prazo-ate",
+   "titulo": "Cooperativas ganham prazo até 15/12",
+   "data": "2026-12-06",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
+   "credito": "Fonte: Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "habeis": true,
+   "texto": "Receita e Comitê Gestor prorrogaram até 15 de dezembro o prazo para as cooperativas optarem pelo regime específico do IBS e da CBS em 2027.",
+   "paraQuem": [
+    "Cooperativas"
+   ],
+   "edicao": 1,
+   "exp": {
+    "resumo": "Cooperativas têm até 15/12/2026 para escolher o regime específico de IBS e CBS para 2027. O prazo foi estendido por decisão judicial.",
+    "explicacao": [
+     "A Reforma criou um regime específico de IBS e CBS para as cooperativas. Para usá-lo em 2027, a cooperativa precisa fazer a opção e enviar a lista de associados com a data de entrada de cada um.",
+     "O prazo, que era 30 de novembro, passou para 15 de dezembro. Mesmo que o sistema da Receita ainda mostre a data antiga, vale a nova. Mais de 5 mil cooperativas já fizeram a opção."
+    ],
+    "muda": [
+     "Cooperativas que não fizerem a opção até 15/12 ficam fora do regime específico em 2027.",
+     "A opção é feita no Portal de Serviços da Receita Federal."
+    ],
+    "paraQuem": [
+     "Cooperativas",
+     "Produtores rurais cooperados",
+     "Contadores de cooperativas"
+    ],
+    "quando": "Até 15/12/2026, com efeito em todo o ano de 2027.",
+    "fazer": [
+     "Se você participa de uma cooperativa, confirme com ela se a opção já foi feita.",
+     "Dúvidas sobre o regime: fale com o contador da cooperativa."
+    ]
+   }
+  },
+  {
    "id": "20261204-aliquota-da-cbs-de-2027-vai-a-votacao-na-cae-nesta-terca",
    "titulo": "Alíquota da CBS de 2027 vai à votação na CAE nesta terça (08/12)",
    "data": "2026-12-04",
@@ -9442,47 +9483,6 @@
      "Acompanhe a decisão do Senado até 15/12; o número final ainda não está definido.",
      "Confirme com o seu contador como a CBS de 2027 vai afetar os seus preços.",
      "Pergunte ao fornecedor do seu sistema quando a nova alíquota será configurada."
-    ]
-   }
-  },
-  {
-   "id": "20261204-cooperativas-ganham-prazo-ate",
-   "titulo": "Cooperativas ganham prazo até 15/12",
-   "data": "2026-12-04",
-   "hora": "",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "credito": "Fonte: Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "habeis": true,
-   "texto": "Receita e Comitê Gestor prorrogaram até 15 de dezembro o prazo para as cooperativas optarem pelo regime específico do IBS e da CBS em 2027.",
-   "paraQuem": [
-    "Cooperativas"
-   ],
-   "edicao": 1,
-   "exp": {
-    "resumo": "Cooperativas têm até 15/12/2026 para escolher o regime específico de IBS e CBS para 2027. O prazo foi estendido por decisão judicial.",
-    "explicacao": [
-     "A Reforma criou um regime específico de IBS e CBS para as cooperativas. Para usá-lo em 2027, a cooperativa precisa fazer a opção e enviar a lista de associados com a data de entrada de cada um.",
-     "O prazo, que era 30 de novembro, passou para 15 de dezembro. Mesmo que o sistema da Receita ainda mostre a data antiga, vale a nova. Mais de 5 mil cooperativas já fizeram a opção."
-    ],
-    "muda": [
-     "Cooperativas que não fizerem a opção até 15/12 ficam fora do regime específico em 2027.",
-     "A opção é feita no Portal de Serviços da Receita Federal."
-    ],
-    "paraQuem": [
-     "Cooperativas",
-     "Produtores rurais cooperados",
-     "Contadores de cooperativas"
-    ],
-    "quando": "Até 15/12/2026, com efeito em todo o ano de 2027.",
-    "fazer": [
-     "Se você participa de uma cooperativa, confirme com ela se a opção já foi feita.",
-     "Dúvidas sobre o regime: fale com o contador da cooperativa."
     ]
    }
   },
@@ -10110,39 +10110,6 @@
    }
   },
   {
-   "id": "20261119-rfb-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais",
-   "titulo": "RFB, CGIBS e CFC vão orientar mais de 25 mil profissionais da contabilidade sobre destaques da CBS/IBS nos DF-e",
-   "data": "2026-11-19",
-   "hora": "",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "credito": "Fonte: Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/rfb-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais-da-contabilidade-sobre-destaques-da-cbs-ibs",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "exp": {
-    "resumo": "Receita, Comitê Gestor do IBS e Conselho Federal de Contabilidade vão orientar mais de 25 mil contadores sobre como destacar CBS e IBS nas notas fiscais.",
-    "explicacao": [
-     "A partir de 2027, as notas fiscais eletrônicas passam a trazer os valores de CBS e IBS. Para preparar quem orienta as empresas, os órgãos organizaram uma ação de capacitação com os profissionais da contabilidade.",
-     "A orientação trata do preenchimento desses campos nos documentos fiscais eletrônicos (NF-e, NFC-e, NFS-e e outros)."
-    ],
-    "muda": [
-     "Contadores terão orientação oficial sobre o preenchimento de IBS e CBS.",
-     "Para o empresário, é um bom momento para tirar dúvidas com o contador."
-    ],
-    "paraQuem": [
-     "Contadores",
-     "Empresas que emitem nota fiscal"
-    ],
-    "quando": "Ação anunciada em novembro de 2026, antes do início da cobrança em 2027.",
-    "fazer": [
-     "Pergunte ao seu contador como as suas notas devem sair com IBS e CBS em 2027."
-    ]
-   }
-  },
-  {
    "id": "20261119-nova-versao-102-de-calculadorartcsimplesnacional-receita",
    "titulo": "Nova versão 1.0.2 de calculadora-rtc-simples-nacional (Receita Federal)",
    "data": "2026-11-19",
@@ -10173,6 +10140,39 @@
     "quando": "Publicada em 19/11/2026.",
     "fazer": [
      "Nada a fazer, a não ser manter o sistema atualizado."
+    ]
+   }
+  },
+  {
+   "id": "20261119-rfb-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais",
+   "titulo": "RFB, CGIBS e CFC vão orientar mais de 25 mil profissionais da contabilidade sobre destaques da CBS/IBS nos DF-e",
+   "data": "2026-11-19",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
+   "credito": "Fonte: Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/rfb-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais-da-contabilidade-sobre-destaques-da-cbs-ibs",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Receita, Comitê Gestor do IBS e Conselho Federal de Contabilidade vão orientar mais de 25 mil contadores sobre como destacar CBS e IBS nas notas fiscais.",
+    "explicacao": [
+     "A partir de 2027, as notas fiscais eletrônicas passam a trazer os valores de CBS e IBS. Para preparar quem orienta as empresas, os órgãos organizaram uma ação de capacitação com os profissionais da contabilidade.",
+     "A orientação trata do preenchimento desses campos nos documentos fiscais eletrônicos (NF-e, NFC-e, NFS-e e outros)."
+    ],
+    "muda": [
+     "Contadores terão orientação oficial sobre o preenchimento de IBS e CBS.",
+     "Para o empresário, é um bom momento para tirar dúvidas com o contador."
+    ],
+    "paraQuem": [
+     "Contadores",
+     "Empresas que emitem nota fiscal"
+    ],
+    "quando": "Ação anunciada em novembro de 2026, antes do início da cobrança em 2027.",
+    "fazer": [
+     "Pergunte ao seu contador como as suas notas devem sair com IBS e CBS em 2027."
     ]
    }
   },
@@ -11383,8 +11383,8 @@
   "https://www.cnnbrasil.com.br/economia/money/negocios/iptu-2027-como-consultar-valor-emitir-a-guia-e-pagar-com-desconto/"
  ],
  "apelidos": {
+  "20261204-cooperativas-ganham-prazo-ate": "20261206-cooperativas-ganham-prazo-ate",
   "20261219-governo-propoe-acordo-para-adiar-novos-impostos-da-reforma": "20261219-reforma-tributaria-governo-e-estados-propoem-adiar-novo",
-  "20261206-cooperativas-ganham-prazo-ate": "20261204-cooperativas-ganham-prazo-ate",
   "20261223-comite-gestor-do-ibs-e-receita-federal-emitem-comunicado": "20261224-comunicado-conjunto-receita-federal-do-brasil-rfb-e-comite",
   "20261217-vespera-de-natal-e-feriado-veja-o-que-diz-a-lei-sobre-a": "20261223-vespera-de-natal-e-feriado-veja-o-que-diz-a-lei-sobre-a",
   "20261219-stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de": "20261218-stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de",
