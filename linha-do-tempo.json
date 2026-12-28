@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T20:00:41.391Z",
+ "atualizado": "2026-12-28T20:59:24.852Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -124,7 +124,7 @@
   "Receita no GitHub": "ok: 9 (reforma) / 3 (linha do tempo) de 9",
   "Ministério da Fazenda": "ok: 5 (reforma) / 4 (linha do tempo) de 30",
   "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
-  "Ministério do Trabalho": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
+  "Ministério do Trabalho": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
   "PGFN": "ok: 2 (reforma) / 5 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
   "Agência Sebrae": "ok: 4 (reforma) / 5 (linha do tempo) de 10",
@@ -144,10 +144,50 @@
   "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 5 com erro, de 5 | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | PGFN: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | InfoMoney: The operation was aborted due to timeout"
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 4 | CNN Brasil: The operation was aborted due to timeout | PGFN: The operation was aborted due to timeout | Banco Central: texto da fonte curto demais"
  },
- "total": 284,
+ "total": 285,
  "itens": [
+  {
+   "id": "20261228-autonomos-de-alta-renda-tem-mais-tempo-para-inscricao-no",
+   "titulo": "Autônomos de alta renda têm mais tempo para inscrição no CNPJ técnico; entenda",
+   "data": "2026-12-28",
+   "hora": "15:29",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "credito": "Fonte: InfoMoney",
+   "link": "https://www.infomoney.com.br/minhas-financas/autonomos-de-alta-renda-tem-mais-tempo-para-inscricao-no-cnpj-tecnico-entenda/",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ],
+   "exp": {
+    "resumo": "De acordo com o InfoMoney, o Comitê Gestor do Imposto sobre Bens e Serviços adiou a obrigatoriedade do CNPJ técnico para 1º de março de 2027. O registro abrange profissionais autônomos com faturamento anual acima de R$ 55 mil e prestadores de serviços que emitem documentos fiscais. Para nanoempreendedores, produtores rurais e transportadores autônomos, o prazo foi postergado para 1º de janeiro de 2029.",
+    "explicacao": [
+     "O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) prorrogou o período de testes da Reforma Tributária e estendeu a data-limite de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico, antes fixada em 31 de dezembro. Essa identificação foi criada para pessoas físicas que recolhem a Contribuição sobre Bens e Serviços (CBS) e o Imposto sobre Bens e Serviços (IBS).",
+     "O registro não exige abertura de sociedade nem transforma a pessoa física em empresa formal. O objetivo é permitir a cobrança correta dos novos tributos e a emissão de notas fiscais pelo sistema digital Pessoa Física com Atividade Econômica (PFAE), já acessível no portal Gov.br para contas de nível prata ou ouro.",
+     "Enquanto os autônomos com renda superior a R$ 55 mil anuais ganharam prazo até março de 2027, categorias como os nanoempreendedores (com faturamento até R$ 55 mil), produtores rurais e transportadores de cargas autônomos só precisarão se regularizar em 2029."
+    ],
+    "muda": [
+     "Serviços advocatícios: terão desconto de 30% nas alíquotas do IBS e da CBS, com incidência da CBS sobre honorários a partir de março de 2027.",
+     "Autônomos acima de R$ 55 mil anuais: passam a ter até 1º de março de 2027 para obter o CNPJ técnico pelo portal Gov.br.",
+     "Nanoempreendedores: ficam desobrigados do CNPJ técnico e da emissão fiscal até 1º de janeiro de 2029, embora empresas contratantes possam priorizar fornecedores cadastrados para aproveitar créditos tributários.",
+     "Microempreendedores Individuais (MEI): continuam usando seu CNPJ atual sem exigência de novo cadastro."
+    ],
+    "paraQuem": [
+     "Profissionais liberais e autônomos que faturam mais de R$ 55 mil por ano",
+     "Nanoempreendedores com faturamento anual de até R$ 55 mil",
+     "Produtores rurais pessoas físicas e transportadores autônomos de carga",
+     "Empresas que contratam serviços de prestadores pessoa física"
+    ],
+    "quando": "1º de março de 2027 para autônomos com faturamento superior a R$ 55 mil ao ano; 1º de janeiro de 2029 para nanoempreendedores, transportadores e produtores rurais.",
+    "fazer": [
+     "Verifique com seu contador se a sua atividade exige a inscrição no CNPJ técnico e qual é o seu prazo legal.",
+     "Garanta o acesso ao portal Gov.br com nível prata ou ouro para viabilizar o cadastro no sistema PFAE com antecedência.",
+     "Avalie os impactos na emissão de notas e contratação de serviços para manter o aproveitamento de créditos tributários."
+    ]
+   }
+  },
   {
    "id": "20261228-imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais",
    "titulo": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
@@ -10803,30 +10843,6 @@
   }
  ],
  "pendentes": [
-  {
-   "titulo": "Autônomos de alta renda têm mais tempo para inscrição no CNPJ técnico; entenda",
-   "data": "2026-12-28",
-   "hora": "15:29",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/minhas-financas/autonomos-de-alta-renda-tem-mais-tempo-para-inscricao-no-cnpj-tecnico-entenda/",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
-   ]
-  },
-  {
-   "titulo": "BC estabelece novas regras para ampliar a transparência e a proteção dos usuários do Pix",
-   "data": "2026-12-28",
-   "hora": "14:57",
-   "fonte": "Banco Central",
-   "tipo": "oficial",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21377/nota",
-   "editoria": "Pix e pagamentos",
-   "tags": [
-    "Pix e pagamentos"
-   ]
-  },
   {
    "titulo": "Escalada de tensão entre EUA e Cuba pode pressionar custos do agro brasileiro",
    "data": "2026-12-28",
