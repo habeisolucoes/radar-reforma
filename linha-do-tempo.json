@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T23:45:18.749Z",
+ "atualizado": "2026-12-28T01:27:39.438Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,17 +84,12 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 10
+   "n": 8
   },
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 8
-  },
-  {
-   "tema": "Simples Nacional",
-   "q": "Simples",
-   "n": 4
+   "n": 6
   },
   {
    "tema": "MEI",
@@ -102,9 +97,14 @@
    "n": 4
   },
   {
+   "tema": "Simples Nacional",
+   "q": "Simples",
+   "n": 3
+  },
+  {
    "tema": "Nota fiscal",
    "q": "nota",
-   "n": 4
+   "n": 3
   },
   {
    "tema": "eSocial e FGTS",
@@ -118,7 +118,7 @@
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 0 (reforma) / 3 (linha do tempo) de 20",
-  "Comitê Gestor do IBS": "ok: 20 (reforma) / 18 (linha do tempo) de 20",
+  "Comitê Gestor do IBS": "ok: 20 (reforma) / 17 (linha do tempo) de 20",
   "Portal da NF-e": "ok: 21 (reforma) / 12 (linha do tempo) de 59",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 9 (reforma) / 3 (linha do tempo) de 9",
@@ -144,7 +144,7 @@
   "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 4 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 3 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 269,
  "itens": [
