@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T01:27:39.438Z",
+ "atualizado": "2026-12-28T10:19:47.937Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -139,12 +139,12 @@
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Contábeis": "ok: 5 (reforma) / 10 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 1 (reforma) / 0 (linha do tempo) de 10",
-  "g1 Economia": "ok: 5 (reforma) / 5 (linha do tempo) de 100",
-  "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
+  "g1 Economia": "ok: 6 (reforma) / 6 (linha do tempo) de 100",
+  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "CNN Brasil": "ok: 2 (reforma) / 2 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 3 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 6 com erro, de 6 | g1: The operation was aborted due to timeout | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
  "total": 269,
  "itens": [
@@ -10212,6 +10212,43 @@
  ],
  "pendentes": [
   {
+   "titulo": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
+   "data": "2026-12-28",
+   "hora": "05:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Entenda ponto a ponto do novo calendário da reforma tributária para 2027",
+   "data": "2026-12-28",
+   "hora": "04:05",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/entenda-ponto-a-ponto-do-novo-calendario-da-reforma-tributaria-para-2027/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
+   "titulo": "Empresas terão que destacar CBS e IBS em janeiro e fevereiro mesmo com adiamento da tributária",
+   "data": "2026-12-28",
+   "hora": "04:05",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/empresas-terao-que-destacar-cbs-e-ibs-em-janeiro-e-fevereiro-mesmo-com-adiamento-da-tributaria/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Nota fiscal"
+   ]
+  },
+  {
    "titulo": "Adiamento da reforma prorroga CNPJ técnico para março",
    "data": "2026-12-27",
    "hora": "19:43",
@@ -10231,18 +10268,6 @@
    "fonte": "InfoMoney",
    "tipo": "portal",
    "link": "https://www.infomoney.com.br/brasil/onix-polo-e-kwid-podem-perder-ipi-zero-em-janeiro-entenda/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Confederações elogiam governo por propor adiar reforma tributária",
-   "data": "2026-12-19",
-   "hora": "16:29",
-   "fonte": "Poder360",
-   "tipo": "portal",
-   "link": "https://www.poder360.com.br/reforma-tributaria-2027/confederacoes-elogiam-governo-por-propor-adiar-reforma-tributaria/",
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"

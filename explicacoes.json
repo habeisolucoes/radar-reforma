@@ -5047,7 +5047,7 @@
   "em": "2026-12-20"
  },
  "https://www.poder360.com.br/reforma-tributaria-2027/confederacoes-elogiam-governo-por-propor-adiar-reforma-tributaria/": {
-  "falhas": 2
+  "falhas": 3
  },
  "https://www.infomoney.com.br/minhas-financas/meis-empresas-emitir-nota-fiscal-pelo-whatsapp-ia/": {
   "resumo": "Segundo o portal InfoMoney, uma solução privada integrada ao WhatsApp passou a permitir a emissão de notas fiscais por meio de comandos de texto, áudio ou imagens com uso de inteligência artificial. A tecnologia foi desenvolvida voltada para produtores rurais, microempreendedores e prestadores de serviços, operando como uma alternativa comercial aos sistemas tradicionais.",
@@ -7280,5 +7280,8 @@
  },
  "https://www.poder360.com.br/poder-economia/presidente-da-abrasel-diz-que-comer-vai-ficar-mais-caro-em-2027/": {
   "falhas": 3
+ },
+ "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml": {
+  "falhas": 1
  }
 }
