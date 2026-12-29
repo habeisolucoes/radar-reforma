@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T13:15:57.933Z",
+ "atualizado": "2026-12-29T14:15:24.638Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -108,7 +108,7 @@
   "Agência Senado": "ok: 1 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "Comitê Gestor do IBS": "ok: 20 (reforma) / 17 (linha do tempo) de 20",
+  "Comitê Gestor do IBS": "erro: Unexpected token '<', \"<html><hea\"... is not valid JSON",
   "Portal da NF-e": "ok: 21 (reforma) / 12 (linha do tempo) de 59",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 9 (reforma) / 3 (linha do tempo) de 9",
@@ -132,12 +132,51 @@
   "g1 Economia": "ok: 6 (reforma) / 6 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
-  "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "Metrópoles": "ok: 0 (reforma) / 1 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 0 com erro, de 1"
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 1 com erro, de 2 | Portal Contábeis: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 304,
+ "total": 305,
  "itens": [
+  {
+   "id": "20261229-o-chefe-vai-ter-que-esperar-porque-o-bebe",
+   "titulo": "O chefe vai ter que esperar porque o bebê chegou",
+   "data": "2026-12-29",
+   "hora": "10:54",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/colunas/matheus-leitao/o-chefe-vai-ter-que-esperar-porque-o-bebe-chegou",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "Segundo o portal Metrópoles, entra em vigor nesta sexta-feira (1º de janeiro) a ampliação do salário-paternidade, que aumenta o período de afastamento remunerado de cinco para dez dias. A medida aprovada pelo Congresso Nacional abrange nascimentos e adoções e estende o direito também a quem trabalha por conta própria.",
+    "explicacao": [
+     "A nova regra assegura ao pai dez dias de licença remunerada para se dedicar aos cuidados com o recém-chegado. Até então, o padrão estabelecido previa cinco dias e cobria apenas profissionais com vínculo formal de emprego.",
+     "Além do aumento no período, houve ampliação do público atendido. Microempreendedores, autônomos, trabalhadores domésticos, rurais e pessoas desempregadas que ainda mantêm a condição de segurado junto ao Instituto Nacional do Seguro Social (INSS) passam a ter direito ao benefício.",
+     "Para quem possui carteira assinada, o trâmite continua sendo resolvido diretamente com a empresa empregadora. Já os profissionais que atuam por conta própria e os segurados individuais devem requerer o salário-paternidade pelo aplicativo Meu INSS ou pelo canal telefônico 135. A legislação prevê novas ampliações no futuro: 15 dias em 2028 e possibilidade de chegar a 20 dias em 2029, caso as metas fiscais governamentais sejam atendidas."
+    ],
+    "muda": [
+     "Duração do afastamento: a licença-paternidade passa a ser de dez dias pagos, o dobro do período anterior.",
+     "Cobertura para quem não é CLT: microempreendedores individuais e trabalhadores autônomos agora contam com o benefício pago pelo INSS.",
+     "Canais de requerimento: empregados com carteira assinada tratam diretamente com o patrão, enquanto autônomos e MEIs solicitam pelo app Meu INSS ou pelo telefone 135."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes com funcionários em regime de carteira assinada",
+     "Microempreendedores Individuais (MEI)",
+     "Empregadores domésticos e rurais",
+     "Profissionais autônomos contribuintes"
+    ],
+    "quando": "Início em 1º de janeiro; novas etapas previstas para 2028 (15 dias) e 2029 (até 20 dias).",
+    "fazer": [
+     "Atualizar os controles de ponto e o planejamento de escalas para absorver o afastamento de dez dias dos colaboradores pais.",
+     "Para microempreendedores que forem ter filhos, verificar o acesso ao Meu INSS ou ligar para o número 135 para solicitar o valor remunerado.",
+     "Conversar com o responsável pela contabilidade para alinhar o registro adequado do afastamento nas rotinas de pessoal."
+    ]
+   }
+  },
   {
    "id": "20261229-tributos-impostos-taxas-e-contribuicoes-saiba-o-que-muda-de",
    "titulo": "Tributos, impostos, taxas e contribuições: saiba o que muda de um para outro",
@@ -2551,40 +2590,6 @@
    }
   },
   {
-   "id": "20261222-comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de",
-   "titulo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
-   "data": "2026-12-22",
-   "hora": "",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "credito": "Fonte: Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "exp": {
-    "resumo": "O órgão que vai administrar o IBS (novo imposto de estados e municípios) criou sua Comissão de Ética. É um assunto interno e nada muda de imediato para as empresas.",
-    "explicacao": [
-     "O Comitê Gestor do IBS instalou a comissão em 22 de dezembro. Ela reúne representantes de estados, do Distrito Federal e de municípios. O presidente é Carlos Frederico Pinto e Netto, de Contagem (MG).",
-     "A comissão vai orientar os integrantes do próprio órgão sobre conduta. Ela também deve propor um código de ética. Não trata de imposto, nota fiscal ou cobrança."
-    ],
-    "muda": [
-     "Não, nada muda de imediato para empresas, MEI ou consumidores.",
-     "A medida vale para quem trabalha no Comitê Gestor do IBS."
-    ],
-    "paraQuem": [
-     "Integrantes do Comitê Gestor do IBS",
-     "Contadores que acompanham a reforma"
-    ],
-    "quando": "Comissão instalada em 22 de dezembro de 2026, com mandato até 31 de março de 2027. A proposta do código de ética deve sair em até 90 dias.",
-    "fazer": [
-     "Não é preciso fazer nada por causa desta notícia.",
-     "Siga a preparação para a reforma com o seu contador."
-    ]
-   }
-  },
-  {
    "id": "20261222-perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem",
    "titulo": "Perdão de dívidas do MEI pela PGFN será automático, sem solicitação e sem pagar qualquer taxa",
    "data": "2026-12-22",
@@ -2619,6 +2624,40 @@
      "Veja o extrato no site oficial www.regularize.pgfn.gov.br. O código 1573 indica a dívida de INSS.",
      "Pague em dia as guias de janeiro a junho de 2027, se o seu MEI estiver ativo.",
      "Desconfie de quem cobrar taxa ou pedir dados para liberar o perdão. Em caso de dúvida, confirme com o seu contador."
+    ]
+   }
+  },
+  {
+   "id": "20261222-comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de",
+   "titulo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
+   "data": "2026-12-22",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
+   "credito": "Fonte: Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "O órgão que vai administrar o IBS (novo imposto de estados e municípios) criou sua Comissão de Ética. É um assunto interno e nada muda de imediato para as empresas.",
+    "explicacao": [
+     "O Comitê Gestor do IBS instalou a comissão em 22 de dezembro. Ela reúne representantes de estados, do Distrito Federal e de municípios. O presidente é Carlos Frederico Pinto e Netto, de Contagem (MG).",
+     "A comissão vai orientar os integrantes do próprio órgão sobre conduta. Ela também deve propor um código de ética. Não trata de imposto, nota fiscal ou cobrança."
+    ],
+    "muda": [
+     "Não, nada muda de imediato para empresas, MEI ou consumidores.",
+     "A medida vale para quem trabalha no Comitê Gestor do IBS."
+    ],
+    "paraQuem": [
+     "Integrantes do Comitê Gestor do IBS",
+     "Contadores que acompanham a reforma"
+    ],
+    "quando": "Comissão instalada em 22 de dezembro de 2026, com mandato até 31 de março de 2027. A proposta do código de ética deve sair em até 90 dias.",
+    "fazer": [
+     "Não é preciso fazer nada por causa desta notícia.",
+     "Siga a preparação para a reforma com o seu contador."
     ]
    }
   },
@@ -10022,6 +10061,47 @@
    }
   },
   {
+   "id": "20261206-cooperativas-ganham-prazo-ate",
+   "titulo": "Cooperativas ganham prazo até 15/12",
+   "data": "2026-12-06",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
+   "credito": "Fonte: Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "habeis": true,
+   "texto": "Receita e Comitê Gestor prorrogaram até 15 de dezembro o prazo para as cooperativas optarem pelo regime específico do IBS e da CBS em 2027.",
+   "paraQuem": [
+    "Cooperativas"
+   ],
+   "edicao": 1,
+   "exp": {
+    "resumo": "Cooperativas têm até 15/12/2026 para escolher o regime específico de IBS e CBS para 2027. O prazo foi estendido por decisão judicial.",
+    "explicacao": [
+     "A Reforma criou um regime específico de IBS e CBS para as cooperativas. Para usá-lo em 2027, a cooperativa precisa fazer a opção e enviar a lista de associados com a data de entrada de cada um.",
+     "O prazo, que era 30 de novembro, passou para 15 de dezembro. Mesmo que o sistema da Receita ainda mostre a data antiga, vale a nova. Mais de 5 mil cooperativas já fizeram a opção."
+    ],
+    "muda": [
+     "Cooperativas que não fizerem a opção até 15/12 ficam fora do regime específico em 2027.",
+     "A opção é feita no Portal de Serviços da Receita Federal."
+    ],
+    "paraQuem": [
+     "Cooperativas",
+     "Produtores rurais cooperados",
+     "Contadores de cooperativas"
+    ],
+    "quando": "Até 15/12/2026, com efeito em todo o ano de 2027.",
+    "fazer": [
+     "Se você participa de uma cooperativa, confirme com ela se a opção já foi feita.",
+     "Dúvidas sobre o regime: fale com o contador da cooperativa."
+    ]
+   }
+  },
+  {
    "id": "20261204-aliquota-da-cbs-de-2027-vai-a-votacao-na-cae-nesta-terca",
    "titulo": "Alíquota da CBS de 2027 vai à votação na CAE nesta terça (08/12)",
    "data": "2026-12-04",
@@ -10198,47 +10278,6 @@
      "Acompanhe a decisão do Senado até 15/12; o número final ainda não está definido.",
      "Confirme com o seu contador como a CBS de 2027 vai afetar os seus preços.",
      "Pergunte ao fornecedor do seu sistema quando a nova alíquota será configurada."
-    ]
-   }
-  },
-  {
-   "id": "20261204-cooperativas-ganham-prazo-ate",
-   "titulo": "Cooperativas ganham prazo até 15/12",
-   "data": "2026-12-04",
-   "hora": "",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "credito": "Fonte: Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "habeis": true,
-   "texto": "Receita e Comitê Gestor prorrogaram até 15 de dezembro o prazo para as cooperativas optarem pelo regime específico do IBS e da CBS em 2027.",
-   "paraQuem": [
-    "Cooperativas"
-   ],
-   "edicao": 1,
-   "exp": {
-    "resumo": "Cooperativas têm até 15/12/2026 para escolher o regime específico de IBS e CBS para 2027. O prazo foi estendido por decisão judicial.",
-    "explicacao": [
-     "A Reforma criou um regime específico de IBS e CBS para as cooperativas. Para usá-lo em 2027, a cooperativa precisa fazer a opção e enviar a lista de associados com a data de entrada de cada um.",
-     "O prazo, que era 30 de novembro, passou para 15 de dezembro. Mesmo que o sistema da Receita ainda mostre a data antiga, vale a nova. Mais de 5 mil cooperativas já fizeram a opção."
-    ],
-    "muda": [
-     "Cooperativas que não fizerem a opção até 15/12 ficam fora do regime específico em 2027.",
-     "A opção é feita no Portal de Serviços da Receita Federal."
-    ],
-    "paraQuem": [
-     "Cooperativas",
-     "Produtores rurais cooperados",
-     "Contadores de cooperativas"
-    ],
-    "quando": "Até 15/12/2026, com efeito em todo o ano de 2027.",
-    "fazer": [
-     "Se você participa de uma cooperativa, confirme com ela se a opção já foi feita.",
-     "Dúvidas sobre o regime: fale com o contador da cooperativa."
     ]
    }
   },
@@ -10866,39 +10905,6 @@
    }
   },
   {
-   "id": "20261119-rfb-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais",
-   "titulo": "RFB, CGIBS e CFC vão orientar mais de 25 mil profissionais da contabilidade sobre destaques da CBS/IBS nos DF-e",
-   "data": "2026-11-19",
-   "hora": "",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "credito": "Fonte: Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/rfb-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais-da-contabilidade-sobre-destaques-da-cbs-ibs",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "exp": {
-    "resumo": "Receita, Comitê Gestor do IBS e Conselho Federal de Contabilidade vão orientar mais de 25 mil contadores sobre como destacar CBS e IBS nas notas fiscais.",
-    "explicacao": [
-     "A partir de 2027, as notas fiscais eletrônicas passam a trazer os valores de CBS e IBS. Para preparar quem orienta as empresas, os órgãos organizaram uma ação de capacitação com os profissionais da contabilidade.",
-     "A orientação trata do preenchimento desses campos nos documentos fiscais eletrônicos (NF-e, NFC-e, NFS-e e outros)."
-    ],
-    "muda": [
-     "Contadores terão orientação oficial sobre o preenchimento de IBS e CBS.",
-     "Para o empresário, é um bom momento para tirar dúvidas com o contador."
-    ],
-    "paraQuem": [
-     "Contadores",
-     "Empresas que emitem nota fiscal"
-    ],
-    "quando": "Ação anunciada em novembro de 2026, antes do início da cobrança em 2027.",
-    "fazer": [
-     "Pergunte ao seu contador como as suas notas devem sair com IBS e CBS em 2027."
-    ]
-   }
-  },
-  {
    "id": "20261119-nova-versao-102-de-calculadorartcsimplesnacional-receita",
    "titulo": "Nova versão 1.0.2 de calculadora-rtc-simples-nacional (Receita Federal)",
    "data": "2026-11-19",
@@ -10929,6 +10935,39 @@
     "quando": "Publicada em 19/11/2026.",
     "fazer": [
      "Nada a fazer, a não ser manter o sistema atualizado."
+    ]
+   }
+  },
+  {
+   "id": "20261119-rfb-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais",
+   "titulo": "RFB, CGIBS e CFC vão orientar mais de 25 mil profissionais da contabilidade sobre destaques da CBS/IBS nos DF-e",
+   "data": "2026-11-19",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
+   "credito": "Fonte: Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/rfb-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais-da-contabilidade-sobre-destaques-da-cbs-ibs",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Receita, Comitê Gestor do IBS e Conselho Federal de Contabilidade vão orientar mais de 25 mil contadores sobre como destacar CBS e IBS nas notas fiscais.",
+    "explicacao": [
+     "A partir de 2027, as notas fiscais eletrônicas passam a trazer os valores de CBS e IBS. Para preparar quem orienta as empresas, os órgãos organizaram uma ação de capacitação com os profissionais da contabilidade.",
+     "A orientação trata do preenchimento desses campos nos documentos fiscais eletrônicos (NF-e, NFC-e, NFS-e e outros)."
+    ],
+    "muda": [
+     "Contadores terão orientação oficial sobre o preenchimento de IBS e CBS.",
+     "Para o empresário, é um bom momento para tirar dúvidas com o contador."
+    ],
+    "paraQuem": [
+     "Contadores",
+     "Empresas que emitem nota fiscal"
+    ],
+    "quando": "Ação anunciada em novembro de 2026, antes do início da cobrança em 2027.",
+    "fazer": [
+     "Pergunte ao seu contador como as suas notas devem sair com IBS e CBS em 2027."
     ]
    }
   },
@@ -11560,6 +11599,18 @@
  ],
  "pendentes": [
   {
+   "titulo": "Crédito para empresas: opções para reforçar o caixa em 2027",
+   "data": "2026-12-29",
+   "hora": "11:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81543/credito-para-empresas-opcoes-para-reforcar-o-caixa-em-2027/",
+   "editoria": "Crédito e dívidas",
+   "tags": [
+    "Crédito e dívidas"
+   ]
+  },
+  {
    "titulo": "Reforma tributária vira dor de cabeça para Localiza e saneamento, mas favorece Rumo",
    "data": "2026-12-16",
    "hora": "12:00",
@@ -11962,7 +12013,7 @@
   "https://www.cnnbrasil.com.br/economia/money/negocios/iptu-2027-como-consultar-valor-emitir-a-guia-e-pagar-com-desconto/"
  ],
  "apelidos": {
-  "20261206-cooperativas-ganham-prazo-ate": "20261204-cooperativas-ganham-prazo-ate",
+  "20261204-cooperativas-ganham-prazo-ate": "20261206-cooperativas-ganham-prazo-ate",
   "20261219-governo-propoe-acordo-para-adiar-novos-impostos-da-reforma": "20261219-reforma-tributaria-governo-e-estados-propoem-adiar-novo",
   "20261223-comite-gestor-do-ibs-e-receita-federal-emitem-comunicado": "20261224-comunicado-conjunto-receita-federal-do-brasil-rfb-e-comite",
   "20261217-vespera-de-natal-e-feriado-veja-o-que-diz-a-lei-sobre-a": "20261223-vespera-de-natal-e-feriado-veja-o-que-diz-a-lei-sobre-a",

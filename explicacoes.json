@@ -8086,5 +8086,33 @@
   "autor": "ia",
   "ia": "Gemini",
   "em": "2026-12-29"
+ },
+ "https://www.metropoles.com/colunas/matheus-leitao/o-chefe-vai-ter-que-esperar-porque-o-bebe-chegou": {
+  "resumo": "Segundo o portal Metrópoles, entra em vigor nesta sexta-feira (1º de janeiro) a ampliação do salário-paternidade, que aumenta o período de afastamento remunerado de cinco para dez dias. A medida aprovada pelo Congresso Nacional abrange nascimentos e adoções e estende o direito também a quem trabalha por conta própria.",
+  "explicacao": [
+   "A nova regra assegura ao pai dez dias de licença remunerada para se dedicar aos cuidados com o recém-chegado. Até então, o padrão estabelecido previa cinco dias e cobria apenas profissionais com vínculo formal de emprego.",
+   "Além do aumento no período, houve ampliação do público atendido. Microempreendedores, autônomos, trabalhadores domésticos, rurais e pessoas desempregadas que ainda mantêm a condição de segurado junto ao Instituto Nacional do Seguro Social (INSS) passam a ter direito ao benefício.",
+   "Para quem possui carteira assinada, o trâmite continua sendo resolvido diretamente com a empresa empregadora. Já os profissionais que atuam por conta própria e os segurados individuais devem requerer o salário-paternidade pelo aplicativo Meu INSS ou pelo canal telefônico 135. A legislação prevê novas ampliações no futuro: 15 dias em 2028 e possibilidade de chegar a 20 dias em 2029, caso as metas fiscais governamentais sejam atendidas."
+  ],
+  "muda": [
+   "Duração do afastamento: a licença-paternidade passa a ser de dez dias pagos, o dobro do período anterior.",
+   "Cobertura para quem não é CLT: microempreendedores individuais e trabalhadores autônomos agora contam com o benefício pago pelo INSS.",
+   "Canais de requerimento: empregados com carteira assinada tratam diretamente com o patrão, enquanto autônomos e MEIs solicitam pelo app Meu INSS ou pelo telefone 135."
+  ],
+  "paraQuem": [
+   "Empresas de todos os portes com funcionários em regime de carteira assinada",
+   "Microempreendedores Individuais (MEI)",
+   "Empregadores domésticos e rurais",
+   "Profissionais autônomos contribuintes"
+  ],
+  "quando": "Início em 1º de janeiro; novas etapas previstas para 2028 (15 dias) e 2029 (até 20 dias).",
+  "fazer": [
+   "Atualizar os controles de ponto e o planejamento de escalas para absorver o afastamento de dez dias dos colaboradores pais.",
+   "Para microempreendedores que forem ter filhos, verificar o acesso ao Meu INSS ou ligar para o número 135 para solicitar o valor remunerado.",
+   "Conversar com o responsável pela contabilidade para alinhar o registro adequado do afastamento nas rotinas de pessoal."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-29"
  }
 }
