@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T17:01:24.579Z",
+ "atualizado": "2026-12-29T18:00:18.427Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -105,7 +105,7 @@
  "fontes": {
   "Receita Federal": "ok: 6 (reforma) / 7 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Senado": "ok: 1 (reforma) / 0 (linha do tempo) de 15",
+  "Agência Senado": "erro: The operation was aborted due to timeout",
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "erro: Unexpected token '<', \"<html><hea\"... is not valid JSON",
@@ -133,8 +133,8 @@
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 5 com erro, de 5 | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Ministério do Trabalho e Emprego: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "InfoMoney": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 6 com erro, de 6 | InfoMoney: The operation was aborted due to timeout | InfoMoney: The operation was aborted due to timeout | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
  "total": 305,
  "itens": [
@@ -11599,16 +11599,27 @@
  ],
  "pendentes": [
   {
-   "titulo": "Lei nº 15.601 entra em vigor e fixa FGTS de 2% a 6% no contrato de primeiro emprego",
+   "titulo": "Mudança na jornada deve ter efeito mais claro no emprego em até 3 meses, diz IBGE",
    "data": "2026-12-29",
-   "hora": "12:30",
-   "fonte": "Portal Contábeis",
+   "hora": "14:44",
+   "fonte": "InfoMoney",
    "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/82020/lei-no-15-601-entra-em-vigor-e-fixa-fgts-de-2-a-6-no-contrato-de-primeiro-emprego/",
-   "editoria": "MEI e Simples",
+   "link": "https://www.infomoney.com.br/economia/mudanca-na-jornada-deve-ter-efeito-mais-claro-no-emprego-em-ate-3-meses-diz-ibge/",
+   "editoria": "Trabalho e eSocial",
    "tags": [
-    "MEI e Simples",
     "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "China prorroga subsídios a empréstimos até 2027 para estimular economia",
+   "data": "2026-12-29",
+   "hora": "14:33",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "link": "https://www.infomoney.com.br/economia/china-prorroga-subsidios-a-emprestimos-ate-2027-para-estimular-economia/",
+   "editoria": "Crédito e dívidas",
+   "tags": [
+    "Crédito e dívidas"
    ]
   },
   {

@@ -8119,6 +8119,12 @@
   "falhas": 3
  },
  "https://www.contabeis.com.br/noticias/82020/lei-no-15-601-entra-em-vigor-e-fixa-fgts-de-2-a-6-no-contrato-de-primeiro-emprego/": {
-  "falhas": 2
+  "falhas": 3
+ },
+ "https://www.infomoney.com.br/economia/mudanca-na-jornada-deve-ter-efeito-mais-claro-no-emprego-em-ate-3-meses-diz-ibge/": {
+  "falhas": 1
+ },
+ "https://www.infomoney.com.br/economia/china-prorroga-subsidios-a-emprestimos-ate-2027-para-estimular-economia/": {
+  "falhas": 1
  }
 }
