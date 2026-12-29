@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T11:59:38.910Z",
+ "atualizado": "2026-12-29T12:09:50.819Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -94,7 +94,7 @@
   {
    "tema": "MEI",
    "q": "MEI",
-   "n": 4
+   "n": 5
   },
   {
    "tema": "Nota fiscal",
@@ -127,16 +127,16 @@
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Contábeis": "ok: 4 (reforma) / 9 (linha do tempo) de 30",
+  "Contábeis": "ok: 4 (reforma) / 8 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 6 (reforma) / 6 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 1 com erro, de 2 | InfoMoney: The operation was aborted due to timeout"
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 0 com erro, de 0"
  },
- "total": 288,
+ "total": 303,
  "itens": [
   {
    "id": "20261229-mei-confira-o-que-muda-em-2027-e-conheca-os-principais",
@@ -174,6 +174,43 @@
      "Verificar a situação fiscal e cadastral para confirmar se débitos e declarações anteriores estão regularizados antes do início das regras.",
      "Acessar o Portal do Simples Nacional entre 4 e 29 de janeiro de 2027 para requerer o reenquadramento, caso a receita de 2026 tenha ficado entre R$ 97,2 mil e R$ 110 mil.",
      "Planejar os encargos trabalhistas de folha antes de efetivar a contratação do segundo empregado."
+    ]
+   }
+  },
+  {
+   "id": "20261229-perdao-de-dividas-do-mei-sera-automatico-em-janeiro-veja",
+   "titulo": "Perdão de dívidas do MEI será automático em janeiro; veja quem tem direito",
+   "data": "2026-12-29",
+   "hora": "08:00",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "credito": "Fonte: InfoMoney",
+   "link": "https://www.infomoney.com.br/minhas-financas/perdao-de-dividas-do-mei-sera-automatico-em-janeiro-veja-quem-tem-direito/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "O MEI que deve INSS vencido até 13 de outubro de 2026 terá a dívida perdoada a partir de 1º de janeiro de 2027. É automático e de graça.",
+    "explicacao": [
+     "Uma nova lei (Lei Complementar 238/2026) manda cancelar dívidas de INSS dos MEIs. A PGFN (que cobra as dívidas com a União) calcula que cerca de 4 milhões de pessoas serão beneficiadas. Entram tanto as dívidas que já estão na PGFN quanto as que ainda estão na Receita Federal.",
+     "Existe uma condição para quem continua com o MEI ativo. É preciso pagar o DAS (a guia mensal do MEI) de janeiro a junho de 2027. Sem esse pagamento, o perdão é cancelado e a cobrança volta."
+    ],
+    "muda": [
+     "Sim, para o MEI com dívida de INSS vencida até 13 de outubro de 2026: ela será cancelada sem pedido e sem taxa.",
+     "No extrato, essa dívida aparece com o código de receita 1573.",
+     "Quem já pagou não recebe o dinheiro de volta.",
+     "Quem discute a dívida na Justiça precisa desistir da ação para ter o perdão."
+    ],
+    "paraQuem": [
+     "MEI com dívida de INSS",
+     "Contadores"
+    ],
+    "quando": "O perdão começa em 1º de janeiro de 2027. A orientação é conferir o extrato a partir de 10 de janeiro. As guias de janeiro a junho vencem entre 20 de fevereiro e 20 de julho de 2027.",
+    "fazer": [
+     "Consulte sua situação no site oficial regularize.pgfn.gov.br ou no Portal de Serviços da Receita Federal.",
+     "Se o MEI estiver ativo, pague em dia as guias de janeiro a junho de 2027.",
+     "Desconfie de quem cobrar taxa ou mandar link para liberar o perdão. Na dúvida, confirme com o seu contador."
     ]
    }
   },
@@ -4859,6 +4896,44 @@
    }
   },
   {
+   "id": "20261217-plenario-do-stf-saiba-quais-acoes-estao-na-pauta-desta-5",
+   "titulo": "Plenário do STF: saiba quais ações estão na pauta desta 5ª feira",
+   "data": "2026-12-17",
+   "hora": "06:15",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "credito": "Fonte: Poder360",
+   "link": "https://www.poder360.com.br/poder-justica/plenario-do-stf-saiba-quais-acoes-estao-na-pauta-desta-5a-feira-16/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Em 17 de dezembro, o STF tinha na pauta o pedido para adiar a Reforma Tributária. Depois disso, um acordo passou o início da cobrança para 1º de março de 2027.",
+    "explicacao": [
+     "O STF (Supremo Tribunal Federal) começou a analisar, em votação pela internet, um pedido de entidades de empresas. Elas queriam mais prazo antes da cobrança dos novos impostos. Naquele dia, a data em vigor ainda era 1º de janeiro de 2027.",
+     "A situação mudou dias depois. Em 21 de dezembro, um acordo aprovado no STF levou a cobrança para 1º de março de 2027. A decisão já vale, mas ainda será analisada por todos os ministros. A pauta do dia 17 tinha também um processo sobre esterilização voluntária, sem relação com empresas."
+    ],
+    "muda": [
+     "Não, a pauta em si não muda nada. O que vale para as empresas é a decisão posterior, de 21 de dezembro.",
+     "Em janeiro e fevereiro de 2027, continuam os impostos atuais.",
+     "A CBS (novo imposto federal) e a nova fase do IBS (novo imposto de estados e municípios) serão cobradas a partir de março."
+    ],
+    "paraQuem": [
+     "Comércio",
+     "Indústria",
+     "Prestadores de serviço",
+     "Simples Nacional",
+     "Contadores"
+    ],
+    "quando": "Cobrança a partir de 1º de março de 2027. A decisão final de todos os ministros está pendente.",
+    "fazer": [
+     "Desconsidere notícias antigas que ainda citam janeiro como início da cobrança.",
+     "Confirme com o seu contador como ficam os impostos de janeiro e fevereiro."
+    ]
+   }
+  },
+  {
    "id": "20261217-fim-da-escala-61-encarece-hora-de-trabalho-e-pressiona",
    "titulo": "Fim da escala 6×1 encarece hora de trabalho e pressiona empresas às vésperas do Natal",
    "data": "2026-12-17",
@@ -5590,6 +5665,123 @@
    }
   },
   {
+   "id": "20261216-portal-tributacao-sobre-o-consumo-fica-temporariamente",
+   "titulo": "Portal Tributação sobre o Consumo fica temporariamente indisponível, mas acesso ao sistema de opção pelo regime regular permanece disponível",
+   "data": "2026-12-16",
+   "hora": "14:49",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "credito": "Fonte: Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/portal-tributacao-sobre-o-consumo-fica-temporariamente-indisponivel-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "O portal da Receita Federal sobre os novos impostos fica fora do ar até 31 de dezembro de 2026. A área de escolha da forma de pagar IBS e CBS continua funcionando.",
+    "explicacao": [
+     "A Receita Federal tirou do ar, por um tempo, o Portal Tributação sobre o Consumo. O motivo é a preparação dos sistemas para a Reforma Tributária.",
+     "Uma parte segue disponível por outros caminhos. É a opção pelo regime regular, ou seja, pagar o IBS (novo imposto de estados e municípios) e a CBS (novo imposto federal) por fora da guia do Simples. Nela também dá para ver o histórico de pedidos."
+    ],
+    "muda": [
+     "Sim, para quem usa esse portal: ele não abre até 31 de dezembro de 2026.",
+     "Para ver a sua opção, use o Portal do Simples Nacional ou o Portal de Serviços da Receita Federal.",
+     "A parada do portal não cria imposto nem muda regra."
+    ],
+    "paraQuem": [
+     "Simples Nacional",
+     "Contadores",
+     "Empresas que usam o portal da Reforma"
+    ],
+    "quando": "Portal fora do ar até 31 de dezembro de 2026. No Simples, o prazo para cancelar a opção já feita terminou em 20 de dezembro de 2026.",
+    "fazer": [
+     "No Portal do Simples Nacional, procure o quadro \"Opção pelo Regime Regular de IBS e CBS\".",
+     "Guarde uma cópia do histórico da sua opção.",
+     "Confirme com o seu contador qual forma de pagamento ficou registrada para a sua empresa."
+    ]
+   }
+  },
+  {
+   "id": "20261216-escala-5x2-pressiona-custos-e-operacao-de",
+   "titulo": "Escala 5x2 pressiona custos e operação de franquias",
+   "data": "2026-12-16",
+   "hora": "14:30",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81849/escala-5x2-pressiona-custos-e-operacao-de-franquias/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Franquias estão contratando e refazendo escalas para dar duas folgas por semana. O limite de trabalho caiu para 42 horas semanais em 16 de dezembro de 2026.",
+    "explicacao": [
+     "Com a escala 5x2 (cinco dias de trabalho e dois de folga), redes de comida e de lojas estão revendo custos. Um brechó de São Paulo passou de quatro para cinco funcionários. O dono espera que a folha de pagamento suba de 12% para 15% do faturamento.",
+     "A rede Divino Fogão calcula aumento de 5% a 7% no gasto com pessoal. Em um restaurante com cerca de 18 funcionários, foi preciso contratar mais dois ou três. São exemplos dessas empresas, e o resultado muda de negócio para negócio."
+    ],
+    "muda": [
+     "Sim, para quem tem funcionário com carteira assinada: são duas folgas pagas por semana e no máximo 42 horas de trabalho.",
+     "O salário não pode ser reduzido por causa da jornada menor.",
+     "Quem abre todos os dias pode precisar refazer turnos ou contratar.",
+     "Na franquia, contratos e taxas pagas à marca podem entrar na conversa."
+    ],
+    "paraQuem": [
+     "Franqueados",
+     "Comércio",
+     "Bares e restaurantes",
+     "Empregadores"
+    ],
+    "quando": "Limite de 42 horas por semana desde 16 de dezembro de 2026. Cai para 40 horas em 16 de dezembro de 2027.",
+    "fazer": [
+     "Monte a escala da semana e veja em quais horários falta gente.",
+     "Calcule o novo custo da folha antes de contratar ou mexer nos preços.",
+     "Confirme as regras com o seu contador e, se for franqueado, fale com a franqueadora."
+    ]
+   }
+  },
+  {
+   "id": "20261216-domesticos-prazo-para-atualizar-jornada-no",
+   "titulo": "Domésticos: prazo para atualizar jornada no eSocial",
+   "data": "2026-12-16",
+   "hora": "14:15",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81850/domesticos-prazo-para-atualizar-jornada-no-esocial/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Quem tem empregado doméstico precisa atualizar a jornada no eSocial até 15 de janeiro de 2027. Vale até para quem já dava duas folgas por semana.",
+    "explicacao": [
+     "A nova jornada também vale para empregadas domésticas, babás e cuidadores de idosos com carteira assinada. Eles têm direito a dois dias de folga paga por semana. O limite de trabalho caiu de 44 para 42 horas semanais.",
+     "O patrão precisa informar isso no eSocial (sistema do governo para registrar empregados). O prazo de janeiro é só para atualizar o cadastro. As folgas e o novo limite de horas já valem desde 16 de dezembro de 2026."
+    ],
+    "muda": [
+     "Sim, para todo empregador doméstico: o contrato deve ser revisto no eSocial, mesmo que a rotina não mude.",
+     "São duas folgas por semana, de preferência uma delas no domingo.",
+     "O salário não pode diminuir.",
+     "O que passar de 42 horas na semana é hora extra, com acréscimo mínimo de 50%."
+    ],
+    "paraQuem": [
+     "Empregadores domésticos",
+     "Empregadas domésticas, babás e cuidadores",
+     "Contadores"
+    ],
+    "quando": "Regra em vigor desde 16 de dezembro de 2026. Atualização no eSocial até 15 de janeiro de 2027. O limite cai para 40 horas em 16 de dezembro de 2027.",
+    "fazer": [
+     "Entre no eSocial Doméstico, pelo site ou aplicativo, com a conta gov.br.",
+     "Informe os dias de trabalho, as duas folgas e os horários. Confira se a soma fica em até 42 horas.",
+     "Em caso de dúvida sobre horas ou pagamento, confirme com o seu contador."
+    ]
+   }
+  },
+  {
    "id": "20261216-empresas-que-anteciparam-52-testam-modelos-dinamicos-e",
    "titulo": "Empresas que anteciparam 5×2 testam modelos dinâmicos e recebem primeiros retornos",
    "data": "2026-12-16",
@@ -5628,6 +5820,119 @@
    }
   },
   {
+   "id": "20261216-marinho-rebate-entidades-e-minimiza-impacto-da-5x2-no",
+   "titulo": "Marinho rebate entidades e minimiza impacto da 5X2 no comércio: \"Chiadeira\"",
+   "data": "2026-12-16",
+   "hora": "12:13",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/brasil/marinho-rebate-entidades-e-minimiza-impacto-da-5x2-no-comercio-chiadeira",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "O ministro do Trabalho disse que o comércio já vinha negociando a nova jornada e que o impacto será pequeno. A fala não muda nenhuma regra.",
+    "explicacao": [
+     "Luiz Marinho respondeu às críticas de entidades da indústria e do comércio contra a escala 5x2 (cinco dias de trabalho e dois de folga). Segundo ele, os acordos para as horas a mais do fim de ano já estavam fechados.",
+     "O Ministério do Trabalho analisou 37.405 acordos entre empresas e sindicatos. Desses, 53,6% já combinam com a nova regra. Os outros 46,4% têm pontos que não combinam."
+    ],
+    "muda": [
+     "Não, a fala do ministro não cria regra nova. O que vale é a mudança em vigor desde 16 de dezembro.",
+     "São até 42 horas de trabalho por semana e duas folgas pagas, sem reduzir salário.",
+     "Se o acordo do seu setor é antigo, ele pode ter pontos que não combinam com a nova regra."
+    ],
+    "paraQuem": [
+     "Comércio",
+     "Empregadores",
+     "Contadores"
+    ],
+    "quando": "Limite de 42 horas por semana desde 16 de dezembro de 2026. Cai para 40 horas em 16 de dezembro de 2027.",
+    "fazer": [
+     "Pergunte ao sindicato da sua categoria se o acordo coletivo já foi atualizado.",
+     "Confirme com o seu contador se a escala da sua equipe está dentro da regra."
+    ]
+   }
+  },
+  {
+   "id": "20261216-dere-o-que-significam-os-zeros-no-retorno-do",
+   "titulo": "DeRE: o que significam os zeros no retorno do fechamento",
+   "data": "2026-12-16",
+   "hora": "12:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81847/dere-o-que-significam-os-zeros-no-retorno-do-fechamento/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Quem entregou a DeRE pode ver valores zerados na resposta do sistema. Isso é temporário e não significa que o imposto deu zero.",
+    "explicacao": [
+     "A DeRE é uma declaração mensal da Reforma Tributária para setores com regras próprias, como bancos, planos de saúde e loterias. Desde 15 de dezembro, a resposta do fechamento do mês mostra totais zerados. Ela traz também o aviso MS1271.",
+     "A Receita Federal e o Comitê Gestor do IBS (que cuida do novo imposto de estados e municípios) estão revisando as contas do sistema. A entrega continua funcionando normalmente."
+    ],
+    "muda": [
+     "Não, para a maioria dos pequenos negócios: a DeRE é só para setores específicos.",
+     "Para quem entrega a DeRE: se o fechamento foi aceito e só apareceu o aviso MS1271, não é preciso enviar de novo.",
+     "Os zeros não devem substituir os valores calculados pela empresa.",
+     "O prazo de entrega não foi adiado."
+    ],
+    "paraQuem": [
+     "Serviços financeiros",
+     "Planos de saúde",
+     "Loterias e apostas",
+     "Contadores",
+     "Quem faz sistemas"
+    ],
+    "quando": "Ajuste em vigor desde 15 de dezembro de 2026. A declaração de dezembro vence em 15 de janeiro de 2027. A volta dos totais ainda não tem data definida.",
+    "fazer": [
+     "Confira se o fechamento tem número de recibo. É ele que comprova a entrega.",
+     "Guarde o recibo e o arquivo de resposta.",
+     "Se apareceu erro e não saiu recibo, fale com o seu contador ou com o fornecedor do sistema."
+    ]
+   }
+  },
+  {
+   "id": "20261216-marinho-avalia-propor-3-liberacao-de-saldo-retido-do",
+   "titulo": "Marinho avalia propor 3ª liberação de saldo retido do FGTS",
+   "data": "2026-12-16",
+   "hora": "11:41",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "credito": "Fonte: Poder360",
+   "link": "https://www.poder360.com.br/poder-governo/marinho-avalia-propor-3a-liberacao-de-saldo-retido-do-fgts/",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "O governo estuda liberar de novo o FGTS preso de quem aderiu ao saque-aniversário e foi demitido. Ainda não há decisão, regra nem data.",
+    "explicacao": [
+     "O FGTS é o fundo que a empresa deposita todo mês para o empregado. No saque-aniversário, o trabalhador retira uma parte por ano. Se for demitido sem justa causa, recebe a multa, mas o resto do saldo fica preso.",
+     "O ministro do Trabalho, Luiz Marinho, quer saber quanto dinheiro está parado e quantas pessoas seriam atendidas. Só depois decide se leva a ideia ao presidente. O governo já fez duas liberações parecidas, em 2025 e 2026."
+    ],
+    "muda": [
+     "Não, nada muda de imediato. É uma ideia em estudo.",
+     "Se for aprovada, pode atender quem foi demitido entre janeiro de 2020 e dezembro de 2026, segundo a imprensa.",
+     "Para a empresa, a notícia não traz nenhuma mudança no depósito mensal do FGTS."
+    ],
+    "paraQuem": [
+     "Trabalhadores demitidos que aderiram ao saque-aniversário",
+     "Empregadores"
+    ],
+    "quando": "Ainda não definido. O levantamento do Ministério do Trabalho está previsto para o início de 2027.",
+    "fazer": [
+     "Não pague ninguém que prometa liberar esse dinheiro antes da hora.",
+     "Acompanhe o saldo pelos canais oficiais da Caixa.",
+     "Se tiver dúvida sobre a rescisão de um funcionário, confirme com o seu contador."
+    ]
+   }
+  },
+  {
    "id": "20261216-marinho-diz-que-empresas-nao-devem-reduzir-valealimentacao",
    "titulo": "Marinho diz que empresas não devem reduzir vale-alimentação com escala 5x2",
    "data": "2026-12-16",
@@ -5660,6 +5965,118 @@
     "fazer": [
      "Verificar os acordos e convenções coletivas da categoria antes de planejar qualquer corte ou ajuste em benefícios.",
      "Consultar o setor de recursos humanos ou a contabilidade para avaliar a segurança jurídica na gestão dos auxílios durante mudanças de escala."
+    ]
+   }
+  },
+  {
+   "id": "20261216-duda-celebra-fim-da-escala-6x1-nao-foi-presente-nem-favor",
+   "titulo": "Duda celebra fim da escala 6x1: \"Não foi presente nem favor de ninguém\"",
+   "data": "2026-12-16",
+   "hora": "11:37",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/minas-gerais/duda-celebra-fim-da-escala-6x1-nao-foi-presente-nem-favor-de-ninguem",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "A deputada Duda Salabert comemorou o início da escala 5x2 nas redes sociais. A fala não muda nada; a nova jornada já vale desde 16 de dezembro de 2026.",
+    "explicacao": [
+     "A deputada federal por Minas Gerais disse que a mudança é resultado da mobilização dos trabalhadores. Ela afirmou também que não aceitará voltar atrás.",
+     "No dia anterior, o STF (Supremo Tribunal Federal) havia recusado os pedidos para adiar a nova jornada. Por isso, a escala 5x2 (cinco dias de trabalho e dois de folga) começou na data prevista."
+    ],
+    "muda": [
+     "Não, a declaração não traz regra nova.",
+     "Para quem tem funcionários, já vale o limite de 42 horas por semana, com duas folgas pagas.",
+     "O salário não pode ser reduzido por causa da mudança."
+    ],
+    "paraQuem": [
+     "Empregadores",
+     "Trabalhadores com carteira assinada"
+    ],
+    "quando": "Limite de 42 horas por semana desde 16 de dezembro de 2026. Cai para 40 horas em 16 de dezembro de 2027.",
+    "fazer": [
+     "Confira se a escala da sua equipe já tem duas folgas por semana.",
+     "Em caso de dúvida, confirme com o seu contador."
+    ]
+   }
+  },
+  {
+   "id": "20261216-fenacon-orienta-negociacao-sobre-jornada-de-trabalho",
+   "titulo": "Fenacon orienta negociação sobre jornada de trabalho 5x2",
+   "data": "2026-12-16",
+   "hora": "11:30",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81851/fenacon-orienta-negociacao-sobre-jornada-de-trabalho-5x2/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "A Fenacon, que representa empresas de contabilidade, pediu que seus sindicatos negociem já a adaptação à nova jornada. Regras antigas que não combinam com a 5x2 perderam o efeito em 16 de dezembro.",
+    "explicacao": [
+     "Muitas categorias têm uma convenção coletiva, que é o acordo entre o sindicato dos patrões e o dos empregados. Esses acordos foram feitos para a semana de 44 horas. A Fenacon quer que sejam atualizados logo, para evitar dúvidas e processos.",
+     "Um exemplo é compensar o sábado trabalhando mais nos outros dias. Enquanto não houver acordo, uma decisão provisória do STF (Supremo Tribunal Federal) permite até 8 horas e 24 minutos por dia, em cinco dias."
+    ],
+    "muda": [
+     "Sim, para empresas com funcionários: partes do acordo coletivo que não combinam com a nova jornada deixaram de valer.",
+     "O pedido da Fenacon é dirigido aos sindicatos ligados a ela, mas o alerta serve para outros setores.",
+     "Ainda não saiu a lei com regras de transição para MEI e pequenas empresas."
+    ],
+    "paraQuem": [
+     "Escritórios de contabilidade",
+     "Empregadores",
+     "Micro e pequenas empresas"
+    ],
+    "quando": "Nova jornada em vigor desde 16 de dezembro de 2026. A permissão provisória de 8h24 por dia vai até 15 de dezembro de 2027. A lei para pequenos negócios está pendente.",
+    "fazer": [
+     "Descubra qual é o sindicato da sua categoria e se há acordo novo.",
+     "Reveja a compensação de sábado e o banco de horas.",
+     "Confirme com o seu contador antes de mudar a escala."
+    ]
+   }
+  },
+  {
+   "id": "20261216-reducao-da-jornada-deve-gerar-desemprego-e-rotatividade-diz",
+   "titulo": "Redução da jornada deve gerar desemprego e rotatividade, diz economista",
+   "data": "2026-12-16",
+   "hora": "11:27",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/reducao-da-jornada-deve-gerar-desemprego-e-rotatividade-diz-economista/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Um economista da FGV avalia que a jornada menor pode aumentar o desemprego e a troca de funcionários. É uma opinião, não uma regra nova.",
+    "explicacao": [
+     "Fernando de Holanda Barbosa Filho, pesquisador da FGV, falou à CNN Brasil sobre a escala 5x2 (cinco dias de trabalho e dois de folga). Para ele, a hora de trabalho fica mais cara. Com isso, algumas empresas podem trocar funcionários, subir preços ou usar mais máquinas.",
+     "Ele calcula que a economia pode encolher até 3% se as empresas não se adaptarem. Disse ainda que os pequenos negócios sofrem mais, porque têm equipe reduzida. É uma previsão, que pode não se confirmar."
+    ],
+    "muda": [
+     "Não, a entrevista não muda nenhuma regra.",
+     "A nova jornada já está valendo: até 42 horas por semana e duas folgas pagas.",
+     "O custo da hora de trabalho sobe, porque o salário fica igual com menos horas."
+    ],
+    "paraQuem": [
+     "Empregadores",
+     "Micro e pequenas empresas",
+     "Comércio",
+     "Prestadores de serviço"
+    ],
+    "quando": "Limite de 42 horas por semana desde 16 de dezembro de 2026. Cai para 40 horas em 16 de dezembro de 2027.",
+    "fazer": [
+     "Calcule quanto a nova jornada pesa na sua folha de pagamento.",
+     "Antes de demitir, contratar ou mexer nos preços, converse com o seu contador."
     ]
    }
   },
@@ -5809,6 +6226,44 @@
    }
   },
   {
+   "id": "20261216-bc-comunica-ocorrencia-em-entidade",
+   "titulo": "BC comunica ocorrência em entidade pública",
+   "data": "2026-12-16",
+   "hora": "11:02",
+   "fonte": "Banco Central",
+   "tipo": "oficial",
+   "credito": "Fonte: Banco Central",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21362/nota",
+   "editoria": "Pix e pagamentos",
+   "tags": [
+    "Pix e pagamentos"
+   ],
+   "exp": {
+    "resumo": "Dados cadastrais ligados a chaves Pix foram acessados sem permissão em um sistema do Ministério Público do Paraná. Senhas e saldos não vazaram, segundo o Banco Central.",
+    "explicacao": [
+     "O Banco Central informou que houve acesso indevido a um sistema usado pelo Ministério Público do Paraná. Foram vistos dados de cadastro de pessoas com chave Pix.",
+     "Segundo o Banco Central, esses dados não permitem mexer no dinheiro nem entrar na conta. O caso está sendo apurado. O comunicado não diz quantas pessoas foram afetadas."
+    ],
+    "muda": [
+     "Não, para quem usa Pix no dia a dia: ele continua funcionando igual.",
+     "Quem foi afetado não receberá ligação, SMS, e-mail nem mensagem do Banco Central ou do banco.",
+     "O risco maior é o golpe: criminosos podem usar dados de cadastro para parecer confiáveis."
+    ],
+    "paraQuem": [
+     "Quem tem chave Pix",
+     "Comércio",
+     "MEI",
+     "Consumidores"
+    ],
+    "quando": "Comunicado de 16 de dezembro de 2026. A consulta será divulgada só no site oficial do Ministério Público do Paraná.",
+    "fazer": [
+     "Se alguém ligar ou escrever falando desse vazamento, não responda e não clique em links.",
+     "Nunca passe senha ou código por telefone ou mensagem.",
+     "Em caso de dúvida, procure o seu banco pelo aplicativo oficial."
+    ]
+   }
+  },
+  {
    "id": "20261216-ao-vivo-camara-analisa-aumentar-faturamento-do-mei-para-r",
    "titulo": "Ao vivo: Câmara analisa aumentar faturamento do MEI para R$ 140 mil ao ano",
    "data": "2026-12-16",
@@ -5840,6 +6295,45 @@
     "fazer": [
      "Acompanhar os desdobramentos da votação na Câmara e no Senado, pois a regra ainda precisa ser aprovada para virar lei.",
      "Manter o planejamento tributário e o controle fiscal pautados no limite atual de R$ 81 mil até a aprovação definitiva e sanção da proposta."
+    ]
+   }
+  },
+  {
+   "id": "20261216-governo-lanca-plataforma-para-orientar-empresas-e",
+   "titulo": "Governo lança plataforma para orientar empresas e trabalhadores sobre transição da 6x1 para 5x2",
+   "data": "2026-12-16",
+   "hora": "10:33",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/governo-lanca-plataforma-para-orientar-transicao-da-6x1-para-5x2.ghtml",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "O Ministério do Trabalho abriu um site gratuito com as regras da nova jornada 5x2. Ele tem perguntas e respostas, acordos coletivos e um assistente virtual.",
+    "explicacao": [
+     "O site se chama Fim da 6x1 e fica em fimda6por1.trabalho.gov.br. Ele explica a escala 5x2 (cinco dias de trabalho e dois de folga), as profissões com regras próprias e a compensação de horários.",
+     "O ministério informou também como será a fiscalização nesta fase. A ideia é primeiro orientar as empresas, para que elas se ajustem."
+    ],
+    "muda": [
+     "Não, o site não cria regra nova. Ele ajuda a entender a que já está valendo.",
+     "Patrões e empregados podem tirar dúvidas de graça, sem intermediário.",
+     "Dá para consultar os acordos coletivos já firmados.",
+     "A fiscalização será educativa nesta fase, mas a nova jornada já é obrigatória."
+    ],
+    "paraQuem": [
+     "Empregadores",
+     "Trabalhadores com carteira assinada",
+     "Contadores"
+    ],
+    "quando": "Site no ar desde 16 de dezembro de 2026, mesmo dia em que a nova jornada começou a valer.",
+    "fazer": [
+     "Acesse fimda6por1.trabalho.gov.br e leia as perguntas frequentes.",
+     "Procure o acordo coletivo da sua categoria.",
+     "Leve as dúvidas do seu caso ao seu contador."
     ]
    }
   },
@@ -6030,6 +6524,41 @@
    }
   },
   {
+   "id": "20261216-espero-que-empresarios-compreendam-necessidade-diz-lula",
+   "titulo": "Espero que empresários compreendam necessidade, diz Lula sobre 5×2",
+   "data": "2026-12-16",
+   "hora": "09:41",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/politica/espero-que-empresarios-compreendam-necessidade-diz-lula-sobre-5x2/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1"
+   ],
+   "exp": {
+    "resumo": "O presidente Lula pediu que os empresários entendam a necessidade da escala 5x2. É só uma declaração; a nova jornada já valia desde aquele dia, 16 de dezembro de 2026.",
+    "explicacao": [
+     "Em vídeo nas redes sociais, Lula comemorou o início da nova jornada. Ele disse que as pessoas precisam descansar para trabalhar melhor e cuidar da família.",
+     "Entidades de empresas tinham pedido mais prazo ao STF (Supremo Tribunal Federal). O tribunal manteve a data, mas permitiu ajustar a distribuição das folgas por acordo com o sindicato. O ministro Flávio Dino também pediu que o Congresso trate das condições especiais em até 180 dias."
+    ],
+    "muda": [
+     "Não, a fala do presidente não muda nada.",
+     "Para quem tem funcionários, já vale o limite de 42 horas por semana, com duas folgas pagas.",
+     "Mudar a forma de dar as folgas depende de negociação com o sindicato."
+    ],
+    "paraQuem": [
+     "Empregadores",
+     "Trabalhadores com carteira assinada"
+    ],
+    "quando": "Limite de 42 horas por semana desde 16 de dezembro de 2026. Cai para 40 horas em 16 de dezembro de 2027. As regras para condições especiais ainda dependem do Congresso.",
+    "fazer": [
+     "Se a sua escala é difícil de encaixar, procure o sindicato da categoria.",
+     "Confirme com o seu contador o que já precisa mudar na sua empresa."
+    ]
+   }
+  },
+  {
    "id": "20261216-reforma-tributaria-entenda-a-atualizacao-das-regras-para-o",
    "titulo": "Reforma Tributária: entenda a atualização das regras para o Simples Nacional",
    "data": "2026-12-16",
@@ -6104,6 +6633,48 @@
      "Reorganizar imediatamente o quadro de horários e turnos dos trabalhadores para se adequar ao formato 5x2.",
      "Consultar a contabilidade para checar a viabilidade do regime temporário de 8 horas e 24 minutos diários sem hora extra.",
      "Recalcular os custos de mão de obra para avaliar se haverá impacto nos preços praticados pela empresa."
+    ]
+   }
+  },
+  {
+   "id": "20261216-escala-5x2-comeca-a-valer-hoje-16-o-que-muda-para",
+   "titulo": "Escala 5x2 começa a valer hoje (16): o que muda para empregadores",
+   "data": "2026-12-16",
+   "hora": "09:30",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81838/escala-5x2-comeca-a-valer-hoje-16-o-que-muda-para-empregadores/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Desde 16 de dezembro de 2026, o empregado tem duas folgas pagas por semana e trabalha no máximo 42 horas. O salário não pode cair, e a hora extra fica mais cara.",
+    "explicacao": [
+     "A escala 5x2 (cinco dias de trabalho e dois de folga) virou a regra geral. A loja pode continuar abrindo no fim de semana, mas precisa organizar as folgas. Elas não precisam ser seguidas nem cair no sábado e no domingo.",
+     "A hora de trabalho sobe porque o salário fica igual com menos horas. Na conta do valor da hora, o salário mensal passa a ser dividido por 210, e não mais por 220. Em dezembro de 2027, será dividido por 200."
+    ],
+    "muda": [
+     "Sim, para quem tem funcionário com carteira assinada, inclusive doméstico e rural.",
+     "A segunda folga não pode ser trocada livremente por hora extra ou banco de horas.",
+     "Quem trabalhar no dia de folga deve folgar outro dia na mesma semana ou receber em dobro.",
+     "Há dúvida sobre jornadas de 8h24 por dia. O Ministério do Trabalho exige acordo coletivo; uma decisão provisória do STF (Supremo Tribunal Federal) permite sem ele."
+    ],
+    "paraQuem": [
+     "Empregadores",
+     "Comércio",
+     "Bares e restaurantes",
+     "Prestadores de serviço",
+     "Empregadores domésticos",
+     "Contadores"
+    ],
+    "quando": "Limite de 42 horas por semana desde 16 de dezembro de 2026. Cai para 40 horas em 16 de dezembro de 2027. Nos primeiros 90 dias, a fiscalização deve orientar antes de punir.",
+    "fazer": [
+     "Refaça a escala com duas folgas por semana e no máximo seis dias seguidos de trabalho.",
+     "Peça ao fornecedor do sistema de ponto e de folha para ajustar o limite de 42 horas e a divisão por 210.",
+     "Confirme com o seu contador os benefícios, o acordo coletivo e a atualização no eSocial."
     ]
    }
   },
@@ -10951,94 +11522,6 @@
  ],
  "pendentes": [
   {
-   "titulo": "Perdão de dívidas do MEI será automático em janeiro; veja quem tem direito",
-   "data": "2026-12-29",
-   "hora": "08:00",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/minhas-financas/perdao-de-dividas-do-mei-sera-automatico-em-janeiro-veja-quem-tem-direito/",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples"
-   ]
-  },
-  {
-   "titulo": "Plenário do STF: saiba quais ações estão na pauta desta 5ª feira",
-   "data": "2026-12-17",
-   "hora": "06:15",
-   "fonte": "Poder360",
-   "tipo": "portal",
-   "link": "https://www.poder360.com.br/poder-justica/plenario-do-stf-saiba-quais-acoes-estao-na-pauta-desta-5a-feira-16/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Portal Tributação sobre o Consumo fica temporariamente indisponível, mas acesso ao sistema de opção pelo regime regular permanece disponível",
-   "data": "2026-12-16",
-   "hora": "14:49",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/portal-tributacao-sobre-o-consumo-fica-temporariamente-indisponivel-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária",
-    "MEI e Simples"
-   ]
-  },
-  {
-   "titulo": "Escala 5x2 pressiona custos e operação de franquias",
-   "data": "2026-12-16",
-   "hora": "14:30",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81849/escala-5x2-pressiona-custos-e-operacao-de-franquias/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Domésticos: prazo para atualizar jornada no eSocial",
-   "data": "2026-12-16",
-   "hora": "14:15",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81850/domesticos-prazo-para-atualizar-jornada-no-esocial/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Marinho rebate entidades e minimiza impacto da 5X2 no comércio: \"Chiadeira\"",
-   "data": "2026-12-16",
-   "hora": "12:13",
-   "fonte": "Metrópoles",
-   "tipo": "portal",
-   "link": "https://www.metropoles.com/brasil/marinho-rebate-entidades-e-minimiza-impacto-da-5x2-no-comercio-chiadeira",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "DeRE: o que significam os zeros no retorno do fechamento",
-   "data": "2026-12-16",
-   "hora": "12:00",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81847/dere-o-que-significam-os-zeros-no-retorno-do-fechamento/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
    "titulo": "Reforma tributária vira dor de cabeça para Localiza e saneamento, mas favorece Rumo",
    "data": "2026-12-16",
    "hora": "12:00",
@@ -11048,107 +11531,6 @@
    "editoria": "Reforma Tributária",
    "tags": [
     "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Marinho avalia propor 3ª liberação de saldo retido do FGTS",
-   "data": "2026-12-16",
-   "hora": "11:41",
-   "fonte": "Poder360",
-   "tipo": "portal",
-   "link": "https://www.poder360.com.br/poder-governo/marinho-avalia-propor-3a-liberacao-de-saldo-retido-do-fgts/",
-   "editoria": "Trabalho e eSocial",
-   "tags": [
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Duda celebra fim da escala 6x1: \"Não foi presente nem favor de ninguém\"",
-   "data": "2026-12-16",
-   "hora": "11:37",
-   "fonte": "Metrópoles",
-   "tipo": "portal",
-   "link": "https://www.metropoles.com/minas-gerais/duda-celebra-fim-da-escala-6x1-nao-foi-presente-nem-favor-de-ninguem",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Fenacon orienta negociação sobre jornada de trabalho 5x2",
-   "data": "2026-12-16",
-   "hora": "11:30",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81851/fenacon-orienta-negociacao-sobre-jornada-de-trabalho-5x2/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Redução da jornada deve gerar desemprego e rotatividade, diz economista",
-   "data": "2026-12-16",
-   "hora": "11:27",
-   "fonte": "CNN Brasil",
-   "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/reducao-da-jornada-deve-gerar-desemprego-e-rotatividade-diz-economista/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "BC comunica ocorrência em entidade pública",
-   "data": "2026-12-16",
-   "hora": "11:02",
-   "fonte": "Banco Central",
-   "tipo": "oficial",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21362/nota",
-   "editoria": "Pix e pagamentos",
-   "tags": [
-    "Pix e pagamentos"
-   ]
-  },
-  {
-   "titulo": "Governo lança plataforma para orientar empresas e trabalhadores sobre transição da 6x1 para 5x2",
-   "data": "2026-12-16",
-   "hora": "10:33",
-   "fonte": "g1",
-   "tipo": "portal",
-   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/governo-lanca-plataforma-para-orientar-transicao-da-6x1-para-5x2.ghtml",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Espero que empresários compreendam necessidade, diz Lula sobre 5×2",
-   "data": "2026-12-16",
-   "hora": "09:41",
-   "fonte": "CNN Brasil",
-   "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/politica/espero-que-empresarios-compreendam-necessidade-diz-lula-sobre-5x2/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1"
-   ]
-  },
-  {
-   "titulo": "Escala 5x2 começa a valer hoje (16): o que muda para empregadores",
-   "data": "2026-12-16",
-   "hora": "09:30",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81838/escala-5x2-comeca-a-valer-hoje-16-o-que-muda-para-empregadores/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
    ]
   },
   {
