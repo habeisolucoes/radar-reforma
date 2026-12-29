@@ -8122,9 +8122,15 @@
   "falhas": 3
  },
  "https://www.infomoney.com.br/economia/mudanca-na-jornada-deve-ter-efeito-mais-claro-no-emprego-em-ate-3-meses-diz-ibge/": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.infomoney.com.br/economia/china-prorroga-subsidios-a-emprestimos-ate-2027-para-estimular-economia/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81542/regime-tributario-quem-pode-optar-por-cada-modelo/": {
+  "falhas": 1
+ },
+ "https://www.cnnbrasil.com.br/politica/alcolumbre-promulga-reajustes-salariais-de-servidores-do-judiciario-mpu-senado-e-tcu/": {
   "falhas": 1
  }
 }
