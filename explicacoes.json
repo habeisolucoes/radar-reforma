@@ -2272,10 +2272,54 @@
   "falhas": 1
  },
  "https://www.contabeis.com.br/noticias/81769/nfc-e-quando-informar-cpf-cnpj-e-endereco/": {
-  "falhas": 2
+  "resumo": "A nota do consumidor (NFC-e) precisa ter CPF ou CNPJ em vendas de R$ 10 mil ou mais. Em venda pela internet, por telefone ou com entrega, precisa sempre, junto com o endereço.",
+  "explicacao": [
+   "A regra está no Ato Conjunto 12/2026, da Receita Federal e do Comitê Gestor do IBS, o novo imposto de estados e municípios. Ele diz quando a loja deve identificar quem compra e informar onde o produto será entregue.",
+   "Compra feita no balcão para entregar em casa segue a regra da venda a distância. O endereço é o de quem recebe, que pode não ser quem comprou. Na venda comum abaixo de R$ 10 mil, o CPF só é obrigatório se o cliente pedir."
+  ],
+  "muda": [
+   "Sim, para lojas que emitem NFC-e: toda venda com entrega precisa de CPF ou CNPJ e endereço, em qualquer valor.",
+   "A nota deve informar a forma de pagamento e o município da venda.",
+   "A NFC-e não pode ser usada em vendas de R$ 200 mil ou mais, nem para cliente que recebe em outro estado.",
+   "Para a compra poder gerar crédito dos novos impostos, a nota precisa ter o CNPJ do comprador."
+  ],
+  "paraQuem": [
+   "Comércio",
+   "Lojas virtuais",
+   "Restaurantes com entrega",
+   "Simples Nacional",
+   "Contadores"
+  ],
+  "quando": "O ato vale desde 14/12/2026. Para o Simples Nacional, a data indicada na notícia para informar CBS e IBS na nota é 1º/3/2027.",
+  "fazer": [
+   "Pergunte ao fornecedor do sistema se ele já pede esses dados nas vendas com entrega.",
+   "Oriente o caixa a pedir CPF ou CNPJ nas vendas de R$ 10 mil ou mais.",
+   "Confirme com o seu contador a partir de quando cada regra vale para a sua empresa."
+  ]
  },
  "https://www.contabeis.com.br/noticias/81763/stf-julga-regras-da-nova-jornada-5x2/": {
-  "falhas": 2
+  "resumo": "O STF (Supremo Tribunal Federal) julgou em 14 e 15/12/2026 quatro ações contra o prazo da jornada 5x2. O tribunal manteve o início em 16/12.",
+  "explicacao": [
+   "As entidades do comércio e da indústria diziam que 60 dias era pouco tempo para se adaptar. A notícia é do começo do julgamento. No dia seguinte, a maioria dos ministros rejeitou o adiamento.",
+   "O tribunal aceitou uma ajuda para a transição. Quem não tem acordo com o sindicato pode fazer dias de até 8 horas e 24 minutos. Esses 24 minutos não contam como hora extra até 15/12/2027."
+  ],
+  "muda": [
+   "Sim, para quem tem empregados: a nova jornada não foi adiada e já é obrigatória.",
+   "Regras de acordos coletivos que não combinam com a 5x2 perdem o efeito.",
+   "Empresas e sindicatos têm 90 dias, desde 16/12/2026, para renegociar o que precisar de ajuste."
+  ],
+  "paraQuem": [
+   "Empregadores",
+   "Comércio",
+   "Indústria",
+   "Contadores"
+  ],
+  "quando": "42 horas por semana desde 16/12/2026. 40 horas a partir de 16/12/2027. Regras próprias para pequenas empresas ainda não foram definidas.",
+  "fazer": [
+   "Pergunte ao sindicato da categoria se o acordo coletivo será renegociado.",
+   "Ajuste a escala e o controle de ponto à nova jornada.",
+   "Confirme com o seu contador como calcular as horas durante a transição."
+  ]
  },
  "https://www.contabeis.com.br/noticias/81758/creditos-de-pis-cofins-poderao-quitar-cbs-em-2027/": {
   "falhas": 2
@@ -2308,7 +2352,24 @@
   "em": "2026-12-15"
  },
  "https://www.cnnbrasil.com.br/infra/prefeitos-de-mg-cobram-revisao-do-pacto-federativo-apos-reforma-tributaria/": {
-  "falhas": 1
+  "resumo": "Prefeitos da Grande Belo Horizonte pediram uma nova divisão do dinheiro dos impostos entre União, estados e cidades. Foi um debate, sem regra nova.",
+  "explicacao": [
+   "O encontro foi em 14/12/2026, em Belo Horizonte. O prefeito de Contagem disse que as cidades perdem autonomia com a Reforma Tributária. O motivo é o fim gradual do ISS, o imposto municipal sobre serviços.",
+   "Outros prefeitos reclamaram de orçamento apertado. O de Betim disse que 98% do dinheiro da cidade vai para saúde, educação e servidores. Eles defenderam parcerias com empresas para fazer obras."
+  ],
+  "muda": [
+   "Não, nada muda de imediato: os prefeitos só apresentaram suas opiniões e pedidos.",
+   "O ISS continua sendo cobrado normalmente pelas cidades por enquanto."
+  ],
+  "paraQuem": [
+   "Prestadores de serviço",
+   "Empresas de Minas Gerais"
+  ],
+  "quando": "Debate em 14/12/2026. Não há projeto nem prazo citado na notícia.",
+  "fazer": [
+   "Nenhuma ação necessária agora.",
+   "Se você presta serviços, confirme com o seu contador como o ISS será trocado pelo IBS nos próximos anos."
+  ]
  },
  "https://g1.globo.com/economia/post/2026/12/14/raizen-divida-20.ghtml": {
   "resumo": "Segundo o g1, a Raízen detalhou as condições e os prazos dos novos títulos de dívida dentro de seu plano de recuperação extrajudicial de R$ 61,4 bilhões. O documento com as regras foi apresentado na sexta-feira (11 de dezembro) e alonga a maior parte dos pagamentos para o período entre 2032 e 2035.",
@@ -2695,7 +2756,25 @@
   "falhas": 1
  },
  "https://www.contabeis.com.br/noticias/81801/cbs-empresas-poderao-usar-creditos-de-pis-e-cofins/": {
-  "falhas": 1
+  "resumo": "Empresas com sobra de créditos de PIS e Cofins em 31/12/2026 poderão usá-la para pagar a CBS, o novo imposto federal. Para isso, é preciso fazer um pedido à Receita.",
+  "explicacao": [
+   "PIS e Cofins são cobranças federais que a CBS vai substituir. Algumas empresas acumulam créditos delas, que são valores a descontar do imposto. A Instrução Normativa 2.355/2026 explica como aproveitar o que sobrou.",
+   "O pedido se chama PUC (Pedido de Utilização de Créditos) e é enviado pelo programa PER/DCOMP, da Receita. Depois de aprovado, o valor é usado direto na conta da CBS, sem novo pedido a cada mês."
+  ],
+  "muda": [
+   "Sim, para empresas que têm créditos de PIS e Cofins acumulados: eles não se perdem com a troca de imposto.",
+   "A empresa pode escolher entre abater a CBS ou pedir o dinheiro de volta, conforme a lei.",
+   "Se a Receita negar o pedido, dá para contestar."
+  ],
+  "paraQuem": [
+   "Empresas com créditos de PIS e Cofins",
+   "Contadores"
+  ],
+  "quando": "A notícia fala em saldo de 31/12/2026. Depois dela, a cobrança da CBS foi adiada para 1º/3/2027. Se isso muda a data do saldo, a matéria não informa.",
+  "fazer": [
+   "Peça ao contador para conferir o saldo na EFD-Contribuições, a declaração em que esses créditos são informados.",
+   "Confirme com o seu contador as datas atualizadas antes de enviar o pedido."
+  ]
  },
  "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms": {
   "falhas": 1
@@ -2704,7 +2783,27 @@
   "falhas": 1
  },
  "https://www.poder360.com.br/reforma-tributaria-2027/governo-define-correcao-pelo-ipca-de-valores-da-reforma-tributaria/": {
-  "falhas": 1
+  "resumo": "Dez tipos de valores usados nas regras da CBS e do IBS serão corrigidos pela inflação oficial, o IPCA. A regra foi publicada em 15/12/2026.",
+  "explicacao": [
+   "A CBS é o novo imposto federal, e o IBS é o novo imposto de estados e municípios. As regras deles têm limites em reais, como a receita a partir da qual o produtor rural passa a pagar.",
+   "Sem correção, esses limites perderiam valor com o tempo. Agora, alguns serão atualizados todo mês e outros, uma vez por ano. Também entram na lista descontos na venda e no aluguel de imóveis residenciais."
+  ],
+  "muda": [
+   "Sim, para produtor rural e para quem vende ou aluga imóveis: os limites e descontos vão acompanhar a inflação.",
+   "Para a maioria do comércio, nada muda de imediato.",
+   "A correção não aumenta a alíquota dos impostos. Ela atualiza valores de referência."
+  ],
+  "paraQuem": [
+   "Produtor rural",
+   "Quem vende ou aluga imóveis",
+   "Empresas exportadoras",
+   "Contadores"
+  ],
+  "quando": "Publicado em 15/12/2026. A cobrança dos novos impostos foi depois adiada para 1º/3/2027.",
+  "fazer": [
+   "Se você está perto de algum limite, acompanhe o valor atualizado.",
+   "Confirme com o seu contador se a sua atividade usa algum desses valores."
+  ]
  },
  "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=m8aACnFLK/Y=": {
   "resumo": "Desde 14/12/2026, a SEFAZ rejeita a NF-e de venda que referencia uma NFC-e ou um cupom do SAT. Quem vendeu com NFC-e não pode mais emitir uma NF-e \"em cima\" dela.",
@@ -2798,10 +2897,56 @@
   "falhas": 1
  },
  "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/escala-5x2-duvidas.ghtml": {
-  "falhas": 1
+  "resumo": "O g1 respondeu a 12 dúvidas sobre a escala 5x2. O salário não cai, e as duas folgas não precisam ser seguidas nem no fim de semana.",
+  "explicacao": [
+   "A regra vale para quem tem carteira assinada, na cidade e no campo, e para empregados domésticos. Estagiários têm lei própria. A escala 12x36 (12 horas de trabalho por 36 de descanso) continua existindo.",
+   "A empresa não pode trocar a segunda folga por hora extra nem jogá-la no banco de horas por conta própria. Se o empregado trabalhar na folga, deve folgar em outro dia da mesma semana ou receber em dobro."
+  ],
+  "muda": [
+   "Sim, para quem tem empregados: são duas folgas por semana e até 8 horas e 24 minutos por dia.",
+   "O vale-transporte pode diminuir, porque há menos dias de deslocamento.",
+   "O vale-refeição pago por dia pode mudar. O vale-alimentação de valor fixo no mês não cai só por causa da escala.",
+   "Feriado e folga são direitos diferentes: um não substitui o outro."
+  ],
+  "paraQuem": [
+   "Empregadores",
+   "Empregadores domésticos",
+   "Comércio",
+   "Prestadores de serviço",
+   "Produtor rural com empregados"
+  ],
+  "quando": "Em vigor desde 16/12/2026, com 42 horas por semana. Passa a 40 horas em 16/12/2027.",
+  "fazer": [
+   "Explique a nova escala à equipe, com os dias de folga por escrito.",
+   "Confira o contrato e o acordo do sindicato antes de mexer em benefícios.",
+   "Confirme com o seu contador como tratar feriados e vales."
+  ]
  },
  "https://www.cnnbrasil.com.br/economia/money/macroeconomia/5x2-comeca-hoje-com-empresas-sem-tempo-para-adaptacao-e-custos-em-alta/": {
-  "falhas": 1
+  "resumo": "A jornada 5x2 começou em 16/12/2026 com vários setores dizendo que não tiveram tempo de se preparar. Eles preveem mais contratações e folha de pagamento mais cara.",
+  "explicacao": [
+   "Bares, restaurantes, hotéis, frigoríficos e empresas de ônibus estão entre os mais afetados. A Abrasel, que representa bares e restaurantes, estima que 80% deles ainda não sabem como operar na nova regra.",
+   "Os hotéis calculam gasto 20% maior com a folha. Em São Paulo, a prefeitura estima impacto de até R$ 1,04 por passagem de ônibus, se todo o custo for repassado. São previsões, não aumentos já decididos."
+  ],
+  "muda": [
+   "Sim, para quem tem empregados: duas folgas por semana e limite de 42 horas já são obrigatórios.",
+   "O dia de trabalho pode ir até 8 horas e 24 minutos sem hora extra, durante a transição.",
+   "As duas folgas não precisam ser em dias seguidos.",
+   "Fornecedores e serviços podem reajustar preços, mas isso ainda não está definido."
+  ],
+  "paraQuem": [
+   "Bares e restaurantes",
+   "Hotéis",
+   "Transporte",
+   "Produtor rural com empregados",
+   "Comércio"
+  ],
+  "quando": "Em vigor desde 16/12/2026. O limite cai para 40 horas por semana em 16/12/2027.",
+  "fazer": [
+   "Calcule quantas horas de atendimento ficam descobertas com a nova escala.",
+   "Compare o custo de contratar com o de reorganizar os horários.",
+   "Confirme com o seu contador o impacto na folha antes de mexer nos preços."
+  ]
  },
  "https://www.metropoles.com/colunas/manoela-alcantara/toffoli-nega-pedido-para-adiar-nova-etapa-da-reforma-tributaria": {
   "resumo": "Segundo o Metrópoles, o ministro Dias Toffoli, do Supremo Tribunal Federal (STF), negou a solicitação de entidades empresariais para postergar a nova etapa da reforma tributária. Com a decisão, continua mantido o início da cobrança da Contribuição sobre Bens e Serviços (CBS) para 1º de janeiro de 2027. O posicionamento individual ainda será submetido à análise dos outros ministros no plenário virtual.",
@@ -2833,10 +2978,53 @@
   "em": "2026-12-16"
  },
  "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/hora-extra-calculadora-5x2.ghtml": {
-  "falhas": 1
+  "resumo": "A hora extra ficou cerca de 4,8% mais cara desde 16/12/2026. No fim de 2027, a alta chega a 10% em relação à regra antiga.",
+  "explicacao": [
+   "O salário do mês continua igual, mas agora paga menos horas de trabalho. Antes, dividia-se o salário por 220 para achar o valor da hora. Agora, divide-se por 210. A partir de 16/12/2027, será por 200.",
+   "Um exemplo: com salário de R$ 2 mil, a hora normal passa de R$ 9,09 para R$ 9,52. No fim da transição, vai a R$ 10. A hora extra é calculada em cima desse valor. O g1 criou uma calculadora para simular."
+  ],
+  "muda": [
+   "Sim, para quem paga ou recebe hora extra: cada hora vale mais, mesmo sem aumento de salário.",
+   "Os 24 minutos além das 8 horas diárias não contam como hora extra nesta primeira fase.",
+   "Trabalho em domingo ou feriado sem folga na mesma semana deve ser pago em dobro."
+  ],
+  "paraQuem": [
+   "Empregadores",
+   "Comércio",
+   "Prestadores de serviço",
+   "Contadores"
+  ],
+  "quando": "Divisor 210 de 16/12/2026 a 15/12/2027. Divisor 200 a partir de 16/12/2027.",
+  "fazer": [
+   "Verifique se o sistema de folha e de ponto já usa o divisor 210.",
+   "Reveja se vale manter horas extras fixas ou mudar a escala.",
+   "Confirme com o seu contador o adicional que vale para a sua categoria."
+  ]
  },
  "https://g1.globo.com/empreendedorismo/noticia/2026/12/16/novas-contratacoes-mais-custos-e-funcionarios-mais-satisfeitos-as-experiencias-de-empresas-que-ja-adotaram-a-5x2.ghtml": {
-  "falhas": 1
+  "resumo": "Empresas que adotaram a escala 5x2 antes da lei contam resultados diferentes. Algumas não gastaram mais; outras preveem folha até 22% maior.",
+  "explicacao": [
+   "Um hotel de luxo em São Paulo gastou cerca de R$ 1,1 milhão com a mudança, mas viu a saída de funcionários cair 20%. Uma rede de clínicas pôs as folgas nos dias de menor movimento e não precisou contratar.",
+   "Já o dono de padarias na capital paulista calcula que precisa de mais 17 pessoas. Ele diz que faltam candidatos. O aperto é maior em equipes pequenas, em que só um ou dois sabem fazer cada tarefa."
+  ],
+  "muda": [
+   "Não, a reportagem não traz regra nova: ela mostra como outras empresas se organizaram.",
+   "A obrigação já vale para todos: duas folgas por semana e no máximo 42 horas.",
+   "Quem tem equipe pequena sofre mais com férias, faltas e atestados."
+  ],
+  "paraQuem": [
+   "Comércio",
+   "Padarias e restaurantes",
+   "Clínicas",
+   "Hotéis",
+   "Pequenos empregadores"
+  ],
+  "quando": "A regra vale desde 16/12/2026. O limite passa a 40 horas por semana em 16/12/2027.",
+  "fazer": [
+   "Levante os dias e horários de menor movimento e use-os para as folgas.",
+   "Treine mais de uma pessoa para cada função importante.",
+   "Confirme com o seu contador e com o sindicato antes de fechar a nova escala."
+  ]
  },
  "https://www.metropoles.com/colunas/manoela-alcantara/stf-placar-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira": {
   "resumo": "Segundo o Metrópoles, o Supremo Tribunal Federal (STF) decidiu manter o início da escala de trabalho 5x2 a partir desta quarta-feira, 16 de dezembro. Por maioria de votos, a Corte confirmou a redução imediata da jornada semanal de 44 para 42 horas, com direito a dois dias de descanso e sem corte de salários.",
@@ -4516,7 +4704,30 @@
   ]
  },
  "https://www.metropoles.com/brasil/entenda-o-que-muda-com-a-escala-5x2-que-passa-a-vigorar-nesta-4a-16-12": {
-  "falhas": 1
+  "resumo": "Desde 16/12/2026, o empregado tem duas folgas pagas por semana e trabalha no máximo 42 horas. Em 16/12/2027, o limite cai para 40 horas.",
+  "explicacao": [
+   "A nova regra está na Emenda Constitucional 141/2026, uma mudança na Constituição. Entidades de empresas pediram mais prazo, mas o STF (Supremo Tribunal Federal) manteve a data.",
+   "O comércio pode continuar abrindo todos os dias. O que muda é a escala de cada empregado. Até dezembro de 2027, o dia de trabalho pode ter até 8 horas e 24 minutos sem gerar hora extra."
+  ],
+  "muda": [
+   "Sim, para quem tem empregado com carteira assinada: são duas folgas pagas por semana, de 24 horas seguidas cada uma.",
+   "O salário não pode cair. Por isso, a hora de trabalho e a hora extra ficam mais caras.",
+   "No comércio, uma das folgas deve cair no domingo ao menos uma vez a cada três semanas.",
+   "Pequenos negócios seguem a regra geral. Uma lei com medidas próprias para eles ainda não foi definida."
+  ],
+  "paraQuem": [
+   "Empregadores",
+   "Comércio",
+   "Prestadores de serviço",
+   "MEI com empregado",
+   "Simples Nacional"
+  ],
+  "quando": "42 horas por semana desde 16/12/2026. 40 horas a partir de 16/12/2027.",
+  "fazer": [
+   "Refaça a escala com duas folgas por semana para cada empregado.",
+   "Veja se o acordo do sindicato da categoria traz regras próprias.",
+   "Confirme com o seu contador como ficam a folha e as horas extras."
+  ]
  },
  "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-trabalha-de-segunda-a-sexta.ghtml": {
   "resumo": "Segundo o g1, entrou em vigor a transição da escala 6x1 para o modelo 5x2, que garante dois dias de descanso semanal remunerado aos trabalhadores. As novas diretrizes reduzem o teto da jornada para 42 horas semanais a partir de 16 de dezembro de 2026 e preveem corte para 40 horas no fim de 2027, sem redução salarial.",
@@ -4545,7 +4756,24 @@
   "em": "2026-12-18"
  },
  "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-aprova-divulgacao-de-imagens-de-crimes-no-comercio-texto-volta-a-camara": {
-  "falhas": 1
+  "resumo": "O Senado aprovou um projeto que permite ao comércio divulgar imagens e áudios de crimes flagrados na loja. Ainda não é lei: o texto voltou para a Câmara.",
+  "explicacao": [
+   "O projeto (PL 3.630/2025) muda a LGPD, a lei que protege dados pessoais. A ideia é ajudar a identificar quem comete crimes dentro de estabelecimentos comerciais.",
+   "O texto traz limites para não expor outras pessoas e para proteger a privacidade. Como os senadores mudaram a proposta, os deputados precisam votar de novo."
+  ],
+  "muda": [
+   "Não, nada muda de imediato: o projeto ainda depende de nova votação na Câmara.",
+   "Se virar lei, o lojista poderá divulgar essas imagens, mas só dentro dos critérios previstos."
+  ],
+  "paraQuem": [
+   "Comércio",
+   "Lojas com câmeras de segurança"
+  ],
+  "quando": "Aprovado no Senado em 15/12/2026. A nova votação na Câmara está pendente e a data de início ainda não está definida.",
+  "fazer": [
+   "Por enquanto, entregue as imagens à polícia e registre a ocorrência.",
+   "Antes de publicar imagens de alguém, consulte um advogado."
+  ]
  },
  "https://www.poder360.com.br/reforma-tributaria-2027/cnc-reafirma-preocupacao-com-prazos-da-reforma-tributaria/": {
   "resumo": "Segundo o portal Poder360, a Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC) manifestou preocupação com o prazo de adaptação à reforma tributária após o Supremo Tribunal Federal (STF) manter o calendário oficial. A cobrança da nova Contribuição sobre Bens e Serviços (CBS) está prevista para iniciar em 1º de janeiro de 2027.",
@@ -4604,7 +4832,29 @@
   "em": "2026-12-18"
  },
  "https://www.metropoles.com/brasil/camara-aprova-mp-do-desenrola-3-0-com-r-15-bilhoes-para-renegociar-dividas": {
-  "falhas": 1
+  "resumo": "A Câmara aprovou em 15/12/2026 o Desenrola 3.0, para renegociar dívidas antigas de pessoas e de MEIs. Depois o Senado também aprovou; em 17/12, faltava a sanção do presidente.",
+  "explicacao": [
+   "O governo poderá usar até R$ 15 bilhões para comprar dívidas atrasadas de bancos, lojas e prestadores de serviço. Só entram dívidas vendidas ao governo com pelo menos 90% de desconto. Depois, o devedor paga à vista ou parcelado, com juros.",
+   "O MEI não estava no texto original e foi incluído no Congresso. O texto também trata de outros assuntos, como multas a postos por preços abusivos e custo menor para cancelar alguns protestos em cartório."
+  ],
+  "muda": [
+   "Sim, para o MEI com dívida antiga: ele poderá participar quando o programa estiver funcionando.",
+   "Em regra, a dívida original deve ser menor que R$ 10 mil.",
+   "Em regra, o atraso deve ser de mais de 720 e menos de 1.645 dias, contados até 25/9/2026.",
+   "Lojas e prestadores de serviço poderão vender ao governo dívidas que não conseguiram receber."
+  ],
+  "paraQuem": [
+   "MEI",
+   "Pessoas físicas com dívidas",
+   "Comércio",
+   "Prestadores de serviço"
+  ],
+  "quando": "Aprovado na Câmara em 15/12/2026. Em 17/12, a sanção estava pendente. A forma de aderir ainda não estava definida.",
+  "fazer": [
+   "Liste suas dívidas com valor original e data do atraso.",
+   "Não pague a quem prometer vaga antecipada no programa.",
+   "Confirme com o seu contador se a sua dívida cabe nas regras."
+  ]
  },
  "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados": {
   "resumo": "A Agência Brasil informou que a Emenda Constitucional nº 141 entra em vigor nesta quarta-feira, 16 de dezembro de 2026, instituindo a escala 5x2 para todas as categorias profissionais. O Supremo Tribunal Federal (STF) formou maioria para manter a data de início da regra, que assegura dois dias de descanso semanal e extingue o modelo 6x1.",
@@ -4633,7 +4883,24 @@
   "em": "2026-12-18"
  },
  "https://www12.senado.leg.br/noticias/materias/2026/12/15/paim-pede-que-empresas-nao-recorram-a-justica-contra-o-fim-da-escala-6x1": {
-  "falhas": 1
+  "resumo": "O senador Paulo Paim pediu que as empresas não fossem à Justiça contra o fim da escala 6x1. Foi um discurso e não criou regra nova.",
+  "explicacao": [
+   "A fala foi em 15/12/2026, um dia antes de a nova jornada começar. Para o senador, a mudança dá mais tempo para a família, o descanso e o estudo.",
+   "Naquele momento, entidades de empresas já tinham ações no STF (Supremo Tribunal Federal) para ganhar mais prazo. O tribunal rejeitou o adiamento, e a regra começou na data marcada."
+  ],
+  "muda": [
+   "Não, nada muda por causa do discurso.",
+   "A nova jornada já vale para quem tem empregados: duas folgas por semana e até 42 horas."
+  ],
+  "paraQuem": [
+   "Empregadores",
+   "Trabalhadores com carteira assinada"
+  ],
+  "quando": "Discurso em 15/12/2026. A jornada de 42 horas vale desde 16/12/2026, e a de 40 horas começa em 16/12/2027.",
+  "fazer": [
+   "Siga a regra que já está valendo, sem esperar nova decisão.",
+   "Confirme com o seu contador se a sua escala está correta."
+  ]
  },
  "https://www.infomoney.com.br/politica/por-7-a-3-stf-mantem-inicio-da-reforma-tributaria-em-1o-de-janeiro/": {
   "resumo": "De acordo com o InfoMoney, o Supremo Tribunal Federal (STF) decidiu manter a data de início da reforma tributária para o dia 1º de janeiro de 2027. Por um placar de 7 votos a 3, a Corte negou os pedidos de confederações empresariais que tentavam adiar o cronograma.",
@@ -4700,7 +4967,28 @@
   "em": "2026-12-19"
  },
  "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-veja-como-denunciar.ghtml": {
-  "falhas": 1
+  "resumo": "Empresa que não der duas folgas por semana pode ser denunciada, fiscalizada e multada. O trabalhador também pode cobrar os valores na Justiça.",
+  "explicacao": [
+   "A fiscalização é dos auditores do Ministério do Trabalho. Eles podem agir por denúncia ou por conta própria, cruzando dados. A denúncia é feita pela internet, com a conta gov.br, e a identidade fica em sigilo.",
+   "Não foi criada multa nova para a escala 5x2. Valem as multas que já existem na lei trabalhista. Em alguns casos, a primeira visita do fiscal é só para orientar."
+  ],
+  "muda": [
+   "Sim, para quem tem empregados: descumprir a nova jornada pode gerar multa e processo.",
+   "Horas acima do limite semanal devem ser pagas como extras, com pelo menos 50% a mais.",
+   "Segundo advogada ouvida pelo g1, a folga não concedida deve ser paga em dobro.",
+   "Reduzir salário por causa da nova jornada é proibido."
+  ],
+  "paraQuem": [
+   "Empregadores",
+   "Trabalhadores com carteira assinada",
+   "Contadores"
+  ],
+  "quando": "As regras valem desde 16/12/2026. Em geral, o trabalhador pode ir à Justiça até dois anos depois de sair do emprego.",
+  "fazer": [
+   "Guarde escalas e registros de ponto que mostrem as folgas e os horários.",
+   "Corrija logo qualquer escala que ainda tenha só uma folga por semana.",
+   "Confirme com o seu contador ou com um advogado trabalhista em caso de dúvida."
+  ]
  },
  "https://www.metropoles.com/distrito-federal/entorno/sequestro-relampago-criminoso-captura-empresario-e-exige-r-95-mil-via-pix": {
   "falhas": 1
@@ -4921,7 +5209,27 @@
   "em": "2026-12-19"
  },
  "https://www12.senado.leg.br/noticias/materias/2026/12/15/mps-sobre-credito-habitacional-e-pequenos-negocios-perdem-validade": {
-  "falhas": 1
+  "resumo": "Perdeu a validade a medida que reforçava, com dinheiro público, as garantias de empréstimos para pequenos negócios. O que ainda não foi usado não pode mais ser liberado por ela.",
+  "explicacao": [
+   "Medida provisória é uma regra do governo que vale na hora, mas precisa ser votada pelo Congresso em até 120 dias. Duas delas não foram votadas a tempo e deixaram de valer.",
+   "Uma tratava de reforma de moradias. A outra (MP 1.385/2026) liberava R$ 3,5 bilhões para fundos que dão garantia aos bancos. Desse total, R$ 750 milhões iam para o fundo ligado ao Pronampe, a linha de crédito para micro e pequenas empresas."
+  ],
+  "muda": [
+   "Sim, pode mudar para quem busca crédito: há menos dinheiro novo para garantir empréstimos.",
+   "Os valores já usados enquanto a medida valia não precisam ser devolvidos.",
+   "A notícia não diz que o Pronampe acabou."
+  ],
+  "paraQuem": [
+   "Micro e pequenas empresas",
+   "Quem busca empréstimo no banco",
+   "Famílias do Minha Casa, Minha Vida"
+  ],
+  "quando": "O fim da validade foi publicado em 15/12/2026. O prazo para votar terminou em 10/12/2026.",
+  "fazer": [
+   "Se você tem pedido de crédito em andamento, pergunte ao banco se a linha segue aberta.",
+   "Compare juros e prazos em mais de um banco.",
+   "Confirme com o seu contador se o empréstimo cabe no caixa da empresa."
+  ]
  },
  "https://agenciasebrae.com.br/economia-e-politica/nao-caia-em-golpe-pix-mei-de-ate-r-5-mil-ainda-nao-esta-liberado/": {
   "resumo": "A Agência Sebrae alertou que são falsas as mensagens sobre a liberação imediata do Pix MEI, auxílio financeiro de até R$ 5 mil voltado a microempreendedores. A iniciativa faz parte de um programa federal que ainda está em fase de estruturação e terá início apenas em 2027. No momento, não há nenhum sistema de cadastro ou inscrição aberto.",
