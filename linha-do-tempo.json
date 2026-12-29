@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T20:01:59.772Z",
+ "atualizado": "2026-12-29T20:57:36.952Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -123,7 +123,7 @@
   "PGFN": "ok: 2 (reforma) / 5 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
   "Agência Sebrae": "ok: 4 (reforma) / 5 (linha do tempo) de 10",
-  "Agência Brasil": "ok: 2 (reforma) / 1 (linha do tempo) de 10",
+  "Agência Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Banco Central": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
   "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
@@ -139,10 +139,47 @@
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 2 redigidas, 1 descartadas (não são de empresa), 4 com erro, de 7 | Ministério do Trabalho e Emprego: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Portal Contábeis: texto da fonte curto demais | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 2 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 4 | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Portal Contábeis: texto da fonte curto demais"
  },
- "total": 307,
+ "total": 309,
  "itens": [
+  {
+   "id": "20261229-mudanca-na-jornada-deve-ter-efeito-mais-claro-no-emprego-em",
+   "titulo": "Mudança na jornada deve ter efeito mais claro no emprego em até 3 meses, diz IBGE",
+   "data": "2026-12-29",
+   "hora": "14:44",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "credito": "Fonte: InfoMoney",
+   "link": "https://www.infomoney.com.br/economia/mudanca-na-jornada-deve-ter-efeito-mais-claro-no-emprego-em-ate-3-meses-diz-ibge/",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Segundo o InfoMoney, os impactos das alterações na jornada de trabalho sobre a geração de empregos devem ficar mais visíveis nos próximos dois a três meses. A avaliação foi apresentada por analista do IBGE durante a divulgação dos dados da Pnad Contínua. O cenário exigirá que os negócios recalculem despesas e receitas antes de definir novas contratações ou ajustes operacionais.",
+    "explicacao": [
+     "De acordo com o Instituto Brasileiro de Geografia e Estatística (IBGE), os reflexos práticos das mudanças na jornada de trabalho começarão a ser sentidos de forma mais nítida no início do próximo ano. As empresas terão pela frente o desafio de mensurar o impacto direto dessas regras sobre suas despesas operacionais e o faturamento para definir suas estratégias de equipe.",
+     "Com base nessa análise financeira, os empregadores decidirão se será necessário admitir mais funcionários ou se a saída será alterar os horários de funcionamento dos estabelecimentos. Além disso, o mercado estará atento à retenção ou dispensa dos trabalhadores temporários contratados para as demandas de fim de ano.",
+     "O cenário ocorre em um período de taxa de desocupação em 5,0%, o menor patamar da série histórica iniciada em 2012. O analista do instituto também destacou que a modernização tecnológica tem ajudado a amortecer os efeitos dos juros altos, transformando funções e abrindo novas frentes de trabalho e prestação de serviços."
+    ],
+    "muda": [
+     "Necessidade de reavaliar custos e receitas para medir o impacto financeiro das alterações na jornada de trabalho.",
+     "Decisão entre contratar mais empregados ou ajustar horários de abertura e atendimento ao público.",
+     "Definição sobre a continuidade ou rescisão dos contratos de trabalhadores temporários de fim de ano durante o mês de janeiro."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes que possuem funcionários contratados",
+     "Comércio e serviços que utilizam mão de obra temporária de fim de ano",
+     "Empreendimentos que precisam adaptar turnos e horários de atendimento"
+    ],
+    "quando": "Efeitos mais claros esperados nos próximos dois a três meses; decisões sobre temporários ocorrem em janeiro.",
+    "fazer": [
+     "Colocar na ponta do lápis os custos da folha e a previsão de receitas para avaliar a necessidade de novas admissões ou mudança de turnos.",
+     "Avaliar o desempenho dos trabalhadores temporários para definir possíveis efetivações ou encerramento dos contratos em janeiro."
+    ]
+   }
+  },
   {
    "id": "20261229-a-empresa-esta-depositando-o-seu-fgts-corretamente-veja",
    "titulo": "A empresa está depositando o seu FGTS corretamente? Veja como acompanhar pelo celular",
@@ -367,6 +404,45 @@
      "Verificar com a equipe contábil se a empresa cumpre o requisito de patrimônio líquido igual ou superior a R$ 1 milhão.",
      "Para comerciais exportadoras, avaliar a certificação OEA na modalidade OEA-Conformidade nível Essencial caso necessite de adesão rápida.",
      "Para indústrias agropecuárias, levantar os dados fiscais dos últimos três anos para comprovar faturamento externo acima de 30% e protocolar o pedido eletrônico."
+    ]
+   }
+  },
+  {
+   "id": "20261229-mte-orienta-trabalhadores-e-empregadores-sobre-cuidados-nas",
+   "titulo": "MTE orienta trabalhadores e empregadores sobre cuidados nas atividades a céu aberto",
+   "data": "2026-12-29",
+   "hora": "",
+   "fonte": "Ministério do Trabalho e Emprego",
+   "tipo": "oficial",
+   "credito": "Fonte: Ministério do Trabalho e Emprego",
+   "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/mte-orienta-trabalhadores-e-empregadores-sobre-cuidados-nas-atividades-a-ceu-aberto",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "O Ministério do Trabalho e Emprego (MTE) divulgou orientações para empresas e trabalhadores sobre cuidados necessários em atividades a céu aberto sob calor intenso. O órgão reforçou que os empregadores devem adaptar a rotina e a infraestrutura para prevenir problemas de saúde.",
+    "explicacao": [
+     "O Ministério do Trabalho e Emprego informou que a permanência prolongada ao sol combinada a esforço físico pode gerar estresse térmico e desidratação grave. Profissionais da construção civil, agropecuária, limpeza, entregas e manutenção de redes estão entre os mais expostos a essas condições.",
+     "De acordo com o órgão oficial, não é suficiente apenas orientar os funcionários; as empresas precisam adotar ações preventivas concretas. Isso envolve estruturar locais de descanso protegidos do sol, fornecer água fresca em quantidade adequada e rever o cronograma das tarefas mais pesadas.",
+     "A pasta também destacou a necessidade de os empregadores estabelecerem fluxos de emergência para casos de sintomas como tontura, náusea e confusão mental, acionando o suporte médico imediatamente se o quadro se agravar."
+    ],
+    "muda": [
+     "Fornecimento de água e sombra: a empresa passa a ter o dever reforçado de disponibilizar água potável e fresca próxima aos postos de serviço, além de locais sombreados para pausas.",
+     "Ajuste na escala de trabalho: o empregador deve reorganizar as tarefas mais pesadas para faixas de horário com temperaturas mais amenas.",
+     "Monitoramento e protocolo de socorro: a equipe deve ser treinada para reconhecer sinais de exaustão térmica e saber como agir em situações de emergência."
+    ],
+    "paraQuem": [
+     "Empresas de construção civil e obras de infraestrutura",
+     "Produtores rurais e empresas do setor agrícola",
+     "Transportadoras e empresas de entrega",
+     "Prestadoras de serviços de limpeza pública e manutenção de redes"
+    ],
+    "quando": "Divulgado em 29 de dezembro de 2026",
+    "fazer": [
+     "Garantir pontos de hidratação fresca e locais ventilados e sombreados para o descanso dos trabalhadores externos.",
+     "Avaliar a reprogramação dos horários operacionais das atividades de maior esforço físico para o início da manhã ou fim da tarde.",
+     "Orientar encarregados e equipes sobre os sintomas causados pelo calor e definir regras claras para atendimento médico rápido."
     ]
    }
   },
@@ -11678,48 +11754,12 @@
  ],
  "pendentes": [
   {
-   "titulo": "Regime tributário: quem pode optar por cada modelo?",
-   "data": "2026-12-29",
-   "hora": "15:00",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81542/regime-tributario-quem-pode-optar-por-cada-modelo/",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples"
-   ]
-  },
-  {
-   "titulo": "Mudança na jornada deve ter efeito mais claro no emprego em até 3 meses, diz IBGE",
-   "data": "2026-12-29",
-   "hora": "14:44",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/economia/mudanca-na-jornada-deve-ter-efeito-mais-claro-no-emprego-em-ate-3-meses-diz-ibge/",
-   "editoria": "Trabalho e eSocial",
-   "tags": [
-    "Trabalho e eSocial"
-   ]
-  },
-  {
    "titulo": "Alcolumbre promulga reajustes salariais de servidores do Judiciário, MPU, Senado e TCU",
    "data": "2026-12-29",
    "hora": "10:47",
    "fonte": "CNN Brasil",
    "tipo": "portal",
    "link": "https://www.cnnbrasil.com.br/politica/alcolumbre-promulga-reajustes-salariais-de-servidores-do-judiciario-mpu-senado-e-tcu/",
-   "editoria": "Trabalho e eSocial",
-   "tags": [
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "MTE orienta trabalhadores e empregadores sobre cuidados nas atividades a céu aberto",
-   "data": "2026-12-29",
-   "hora": "",
-   "fonte": "Ministério do Trabalho e Emprego",
-   "tipo": "oficial",
-   "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/mte-orienta-trabalhadores-e-empregadores-sobre-cuidados-nas-atividades-a-ceu-aberto",
    "editoria": "Trabalho e eSocial",
    "tags": [
     "Trabalho e eSocial"
