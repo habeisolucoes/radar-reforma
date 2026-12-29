@@ -8059,5 +8059,32 @@
    "Se o MEI estiver ativo, pague em dia as guias de janeiro a junho de 2027.",
    "Desconfie de quem cobrar taxa ou mandar link para liberar o perdão. Na dúvida, confirme com o seu contador."
   ]
+ },
+ "https://www.contabeis.com.br/noticias/81459/tributos-impostos-taxas-e-contribuicoes-saiba-o-que-muda-de-um-para-outro/": {
+  "resumo": "De acordo com o Portal Contábeis, compreender a classificação dos tributos é fundamental para os empresários acompanharem o avanço da Reforma Tributária. A legislação diferencia impostos, taxas e contribuições pelo motivo e pela destinação de cada cobrança. As alterações práticas ocorrem em etapas ao longo dos próximos anos, substituindo encargos atuais por novos modelos de tributação.",
+  "explicacao": [
+   "Segundo a legislação nacional, tributo é o termo geral que engloba cinco modalidades: impostos, taxas, contribuições especiais, contribuições de melhoria e empréstimos compulsórios. A principal diferença entre eles está na exigência legal: enquanto os impostos independem de uma contrapartida direta do Estado, as taxas decorrem de serviços específicos ou do exercício de fiscalização.",
+   "Já as contribuições têm recursos vinculados a finalidades constitucionais certas, a exemplo do custeio da Previdência Social. Essa distinção jurídica ganha destaque no processo de transição do sistema sobre o consumo instituído pela Emenda Constitucional 132/2023, que cria o IBS (Imposto sobre Bens e Serviços) e a CBS (Contribuição Social sobre Bens e Serviços).",
+   "Pelo cronograma estabelecido, a CBS assumirá o papel atualmente exercido pelo PIS (Programa de Integração Social) e pela Cofins (Contribuição para o Financiamento da Seguridade Social). Por sua vez, o IBS substituirá de forma escalonada os encargos locais e estaduais sobre circulação de mercadorias e serviços."
+  ],
+  "muda": [
+   "Fim do PIS e da Cofins: as duas contribuições federais serão extintas para a entrada definitiva da CBS.",
+   "Substituição de ICMS e ISS: o imposto estadual e o imposto municipal darão lugar gradualmente ao novo IBS.",
+   "Diferenciação de taxas municipais: cobranças de fiscalização e funcionamento continuam atreladas à prestação de serviços públicos divisíveis ou fiscalizações efetivas.",
+   "Separação das cobranças no caixa: a gestão financeira terá que se adaptar à convivência temporária de tributos antigos com as novas alíquotas de teste."
+  ],
+  "paraQuem": [
+   "Micro e pequenas empresas",
+   "Empresas do Simples Nacional",
+   "Comércio, indústria e prestadores de serviços em geral"
+  ],
+  "quando": "Início da transição em 2026; nova etapa da CBS e fim de PIS/Cofins em 2027; transição de ICMS e ISS para IBS entre 2029 e 2032; modelo integral em 2033",
+  "fazer": [
+   "Mapear junto ao contador quais tributos incidem hoje sobre suas operações para entender como a transição impactará seu faturamento.",
+   "Acompanhar o cronograma de extinção do PIS/Cofins e adequação ao IBS e CBS para planejar a precificação nos próximos anos."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-29"
  }
 }
