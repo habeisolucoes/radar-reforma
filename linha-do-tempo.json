@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T19:14:27.652Z",
+ "atualizado": "2026-12-29T20:01:59.772Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -89,7 +89,7 @@
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 6
+   "n": 7
   },
   {
    "tema": "MEI",
@@ -100,6 +100,11 @@
    "tema": "Nota fiscal",
    "q": "nota",
    "n": 3
+  },
+  {
+   "tema": "eSocial e FGTS",
+   "q": "eSocial",
+   "n": 2
   }
  ],
  "fontes": {
@@ -112,7 +117,7 @@
   "Portal da NF-e": "ok: 21 (reforma) / 12 (linha do tempo) de 59",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 9 (reforma) / 3 (linha do tempo) de 9",
-  "Ministério da Fazenda": "ok: 4 (reforma) / 4 (linha do tempo) de 30",
+  "Ministério da Fazenda": "ok: 5 (reforma) / 5 (linha do tempo) de 30",
   "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "Ministério do Trabalho": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "PGFN": "ok: 2 (reforma) / 5 (linha do tempo) de 29",
@@ -129,15 +134,52 @@
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Contábeis": "ok: 5 (reforma) / 10 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "g1 Economia": "ok: 5 (reforma) / 5 (linha do tempo) de 100",
+  "g1 Economia": "ok: 4 (reforma) / 4 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 6 com erro, de 6 | Portal Contábeis: texto da fonte curto demais | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | CNN Brasil: The operation was aborted due to timeout"
+  "Redação (IA)": "[Gemini] ok: 2 redigidas, 1 descartadas (não são de empresa), 4 com erro, de 7 | Ministério do Trabalho e Emprego: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Portal Contábeis: texto da fonte curto demais | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 305,
+ "total": 307,
  "itens": [
+  {
+   "id": "20261229-a-empresa-esta-depositando-o-seu-fgts-corretamente-veja",
+   "titulo": "A empresa está depositando o seu FGTS corretamente? Veja como acompanhar pelo celular",
+   "data": "2026-12-29",
+   "hora": "12:30",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "credito": "Fonte: InfoMoney",
+   "link": "https://www.infomoney.com.br/minhas-financas/a-empresa-esta-depositando-o-seu-fgts-corretamente-veja-como-acompanhar-pelo-celular/",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "De acordo com o InfoMoney, a facilidade de acompanhamento dos depósitos do FGTS pelos trabalhadores por aplicativo reforça o alerta para que os empregadores mantenham os pagamentos em dia. A obrigação prevê o recolhimento mensal de até 8% sobre a remuneração bruta até o dia 20 do mês seguinte.",
+    "explicacao": [
+     "O aplicativo da Caixa Econômica Federal permite que os empregados monitorem em tempo real os extratos e lançamentos do Fundo de Garantia do Tempo de Serviço (FGTS). Com isso, atrasos e falhas nos recolhimentos ficam visíveis de forma imediata ao trabalhador.",
+     "A legislação determina que a empresa arque integralmente com o encargo, sem realizar descontos no pagamento do funcionário. O percentual regular é de 8% sobre a remuneração bruta total, que abrange parcelas como comissões, horas extras e 13º salário. Já para os contratos de jovem aprendiz, o recolhimento fixado é de 2%.",
+     "Caso identifique divergências ou meses sem depósito, o empregado pode solicitar correções ao departamento interno ou registrar uma queixa trabalhista na plataforma Gov.br, o que pode desencadear fiscalizações do Ministério do Trabalho e Emprego (MTE)."
+    ],
+    "muda": [
+     "Atenção aos prazos: a quitação deve ser feita até o dia 20 do mês subsequente, exigindo antecipação do pagamento caso a data coincida com fim de semana ou feriado.",
+     "Cálculo correto da base: valores variáveis como horas extras e comissões precisam ser somados ao salário fixo para a incidência da taxa de 8%.",
+     "Monitoramento ampliado: a visibilidade digital dos depósitos aumenta o risco de denúncias ao Ministério do Trabalho em caso de inconsistências."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes com empregados com carteira assinada",
+     "Negócios que contratam jovens sob contrato de aprendizagem"
+    ],
+    "quando": "Vencimento mensal até o dia 20 do mês seguinte ao trabalhado",
+    "fazer": [
+     "Verificar mensalmente se todas as verbas remuneratórias foram incluídas na base de cálculo do encargo.",
+     "Programar o calendário financeiro para antecipar os depósitos sempre que o dia 20 cair em dia não útil.",
+     "Alinhar com a assessoria contábil a emissão correta das guias para evitar passivos trabalhistas."
+    ]
+   }
+  },
   {
    "id": "20261229-o-chefe-vai-ter-que-esperar-porque-o-bebe",
    "titulo": "O chefe vai ter que esperar porque o bebê chegou",
@@ -288,6 +330,43 @@
      "Consulte sua situação no site oficial regularize.pgfn.gov.br ou no Portal de Serviços da Receita Federal.",
      "Se o MEI estiver ativo, pague em dia as guias de janeiro a junho de 2027.",
      "Desconfie de quem cobrar taxa ou mandar link para liberar o perdão. Na dúvida, confirme com o seu contador."
+    ]
+   }
+  },
+  {
+   "id": "20261229-receita-federal-orienta-empresas-exportadoras-sobre",
+   "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
+   "data": "2026-12-29",
+   "hora": "",
+   "fonte": "Ministério da Fazenda",
+   "tipo": "oficial",
+   "credito": "Fonte: Ministério da Fazenda",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "A Receita Federal divulgou as regras de habilitação para a suspensão da cobrança do IBS e da CBS em compras voltadas à exportação. As normas entram em vigor a partir de janeiro de 2027 e contemplam empresas comerciais exportadoras e indústrias que processam itens agropecuários.",
+    "explicacao": [
+     "A Receita Federal detalhou os procedimentos do Ato Conjunto RFB/CGIBS nº 24/2026, baseado na Lei Complementar nº 214/2025, que permitem suspender a cobrança do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) em operações ligadas ao mercado externo.",
+     "Para as empresas comerciais exportadoras que possuam patrimônio líquido mínimo de R$ 1 milhão e certificação no Programa Brasileiro de Operador Econômico Autorizado (Programa OEA) obtida até o fim de 2026, a habilitação ocorrerá de forma automática entre janeiro e março de 2027. Para manter o benefício após esse trimestre inicial, a empresa precisará formalizar o pedido à Receita Federal.",
+     "No caso de indústrias do regime regular que adquirem produção agropecuária in natura para industrializar e exportar, não há habilitação automática. Essas empresas precisam solicitar a suspensão por processo administrativo eletrônico, comprovando o patrimônio de R$ 1 milhão e receita de exportação superior a 30% da receita total dos últimos três anos, dispensando a certificação OEA."
+    ],
+    "muda": [
+     "Produtos agropecuários in natura: empresas do regime regular que adquirem esses itens para industrializar e exportar passam a ter suspensão de IBS e CBS, desde que habilitadas via processo eletrônico.",
+     "Bens adquiridos para exportação: comerciais exportadoras certificadas no OEA compram mercadorias com suspensão temporária e automática dos tributos até o fim de março de 2027.",
+     "Processo de habilitação a partir de abril de 2027: comerciais exportadoras precisarão de deferimento de pedido formal para continuar sem pagar os impostos nas aquisições."
+    ],
+    "paraQuem": [
+     "Empresas comerciais exportadoras",
+     "Indústrias contribuintes do regime regular que compram matéria-prima agropecuária in natura para exportação"
+    ],
+    "quando": "Habilitação automática válida de 1º de janeiro a 31 de março de 2027; pedidos formais podem ser abertos a partir de 1º de janeiro de 2027; exigência de habilitação específica para continuidade passa a valer em 1º de abril de 2027.",
+    "fazer": [
+     "Verificar com a equipe contábil se a empresa cumpre o requisito de patrimônio líquido igual ou superior a R$ 1 milhão.",
+     "Para comerciais exportadoras, avaliar a certificação OEA na modalidade OEA-Conformidade nível Essencial caso necessite de adesão rápida.",
+     "Para indústrias agropecuárias, levantar os dados fiscais dos últimos três anos para comprovar faturamento externo acima de 30% e protocolar o pedido eletrônico."
     ]
    }
   },
@@ -11623,30 +11702,6 @@
    ]
   },
   {
-   "titulo": "China prorroga subsídios a empréstimos até 2027 para estimular economia",
-   "data": "2026-12-29",
-   "hora": "14:33",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/economia/china-prorroga-subsidios-a-emprestimos-ate-2027-para-estimular-economia/",
-   "editoria": "Crédito e dívidas",
-   "tags": [
-    "Crédito e dívidas"
-   ]
-  },
-  {
-   "titulo": "A empresa está depositando o seu FGTS corretamente? Veja como acompanhar pelo celular",
-   "data": "2026-12-29",
-   "hora": "12:30",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/minhas-financas/a-empresa-esta-depositando-o-seu-fgts-corretamente-veja-como-acompanhar-pelo-celular/",
-   "editoria": "Trabalho e eSocial",
-   "tags": [
-    "Trabalho e eSocial"
-   ]
-  },
-  {
    "titulo": "Alcolumbre promulga reajustes salariais de servidores do Judiciário, MPU, Senado e TCU",
    "data": "2026-12-29",
    "hora": "10:47",
@@ -12070,7 +12125,8 @@
   "https://www.metropoles.com/entretenimento/procon-notifica-empresa-apos-cancelamento-de-show-de-shakira",
   "https://www.metropoles.com/brasil/quem-e-reginaldo-lopes-anunciado-como-ministro-da-secom-no-lula-4",
   "https://www.infomoney.com.br/brasil/sp-tera-onibus-sem-cobradores-aos-sabados-e-domingos-por-causa-da-escala-5x2/",
-  "https://www.cnnbrasil.com.br/economia/money/negocios/iptu-2027-como-consultar-valor-emitir-a-guia-e-pagar-com-desconto/"
+  "https://www.cnnbrasil.com.br/economia/money/negocios/iptu-2027-como-consultar-valor-emitir-a-guia-e-pagar-com-desconto/",
+  "https://www.infomoney.com.br/economia/china-prorroga-subsidios-a-emprestimos-ate-2027-para-estimular-economia/"
  ],
  "apelidos": {
   "20261204-cooperativas-ganham-prazo-ate": "20261206-cooperativas-ganham-prazo-ate",
