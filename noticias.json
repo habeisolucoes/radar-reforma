@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T11:02:21.545Z",
+ "atualizado": "2026-12-29T11:59:38.924Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -26,7 +26,7 @@
   "Ministério do Trabalho": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
   "PGFN": "ok: 2 (reforma) / 5 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
-  "Agência Sebrae": "ok: 4 (reforma) / 5 (linha do tempo) de 10",
+  "Agência Sebrae": "ok: 5 (reforma) / 6 (linha do tempo) de 10",
   "Agência Brasil": "ok: 3 (reforma) / 2 (linha do tempo) de 10",
   "Banco Central": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
@@ -43,10 +43,23 @@
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 1 com erro, de 1 | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 1 com erro, de 2 | InfoMoney: The operation was aborted due to timeout"
  },
- "total": 97,
+ "total": 98,
  "itens": [
+  {
+   "titulo": "MEI: confira o que muda em 2027 e conheça os principais prazos",
+   "data": "2026-12-29",
+   "fonte": "Agência Sebrae",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Sebrae",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/mei-confira-o-que-muda-em-2027-e-conheca-os-principais-prazos/",
+   "assuntos": [
+    "MEI"
+   ],
+   "resumo": "O Sebrae informou que o Microempreendedor Individual (MEI) terá regras ampliadas a partir de 1º de janeiro de 2027, incluindo o aumento do teto de faturamento para R$ 110 mil anuais e a autorização para contratar até dois funcionários. As mudanças foram instituídas pela Lei Complementar nº 238/2026 e por adaptações da reforma tributária.",
+   "destaque": false
+  },
   {
    "titulo": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
    "data": "2026-12-28",

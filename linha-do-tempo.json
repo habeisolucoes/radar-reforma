@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T11:02:21.529Z",
+ "atualizado": "2026-12-29T11:59:38.910Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -94,7 +94,7 @@
   {
    "tema": "MEI",
    "q": "MEI",
-   "n": 3
+   "n": 4
   },
   {
    "tema": "Nota fiscal",
@@ -117,7 +117,7 @@
   "Ministério do Trabalho": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
   "PGFN": "ok: 2 (reforma) / 5 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
-  "Agência Sebrae": "ok: 4 (reforma) / 5 (linha do tempo) de 10",
+  "Agência Sebrae": "ok: 5 (reforma) / 6 (linha do tempo) de 10",
   "Agência Brasil": "ok: 3 (reforma) / 2 (linha do tempo) de 10",
   "Banco Central": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
@@ -134,10 +134,49 @@
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 1 com erro, de 1 | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 1 com erro, de 2 | InfoMoney: The operation was aborted due to timeout"
  },
- "total": 287,
+ "total": 288,
  "itens": [
+  {
+   "id": "20261229-mei-confira-o-que-muda-em-2027-e-conheca-os-principais",
+   "titulo": "MEI: confira o que muda em 2027 e conheça os principais prazos",
+   "data": "2026-12-29",
+   "hora": "08:44",
+   "fonte": "Agência Sebrae",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Sebrae",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/mei-confira-o-que-muda-em-2027-e-conheca-os-principais-prazos/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "O Sebrae informou que o Microempreendedor Individual (MEI) terá regras ampliadas a partir de 1º de janeiro de 2027, incluindo o aumento do teto de faturamento para R$ 110 mil anuais e a autorização para contratar até dois funcionários. As mudanças foram instituídas pela Lei Complementar nº 238/2026 e por adaptações da reforma tributária.",
+    "explicacao": [
+     "A Lei Complementar nº 238/2026 reajustou o limite de receita bruta anual de R$ 81 mil para R$ 110 mil em 2027, o que equivale a uma média de R$ 9.166,67 mensais, mantendo o teto de R$ 251,6 mil para o MEI Caminhoneiro. Há também previsão legislativa de expansão do teto geral para R$ 140 mil em 2028, conforme as condições orçamentárias.",
+     "O profissional enquadrado no regime poderá registrar até dois colaboradores que recebam salário-mínimo ou o piso da respectiva categoria. Além disso, foi definido o perdão das pendências previdenciárias vencidas até 13 de outubro de 2026, excluindo débitos de ICMS e ISS, com cancelamento automático condicionado ao recolhimento pontual das guias mensais de janeiro a junho de 2027.",
+     "Quem foi desenquadrado em 2026 por ultrapassar o limite de faturamento poderá retornar ao regime: o processo será automático para receita entre R$ 81 mil e R$ 97,2 mil, ou por solicitação em janeiro caso tenha ficado entre R$ 97,2 mil e R$ 110 mil. No âmbito da reforma tributária, o Documento de Arrecadação do Simples Nacional (DAS-MEI) incluirá o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS), totalizando R$ 1 fixo por mês, sem cobrança em separado."
+    ],
+    "muda": [
+     "Limite de faturamento anual: sobe de R$ 81 mil para R$ 110 mil a partir de 2027.",
+     "Equipe de funcionários: passa a autorizar a contratação de até dois empregados remunerados pelo salário-mínimo ou piso da categoria.",
+     "Impostos no DAS: o recolhimento permanece unificado, incorporando CBS e IBS pelo total fixo de R$ 1 mensal.",
+     "Dívidas previdenciárias: cancelamento automático de débitos de INSS anteriores a 13 de outubro de 2026, mediante pagamento pontual das guias de janeiro a junho de 2027."
+    ],
+    "paraQuem": [
+     "Microempreendedores Individuais (MEI) de todos os setores",
+     "MEI Caminhoneiro",
+     "Negócios desenquadrados por receita bruta em 2026"
+    ],
+    "quando": "Início em 1º de janeiro de 2027; solicitação de retorno ao regime de 4 a 29 de janeiro de 2027; checagem de débitos perdoados a partir de 10 de janeiro de 2027; guias de janeiro a junho com vencimentos de fevereiro a julho de 2027.",
+    "fazer": [
+     "Verificar a situação fiscal e cadastral para confirmar se débitos e declarações anteriores estão regularizados antes do início das regras.",
+     "Acessar o Portal do Simples Nacional entre 4 e 29 de janeiro de 2027 para requerer o reenquadramento, caso a receita de 2026 tenha ficado entre R$ 97,2 mil e R$ 110 mil.",
+     "Planejar os encargos trabalhistas de folha antes de efetivar a contratação do segundo empregado."
+    ]
+   }
+  },
   {
    "id": "20261228-autonomos-de-alta-renda-tem-mais-tempo-para-inscricao-no",
    "titulo": "Autônomos de alta renda têm mais tempo para inscrição no CNPJ técnico; entenda",
