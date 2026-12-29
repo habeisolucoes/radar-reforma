@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T23:52:13.160Z",
+ "atualizado": "2026-12-29T02:03:12.363Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -89,27 +89,17 @@
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 7
+   "n": 6
   },
   {
    "tema": "MEI",
    "q": "MEI",
-   "n": 4
-  },
-  {
-   "tema": "Simples Nacional",
-   "q": "Simples",
    "n": 3
   },
   {
    "tema": "Nota fiscal",
    "q": "nota",
    "n": 3
-  },
-  {
-   "tema": "eSocial e FGTS",
-   "q": "eSocial",
-   "n": 2
   }
  ],
  "fontes": {
