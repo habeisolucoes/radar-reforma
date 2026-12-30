@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T14:16:39.635Z",
+ "atualizado": "2026-12-30T15:02:20.338Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -44,40 +44,36 @@
   }
  ],
  "destaque": {
-  "numero": 2,
-  "data": "2026-12-07",
-  "periodo": "01/12 a 07/12/2026",
-  "manchete": "Semana decisiva: Senado vota a CBS, escala 6x1 acaba em 16/12 e Simples fecha prazo de desistência",
-  "resumo": "A Comissão de Assuntos Econômicos do Senado analisa nesta terça (08/12) a alíquota da CBS de 2027, que precisa ser fixada até 15/12. Para quem tem funcionários, a jornada máxima cai para 42 horas em 16/12. E quem escolheu como pagar IBS e CBS no Simples tem até 20/12 para desistir."
+  "numero": 5,
+  "data": "2026-12-28",
+  "periodo": "22/12 a 28/12/2026",
+  "manchete": "Cobrança da CBS, do IBS e do Imposto Seletivo fica para 1º/03/2027; em janeiro a nota muda, mas só como teste",
+  "resumo": "O ministro Dias Toffoli, do STF, homologou em 21/12 o acordo que adia a cobrança dos novos impostos para 1º/03/2027. A decisão já vale, mas o plenário ainda vai julgar, sem data marcada."
  },
  "prazos": [
   {
-   "data": "2026-12-08",
-   "texto": "CAE do Senado analisa a alíquota da CBS de 2027 (10h)"
-  },
-  {
-   "data": "2026-12-15",
-   "texto": "Fim da opção das cooperativas; primeira entrega da DeRE"
-  },
-  {
-   "data": "2026-12-16",
-   "texto": "Fim da escala 6x1: jornada máxima de 42 horas semanais"
-  },
-  {
-   "data": "2026-12-20",
-   "texto": "Último dia para cancelar a opção do Simples para 2027 (Simples híbrido)"
+   "data": "2027-01-01",
+   "texto": "Notas de empresas fora do Simples passam a mostrar CBS de 10,4% e IBS de 0,1%, só como teste: nada é cobrado até 28/02"
   },
   {
    "data": "2027-01-01",
-   "texto": "A CBS passa a ser cobrada; PIS e Cofins deixam de existir"
+   "texto": "Salário mínimo de R$ 1.743 e novo limite do MEI: R$ 110 mil por ano"
   },
   {
    "data": "2027-01-15",
-   "texto": "Prazo para atualizar a jornada dos contratos no eSocial"
+   "texto": "Prazo para atualizar a jornada de todos os empregados no eSocial (escala 5x2, 42 horas)"
+  },
+  {
+   "data": "2027-02-28",
+   "texto": "Último dia de PIS e Cofins e prazo do CNPJ técnico para a pessoa física que vai pagar CBS e IBS"
   },
   {
    "data": "2027-03-01",
-   "texto": "Nova escolha da forma de pagar IBS e CBS no Simples, para o 2º semestre"
+   "texto": "Começa a cobrança da CBS, do IBS e do Imposto Seletivo (o plenário do STF ainda vai julgar o adiamento)"
+  },
+  {
+   "data": "2027-03-31",
+   "texto": "Fim do prazo, aberto em 1º/03, para empresas do Simples escolherem como pagar IBS e CBS no 2º semestre"
   }
  ],
  "emAlta": [
@@ -89,7 +85,7 @@
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 4
+   "n": 5
   },
   {
    "tema": "MEI",
@@ -99,7 +95,7 @@
   {
    "tema": "Nota fiscal",
    "q": "nota",
-   "n": 3
+   "n": 4
   }
  ],
  "fontes": {
@@ -134,9 +130,9 @@
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 5 com erro, de 5 | Portal Contábeis: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Portal Contábeis: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Receita Federal: The operation was aborted due to timeout"
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 4 com erro, de 4 | Portal Contábeis: The operation was aborted due to timeout | Portal Contábeis: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 323,
+ "total": 324,
  "itens": [
   {
    "id": "20261229-mudanca-na-jornada-deve-ter-efeito-mais-claro-no-emprego-em",
@@ -481,6 +477,53 @@
      "Calcular o impacto de uma eventual alta do dólar sobre o planejamento de compras de fertilizantes e defensivos.",
      "Reavaliar prazos e garantias financeiras em contratos de fornecimento ativos para o mercado cubano.",
      "Acompanhar as variações nos custos de combustíveis para ajustar as cotações de frete e margens operacionais."
+    ]
+   }
+  },
+  {
+   "id": "20261228-nota-fiscal-em-janeiro-e-fevereiro-cbs-e-ibs-aparecem-mas",
+   "titulo": "Nota fiscal em janeiro e fevereiro: CBS e IBS aparecem, mas não podem ser cobrados do cliente",
+   "data": "2026-12-28",
+   "hora": "09:00",
+   "fonte": "Portal da NF-e",
+   "tipo": "oficial",
+   "credito": "Fonte: Portal da NF-e",
+   "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=jSbrC2dPO8M=",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ],
+   "habeis": true,
+   "texto": "Até 28/02/2027, a CBS (novo imposto federal) e o IBS (novo imposto de estados e municípios) continuam na nota só como teste. O valor deles não entra no total a pagar e não pode ser cobrado do cliente. Pela Receita, as notas emitidas a partir de 1º/01/2027 devem mostrar 10,4% de CBS e 0,1% de IBS. Nesses dois meses, o sistema que autoriza a NF-e e a NFC-e ainda aceita também as alíquotas de 2026. Quem está no Simples e paga tudo no DAS não precisa destacar esses impostos até 28/02. Em caso de dúvida, confirme com o seu contador.",
+   "paraQuem": [
+    "Comércio e indústria que emitem NF-e ou NFC-e",
+    "Empresas fora do Simples",
+    "Contadores"
+   ],
+   "edicao": 5,
+   "exp": {
+    "resumo": "Até 28/02/2027, CBS e IBS continuam na nota só como teste. O valor não pode ser cobrado do cliente, e a SEFAZ aceita tanto as alíquotas de 2026 quanto as de 2027.",
+    "explicacao": [
+     "A CBS (novo imposto federal) e o IBS (novo imposto de estados e municípios) só começam a ser cobrados em 1º/03/2027. Por isso, a Nota Técnica 2025.002, versão 1.62, ajustou a checagem automática da NF-e (nota de produtos) e da NFC-e (nota do consumidor).",
+     "Até 28/02/2027, a nota é aceita com CBS de 0,9% ou de 10,4%. O IBS pode vir com 0,1% só do estado (regra de 2026) ou com 0,05% do estado e 0,05% do município (regra de 2027).",
+     "A Receita orienta usar as alíquotas de 2027 já a partir de 1º/01/2027. A aceitação das duas evita que a nota seja rejeitada enquanto os sistemas se ajustam."
+    ],
+    "muda": [
+     "Sim, para empresas fora do Simples que emitem NF-e ou NFC-e: a partir de 1º/01/2027 a nota deve mostrar 10,4% de CBS e 0,1% de IBS.",
+     "Não muda o preço: esses valores não entram no total a pagar e não podem ser cobrados do cliente.",
+     "Quem está no Simples e paga tudo no DAS (a guia mensal) não precisa destacar CBS e IBS até 28/02/2027.",
+     "PIS e Cofins continuam sendo pagos normalmente até 28/02/2027."
+    ],
+    "paraQuem": [
+     "Comércio e indústria que emitem NF-e ou NFC-e",
+     "Empresas fora do Simples",
+     "Contadores"
+    ],
+    "quando": "A regra já vale. As duas alíquotas são aceitas até 28/02/2027. A cobrança está marcada para 1º/03/2027; o plenário do STF ainda vai julgar o adiamento, sem data.",
+    "fazer": [
+     "Mantenha o sistema emissor atualizado e confira uma nota emitida em janeiro.",
+     "Veja se o total da nota não aumentou por causa da CBS e do IBS.",
+     "Confirme com o seu contador se a sua empresa precisa mudar algo."
     ]
    }
   },
@@ -1660,26 +1703,25 @@
     "Nota fiscal"
    ],
    "exp": {
-    "resumo": "O Portal da NF-e informou a publicação de uma nova Nota Técnica que altera as regras de emissão de documentos fiscais para vendas presenciais e à distância. As medidas cumprem determinações do Conselho Nacional de Política Fazendária (CONFAZ) para a Nota Fiscal Eletrônica (NF-e) e a Nota Fiscal de Consumidor Eletrônica (NFC-e).",
+    "resumo": "A versão 1.12 da Nota Técnica 2026.007 corrige regras da NF-e para empresas sem inscrição estadual. As mudanças entram em produção em 18/01/2027.",
     "explicacao": [
-     "De acordo com o comunicado oficial, as mudanças foram estabelecidas para atender aos Ajustes SINIEF números 32/25 e 13/26 do CONFAZ. O objetivo é atualizar os padrões técnicos adotados pelos emissores fiscais em todo o país.",
-     "Entre as novidades, passa a ser permitida a emissão de NF-e com o chamado Documento Auxiliar da Nota Fiscal Eletrônica (DANFE) Simplificado Tipo 2 em transações que antes demandavam NFC-e. A regra vale tanto para atendimentos presenciais quanto para vendas não presenciais, prevendo inclusive o funcionamento em contingência sem internet e posterior envio.",
-     "O texto também traz restrições operacionais: não será mais permitido gerar uma NF-e de saída vinculada a uma NFC-e ou a um Cupom Fiscal Eletrônico (CF-e), salvo em casos de nota complementar. Além disso, o sistema emitirá alertas quando o comprador identificado por CNPJ estiver com pendências cadastrais."
+     "Inscrição estadual é o cadastro de quem paga ICMS, o imposto estadual sobre mercadorias. Com a Reforma, empresas sem esse cadastro, como muitas prestadoras de serviços, também podem precisar emitir NF-e (nota de produtos). Um exemplo é a venda de um equipamento usado da empresa.",
+     "A nova versão libera duas situações que davam erro para essas empresas: informar o ICMS na nota de importação e informar o ICMS de outro estado na nota de devolução. Também deixa de exigir esse ICMS nas vendas para consumidor de outro estado."
     ],
     "muda": [
-     "DANFE Simplificado Tipo 2: passa a ser aceito na NF-e para operações antes atendidas apenas por NFC-e, inclusive com opção de impressão sob as regras vigentes.",
-     "Vínculo entre notas fiscais: fica proibido emitir NF-e de saída referenciando NFC-e ou CF-e (modelo 59), com exceção exclusiva para emissão complementar.",
-     "Aviso de CNPJ irregular: a NFC-e (modelo 65) passará a ser autorizada com alerta quando a empresa compradora apresentar situação irregular no momento da compra.",
-     "Contingência sem internet: fica regulamentada a emissão off-line para a NF-e com DANFE Simplificado Tipo 2, exigindo transmissão posterior para validação."
+     "Não, para o comércio que já tem inscrição estadual: a rotina de emissão segue igual.",
+     "Sim, para empresas sem inscrição estadual que emitem NF-e: menos notas rejeitadas em importação, devolução e venda para outro estado.",
+     "Continua proibido emitir NFC-e (nota do consumidor) sem inscrição estadual."
     ],
     "paraQuem": [
-     "Empresas do comércio que realizam vendas presenciais ou entregas",
-     "Empreendimentos que emitem NF-e (modelo 55) ou NFC-e (modelo 65)"
+     "Prestadores de serviços sem inscrição estadual",
+     "Fornecedores de sistemas",
+     "Contadores"
     ],
-    "quando": "Sem data definida na fonte",
+    "quando": "Chega ao ambiente de testes até 11/01/2027 e à produção em 18/01/2027.",
     "fazer": [
-     "Avisar a equipe ou fornecedor de software emissor para atualizar os sistemas conforme a nova Nota Técnica.",
-     "Conversar com o contador para verificar como essas regras afetam a rotina de emissão e cancelamento de notas do negócio."
+     "Sua empresa não tem inscrição estadual? Pergunte ao contador em quais casos ela precisa emitir NF-e.",
+     "Pergunte ao fornecedor do sistema se ele já segue a versão 1.12."
     ]
    }
   },
@@ -2115,25 +2157,25 @@
     "Nota fiscal"
    ],
    "exp": {
-    "resumo": "O Portal da NF-e (SVRS) divulgou a publicação da Nota Técnica 2026.002 v.1.0, que atualiza regras de emissão de notas fiscais para atender decisões do CONFAZ. A norma traz novidades para o uso da NF-e em substituição à nota de consumidor e restringe o faturamento referenciado a cupons.",
+    "resumo": "A versão 1.62 da Nota Técnica 2025.002 ajustou as regras da NF-e e da NFC-e ao adiamento da Reforma. Até 28/02/2027, valem na nota tanto as alíquotas de 2026 quanto as de 2027.",
     "explicacao": [
-     "A nova nota técnica adequa os sistemas de emissão aos Ajustes SINIEF nº 32/25 e nº 13/26, definidos pelo Conselho Nacional de Política Fazendária (CONFAZ). As diretrizes tratam do fluxo de documentos fiscais eletrônicos em vendas de mercadorias tanto no balcão quanto à distância.",
-     "Com a atualização, os estabelecimentos poderão utilizar a NF-e (modelo 55) com o DANFE Simplificado Tipo 2 em operações que antes demandavam a NFC-e (modelo 65). O texto também oficializa a operação em contingência off-line para esse formato, exigindo a transmissão posterior para autorização do Fisco.",
-     "Outra mudança relevante barra a prática de emitir NF-e de saída referenciando cupom fiscal eletrônico (CF-e) ou NFC-e emitidos anteriormente, abrindo exceção unicamente para notas complementares. O documento prevê ainda que a NFC-e emitida para cliente com CNPJ em situação cadastral irregular será autorizada com aviso de alerta."
+     "NF-e é a nota de produtos e NFC-e é a nota do consumidor. A SEFAZ faz uma checagem automática antes de autorizar cada uma. Com a cobrança adiada para 1º/03/2027, essa checagem precisou mudar.",
+     "Até 28/02/2027, a CBS (novo imposto federal) pode aparecer com 0,9% ou 10,4%. O IBS (novo imposto de estados e municípios) também é aceito nos dois formatos. Tudo continua como teste."
     ],
     "muda": [
-     "Uso do DANFE Simplificado Tipo 2: passa a ser permitido emitir NF-e com formato simplificado em transações presenciais e remotas no lugar da NFC-e, inclusive em contingência off-line.",
-     "Proibição de NF-e vinculada a cupom: empresas não poderão mais emitir NF-e de saída que referencie NFC-e ou CF-e anteriores, exceto nos casos de emissão de nota complementar.",
-     "Alerta para CNPJ irregular: a nota fiscal de consumidor destinada a pessoa jurídica com pendência cadastral será autorizada pelo sistema com uma sinalização de alerta."
+     "Sim, para empresas fora do Simples: a Receita pede as alíquotas de 2027 na nota a partir de 1º/01/2027.",
+     "O valor de CBS e IBS não entra no total a pagar e não pode ser cobrado do cliente até 28/02/2027."
     ],
     "paraQuem": [
-     "Comércios varejistas e atacadistas que emitem NF-e e NFC-e",
-     "Empresas que realizam vendas presenciais ou não presenciais de mercadorias"
+     "Comércio e indústria que emitem NF-e ou NFC-e",
+     "Fornecedores de sistemas",
+     "Contadores"
     ],
-    "quando": "Sem data definida na fonte",
+    "quando": "Vale desde a publicação, em dezembro de 2026. As duas alíquotas são aceitas até 28/02/2027.",
     "fazer": [
-     "Contatar a empresa responsável pelo sistema de gestão e emissão fiscal para programar os ajustes previstos na nota técnica.",
-     "Rever com o contador os procedimentos internos de venda, especialmente em relação à troca de cupom por nota fiscal de saída."
+     "Mantenha o sistema emissor atualizado.",
+     "Confira se o total da nota continua igual ao preço cobrado.",
+     "Confirme com o seu contador se a sua empresa precisa mudar algo."
     ]
    }
   },
