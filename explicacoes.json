@@ -8614,6 +8614,12 @@
   "em": "2026-12-30"
  },
  "https://www.camara.leg.br/noticias/1333211-lei-que-institui-contrato-de-primeiro-emprego-ja-esta-em-vigor": {
+  "falhas": 2
+ },
+ "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria": {
+  "falhas": 1
+ },
+ "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-firma-transacao-tributaria-historica-com-grupo-pao-de-acucar-e-encerra-litigios-de-mais-de-duas-decadas": {
   "falhas": 1
  }
 }
