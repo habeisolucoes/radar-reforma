@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T23:50:02.606Z",
+ "atualizado": "2026-12-30T01:24:25.100Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -84,27 +84,22 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 8
+   "n": 6
   },
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 7
+   "n": 5
   },
   {
    "tema": "MEI",
    "q": "MEI",
-   "n": 5
+   "n": 4
   },
   {
    "tema": "Nota fiscal",
    "q": "nota",
    "n": 3
-  },
-  {
-   "tema": "eSocial e FGTS",
-   "q": "eSocial",
-   "n": 2
   }
  ],
  "fontes": {
@@ -114,7 +109,7 @@
   "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "erro: Unexpected token '<', \"<html><hea\"... is not valid JSON",
-  "Portal da NF-e": "ok: 21 (reforma) / 12 (linha do tempo) de 59",
+  "Portal da NF-e": "ok: 21 (reforma) / 7 (linha do tempo) de 59",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 9 (reforma) / 3 (linha do tempo) de 9",
   "Ministério da Fazenda": "ok: 5 (reforma) / 5 (linha do tempo) de 30",
@@ -139,7 +134,7 @@
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 1 com erro, de 1 | CNN Brasil: The operation was aborted due to timeout"
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 0 com erro, de 0"
  },
  "total": 324,
  "itens": [
@@ -12421,105 +12416,6 @@
    "tags": [
     "Reforma Tributária",
     "Escala 6x1"
-   ]
-  },
-  {
-   "titulo": "Pode me ligar às 4h da manhã todos os dias, diz Skaf a Lula",
-   "data": "2026-12-14",
-   "hora": "22:27",
-   "fonte": "Poder360",
-   "tipo": "portal",
-   "link": "https://www.poder360.com.br/poder-economia/pode-me-ligar-as-4h-da-manha-todos-os-dias-diz-skaf-a-lula/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Dino vota para manter início da escala 5x2 nesta quarta",
-   "data": "2026-12-14",
-   "hora": "10:20",
-   "fonte": "Agência Brasil",
-   "tipo": "oficial",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-vota-para%20manter-inicio-da-escala-5x2-nesta-quarta",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1"
-   ]
-  },
-  {
-   "titulo": "Créditos de PIS/Cofins poderão quitar CBS em 2027",
-   "data": "2026-12-14",
-   "hora": "10:15",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81758/creditos-de-pis-cofins-poderao-quitar-cbs-em-2027/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "EFD ICMS/IPI: versão 3.2.5 atualiza regras de escrituração",
-   "data": "2026-12-14",
-   "hora": "09:45",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81761/efd-icms-ipi-versao-3-2-5-atualiza-regras-de-escrituracao/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária",
-    "Nota fiscal"
-   ]
-  },
-  {
-   "titulo": "Moraes vota e acompanha Dino pelo início da escala 5x2 em 16 de dezembro",
-   "data": "2026-12-14",
-   "hora": "09:24",
-   "fonte": "Metrópoles",
-   "tipo": "portal",
-   "link": "https://www.metropoles.com/colunas/manoela-alcantara/stf-vota-inicio-da-escala-5x2-em-16-de-dezembro",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1"
-   ]
-  },
-  {
-   "titulo": "Jeito mineiro de Reginaldo Lopes pode ajudar a comunicação de Lula",
-   "data": "2026-12-14",
-   "hora": "09:21",
-   "fonte": "Metrópoles",
-   "tipo": "portal",
-   "link": "https://www.metropoles.com/colunas/matheus-leitao/jeito-mineiro-de-reginaldo-lopes-pode-ajudar-a-comunicacao-de-lula",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1"
-   ]
-  },
-  {
-   "titulo": "A Receita vai calcular a CBS da sua empresa",
-   "data": "2026-12-14",
-   "hora": "08:30",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81697/a-receita-vai-calcular-a-cbs-da-sua-empresa/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
-   "data": "2026-12-14",
-   "hora": "",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária",
-    "Nota fiscal"
    ]
   }
  ],
