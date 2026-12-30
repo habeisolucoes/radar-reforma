@@ -1,7 +1,121 @@
 {
- "atualizado": "2026-12-13",
+ "atualizado": "2026-12-28",
  "sobre": "Jornal semanal da Reforma Tributária da Hábeis Soluções. Resumo próprio das notícias oficiais da semana: o que mudou e para quem. Informativo; não substitui o contador.",
  "edicoes": [
+  {
+   "numero": 5,
+   "data": "2026-12-28",
+   "periodo": "22/12 a 28/12/2026",
+   "manchete": "Cobrança da CBS, do IBS e do Imposto Seletivo fica para 1º/03/2027; em janeiro a nota muda, mas só como teste",
+   "resumo": "O ministro Dias Toffoli, do STF, homologou em 21/12 o acordo que adia a cobrança dos novos impostos para 1º/03/2027. A decisão já vale, mas o plenário ainda vai julgar, sem data marcada.",
+   "itens": [
+    {
+     "titulo": "Nota fiscal em janeiro e fevereiro: CBS e IBS aparecem, mas não podem ser cobrados do cliente",
+     "texto": "Até 28/02/2027, a CBS (novo imposto federal) e o IBS (novo imposto de estados e municípios) continuam na nota só como teste. O valor deles não entra no total a pagar e não pode ser cobrado do cliente. Pela Receita, as notas emitidas a partir de 1º/01/2027 devem mostrar 10,4% de CBS e 0,1% de IBS. Nesses dois meses, o sistema que autoriza a NF-e e a NFC-e ainda aceita também as alíquotas de 2026. Quem está no Simples e paga tudo no DAS não precisa destacar esses impostos até 28/02. Em caso de dúvida, confirme com o seu contador.",
+     "paraQuem": [
+      "Comércio e indústria que emitem NF-e ou NFC-e",
+      "Empresas fora do Simples",
+      "Contadores"
+     ],
+     "fonte": "Portal da NF-e",
+     "tipo": "oficial",
+     "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=jSbrC2dPO8M=",
+     "editoria": "Nota fiscal",
+     "data": "2026-12-28",
+     "hora": "09:00"
+    }
+   ],
+   "prazos": [
+    {
+     "data": "2027-01-01",
+     "texto": "Notas de empresas fora do Simples passam a mostrar CBS de 10,4% e IBS de 0,1%, só como teste: nada é cobrado até 28/02"
+    },
+    {
+     "data": "2027-01-01",
+     "texto": "Salário mínimo de R$ 1.743 e novo limite do MEI: R$ 110 mil por ano"
+    },
+    {
+     "data": "2027-01-15",
+     "texto": "Prazo para atualizar a jornada de todos os empregados no eSocial (escala 5x2, 42 horas)"
+    },
+    {
+     "data": "2027-02-28",
+     "texto": "Último dia de PIS e Cofins e prazo do CNPJ técnico para a pessoa física que vai pagar CBS e IBS"
+    },
+    {
+     "data": "2027-03-01",
+     "texto": "Começa a cobrança da CBS, do IBS e do Imposto Seletivo (o plenário do STF ainda vai julgar o adiamento)"
+    },
+    {
+     "data": "2027-03-31",
+     "texto": "Fim do prazo, aberto em 1º/03, para empresas do Simples escolherem como pagar IBS e CBS no 2º semestre"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "data": "2026-12-21",
+   "periodo": "15/12 a 21/12/2026",
+   "manchete": "Governo propõe adiar a cobrança da CBS para 1º/03 (falta o STF), escala 5x2 em vigor e Imposto Seletivo vira lei",
+   "resumo": "O STF manteve o início da Reforma em 1º/01/2027, mas o governo propôs um acordo para a cobrança da CBS, do IBS e do Imposto Seletivo começar em 1º/03/2027; até o STF homologar, vale 1º de janeiro.",
+   "itens": [],
+   "prazos": [
+    {
+     "data": "2027-01-01",
+     "texto": "Pelo calendário em vigor, a CBS (10,5%) começa a ser cobrada e PIS e Cofins acabam. Pode mudar para 01/03 se o STF homologar o acordo"
+    },
+    {
+     "data": "2027-01-01",
+     "texto": "Novo salário mínimo (previsto R$ 1.743; falta o decreto) e novo limite do MEI: R$ 110 mil por ano"
+    },
+    {
+     "data": "2027-01-15",
+     "texto": "Prazo para atualizar a jornada dos contratos no eSocial (escala 5x2, 42 horas)"
+    },
+    {
+     "data": "2027-03-01",
+     "texto": "Data proposta no acordo para começar a cobrança de CBS, IBS e Imposto Seletivo (depende do STF)"
+    },
+    {
+     "data": "2027-03-01",
+     "texto": "Nova escolha da forma de pagar IBS e CBS no Simples, para o 2º semestre"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "data": "2026-12-14",
+   "periodo": "08/12 a 14/12/2026",
+   "manchete": "CBS fixada em 10,5%, STF decide a escala 5x2 até 15/12 e Imposto Seletivo vai à sanção",
+   "resumo": "O Senado fixou a CBS de 2027 em 10,5%, o STF termina até 15/12 o julgamento da escala 5x2 (a jornada de 42 horas segue marcada para 16/12) e o projeto com as regras do Imposto Seletivo foi para a sanção.",
+   "itens": [],
+   "prazos": [
+    {
+     "data": "2026-12-15",
+     "texto": "STF termina o julgamento da escala 5x2; fim da opção das cooperativas; primeira entrega da DeRE"
+    },
+    {
+     "data": "2026-12-16",
+     "texto": "Fim da escala 6x1: jornada máxima de 42 horas semanais"
+    },
+    {
+     "data": "2026-12-20",
+     "texto": "Último dia para cancelar a opção do Simples para 2027 (Simples híbrido)"
+    },
+    {
+     "data": "2027-01-01",
+     "texto": "A CBS passa a ser cobrada (10,5%); PIS e Cofins deixam de existir"
+    },
+    {
+     "data": "2027-01-15",
+     "texto": "Prazo para atualizar a jornada dos contratos no eSocial"
+    },
+    {
+     "data": "2027-03-01",
+     "texto": "Nova escolha da forma de pagar IBS e CBS no Simples, para o 2º semestre"
+    }
+   ]
+  },
   {
    "numero": 2,
    "data": "2026-12-07",
@@ -253,5 +367,18 @@
     }
    ]
   }
- ]
+ ],
+ "alerta": {
+  "id": "2026-12-adiamento-cbs",
+  "ate": "2027-01-08",
+  "assunto": "Mudou a data: CBS só será cobrada a partir de 1º de março",
+  "titulo": "A cobrança da CBS foi adiada para 1º de março de 2027",
+  "paragrafos": [
+   "A CBS é o novo imposto federal que entra no lugar do PIS e da Cofins. Ela seria cobrada a partir de 1º de janeiro. O ministro Dias Toffoli, do STF, aprovou o adiamento em 21 de dezembro. A decisão já vale, mas o plenário ainda vai julgar, sem data marcada.",
+   "Em janeiro e fevereiro nada muda na cobrança: PIS e Cofins continuam. Se a sua empresa está fora do Simples, a nota passa a mostrar CBS de 10,4% e IBS de 0,1%, só como teste. Esse valor não pode ser cobrado do cliente.",
+   "Se a sua empresa está no Simples e paga tudo no DAS, não precisa mostrar esses impostos na nota até 28 de fevereiro.",
+   "Correção: nossos e-mails de 21 e 28 de dezembro ainda traziam 1º de janeiro no quadro de prazos. A data certa é 1º de março."
+  ],
+  "link": "https://www.habeis.net/reforma-tributaria"
+ }
 }

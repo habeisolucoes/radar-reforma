@@ -31,7 +31,7 @@
   { "tema": "Nota fiscal", "texto": "Errou a nota? Veja com o contador se o caso é carta de correção, cancelamento ou nota complementar. Cada um tem regra e prazo." },
   { "tema": "Nota fiscal", "texto": "Confira se o certificado digital da empresa está perto de vencer. Sem ele, a emissão de nota para." },
   { "tema": "Nota fiscal", "texto": "Prestador de serviço: a NFS-e passou para o padrão nacional. Confirme com o sistema emissor e com o contador se a sua cidade já está nele." },
-  { "tema": "Reforma Tributária", "texto": "Em 2027 começa a cobrança da CBS. Peça ao contador uma simulação do impacto no seu preço antes de janeiro." },
+  { "tema": "Reforma Tributária", "texto": "A cobrança da CBS começa em 1º de março de 2027. Peça ao contador uma simulação do impacto no seu preço antes disso." },
   { "tema": "Reforma Tributária", "texto": "Na Reforma, o crédito do imposto depende da nota do fornecedor. Prefira fornecedores que emitem nota certinha." },
   { "tema": "Reforma Tributária", "texto": "Revise a classificação fiscal dos seus produtos com o contador. Na Reforma, ela define a alíquota de IBS e CBS." },
   { "tema": "Reforma Tributária", "texto": "Pergunte ao fornecedor do sistema se a sua nota já sai com os campos de IBS e CBS. Desde 2026 eles aparecem em caráter de teste." },

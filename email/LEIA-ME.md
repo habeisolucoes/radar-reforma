@@ -29,7 +29,7 @@ O passo a passo leva uns 10 minutos.
 ## Como funciona depois de ligado
 - **Inscrição:** a pessoa deixa nome e e-mail em habeis.net/noticias, recebe um e-mail e clica em **Confirmar inscrição**. Isso é a confirmação dupla da LGPD. Sem a confirmação, ela não recebe nada.
 - **Envio (desde 2026-12-13): um e-mail por semana para todos**, toda segunda por volta das 7h.
-  - Leva até 6 notícias da semana que já têm explicação no site (Reforma primeiro), os próximos prazos e a dica da semana. O resto fica no link "ver no site".
+  - Leva até 6 notícias da semana que já têm explicação no site (desde 2026-12-30, as mais importantes primeiro: regra, valor ou prazo que muda; no máximo 2 por editoria e sem repetir assunto), os próximos prazos e a dica da semana. O resto fica no link "ver no site".
   - Semana sem notícia explicada: não manda nada.
   - Não existe mais "na hora" nem "resumo diário". Links antigos de frequência abrem uma página avisando que agora é semanal.
   - **Depois de colar o código novo, rode `configurar` uma vez**: ele troca o gatilho diário pelo semanal.
@@ -59,3 +59,8 @@ O passo a passo leva uns 10 minutos.
 Edite `Codigo.gs` aqui no repositório, cole a versão nova no script.google.com e clique em **Implantar › Gerenciar implantações**. Edite a implantação atual (ícone de lápis), escolha **Nova versão** e clique em **Implantar**. Assim o endereço não muda.
 
 Nunca coloque senha, token ou chave neste código. Ele não precisa de nenhuma.
+
+## Alerta de mudança grande (desde 2026-12-30)
+- Para avisar os clientes sem esperar a segunda, ponha em `jornal.json` o campo `alerta`: `{ "id", "ate", "assunto", "titulo", "paragrafos": [], "link" }`. **Só com o "pode publicar" do Mateus**: publicar o campo já dispara o envio a todos os ativos.
+- Sai uma única vez por `id`, das 8h às 18h, até a data `ate`. O link precisa ser do habeis.net.
+- Prazos sem revisão há mais de 10 dias não vão no e-mail dos clientes, e o aviso interno avisa o Mateus.

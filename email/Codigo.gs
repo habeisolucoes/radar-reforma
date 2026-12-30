@@ -21,6 +21,7 @@ const CFG = {
   ABA: 'Inscritos',
   MAX_ITENS: 6,          // notícias por e-mail (o resto fica no link "ver todas")
   DIAS: 7,               // janela do resumo semanal
+  PRAZOS_DIAS: 10,       // prazos do jornal.json mais velhos que isto não vão no e-mail
   HORA_AVISO: 18,        // aviso interno para a Hábeis: um por dia, na primeira rodada depois desta hora
   AVISO_PARA: 'contato@habeis.net',  // avisos internos de mudanças (só para a Hábeis, nunca para os inscritos)
   RASCUNHOS: 'https://habeisolucoes.github.io/radar-reforma/rascunhos.json'  // rascunhos do robô jornalista (se existir)
@@ -165,10 +166,8 @@ function enviarNovidades() {
   enviados.forEach(id => { ja[id] = true; });  // ids antigos (inteiros) ou códigos curtos
   const j = feed_();
   const desde = Utilities.formatDate(new Date(Date.now() - CFG.DIAS * 864e5), 'America/Sao_Paulo', 'yyyy-MM-dd');
-  // só notícias da semana, já explicadas no site; Reforma e as explicadas pela Hábeis vêm primeiro
-  const peso = (i) => (i.editoria === 'Reforma Tributária' ? 2 : 0) + (i.habeis ? 1 : 0);
-  const novos = j.itens.filter(i => i.id && !ja[i.id] && !ja[h_(i.id)] && i.exp && String(i.data) >= desde)
-    .sort((a, b) => peso(b) - peso(a) || String(b.data + (b.hora || '')).localeCompare(String(a.data + (a.hora || ''))));
+  // só notícias da semana, já explicadas no site; as que mais mudam a vida da empresa vêm primeiro
+  const novos = j.itens.filter(i => i.id && !ja[i.id] && !ja[h_(i.id)] && i.exp && String(i.data) >= desde);
   if (!novos.length) { console.log('Nada novo.'); return; }
 
   const sh = planilha_();
@@ -182,7 +181,7 @@ function enviarNovidades() {
     const meus = novos.filter(i => !temas.length || temas.indexOf(i.editoria) >= 0 || (i.tags || []).some(t => temas.indexOf(t) >= 0));
     if (!meus.length) continue;
     if (cota < 2) { semCota++; continue; }
-    const m = montarEmail_(v[1], meus, v[4], { origem: v[9], prazos: j.prazos });
+    const m = montarEmail_(v[1], porImportancia_(meus), v[4], { origem: v[9], prazos: prazosParados_(j) ? [] : j.prazos });
     try {
       MailApp.sendEmail(v[0], m.assunto, m.texto, { htmlBody: m.html, name: CFG.REMETENTE, replyTo: CFG.RESPONDER });
       sh.getRange(k + 1, 9).setValue(new Date());
@@ -193,6 +192,103 @@ function enviarNovidades() {
   }
   props.setProperty('enviados', JSON.stringify(enviados.map(x => x.length > 7 ? h_(x) : x).concat(novos.map(i => h_(i.id))).slice(-600)));
   console.log('Enviados: ' + total + (semCota ? ' · sem cota hoje: ' + semCota : ''));
+}
+
+// ---------------------------------------------------------------------------
+// Importância: o que muda de verdade vem antes do que é opinião, mercado ou política (desde 2026-12-30)
+// ---------------------------------------------------------------------------
+const MUDANCA_RE = /adia|homologa|prorroga|prazo|em vigor|a valer|que muda|passam? a |obrigat|regras?\b|regulament|sanciona|decreto|resolução|confirma|salário mínimo|perdão|contribuição|limite|fixa |nota técnica|não pode/i;
+const FORTE_RE = /alíquota|CBS de \d|adia|homologa|salário mínimo|perdão|entra em vigor|a valer|MEI será|limite do MEI|não pode mais/i;   // mexe no bolso ou na data de quase toda empresa
+const REGIONAL_RE = /tupanciretã|bahia|são paulo|alagoas|minas|paraná|\b(DF|SC|SP|RJ|RS|MG|BA|GO)\b|prefeitura/i;
+const RUIDO_RE = /dólar|\bpede|pedidos?\b|rejeita|ibovespa|juros|\btaxas?\b|tesouro direto|ações d|\bdiz\b|\bdizem\b|avalia|aponta|critica|elogia|celebra|comemora|lamenta|exalta|destaca |apoiam|pressiona|\bCEO\b|retrospectiva|balanço|debate|sessão|entrevista|influenciador|comissão|projeto|falece|presidente d|lula|ministro|marinho|appy|\bPT\b|\bvotos?\b|\bAPIs?\b|ambiente beta|frigorífico|galpões|serasa|pode encarecer|ao vivo|feriado|manifestações técnicas/i;
+
+function importancia_(i) {
+  const t = String(i.titulo || ''), m = String((i.exp && i.exp.muda && i.exp.muda[0]) || '');
+  return (i.habeis ? 5 : 0) + (i.tipo === 'portal' ? 0 : 1) +
+    (/^sim\b/i.test(m) ? 3 : /^(não|nada)\b/i.test(m) ? -4 : 0) +   // resposta de "Muda algo para mim?"
+    (MUDANCA_RE.test(t) ? 3 : 0) + (FORTE_RE.test(t) ? 3 : 0) - (REGIONAL_RE.test(t) ? 4 : 0) - (RUIDO_RE.test(t) ? 5 : 0) +
+    (i.editoria === 'Reforma Tributária' ? 1 : 0);
+}
+
+function palavras_(i) {
+  const o = {};
+  String(i.titulo || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').split(/[^a-z0-9]+/)
+    .filter(w => w.length > 3 && ['reforma', 'tributaria', 'para', 'como', 'veja', 'pela', 'sobre', 'empresa', 'empresas', '2026', '2027', 'receita', 'federal', 'muda', 'novo', 'nova', 'regras'].indexOf(w) < 0)
+    .forEach(w => { o[w.slice(0, 5)] = true; });
+  if (/\badia|março/i.test(i.titulo) && i.editoria === 'Reforma Tributária') o['=adiamento'] = true;
+  return o;
+}
+
+// mesmo assunto: as duas falam do adiamento da Reforma, ou metade das palavras do título mais curto coincide
+function mesmoAssunto_(a, b) {
+  if (a['=adiamento'] && b['=adiamento']) return true;
+  const ka = Object.keys(a), kb = Object.keys(b), n = ka.filter(w => b[w]).length;
+  return n >= 2 && n >= Math.min(ka.length, kb.length) * 0.5;
+}
+
+// Põe na frente as MAX_ITENS mais importantes, sem repetir assunto e com no máximo 2 por editoria.
+function porImportancia_(itens) {
+  // assunto com muita notícia na semana também sobe (até +3)
+  const pals = itens.map(palavras_);
+  const nota = {};
+  itens.forEach((i, k) => { nota[i.id] = importancia_(i) + Math.min(3, pals.filter((q, n) => n !== k && mesmoAssunto_(pals[k], q)).length); });
+  const ord = itens.slice().sort((a, b) => nota[b.id] - nota[a.id] ||
+    String(b.data + (b.hora || '')).localeCompare(String(a.data + (a.hora || ''))));
+  const topo = [], pal = [], porEd = {};
+  ord.forEach(i => {
+    if (topo.length >= CFG.MAX_ITENS || nota[i.id] <= 0 || (porEd[i.editoria] || 0) >= 2) return;
+    const p = palavras_(i);
+    if (pal.some(q => mesmoAssunto_(p, q))) return;
+    // do mesmo assunto vai a mais recente que também seja relevante: a situação pode ter virado durante a semana
+    const fila = ord.filter(o => o.editoria === i.editoria && topo.indexOf(o) < 0 && nota[o.id] >= 3 && mesmoAssunto_(p, palavras_(o)))
+      .sort((a, b) => String(b.data + (b.hora || '')).localeCompare(String(a.data + (a.hora || ''))));
+    const x = i.habeis || !fila.length ? i : fila[0];
+    topo.push(x); pal.push(p); porEd[x.editoria] = (porEd[x.editoria] || 0) + 1;
+  });
+  return (topo.length ? topo : ord.slice(0, 1)).concat(ord.filter(i => topo.length ? topo.indexOf(i) < 0 : i !== ord[0]));
+}
+
+// Prazos sem revisão há mais de 10 dias não vão para os clientes: podem ter mudado (foi o que houve com a CBS em 28/12/2026).
+function prazosParados_(j) {
+  const d = String((j.destaque && j.destaque.data) || '');
+  return !d || (Date.now() - Date.parse(d + 'T12:00:00-03:00')) / 864e5 > CFG.PRAZOS_DIAS;
+}
+
+// ---------------------------------------------------------------------------
+// Alerta de mudança grande, fora do resumo de segunda.
+// Só sai se o jornal.json publicado tiver "alerta": { id, ate, assunto, paragrafos: [], link }, ou seja,
+// depois do "pode publicar" do Mateus. Cada alerta sai uma única vez, das 8h às 18h.
+// ---------------------------------------------------------------------------
+function enviarAlerta_() {
+  const r = UrlFetchApp.fetch(CFG.FEED.replace('linha-do-tempo.json', 'jornal.json') + '?t=' + Date.now(), { muteHttpExceptions: true });
+  if (r.getResponseCode() !== 200) return;
+  const a = JSON.parse(r.getContentText()).alerta;
+  if (!a || !a.id || !a.assunto || !(a.paragrafos || []).length || String(a.link || '').indexOf(CFG.SITE + '/') !== 0) return;
+  const props = PropertiesService.getScriptProperties();
+  const hoje = Utilities.formatDate(new Date(), 'America/Sao_Paulo', 'yyyy-MM-dd');
+  const hora = Number(Utilities.formatDate(new Date(), 'America/Sao_Paulo', 'H'));
+  if (hora < 8 || hora >= 18 || !a.ate || hoje > a.ate || props.getProperty('alerta_id') === a.id) return;
+  const sh = planilha_();
+  const ativos = sh.getDataRange().getValues().slice(1).filter(v => v[3] === 'ativo');
+  if (MailApp.getRemainingDailyQuota() < ativos.length + RESERVA_EXTRA) { console.log('Alerta espera: cota de e-mail baixa.'); return; }
+  props.setProperty('alerta_id', a.id);   // grava antes de enviar: nunca manda duas vezes
+  let total = 0;
+  ativos.forEach(v => {
+    const sair = urlServico_() + '?acao=sair&t=' + v[4];
+    const ola = String(v[1] || '').split(' ')[0];
+    const corpo = '<p style="margin:0;font-size:16px;color:#0B0A10">' + (ola ? 'Olá, ' + esc_(ola) + '!' : 'Olá!') + '</p>' +
+      '<h1 style="margin:14px 0 0;font-size:21px;line-height:1.3;color:#0B0A10">' + esc_(a.titulo || a.assunto) + '</h1>' +
+      a.paragrafos.map(p => '<p style="margin:12px 0 0;font-size:15.5px;line-height:1.6;color:#2A2533">' + esc_(p) + '</p>').join('') +
+      '<p style="margin:20px 0"><a href="' + esc_(a.link) + '" style="display:inline-block;background:#A625D6;color:#FFFFFF;font-weight:700;padding:13px 20px;border-radius:10px;text-decoration:none">Entenda o que muda</a></p>' +
+      '<p style="margin:0;font-size:12.5px;line-height:1.6;color:#8A8496">Conteúdo informativo. Antes de decidir, confirme com o seu contador.</p>';
+    const texto = (ola ? 'Olá, ' + ola + '!' : 'Olá!') + '\n\n' + a.paragrafos.join('\n\n') + '\n\nEntenda o que muda: ' + a.link +
+      '\n\nConteúdo informativo. Antes de decidir, confirme com o seu contador.\n' + motivo_(v[9]) + ' Para sair: ' + sair + '\n' + rodapeTexto_();
+    try {
+      MailApp.sendEmail(v[0], a.assunto, texto, { htmlBody: moldura_(corpo, sair, motivo_(v[9]), 'Aviso importante, fora do resumo semanal.'), name: CFG.REMETENTE, replyTo: CFG.RESPONDER });
+      total++;
+    } catch (err) { console.error('Falha no alerta para um inscrito: ' + err); }
+  });
+  console.log('Alerta "' + a.id + '" enviado: ' + total + ' de ' + ativos.length);
 }
 
 // ---------------------------------------------------------------------------
@@ -251,6 +347,7 @@ function avisarMudancas() {
   const edicaoNova = agora.ed && agora.ed !== antes.ed ? j.destaque : null;
   const rascNovos = r.filter(x => !tinhaRasc[h_(x.id || x.link || '')]);
   boasVindasClientes();
+  try { enviarAlerta_(); } catch (e) { console.error('Alerta não enviado: ' + e); }
   if (!novas.length && !explicadas.length && !edicaoNova && !rascNovos.length) { props.setProperty('aviso_estado', JSON.stringify(agora)); return; }
   // um aviso por dia: acumula e manda na primeira rodada depois das 18h (se já mandou hoje, espera amanhã)
   const hojeBr = Utilities.formatDate(new Date(), 'America/Sao_Paulo', 'yyyy-MM-dd');
@@ -264,6 +361,10 @@ function avisarMudancas() {
   let corpo = '<p style="margin:0;font-size:15px;color:#2A2533">Aviso interno do robô do Jornal Hábeis (um por dia): isto entrou no site desde o último aviso.</p>';
   let texto = 'Aviso interno do robô do Jornal Hábeis.\n\n';
   const partes = [];
+  if (prazosParados_(j)) {
+    corpo += '<p style="margin:14px 0 0;padding:12px 14px;border-left:4px solid #C2410C;background:#FFF4ED;font-size:14.5px;color:#2A2533"><b>Atenção: os prazos do site estão sem revisão desde ' + esc_(dataCurta_(j.destaque && j.destaque.data) || '?') + '.</b> Até atualizar, eles não vão no e-mail dos clientes. Abra o radar de segunda no Claude e responda "pode publicar".</p>';
+    texto += 'ATENÇÃO: prazos do site sem revisão. Abra o radar de segunda no Claude e responda "pode publicar".\n\n';
+  }
   if (edicaoNova) {
     partes.push('edição nº ' + edicaoNova.numero);
     corpo += '<h3 style="margin:18px 0 8px;font-size:16px;color:#A625D6">Nova edição do Jornal da Reforma</h3><p style="margin:0;font-size:14.5px"><b>Nº ' + esc_(edicaoNova.numero) + ' (' + esc_(edicaoNova.periodo || '') + '):</b> ' + esc_(edicaoNova.manchete || '') + ' <a href="' + CFG.SITE + '/reforma-tributaria" style="color:#A625D6">ver no site</a></p>';
@@ -395,7 +496,7 @@ function montarEmail_(nome, itens, token, op) {
     texto += 'Mais ' + resto + ' no site: ' + CFG.SITE + '/noticias\n\n';
   }
   const hojeP = Utilities.formatDate(new Date(), 'America/Sao_Paulo', 'yyyy-MM-dd');
-  const pz = (op.prazos || []).filter(x => String(x.data) >= hojeP).slice(0, 4);
+  const pz = (op.prazos || []).filter(x => String(x.data) >= hojeP).slice(0, 6);
   if (pz.length) {
     html += '<tr><td style="padding:18px 0 4px"><div style="background:#0B0A10;border-radius:12px;padding:14px 16px">' +
       '<div style="font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#B3FA14">Próximos prazos</div>' +
