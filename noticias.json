@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T16:00:54.025Z",
+ "atualizado": "2026-12-30T17:00:39.052Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -15,8 +15,8 @@
   "Receita Federal": "ok: 6 (reforma) / 7 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
-  "Agência Câmara": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Agência Câmara (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
+  "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Agência Câmara (últimas)": "ok: 1 (reforma) / 2 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "erro: Unexpected token '<', \"<html><hea\"... is not valid JSON",
   "Portal da NF-e": "ok: 21 (reforma) / 7 (linha do tempo) de 59",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
@@ -40,13 +40,26 @@
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 3 (reforma) / 3 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
+  "CNN Brasil": "ok: 1 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 4 com erro, de 4 | Portal Contábeis: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 5 com erro, de 6 | Agência Câmara: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Portal Contábeis: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Portal Contábeis: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 100,
+ "total": 101,
  "itens": [
+  {
+   "titulo": "Ajuste fiscal deve dominar o debate econômico em 2027",
+   "data": "2026-12-30",
+   "fonte": "Agência Câmara",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Câmara",
+   "link": "https://www.camara.leg.br/noticias/1332328-ajuste-fiscal-deve-dominar-o-debate-economico-em-2027",
+   "assuntos": [
+    "Reforma"
+   ],
+   "resumo": "A Agência Câmara informou que o cenário econômico em 2027 será marcado pelo debate sobre o ajuste fiscal e pelo início prático da reforma tributária sobre o consumo. As mudanças incluem a estreia da nova Contribuição sobre Bens e Serviços (CBS), o início dos testes do Imposto sobre Bens e Serviços (IBS) e a tributação sobre itens específicos. O teto de crescimento das despesas públicas ficará travado em 1,8% acima da inflação no período.",
+   "destaque": false
+  },
   {
    "titulo": "MEI: confira o que muda em 2027 e conheça os principais prazos",
    "data": "2026-12-29",

@@ -8584,5 +8584,33 @@
  },
  "https://www.contabeis.com.br/noticias/81562/nota-fiscal-veja-o-que-muda-para-empresas-em-2027/": {
   "falhas": 1
+ },
+ "https://www.camara.leg.br/noticias/1332328-ajuste-fiscal-deve-dominar-o-debate-economico-em-2027": {
+  "resumo": "A Agência Câmara informou que o cenário econômico em 2027 será marcado pelo debate sobre o ajuste fiscal e pelo início prático da reforma tributária sobre o consumo. As mudanças incluem a estreia da nova Contribuição sobre Bens e Serviços (CBS), o início dos testes do Imposto sobre Bens e Serviços (IBS) e a tributação sobre itens específicos. O teto de crescimento das despesas públicas ficará travado em 1,8% acima da inflação no período.",
+  "explicacao": [
+   "A discussão em torno do equilíbrio das contas públicas deve continuar pressionando o governo a limitar gastos para conter o endividamento e permitir a queda das taxas de juros, hoje próximas a 14% ao ano. Para 2027, o mercado financeiro projeta uma inflação de 5,38% e um crescimento econômico contido em 0,6%, segundo dados do Banco Central destacados pela reportagem.",
+   "No campo tributário, o ano marca o início da transição no consumo com a CBS federal, que passa a substituir as cobranças do PIS, da Cofins e de parcela do IPI (Imposto sobre Produtos Industrializados). Ao mesmo tempo, o IBS — imposto compartilhado entre estados e municípios que substituirá futuramente o ICMS e o ISS — entra em período de testes operacionais.",
+   "O modelo desenhado prevê a incidência única no preço final das mercadorias, sem cumulatividade, além da aplicação de um mecanismo de devolução de recursos (cashback) para famílias cadastradas em programas sociais do governo federal."
+  ],
+  "muda": [
+   "Cesta básica: terá tributação zero na nova estrutura de impostos federais.",
+   "Bebidas e cigarros: passam a pagar também o Imposto Seletivo, cobrança adicional criada para desestimular esse consumo.",
+   "Grandes empresas de tecnologia (big techs): passarão a recolher mais impostos a partir de 2027.",
+   "Comércio, indústria e serviços em geral: começam a transição com a unificação tributária federal da CBS e o período de testes do IBS estadual e municipal."
+  ],
+  "paraQuem": [
+   "Empresas do comércio de alimentos e itens essenciais",
+   "Fabricantes e distribuidores de bebidas e cigarros",
+   "Setores de serviços, varejo e indústria sujeitos às novas regras da CBS e IBS",
+   "Grandes empresas de tecnologia"
+  ],
+  "quando": "Ao longo de 2027",
+  "fazer": [
+   "Consultar o profissional contábil para entender como as alterações da CBS e a fase de testes do IBS vão incidir sobre sua atividade.",
+   "Revisar a formação de preços e as margens de venda caso seu negócio comercialize alimentos básicos, bebidas ou produtos derivados do tabaco."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-30"
  }
 }
