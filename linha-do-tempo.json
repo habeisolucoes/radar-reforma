@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T01:24:25.100Z",
+ "atualizado": "2026-12-30T10:03:06.052Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -89,7 +89,7 @@
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 5
+   "n": 4
   },
   {
    "tema": "MEI",
@@ -133,10 +133,10 @@
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
-  "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 0 com erro, de 0"
+  "InfoMoney": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 3 com erro, de 3 | InfoMoney: The operation was aborted due to timeout | g1: The operation was aborted due to timeout | Receita Federal: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 324,
+ "total": 323,
  "itens": [
   {
    "id": "20261229-mudanca-na-jornada-deve-ter-efeito-mais-claro-no-emprego-em",
@@ -362,43 +362,6 @@
      "Consulte sua situação no site oficial regularize.pgfn.gov.br ou no Portal de Serviços da Receita Federal.",
      "Se o MEI estiver ativo, pague em dia as guias de janeiro a junho de 2027.",
      "Desconfie de quem cobrar taxa ou mandar link para liberar o perdão. Na dúvida, confirme com o seu contador."
-    ]
-   }
-  },
-  {
-   "id": "20261229-receita-federal-orienta-empresas-exportadoras-sobre",
-   "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
-   "data": "2026-12-29",
-   "hora": "",
-   "fonte": "Ministério da Fazenda",
-   "tipo": "oficial",
-   "credito": "Fonte: Ministério da Fazenda",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "exp": {
-    "resumo": "A Receita Federal divulgou as regras de habilitação para a suspensão da cobrança do IBS e da CBS em compras voltadas à exportação. As normas entram em vigor a partir de janeiro de 2027 e contemplam empresas comerciais exportadoras e indústrias que processam itens agropecuários.",
-    "explicacao": [
-     "A Receita Federal detalhou os procedimentos do Ato Conjunto RFB/CGIBS nº 24/2026, baseado na Lei Complementar nº 214/2025, que permitem suspender a cobrança do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) em operações ligadas ao mercado externo.",
-     "Para as empresas comerciais exportadoras que possuam patrimônio líquido mínimo de R$ 1 milhão e certificação no Programa Brasileiro de Operador Econômico Autorizado (Programa OEA) obtida até o fim de 2026, a habilitação ocorrerá de forma automática entre janeiro e março de 2027. Para manter o benefício após esse trimestre inicial, a empresa precisará formalizar o pedido à Receita Federal.",
-     "No caso de indústrias do regime regular que adquirem produção agropecuária in natura para industrializar e exportar, não há habilitação automática. Essas empresas precisam solicitar a suspensão por processo administrativo eletrônico, comprovando o patrimônio de R$ 1 milhão e receita de exportação superior a 30% da receita total dos últimos três anos, dispensando a certificação OEA."
-    ],
-    "muda": [
-     "Produtos agropecuários in natura: empresas do regime regular que adquirem esses itens para industrializar e exportar passam a ter suspensão de IBS e CBS, desde que habilitadas via processo eletrônico.",
-     "Bens adquiridos para exportação: comerciais exportadoras certificadas no OEA compram mercadorias com suspensão temporária e automática dos tributos até o fim de março de 2027.",
-     "Processo de habilitação a partir de abril de 2027: comerciais exportadoras precisarão de deferimento de pedido formal para continuar sem pagar os impostos nas aquisições."
-    ],
-    "paraQuem": [
-     "Empresas comerciais exportadoras",
-     "Indústrias contribuintes do regime regular que compram matéria-prima agropecuária in natura para exportação"
-    ],
-    "quando": "Habilitação automática válida de 1º de janeiro a 31 de março de 2027; pedidos formais podem ser abertos a partir de 1º de janeiro de 2027; exigência de habilitação específica para continuidade passa a valer em 1º de abril de 2027.",
-    "fazer": [
-     "Verificar com a equipe contábil se a empresa cumpre o requisito de patrimônio líquido igual ou superior a R$ 1 milhão.",
-     "Para comerciais exportadoras, avaliar a certificação OEA na modalidade OEA-Conformidade nível Essencial caso necessite de adesão rápida.",
-     "Para indústrias agropecuárias, levantar os dados fiscais dos últimos três anos para comprovar faturamento externo acima de 30% e protocolar o pedido eletrônico."
     ]
    }
   },
@@ -12320,6 +12283,42 @@
  ],
  "pendentes": [
   {
+   "titulo": "Teve a casa atingida por enchente ou desastre? Saiba como sacar até R$ 6.220 do FGTS",
+   "data": "2026-12-30",
+   "hora": "05:00",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "link": "https://www.infomoney.com.br/minhas-financas/saque-calamidade-fgts-como-funciona/",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ]
+  },
+  {
+   "titulo": "Aumento no faturamento, perdão das dívidas e mais: veja tudo o que muda para o MEI em 2027",
+   "data": "2026-12-30",
+   "hora": "03:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/30/tudo-o-que-muda-para-o-mei-em-2027.ghtml",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ]
+  },
+  {
+   "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
+   "data": "2026-12-29",
+   "hora": "14:45",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ]
+  },
+  {
    "titulo": "Reforma tributária vira dor de cabeça para Localiza e saneamento, mas favorece Rumo",
    "data": "2026-12-16",
    "hora": "12:00",
@@ -12463,6 +12462,14 @@
   "20261209-audio-reforma-tributaria-vai-ao-plenario-cbs-de-105-a": "20261209-reforma-tributaria-senado-aprova-cbs-de-105-para"
  },
  "arquivo": {
+  "20261229-receita-federal-orienta-empresas-exportadoras-sobre": {
+   "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
+   "data": "2026-12-29",
+   "hora": "",
+   "fonte": "Ministério da Fazenda",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs",
+   "editoria": "Reforma Tributária"
+  },
   "20261030-nota-tecnica-2026007": {
    "titulo": "Nota Técnica 2026.007 v1.11",
    "data": "2026-10-30",
