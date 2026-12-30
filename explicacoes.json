@@ -8547,9 +8547,15 @@
   "em": "2026-12-29"
  },
  "https://www.infomoney.com.br/minhas-financas/saque-calamidade-fgts-como-funciona/": {
-  "falhas": 2
+  "falhas": 3
  },
  "https://g1.globo.com/empreendedorismo/noticia/2026/12/30/tudo-o-que-muda-para-o-mei-em-2027.ghtml": {
   "falhas": 2
+ },
+ "https://www.infomoney.com.br/minhas-financas/ipva-2027-como-pagar-o-imposto/": {
+  "falhas": 1
+ },
+ "https://agenciasebrae.com.br/economia-e-politica/atencao-mei-novo-teto-de-faturamento-comeca-sexta-feira/": {
+  "falhas": 1
  }
 }
