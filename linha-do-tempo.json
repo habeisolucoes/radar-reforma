@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T21:50:56.856Z",
+ "atualizado": "2026-12-31T22:43:43.134Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -78,6 +78,11 @@
  ],
  "emAlta": [
   {
+   "tema": "MEI",
+   "q": "MEI",
+   "n": 8
+  },
+  {
    "tema": "CBS e IBS",
    "q": "IBS",
    "n": 7
@@ -88,14 +93,9 @@
    "n": 6
   },
   {
-   "tema": "MEI",
-   "q": "MEI",
-   "n": 5
-  },
-  {
    "tema": "Nota fiscal",
    "q": "nota",
-   "n": 4
+   "n": 5
   },
   {
    "tema": "Split payment",
@@ -109,8 +109,8 @@
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 1 (reforma) / 2 (linha do tempo) de 20",
-  "Comitê Gestor do IBS": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-  "Portal da NF-e": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Comitê Gestor do IBS": "erro: Unexpected token '<', \"<html><hea\"... is not valid JSON",
+  "Portal da NF-e": "ok: 21 (reforma) / 7 (linha do tempo) de 59",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 11 (reforma) / 6 (linha do tempo) de 11",
   "Ministério da Fazenda": "ok: 9 (reforma) / 10 (linha do tempo) de 30",
@@ -131,14 +131,209 @@
   "Contábeis": "ok: 7 (reforma) / 11 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "g1 Economia": "ok: 4 (reforma) / 4 (linha do tempo) de 100",
-  "Poder360": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 7 | Poder360: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 0 com erro, de 0"
  },
- "total": 346,
+ "total": 353,
  "itens": [
+  {
+   "id": "20261231-fazenda-lanca-cartilhas-sobre-notas-fiscais-na-reforma",
+   "titulo": "Fazenda lança cartilhas sobre notas fiscais na reforma tributária",
+   "data": "2026-12-31",
+   "hora": "17:41",
+   "fonte": "Poder360",
+   "tipo": "portal",
+   "credito": "Fonte: Poder360",
+   "link": "https://www.poder360.com.br/reforma-tributaria-2027/fazenda-lanca-cartilhas-sobre-notas-fiscais-na-reforma-tributaria/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "Nota fiscal"
+   ],
+   "exp": {
+    "resumo": "A Receita Federal lançou uma cartilha gratuita que explica, para cada tipo de negócio, o que muda na nota fiscal. A cobrança dos novos impostos só começa em 1º de março de 2027.",
+    "explicacao": [
+     "A Receita publicou em 31/12/2026 um guia sobre a nota fiscal na Reforma Tributária. Ele trata da CBS (novo imposto federal) e do IBS (novo imposto de estados e municípios). Há uma versão para computador e outra para celular.",
+     "O guia separa as regras por perfil: quem trabalha por conta própria, MEI, Simples Nacional e empresas maiores. Em janeiro e fevereiro, parte das empresas só informa os impostos na nota, sem pagar nada por eles."
+    ],
+    "muda": [
+     "Sim, para empresas do Lucro Presumido, do Lucro Real e do Simples híbrido (que paga CBS e IBS por fora da guia do Simples). Em regra, a nota delas mostra 10,4% de CBS e 0,1% de IBS desde 1º de janeiro. Há exceções no cronograma e produtos com alíquota reduzida.",
+     "Simples Nacional comum: CBS e IBS entram na nota só em 1º de março, sem aumento na guia mensal por causa deles.",
+     "MEI: não precisa pôr CBS e IBS na nota. A guia mensal sobe R$ 1 por causa deles, a partir de março.",
+     "Profissional liberal sem empresa e alguns donos de imóveis alugados e produtores rurais: precisam do CNPJ técnico, um cadastro gratuito que não transforma a pessoa em empresa."
+    ],
+    "paraQuem": [
+     "MEI",
+     "Simples Nacional",
+     "Lucro Presumido e Lucro Real",
+     "Profissionais liberais",
+     "Produtores rurais",
+     "Contadores"
+    ],
+    "quando": "1º de janeiro de 2027: os impostos começam a aparecer na nota de parte das empresas. 28 de fevereiro: fim do prazo do CNPJ técnico. 1º de março: começa a cobrança.",
+    "fazer": [
+     "Leia na cartilha a página do seu perfil.",
+     "Pergunte ao fornecedor do seu sistema se a nota já sai com os campos novos.",
+     "Confirme com o seu contador em qual perfil a sua empresa está."
+    ]
+   }
+  },
+  {
+   "id": "20261231-mei-em-2027-confira-as-mudancas-antes-de-comecar-o",
+   "titulo": "MEI em 2027: confira as mudanças antes de começar o ano",
+   "data": "2026-12-31",
+   "hora": "15:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81551/mei-em-2027-confira-as-mudancas-antes-de-comecar-o-ano/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "Em 1º de janeiro de 2027, o limite de faturamento do MEI sobe de R$ 81 mil para R$ 110 mil por ano. O MEI também poderá ter até dois empregados.",
+    "explicacao": [
+     "Uma lei de 2026 mudou as regras do MEI (microempreendedor individual). O novo limite vale para o que for vendido em 2027. Para 2026, continua valendo o limite de R$ 81 mil.",
+     "Também começa o perdão automático de dívidas antigas do INSS do MEI. As obrigações de sempre continuam: pagar o DAS (a guia mensal) e entregar a declaração anual."
+    ],
+    "muda": [
+     "Sim, para todo MEI: o limite passa a ser de R$ 110 mil por ano. Para quem abrir em 2027, são R$ 9.166,67 por mês de atividade.",
+     "Quem faturou em 2026 até R$ 97,2 mil continua no MEI, se cumprir as outras regras. Quem passou disso, mas ficou em até R$ 110 mil, pode pedir para voltar em janeiro. Para quem abriu em 2026, os valores são proporcionais.",
+     "O MEI pode ter dois empregados. Cada um deve receber um salário mínimo ou o piso da categoria.",
+     "Dívidas de INSS vencidas até 13 de outubro de 2026 serão canceladas. ICMS (imposto do estado) e ISS (imposto do município) continuam devidos."
+    ],
+    "paraQuem": [
+     "MEI",
+     "Quem passou do limite do MEI em 2026",
+     "Contadores"
+    ],
+    "quando": "As regras valem a partir de 1º de janeiro de 2027. O pedido para voltar ao MEI é feito em janeiro. A declaração anual, com as vendas de 2026, vai até 31 de maio. O limite de R$ 140 mil está previsto para 2028.",
+    "fazer": [
+     "Some tudo o que você vendeu em 2026 e compare com os limites.",
+     "Pague em dia as guias de janeiro a junho de 2027 para não perder o perdão.",
+     "Se passou do limite em 2026 ou quer contratar, confirme antes com o seu contador."
+    ]
+   }
+  },
+  {
+   "id": "20261231-dividas-do-mei-serao-perdoadas-automaticamente-a-partir",
+   "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+   "data": "2026-12-31",
+   "hora": "14:06",
+   "fonte": "Agência Brasil",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "As dívidas de INSS do MEI vencidas até 13 de outubro de 2026 começam a ser canceladas em 1º de janeiro de 2027. É automático e gratuito. Confira o resultado a partir de 10 de janeiro.",
+    "explicacao": [
+     "O governo vai cancelar dívidas antigas da contribuição ao INSS dos MEIs. Entram o valor original, a multa e os juros. A estimativa é beneficiar cerca de 4 milhões de pessoas.",
+     "O cancelamento será feito pela Receita Federal e pela PGFN (que cobra as dívidas com a União). Ninguém precisa fazer pedido. Os sistemas podem levar alguns dias para mostrar a baixa."
+    ],
+    "muda": [
+     "Sim, para o MEI que deve INSS vencido até 13 de outubro de 2026: a dívida será cancelada sem pedido e sem taxa.",
+     "Quem continuar como MEI precisa pagar as guias de janeiro a junho de 2027. Se não pagar, a dívida antiga pode voltar.",
+     "Quem discute a dívida na Justiça precisa desistir da ação para ter o perdão.",
+     "O que já foi pago não será devolvido."
+    ],
+    "paraQuem": [
+     "MEI com guias atrasadas",
+     "MEI com dívida em cobrança pela União",
+     "Contadores"
+    ],
+    "quando": "O cancelamento começa em 1º de janeiro de 2027. A orientação é consultar a partir de 10 de janeiro. As guias de janeiro a junho vencem de 20 de fevereiro a 20 de julho.",
+    "fazer": [
+     "Depois de 10 de janeiro, consulte o site oficial www.regularize.pgfn.gov.br. No extrato, o código 1573 indica a dívida de INSS que entra no perdão.",
+     "Desconfie de mensagens que cobram taxa ou pedem dados para liberar o perdão: é golpe.",
+     "Se tiver ação na Justiça ou dúvida sobre a dívida, fale com o seu contador ou advogado."
+    ]
+   }
+  },
+  {
+   "id": "20261231-1-de-janeiro-saiba-quem-deve-trabalhar-e-veja-as-regras-da",
+   "titulo": "1º de janeiro: saiba quem deve trabalhar e veja as regras da CLT",
+   "data": "2026-12-31",
+   "hora": "14:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81449/1o-de-janeiro-saiba-quem-deve-trabalhar-e-veja-as-regras-da-clt/",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "1º de janeiro é feriado nacional. Só podem chamar empregados para trabalhar as atividades autorizadas. Em regra, quem trabalha recebe o dia em dobro ou ganha uma folga em troca.",
+    "explicacao": [
+     "A reportagem lembra as regras da CLT (a lei do trabalho com carteira assinada) para o Ano Novo. Em geral, não se trabalha em feriado nacional. Saúde, segurança, transporte, hotéis, bares, restaurantes e postos estão entre as exceções.",
+     "No comércio e nos supermercados, abrir com empregados depende da convenção coletiva, que é o acordo entre os sindicatos. Também é preciso respeitar a lei do município."
+    ],
+    "muda": [
+     "Não, a regra é a mesma dos outros feriados nacionais. Ela interessa a quem tem empregados e quer abrir no dia 1º.",
+     "Empregado que trabalha no feriado recebe o dia em dobro ou tem folga em outro dia, conforme o acordo aplicável.",
+     "Em atividade autorizada, quem foi avisado e falta sem justificativa pode ter o dia descontado."
+    ],
+    "paraQuem": [
+     "Empregadores",
+     "Comércio e supermercados",
+     "Bares, restaurantes e hotéis",
+     "Trabalhadores com carteira assinada"
+    ],
+    "quando": "Vale para o feriado de 1º de janeiro de 2027, uma sexta-feira.",
+    "fazer": [
+     "Antes de escalar a equipe, veja o que diz a convenção coletiva da sua categoria.",
+     "Anote quem trabalhou no feriado e se haverá pagamento em dobro ou folga.",
+     "Confirme as regras com o seu contador ou com o sindicato."
+    ]
+   }
+  },
+  {
+   "id": "20261231-cerca-de-4-milhoes-de-mei-terao-as-dividas-com-a-uniao",
+   "titulo": "Cerca de 4 milhões de MEI terão as dívidas com a União perdoadas nesta sexta-feira (1º)",
+   "data": "2026-12-31",
+   "hora": "12:55",
+   "fonte": "Agência Sebrae",
+   "tipo": "oficial",
+   "credito": "Fonte: Agência Sebrae",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/cerca-de-4-milhoes-de-mei-terao-as-dividas-com-a-uniao-perdoadas-nesta-sexta-feira-1o/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples",
+    "Crédito e dívidas"
+   ],
+   "exp": {
+    "resumo": "Cerca de 4 milhões de MEIs terão dívidas de INSS canceladas a partir de 1º de janeiro de 2027. Vale para o que venceu até 13 de outubro de 2026, sem pedido e sem taxa.",
+    "explicacao": [
+     "O Sebrae explicou como vai funcionar o perdão de dívidas do MEI (microempreendedor individual). A medida faz parte do Prospera MEI, um pacote de apoio aprovado em 2026.",
+     "O perdão vale para dívidas que ainda estão na Receita Federal e para as que já passaram à PGFN (que cobra as dívidas com a União). Só entra a contribuição ao INSS."
+    ],
+    "muda": [
+     "Sim, para o MEI com INSS atrasado: o que venceu até 13 de outubro de 2026 será cancelado sozinho.",
+     "O perdão tem condição: pagar as guias mensais de janeiro a junho de 2027. Sem isso, a dívida volta a ser cobrada.",
+     "Quem já pagou, inclusive em parcelamento, não recebe o dinheiro de volta.",
+     "Quem briga na Justiça por essa dívida precisa desistir da ação, mas não paga honorários por isso."
+    ],
+    "paraQuem": [
+     "MEI com dívidas de INSS",
+     "MEI com dívida parcelada",
+     "Contadores"
+    ],
+    "quando": "Começa em 1º de janeiro de 2027. A PGFN orienta conferir o extrato a partir de 10 de janeiro.",
+    "fazer": [
+     "A partir de 10 de janeiro, veja o extrato no portal Regularize, da PGFN. Procure o código 1573, que é o do INSS.",
+     "Separe o dinheiro das guias de janeiro a junho para não perder o perdão.",
+     "Se a dívida não sumir do extrato, confirme a situação com o seu contador."
+    ]
+   }
+  },
   {
    "id": "20261231-receita-federal-e-cfc-disponibilizam-perguntas-e-respostas",
    "titulo": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
@@ -323,6 +518,76 @@
     "fazer": [
      "Atualizar o planejamento financeiro da empresa para absorver os novos custos mensais a partir de 2027.",
      "Emitir os documentos de arrecadação atualizados diretamente no Portal do Simples Nacional ou pelo aplicativo oficial do MEI."
+    ]
+   }
+  },
+  {
+   "id": "20261231-nova-versao-101-de-calculadorartcgeradordanfse-receita",
+   "titulo": "Nova versão 1.0.1 de calculadora-rtc-gerador-danfse (Receita Federal)",
+   "data": "2026-12-31",
+   "hora": "",
+   "fonte": "Receita Federal no GitHub",
+   "tipo": "oficial",
+   "credito": "Fonte: Receita Federal no GitHub",
+   "link": "https://github.com/ReceitaFederal/calculadora-rtc-gerador-danfse/releases/tag/1.0.1",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ],
+   "exp": {
+    "resumo": "A Receita publicou a versão 1.0.1 do programa que gera o DANFSe, a versão impressa da nota de serviço. É uma atualização técnica para quem faz sistemas.",
+    "explicacao": [
+     "O programa é gratuito e transforma o arquivo da nota de serviço em um documento para imprimir ou enviar. Ele já segue o modelo da Reforma Tributária.",
+     "A versão nova está marcada como pré-lançamento, ou seja, ainda não é a definitiva. A Receita não publicou a lista do que mudou."
+    ],
+    "muda": [
+     "Não, nada muda para quem só emite notas. A novidade é para quem desenvolve sistemas.",
+     "Equipes que usam esse programa podem testar a versão nova."
+    ],
+    "paraQuem": [
+     "Desenvolvedores de sistemas",
+     "Empresas de software"
+    ],
+    "quando": "Publicada em 31 de dezembro de 2026. A data da versão definitiva ainda não foi definida.",
+    "fazer": [
+     "Se você só emite notas, não precisa fazer nada.",
+     "Se desenvolve sistemas, teste a versão nova antes de usar com clientes."
+    ]
+   }
+  },
+  {
+   "id": "20261231-reforma-tributaria-instala-comite-para-unificar-a",
+   "titulo": "Reforma Tributária instala comitê para unificar a interpretação dos novos tributos",
+   "data": "2026-12-31",
+   "hora": "",
+   "fonte": "Ministério da Fazenda",
+   "tipo": "oficial",
+   "credito": "Fonte: Ministério da Fazenda",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-instala-comite-para-unificar-a-interpretacao-dos-novos-tributos",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Foi instalado um comitê para que os fiscos do país sigam o mesmo entendimento sobre a CBS e o IBS. Nada muda de imediato para as empresas.",
+    "explicacao": [
+     "A CBS (novo imposto federal) e o IBS (novo imposto de estados e municípios) têm muitas regras em comum. O comitê reúne a Receita Federal e o Comitê Gestor do IBS para evitar que cada órgão entenda a mesma regra de um jeito.",
+     "As decisões do comitê terão de ser seguidas pelos fiscos da União, dos estados e dos municípios. Ele não muda leis nem julga processos. A sigla é CHAT, mas não é um canal de atendimento."
+    ],
+    "muda": [
+     "Não, nada muda de imediato: não há imposto, prazo ou obrigação nova para a empresa.",
+     "Com o tempo, a ideia é ter menos exigências diferentes de um lugar para outro.",
+     "As respostas oficiais a dúvidas sobre regras comuns da CBS e do IBS devem seguir a mesma linha."
+    ],
+    "paraQuem": [
+     "Empresas que vendem para vários estados ou cidades",
+     "Contadores",
+     "Empresas que vão pagar CBS e IBS"
+    ],
+    "quando": "O comitê foi instalado em 28 de dezembro de 2026. Suas regras de funcionamento saíram em 30 de dezembro. A data das primeiras decisões sobre os impostos ainda não foi definida.",
+    "fazer": [
+     "Não é preciso fazer nada agora.",
+     "Se tiver dúvida sobre como aplicar uma regra da CBS ou do IBS, confirme com o seu contador."
     ]
    }
   },
@@ -2829,45 +3094,6 @@
    }
   },
   {
-   "id": "20261223-pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da",
-   "titulo": "PGFN reafirma segurança jurídica e pleno cumprimento da decisão do STF sobre o cronograma da Reforma Tributária do Consumo",
-   "data": "2026-12-23",
-   "hora": "",
-   "fonte": "PGFN",
-   "tipo": "oficial",
-   "credito": "Fonte: PGFN",
-   "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "exp": {
-    "resumo": "A PGFN (órgão que cobra as dívidas com a União) confirmou: a cobrança dos novos impostos da Reforma começa em 1º/3/2027. Até 28/2/2027, seguem valendo os impostos atuais.",
-    "explicacao": [
-     "Em 21/12/2026, o ministro Dias Toffoli, do STF (Supremo Tribunal Federal), aprovou um acordo que adia a mudança por dois meses. O adiamento vale para a CBS (novo imposto federal), as novas alíquotas do IBS (novo imposto de estados e municípios) e o Imposto Seletivo (sobre produtos nocivos).",
-     "A decisão ainda será julgada por todos os ministros. Esse julgamento foi interrompido por um pedido do ministro Flávio Dino. Segundo a PGFN, isso não suspende a decisão, que já está valendo."
-    ],
-    "muda": [
-     "Sim, para quase todas as empresas: em janeiro e fevereiro de 2027, continuam PIS, Cofins, IPI, ICMS e ISS como hoje.",
-     "A nova cobrança começa em 1º/3/2027. A PGFN afirma que essa data não será adiada de novo.",
-     "Detalhes sobre sistemas e notas emitidas em teste serão explicados pela Receita Federal e pelo Comitê Gestor do IBS."
-    ],
-    "paraQuem": [
-     "Comércio",
-     "Indústria",
-     "Prestadores de serviço",
-     "Simples Nacional",
-     "Contadores"
-    ],
-    "quando": "Impostos atuais até 28/2/2027. Novos impostos a partir de 1º/3/2027. A decisão final de todos os ministros do STF está pendente.",
-    "fazer": [
-     "Use os dois meses a mais para revisar cadastros e testar o sistema de notas.",
-     "Pergunte ao fornecedor do sistema se ele já ajustou as datas.",
-     "Confirme com o seu contador como ficam os impostos de janeiro e fevereiro."
-    ]
-   }
-  },
-  {
    "id": "20261223-nota-tecnica-2026011-v101-eventos",
    "titulo": "Nota Técnica 2026.011 v1.01 - Eventos RTC",
    "data": "2026-12-23",
@@ -2935,6 +3161,45 @@
      "Mantenha o sistema emissor atualizado.",
      "Confira se o total da nota continua igual ao preço cobrado.",
      "Confirme com o seu contador se a sua empresa precisa mudar algo."
+    ]
+   }
+  },
+  {
+   "id": "20261223-pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da",
+   "titulo": "PGFN reafirma segurança jurídica e pleno cumprimento da decisão do STF sobre o cronograma da Reforma Tributária do Consumo",
+   "data": "2026-12-23",
+   "hora": "",
+   "fonte": "PGFN",
+   "tipo": "oficial",
+   "credito": "Fonte: PGFN",
+   "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "A PGFN (órgão que cobra as dívidas com a União) confirmou: a cobrança dos novos impostos da Reforma começa em 1º/3/2027. Até 28/2/2027, seguem valendo os impostos atuais.",
+    "explicacao": [
+     "Em 21/12/2026, o ministro Dias Toffoli, do STF (Supremo Tribunal Federal), aprovou um acordo que adia a mudança por dois meses. O adiamento vale para a CBS (novo imposto federal), as novas alíquotas do IBS (novo imposto de estados e municípios) e o Imposto Seletivo (sobre produtos nocivos).",
+     "A decisão ainda será julgada por todos os ministros. Esse julgamento foi interrompido por um pedido do ministro Flávio Dino. Segundo a PGFN, isso não suspende a decisão, que já está valendo."
+    ],
+    "muda": [
+     "Sim, para quase todas as empresas: em janeiro e fevereiro de 2027, continuam PIS, Cofins, IPI, ICMS e ISS como hoje.",
+     "A nova cobrança começa em 1º/3/2027. A PGFN afirma que essa data não será adiada de novo.",
+     "Detalhes sobre sistemas e notas emitidas em teste serão explicados pela Receita Federal e pelo Comitê Gestor do IBS."
+    ],
+    "paraQuem": [
+     "Comércio",
+     "Indústria",
+     "Prestadores de serviço",
+     "Simples Nacional",
+     "Contadores"
+    ],
+    "quando": "Impostos atuais até 28/2/2027. Novos impostos a partir de 1º/3/2027. A decisão final de todos os ministros do STF está pendente.",
+    "fazer": [
+     "Use os dois meses a mais para revisar cadastros e testar o sistema de notas.",
+     "Pergunte ao fornecedor do sistema se ele já ajustou as datas.",
+     "Confirme com o seu contador como ficam os impostos de janeiro e fevereiro."
     ]
    }
   },
@@ -13154,94 +13419,7 @@
    }
   }
  ],
- "pendentes": [
-  {
-   "titulo": "Fazenda lança cartilhas sobre notas fiscais na reforma tributária",
-   "data": "2026-12-31",
-   "hora": "17:41",
-   "fonte": "Poder360",
-   "tipo": "portal",
-   "link": "https://www.poder360.com.br/reforma-tributaria-2027/fazenda-lanca-cartilhas-sobre-notas-fiscais-na-reforma-tributaria/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária",
-    "Nota fiscal"
-   ]
-  },
-  {
-   "titulo": "MEI em 2027: confira as mudanças antes de começar o ano",
-   "data": "2026-12-31",
-   "hora": "15:00",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81551/mei-em-2027-confira-as-mudancas-antes-de-comecar-o-ano/",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples"
-   ]
-  },
-  {
-   "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
-   "data": "2026-12-31",
-   "hora": "14:06",
-   "fonte": "Agência Brasil",
-   "tipo": "oficial",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples"
-   ]
-  },
-  {
-   "titulo": "1º de janeiro: saiba quem deve trabalhar e veja as regras da CLT",
-   "data": "2026-12-31",
-   "hora": "14:00",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81449/1o-de-janeiro-saiba-quem-deve-trabalhar-e-veja-as-regras-da-clt/",
-   "editoria": "Trabalho e eSocial",
-   "tags": [
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Cerca de 4 milhões de MEI terão as dívidas com a União perdoadas nesta sexta-feira (1º)",
-   "data": "2026-12-31",
-   "hora": "12:55",
-   "fonte": "Agência Sebrae",
-   "tipo": "oficial",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/cerca-de-4-milhoes-de-mei-terao-as-dividas-com-a-uniao-perdoadas-nesta-sexta-feira-1o/",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples",
-    "Crédito e dívidas"
-   ]
-  },
-  {
-   "titulo": "Nova versão 1.0.1 de calculadora-rtc-gerador-danfse (Receita Federal)",
-   "data": "2026-12-31",
-   "hora": "",
-   "fonte": "Receita Federal no GitHub",
-   "tipo": "oficial",
-   "link": "https://github.com/ReceitaFederal/calculadora-rtc-gerador-danfse/releases/tag/1.0.1",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
-   ]
-  },
-  {
-   "titulo": "Reforma Tributária instala comitê para unificar a interpretação dos novos tributos",
-   "data": "2026-12-31",
-   "hora": "",
-   "fonte": "Ministério da Fazenda",
-   "tipo": "oficial",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-instala-comite-para-unificar-a-interpretacao-dos-novos-tributos",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  }
- ],
+ "pendentes": [],
  "descartados": [
   "https://www.metropoles.com/minas-gerais/cleitinho-critica-supersalario-de-r-425-mil-no-senado-e-defende-escala-5x2",
   "https://www.poder360.com.br/poder-internacional/trabalhadores-protestam-contra-congelamento-de-salarios-na-volkswagen/",
