@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T23:48:56.461Z",
+ "atualizado": "2026-12-31T01:16:16.118Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -80,12 +80,12 @@
   {
    "tema": "Escala 6x1",
    "q": "6x1",
-   "n": 6
+   "n": 5
   },
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 5
+   "n": 4
   },
   {
    "tema": "MEI",
@@ -95,7 +95,7 @@
   {
    "tema": "Nota fiscal",
    "q": "nota",
-   "n": 4
+   "n": 2
   }
  ],
  "fontes": {
@@ -12533,67 +12533,6 @@
    "tags": [
     "Escala 6x1",
     "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Sequestro relâmpago: criminoso captura empresário e exige R$ 95 mil via pix",
-   "data": "2026-12-15",
-   "hora": "21:16",
-   "fonte": "Metrópoles",
-   "tipo": "portal",
-   "link": "https://www.metropoles.com/distrito-federal/entorno/sequestro-relampago-criminoso-captura-empresario-e-exige-r-95-mil-via-pix",
-   "editoria": "Pix e pagamentos",
-   "tags": [
-    "Pix e pagamentos"
-   ]
-  },
-  {
-   "titulo": "Érika Hilton pede investigação preventiva de sindicatos por escala 5x2",
-   "data": "2026-12-15",
-   "hora": "18:59",
-   "fonte": "Metrópoles",
-   "tipo": "portal",
-   "link": "https://www.metropoles.com/sao-paulo/erika-hilton-pede-investigacao-preventiva-de-sindicatos-por-escala-5x2",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1"
-   ]
-  },
-  {
-   "titulo": "Itaú BBA rebaixa Natura (NATU3) para venda e corta preço-alvo em 62%; ação cai",
-   "data": "2026-12-15",
-   "hora": "18:21",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/mercados/itau-bba-rebaixa-natura-natu3-para-venda-e-corta-preco-alvo-de-r-10-para-r-380-desempenho-acoes/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
-   "titulo": "CNI prevê enfraquecimento da indústria da transformação pelo 3º ano seguido",
-   "data": "2026-12-15",
-   "hora": "11:46",
-   "fonte": "CNN Brasil",
-   "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cni-preve-enfraquecimento-da-industria-da-transformacao-pelo-3o-ano-seguido/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1"
-   ]
-  },
-  {
-   "titulo": "Tenda prevê vendas líquidas entre R$5,95 bi e R$6,45 bi em 2027",
-   "data": "2026-12-15",
-   "hora": "09:36",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/mercados/tenda-preve-vendas-liquidas-entre-r595-bi-e-r645-bi-em-2027/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária",
-    "Escala 6x1"
    ]
   }
  ],
