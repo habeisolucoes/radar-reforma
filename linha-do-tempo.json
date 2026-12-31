@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T12:52:07.981Z",
+ "atualizado": "2026-12-31T12:52:49.998Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -563,15 +563,15 @@
     "Nota fiscal"
    ],
    "exp": {
-    "resumo": "As exigências da nota fiscal ligadas à Reforma Tributária chegam em etapas, em janeiro e em março de 2027. A data depende do que a empresa vende e do regime dela.",
+    "resumo": "A partir de 1º/01/2027, mais notas fiscais passam a mostrar os novos impostos, só como teste. O Simples Nacional que paga tudo na guia única está dispensado até 28/02/2027.",
     "explicacao": [
      "A Receita Federal e o Comitê Gestor do IBS dividiram o calendário das notas. A CBS (novo imposto federal) e o IBS (novo imposto de estados e municípios) entram nos documentos por tipo de operação. Parte do que valeria em dezembro foi adiada.",
-     "Ter o campo na nota não é o mesmo que pagar o imposto. A cobrança dos dois está prevista para começar só em 1º/03/2027, segundo a Receita."
+     "Mostrar o imposto na nota não é pagar. Até 28/02/2027, a CBS (10,4%) e o IBS (0,1%) aparecem só como teste. A cobrança começa em 1º/03/2027, segundo comunicado da Receita e do Comitê Gestor."
     ],
     "muda": [
-     "Sim, para quem emite nota, mas não para todos no mesmo dia.",
+     "Sim, para empresas fora do Simples que emitem nota. A data muda conforme a operação.",
      "Em janeiro entram, entre outros, aluguéis, taxas de condomínio, bens imateriais, água, gás e parte dos serviços.",
-     "No Simples Nacional, o calendário citado na matéria prevê janeiro para alguns serviços, aluguéis e condomínios. As demais notas ficam para março.",
+     "Quem está no Simples e paga tudo no DAS (guia única) não precisa mostrar CBS e IBS na nota até 28/02/2027. A matéria cita janeiro para alguns casos, mas o comunicado oficial confirma a dispensa.",
      "Micro e pequenas empresas de serviço do Simples já devem usar o Emissor Nacional da nota de serviço desde 1º/11/2026."
     ],
     "paraQuem": [
@@ -581,7 +581,7 @@
      "Condomínios e quem aluga bens ou imóveis",
      "Contadores"
     ],
-    "quando": "Etapas em 1º/01/2027 e 1º/03/2027. A cobrança da CBS e do IBS está prevista para 1º/03/2027.",
+    "quando": "Novas notas em teste a partir de 1º/01/2027. Cobrança da CBS e do IBS a partir de 1º/03/2027. O plenário do STF ainda vai julgar o adiamento.",
     "fazer": [
      "Liste o que a empresa vende, presta ou aluga e pergunte ao contador a data de cada caso.",
      "Confirme com o fornecedor do sistema se os campos de CBS e IBS estão prontos.",

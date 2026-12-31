@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T12:52:08.001Z",
+ "atualizado": "2026-12-31T12:52:50.020Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -123,7 +123,7 @@
    "assuntos": [
     "Nota fiscal"
    ],
-   "resumo": "As exigências da nota fiscal ligadas à Reforma Tributária chegam em etapas, em janeiro e em março de 2027. A data depende do que a empresa vende e do regime dela.",
+   "resumo": "A partir de 1º/01/2027, mais notas fiscais passam a mostrar os novos impostos, só como teste. O Simples Nacional que paga tudo na guia única está dispensado até 28/02/2027.",
    "destaque": false
   },
   {
