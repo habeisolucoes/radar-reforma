@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T17:56:04.120Z",
+ "atualizado": "2026-12-31T18:59:29.990Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -109,8 +109,8 @@
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 1 (reforma) / 2 (linha do tempo) de 20",
-  "Comitê Gestor do IBS": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-  "Portal da NF-e": "erro: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Comitê Gestor do IBS": "erro: Unexpected token '<', \"<html><hea\"... is not valid JSON",
+  "Portal da NF-e": "ok: 21 (reforma) / 7 (linha do tempo) de 59",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 11 (reforma) / 6 (linha do tempo) de 11",
   "Ministério da Fazenda": "ok: 9 (reforma) / 10 (linha do tempo) de 30",
@@ -135,7 +135,7 @@
   "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 5 | Agência Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 6 | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Agência Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
  "total": 346,
  "itens": [
@@ -2829,45 +2829,6 @@
    }
   },
   {
-   "id": "20261223-pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da",
-   "titulo": "PGFN reafirma segurança jurídica e pleno cumprimento da decisão do STF sobre o cronograma da Reforma Tributária do Consumo",
-   "data": "2026-12-23",
-   "hora": "",
-   "fonte": "PGFN",
-   "tipo": "oficial",
-   "credito": "Fonte: PGFN",
-   "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "exp": {
-    "resumo": "A PGFN (órgão que cobra as dívidas com a União) confirmou: a cobrança dos novos impostos da Reforma começa em 1º/3/2027. Até 28/2/2027, seguem valendo os impostos atuais.",
-    "explicacao": [
-     "Em 21/12/2026, o ministro Dias Toffoli, do STF (Supremo Tribunal Federal), aprovou um acordo que adia a mudança por dois meses. O adiamento vale para a CBS (novo imposto federal), as novas alíquotas do IBS (novo imposto de estados e municípios) e o Imposto Seletivo (sobre produtos nocivos).",
-     "A decisão ainda será julgada por todos os ministros. Esse julgamento foi interrompido por um pedido do ministro Flávio Dino. Segundo a PGFN, isso não suspende a decisão, que já está valendo."
-    ],
-    "muda": [
-     "Sim, para quase todas as empresas: em janeiro e fevereiro de 2027, continuam PIS, Cofins, IPI, ICMS e ISS como hoje.",
-     "A nova cobrança começa em 1º/3/2027. A PGFN afirma que essa data não será adiada de novo.",
-     "Detalhes sobre sistemas e notas emitidas em teste serão explicados pela Receita Federal e pelo Comitê Gestor do IBS."
-    ],
-    "paraQuem": [
-     "Comércio",
-     "Indústria",
-     "Prestadores de serviço",
-     "Simples Nacional",
-     "Contadores"
-    ],
-    "quando": "Impostos atuais até 28/2/2027. Novos impostos a partir de 1º/3/2027. A decisão final de todos os ministros do STF está pendente.",
-    "fazer": [
-     "Use os dois meses a mais para revisar cadastros e testar o sistema de notas.",
-     "Pergunte ao fornecedor do sistema se ele já ajustou as datas.",
-     "Confirme com o seu contador como ficam os impostos de janeiro e fevereiro."
-    ]
-   }
-  },
-  {
    "id": "20261223-nota-tecnica-2026011-v101-eventos",
    "titulo": "Nota Técnica 2026.011 v1.01 - Eventos RTC",
    "data": "2026-12-23",
@@ -2935,6 +2896,45 @@
      "Mantenha o sistema emissor atualizado.",
      "Confira se o total da nota continua igual ao preço cobrado.",
      "Confirme com o seu contador se a sua empresa precisa mudar algo."
+    ]
+   }
+  },
+  {
+   "id": "20261223-pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da",
+   "titulo": "PGFN reafirma segurança jurídica e pleno cumprimento da decisão do STF sobre o cronograma da Reforma Tributária do Consumo",
+   "data": "2026-12-23",
+   "hora": "",
+   "fonte": "PGFN",
+   "tipo": "oficial",
+   "credito": "Fonte: PGFN",
+   "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "A PGFN (órgão que cobra as dívidas com a União) confirmou: a cobrança dos novos impostos da Reforma começa em 1º/3/2027. Até 28/2/2027, seguem valendo os impostos atuais.",
+    "explicacao": [
+     "Em 21/12/2026, o ministro Dias Toffoli, do STF (Supremo Tribunal Federal), aprovou um acordo que adia a mudança por dois meses. O adiamento vale para a CBS (novo imposto federal), as novas alíquotas do IBS (novo imposto de estados e municípios) e o Imposto Seletivo (sobre produtos nocivos).",
+     "A decisão ainda será julgada por todos os ministros. Esse julgamento foi interrompido por um pedido do ministro Flávio Dino. Segundo a PGFN, isso não suspende a decisão, que já está valendo."
+    ],
+    "muda": [
+     "Sim, para quase todas as empresas: em janeiro e fevereiro de 2027, continuam PIS, Cofins, IPI, ICMS e ISS como hoje.",
+     "A nova cobrança começa em 1º/3/2027. A PGFN afirma que essa data não será adiada de novo.",
+     "Detalhes sobre sistemas e notas emitidas em teste serão explicados pela Receita Federal e pelo Comitê Gestor do IBS."
+    ],
+    "paraQuem": [
+     "Comércio",
+     "Indústria",
+     "Prestadores de serviço",
+     "Simples Nacional",
+     "Contadores"
+    ],
+    "quando": "Impostos atuais até 28/2/2027. Novos impostos a partir de 1º/3/2027. A decisão final de todos os ministros do STF está pendente.",
+    "fazer": [
+     "Use os dois meses a mais para revisar cadastros e testar o sistema de notas.",
+     "Pergunte ao fornecedor do sistema se ele já ajustou as datas.",
+     "Confirme com o seu contador como ficam os impostos de janeiro e fevereiro."
     ]
    }
   },
@@ -13155,6 +13155,18 @@
   }
  ],
  "pendentes": [
+  {
+   "titulo": "MEI em 2027: confira as mudanças antes de começar o ano",
+   "data": "2026-12-31",
+   "hora": "15:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81551/mei-em-2027-confira-as-mudancas-antes-de-comecar-o-ano/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ]
+  },
   {
    "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
    "data": "2026-12-31",
