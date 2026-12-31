@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T13:11:46.485Z",
+ "atualizado": "2026-12-31T14:12:08.955Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -104,29 +104,29 @@
   }
  ],
  "fontes": {
-  "Receita Federal": "erro: fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)",
+  "Receita Federal": "ok: 10 (reforma) / 11 (linha do tempo) de 45",
   "Agência Gov": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 1 (reforma) / 2 (linha do tempo) de 20",
   "Comitê Gestor do IBS": "erro: Unexpected token '<', \"<html><hea\"... is not valid JSON",
   "Portal da NF-e": "ok: 21 (reforma) / 7 (linha do tempo) de 59",
-  "Portal da NFS-e": "erro: fetch failed (ETIMEDOUT)",
+  "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 9 (reforma) / 3 (linha do tempo) de 9",
-  "Ministério da Fazenda": "erro: fetch failed (ETIMEDOUT)",
-  "eSocial": "erro: fetch failed (ETIMEDOUT)",
-  "Ministério do Trabalho": "erro: fetch failed (ETIMEDOUT)",
-  "PGFN": "erro: fetch failed (ETIMEDOUT)",
-  "Ministério da Agricultura": "erro: fetch failed (ETIMEDOUT)",
+  "Ministério da Fazenda": "ok: 6 (reforma) / 7 (linha do tempo) de 30",
+  "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
+  "Ministério do Trabalho": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
+  "PGFN": "ok: 2 (reforma) / 6 (linha do tempo) de 29",
+  "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
   "Agência Sebrae": "ok: 3 (reforma) / 3 (linha do tempo) de 10",
   "Agência Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Banco Central": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
-  "INSS": "erro: fetch failed (ETIMEDOUT)",
-  "Previdência Social": "erro: fetch failed (ETIMEDOUT)",
-  "CFC": "ok: 2 (reforma) / 2 (linha do tempo) de 10",
-  "ITI (certificado digital)": "erro: fetch failed (ETIMEDOUT)",
-  "Ministério da Justiça": "erro: fetch failed (ETIMEDOUT)",
+  "INSS": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "Previdência Social": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
+  "CFC": "ok: 3 (reforma) / 3 (linha do tempo) de 10",
+  "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
+  "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Contábeis": "ok: 6 (reforma) / 10 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
@@ -135,10 +135,123 @@
   "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 2 | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Portal Contábeis: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Redação (IA)": "[Gemini] ok: 3 redigidas, 0 descartadas (não são de empresa), 0 com erro, de 3"
  },
- "total": 344,
+ "total": 346,
  "itens": [
+  {
+   "id": "20261231-receita-federal-e-cfc-disponibilizam-perguntas-e-respostas",
+   "titulo": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
+   "data": "2026-12-31",
+   "hora": "10:39",
+   "fonte": "Conselho Federal de Contabilidade",
+   "tipo": "oficial",
+   "credito": "Fonte: Conselho Federal de Contabilidade",
+   "link": "https://cfc.org.br/noticias/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial/",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "O Conselho Federal de Contabilidade informou o lançamento de uma ferramenta de perguntas e respostas voltada a esclarecer a Reforma Tributária do Consumo. O projeto foi criado em conjunto com a Receita Federal e utiliza inteligência artificial com revisão de especialistas. A plataforma já se encontra disponível para acesso.",
+    "explicacao": [
+     "A nova solução integra o portal Conexão RTC e foi desenvolvida pelo Conselho Federal de Contabilidade (CFC) em cooperação com a Receita Federal, a Federação Nacional das Empresas de Serviços Contábeis (Fenacon) e o Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (Sebrae). O objetivo é facilitar o entendimento sobre as alterações na tributação sobre o consumo.",
+     "Para formular os esclarecimentos, o sistema utiliza recursos de inteligência artificial abastecidos por um banco de dados com 152 normas e documentos técnicos. Todas as respostas geradas passam pelo crivo e validação de equipes técnicas do órgão contábil e do Fisco.",
+     "O CFC ressaltou que as explicações possuem finalidade de orientação prática e não substituem os textos legais nem os posicionamentos formais da Receita Federal. O material pode ser consultado por assunto no site ou baixado em arquivo digital, permitindo também o envio de novas perguntas pelos usuários."
+    ],
+    "muda": [
+     "Consulta simplificada: empreendedores e profissionais contam com uma base unificada para esclarecer dúvidas sobre a transição tributária.",
+     "Validação por especialistas: os conteúdos gerados pela tecnologia passam por análise prévia da Receita Federal e do CFC.",
+     "Caráter exclusivamente informativo: os textos servem como orientação e não têm valor de lei ou parecer vinculante."
+    ],
+    "paraQuem": [
+     "Micro, pequenas e médias empresas que passarão pelas mudanças da Reforma Tributária",
+     "Profissionais de contabilidade que prestam assessoria a empreendedores"
+    ],
+    "quando": "Disponibilizado a partir de 31 de dezembro de 2026",
+    "fazer": [
+     "Conversar com o contador responsável para avaliar as orientações da plataforma aplicáveis ao seu setor.",
+     "Acessar o portal Conexão RTC para acompanhar os temas já respondidos e a linha do tempo da reforma."
+    ]
+   }
+  },
+  {
+   "id": "20261231-quando-cai-o-salario-em-janeiro-veja-qual-sera-o-quinto-dia",
+   "titulo": "Quando cai o salário em janeiro? Veja qual será o quinto dia útil em 2027",
+   "data": "2026-12-31",
+   "hora": "10:00",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/quinto-dia-util-do-ano-sera-na-segunda-semana-de-2027-veja-quando-cai-o-salario/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "De acordo com a CNN Brasil, os empregadores têm até o dia 7 de janeiro de 2027 para realizar o pagamento do salário referente a dezembro de 2026. A data corresponde ao quinto dia útil do mês segundo as regras da Consolidação das Leis do Trabalho (CLT). O cálculo considera o sábado como dia útil, ficando domingos e feriados de fora da contagem.",
+    "explicacao": [
+     "A legislação trabalhista estabelece que o pagamento mensal deve ocorrer até o quinto dia útil subsequente ao trabalhado. Como o dia 1º de janeiro de 2027 cai em uma sexta-feira de feriado, o primeiro dia útil considerado é o sábado, dia 2 de janeiro.",
+     "Dessa forma, o prazo final se estende até a quinta-feira da segunda semana do mês. Vale destacar que eventuais alterações na jornada de trabalho, como discussões sobre o encerramento da escala 6x1, não modificam a regra de inclusão do sábado no cômputo dos dias úteis para quitação da folha.",
+     "Essa data-limite se aplica obrigatoriamente aos empregados com carteira assinada, exceto quando houver previsão mais vantajosa definida em convenção ou acordo coletivo. Prestadores contratados como pessoa jurídica (PJ) não se submetem a essa exigência da CLT."
+    ],
+    "muda": [
+     "Prazo de janeiro: a quitação dos salários de dezembro de 2026 pode ser realizada até a quinta-feira, 7 de janeiro de 2027.",
+     "Contagem inalterada: o sábado segue contabilizado normalmente como dia útil para definição do calendário de pagamento.",
+     "Penalidades por atraso: deixar de depositar até o prazo legal pode sujeitar a empresa a ações trabalhistas, correção monetária, juros e até pedidos de rescisão indireta."
+    ],
+    "paraQuem": [
+     "Empresas e empregadores de todos os portes com funcionários sob o regime CLT",
+     "Microempreendedores individuais e pequenos negócios com empregados contratados"
+    ],
+    "quando": "7 de janeiro de 2027 para o salário de dezembro de 2026; prazos mensais variam ao longo de 2027 conforme o calendário.",
+    "fazer": [
+     "Programar o fluxo de caixa para efetuar os depósitos da folha de pagamento até 7 de janeiro de 2027.",
+     "Consultar as convenções e acordos coletivos da categoria para verificar se não há exigência de pagamento antecipado.",
+     "Verificar o calendário anual com a contabilidade para evitar atrasos nas transferências salariais."
+    ]
+   }
+  },
+  {
+   "id": "20261231-feriados-2027-confira-o-calendario-completo-e-folgas-em",
+   "titulo": "Feriados 2027: confira o calendário completo e folgas em dias úteis",
+   "data": "2026-12-31",
+   "hora": "09:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81328/feriados-2027-confira-o-calendario-completo-e-folgas-em-dias-uteis/",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "Segundo o Portal Contábeis, o ano de 2027 terá dez feriados nacionais, dos quais sete cairão em dias úteis e três aos sábados. A configuração exigirá planejamento prévio dos empresários sobre jornadas, escalas de serviço e cumprimento de obrigações trabalhistas.",
+    "explicacao": [
+     "Das datas comemorativas nacionais em dias de semana, três coincidirão com segundas ou sextas-feiras (1º de janeiro, 26 de março e 15 de novembro), permitindo três dias seguidos de descanso. Outros três feriados cairão em terças-feiras (7 de setembro, 12 de outubro e 2 de novembro), o que abre margem para eventuais emendas de jornada nas empresas.",
+     "A análise lembra que pontos facultativos, como Carnaval e Corpus Christi, valem para o funcionalismo público federal e não impõem folga automática na iniciativa privada. Para essas ocasiões, a dispensa depende de normas estaduais ou municipais, convenções coletivas ou decisão individual do empregador por meio de compensação.",
+     "Para negócios autorizados a funcionar em dias de descanso, a legislação em vigor (Lei nº 605/1949) determina o pagamento das horas em dobro caso não haja concessão de folga compensatória. Além disso, a ocorrência de três feriados aos sábados exige cálculo atento de quem compensa essa carga horária de segunda a sexta-feira."
+    ],
+    "muda": [
+     "Escalas e jornadas: três feriados em terças-feiras e três colados em fins de semana exigirão definição antecipada de emendas ou banco de horas.",
+     "Trabalho nos feriados: a atuação nessas datas exige pagamento dobrado caso a empresa não ofereça outro dia de descanso compensatório.",
+     "Compensação de sábado: os feriados de 1º de maio, 20 de novembro e 25 de dezembro ocorrem em sábados, o que demanda ajuste para quem distribui essas horas na semana.",
+     "Pontos facultativos: a paralisação no Carnaval ou em Corpus Christi não é obrigatória para o comércio e serviços privados, salvo regra local ou coletiva."
+    ],
+    "paraQuem": [
+     "Empresas de comércio, serviços, indústria e agro que operam com funcionários contratados pela CLT",
+     "Empreendedores que praticam compensação de horas de sábado durante a semana",
+     "Negócios que mantêm expediente aos finais de semana e feriados"
+    ],
+    "quando": "Válido ao longo de 2027.",
+    "fazer": [
+     "Consultar as convenções e acordos coletivos do setor para conhecer as exigências sobre trabalho em feriados.",
+     "Ajustar as escalas de trabalho e os regimes de compensação de jornada com a equipe.",
+     "Alinhar com o contador a programação dos vencimentos tributários e os reflexos nas folhas de pagamento do ano."
+    ]
+   }
+  },
   {
    "id": "20261231-split-payment-alvo-de-criticas-no-brasil-sistema-semelhante",
    "titulo": "Split payment: alvo de críticas no Brasil, sistema semelhante já funciona em outros países; veja exemplos",
@@ -283,41 +396,6 @@
     "fazer": [
      "Acompanhar a evolução das contratações e demissões no seu segmento econômico ao projetar demandas de mão de obra.",
      "Consultar a assessoria contábil ou trabalhista para monitorar o andamento de propostas legais sobre a jornada de trabalho."
-    ]
-   }
-  },
-  {
-   "id": "20261230-receita-federal-e-cfc-disponibilizam-perguntas-e-respostas",
-   "titulo": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
-   "data": "2026-12-30",
-   "hora": "17:55",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "credito": "Fonte: Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "exp": {
-    "resumo": "Contadores ganharam um site gratuito de perguntas e respostas sobre a Reforma Tributária. As respostas usam inteligência artificial e passam por especialistas.",
-    "explicacao": [
-     "A Receita Federal e o CFC (conselho que reúne os contadores do país) abriram uma página de dúvidas sobre os novos impostos. Fenacon e Sebrae são parceiros. Ela fica no portal Conexão RTC.",
-     "Um programa de inteligência artificial monta as respostas a partir de 152 normas e documentos. Depois, técnicos do CFC e da Receita avaliam o conteúdo. O próprio aviso oficial lembra: a resposta orienta, mas não vale como lei."
-    ],
-    "muda": [
-     "Não, nada muda nos impostos nem nas obrigações da sua empresa. É só um canal de informação.",
-     "O contador pode pesquisar por tema, enviar dúvidas novas e dizer se a resposta ajudou.",
-     "As dúvidas mais repetidas vão orientar os próximos esclarecimentos oficiais."
-    ],
-    "paraQuem": [
-     "Contadores",
-     "Empresas de todos os portes, por meio do contador"
-    ],
-    "quando": "O site já pode ser consultado. Não há prazo a cumprir.",
-    "fazer": [
-     "Avise o seu contador sobre a página, caso ele ainda não conheça.",
-     "Não tome decisões só com base na resposta da ferramenta: confirme com o seu contador."
     ]
    }
   },
@@ -13076,33 +13154,7 @@
    }
   }
  ],
- "pendentes": [
-  {
-   "titulo": "Quinto dia útil do ano será na segunda semana de 2027; veja quando cai o salário",
-   "data": "2026-12-31",
-   "hora": "10:00",
-   "fonte": "CNN Brasil",
-   "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/quinto-dia-util-do-ano-sera-na-segunda-semana-de-2027-veja-quando-cai-o-salario/",
-   "editoria": "Escala 6x1",
-   "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Feriados 2027: confira o calendário completo e folgas em dias úteis",
-   "data": "2026-12-31",
-   "hora": "09:00",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "link": "https://www.contabeis.com.br/noticias/81328/feriados-2027-confira-o-calendario-completo-e-folgas-em-dias-uteis/",
-   "editoria": "Trabalho e eSocial",
-   "tags": [
-    "Trabalho e eSocial"
-   ]
-  }
- ],
+ "pendentes": [],
  "descartados": [
   "https://www.metropoles.com/minas-gerais/cleitinho-critica-supersalario-de-r-425-mil-no-senado-e-defende-escala-5x2",
   "https://www.poder360.com.br/poder-internacional/trabalhadores-protestam-contra-congelamento-de-salarios-na-volkswagen/",
@@ -13120,6 +13172,7 @@
   "https://www.infomoney.com.br/economia/china-prorroga-subsidios-a-emprestimos-ate-2027-para-estimular-economia/"
  ],
  "apelidos": {
+  "20261230-receita-federal-e-cfc-disponibilizam-perguntas-e-respostas": "20261231-receita-federal-e-cfc-disponibilizam-perguntas-e-respostas",
   "20261204-cooperativas-ganham-prazo-ate": "20261206-cooperativas-ganham-prazo-ate",
   "20261219-governo-propoe-acordo-para-adiar-novos-impostos-da-reforma": "20261219-reforma-tributaria-governo-e-estados-propoem-adiar-novo",
   "20261223-comite-gestor-do-ibs-e-receita-federal-emitem-comunicado": "20261224-comunicado-conjunto-receita-federal-do-brasil-rfb-e-comite",
