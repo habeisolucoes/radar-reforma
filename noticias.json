@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T11:05:48.702Z",
+ "atualizado": "2026-12-31T11:57:30.122Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -43,10 +43,36 @@
   "CNN Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 9 com erro, de 10 | g1: The operation was aborted due to timeout | g1: The operation was aborted due to timeout | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Redação (IA)": "[Gemini] ok: 6 redigidas, 0 descartadas (não são de empresa), 4 com erro, de 10 | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | PGFN: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 102,
+ "total": 107,
  "itens": [
+  {
+   "titulo": "MEI terá contribuição mensal maior em 2027; veja os novos valores",
+   "data": "2026-12-31",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml",
+   "assuntos": [
+    "MEI"
+   ],
+   "resumo": "De acordo com o g1, o valor da contribuição mensal paga pelos microempreendedores individuais terá aumento a partir de janeiro de 2027. O reajuste decorre do novo salário mínimo de R$ 1.743 e da inclusão de novos tributos federais e subnacionais na guia de arrecadação.",
+   "destaque": false
+  },
+  {
+   "titulo": "Split payment: alvo de críticas no Brasil, sistema semelhante já funciona em outros países; veja exemplos",
+   "data": "2026-12-31",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/31/split-payment-alvo-de-criticas-no-brasil-sistema-semelhante-ja-funciona-em-outros-paises-veja-exemplos.ghtml",
+   "assuntos": [
+    "Split payment"
+   ],
+   "resumo": "De acordo com o g1, o sistema de split payment está em desenvolvimento no Brasil para recolher tributos sobre o consumo em tempo real nas negociações entre empresas. O mecanismo divide opiniões no setor produtivo devido aos impactos diretos no fluxo de caixa e no capital de giro dos negócios. Modelos com propostas parecidas já operam no exterior.",
+   "destaque": false
+  },
   {
    "titulo": "Ajuste fiscal deve dominar o debate econômico em 2027",
    "data": "2026-12-30",
@@ -61,6 +87,20 @@
    "destaque": false
   },
   {
+   "titulo": "Comunicado Conjunto RFB/CGIBS",
+   "data": "2026-12-30",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "credito": "Fonte: Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs",
+   "assuntos": [
+    "CBS e IBS",
+    "Split payment"
+   ],
+   "resumo": "A Receita Federal e o Comitê Gestor do IBS anunciaram que a adoção do split payment começará em 2027 de maneira escalonada e facultativa para negócios entre empresas. O mecanismo fará a retenção imediata dos tributos no ato do pagamento, sem alterar o início oficial da cobrança da CBS e do IBS previsto para março de 2027.",
+   "destaque": false
+  },
+  {
    "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma Tributária",
    "data": "2026-12-30",
    "fonte": "Receita Federal",
@@ -71,6 +111,32 @@
     "CBS e IBS"
    ],
    "resumo": "A Receita Federal e o Comitê Gestor do IBS prorrogaram a vigência do Programa Nacional de Conformidade Tributária até 28 de fevereiro de 2027. A iniciativa acompanha o adiamento da cobrança do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS) para 1º de março de 2027. Com a medida, os negócios ganham prazo extra para se adequar ao novo sistema tributário sem correr risco de punições imediatas por falhas de adaptação.",
+   "destaque": false
+  },
+  {
+   "titulo": "Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027",
+   "data": "2026-12-30",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "credito": "Fonte: Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027",
+   "assuntos": [
+    "Simples Nacional"
+   ],
+   "resumo": "A Receita Federal informou que o Comitê Gestor do Simples Nacional adiou para 1º de março de 2027 o início da cobrança das novas regras e tributos da Reforma Tributária. A decisão cumpre um acordo homologado pelo Supremo Tribunal Federal para dar previsibilidade às micro e pequenas empresas. Com isso, o cálculo dos impostos em janeiro e fevereiro de 2027 continuará seguindo a sistemática vigente em 2026.",
+   "destaque": false
+  },
+  {
+   "titulo": "XML da nota fiscal: entenda o que é e por que armazenar",
+   "data": "2026-12-30",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81327/xml-da-nota-fiscal-entenda-o-que-e-e-por-que-armazenar/",
+   "assuntos": [
+    "Nota fiscal"
+   ],
+   "resumo": "De acordo com o Portal Contábeis, empresas emissoras e destinatárias credenciadas devem armazenar obrigatoriamente o arquivo XML da Nota Fiscal Eletrônica (NF-e), pois o DANFE não substitui o documento original. O tempo de retenção varia segundo a legislação de cada tributo, alcançando cinco anos no caso do ICMS em São Paulo.",
    "destaque": false
   },
   {

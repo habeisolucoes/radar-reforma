@@ -8657,16 +8657,83 @@
   "falhas": 2
  },
  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs": {
-  "falhas": 1
+  "resumo": "A Receita Federal e o Comitê Gestor do IBS anunciaram que a adoção do split payment começará em 2027 de maneira escalonada e facultativa para negócios entre empresas. O mecanismo fará a retenção imediata dos tributos no ato do pagamento, sem alterar o início oficial da cobrança da CBS e do IBS previsto para março de 2027.",
+  "explicacao": [
+   "A Secretaria Especial da Receita Federal do Brasil (RFB) e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) informaram que o split payment será introduzido aos poucos entre 2027 e 2028. Previsto na Lei Complementar nº 214/2025, o sistema recolhe a Contribuição sobre Bens e Serviços (CBS) e o Imposto sobre Bens e Serviços (IBS) no instante da liquidação da transação financeira.",
+   "Nessa etapa inicial, o uso da ferramenta será opcional e restrito a transações comerciais feitas entre pessoas jurídicas (B2B). Vendas de mercadorias ou serviços destinadas ao consumidor final pessoa física ficam fora dessa sistemática de retenção.",
+   "O governo esclareceu que a implantação gradual não altera o início da cobrança dos novos impostos, marcado para 1º de março de 2027. A apropriação de créditos tributários também continuará garantida por outras formas de quitação já previstas em lei, como a compensação, o pagamento direto ou o recolhimento pelo adquirente.",
+   "O comunicado reforça ainda que o procedimento não eleva tributos nem impõe taxas extras das autoridades para ser utilizado, funcionando apenas como uma via operacional de recolhimento dos valores devidos."
+  ],
+  "muda": [
+   "Operações entre empresas: poderão usar o recolhimento automático da CBS e do IBS no momento do pagamento de forma opcional a partir de 2027.",
+   "Vendas a pessoas físicas: continuam funcionando no modelo tradicional, sem a aplicação do split payment.",
+   "Créditos tributários: continuam sendo gerados normalmente mesmo sem a adesão ao split payment, desde que os tributos sejam quitados pelas vias regulares permitidas na legislação."
+  ],
+  "paraQuem": [
+   "Empresas que realizam vendas e compras de bens e serviços de outras empresas (operações B2B)"
+  ],
+  "quando": "Início gradual do split payment a partir de 2027 com conclusão em 2028; cobrança da CBS e do IBS mantida para 1º de março de 2027; instituições financeiras devem liberar a ferramenta no segundo semestre de 2027.",
+  "fazer": [
+   "Acompanhar os comunicados do seu banco sobre a liberação técnica do split payment a partir do segundo semestre de 2027.",
+   "Consultar o contador para verificar qual formato de quitação dos novos tributos será mais viável para o fluxo de caixa do negócio."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-31"
  },
  "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-anunciam-implementacao-gradual-do-split-payment-a-partir-de-2027": {
   "falhas": 1
  },
  "https://g1.globo.com/economia/noticia/2026/12/31/split-payment-alvo-de-criticas-no-brasil-sistema-semelhante-ja-funciona-em-outros-paises-veja-exemplos.ghtml": {
-  "falhas": 1
+  "resumo": "De acordo com o g1, o sistema de split payment está em desenvolvimento no Brasil para recolher tributos sobre o consumo em tempo real nas negociações entre empresas. O mecanismo divide opiniões no setor produtivo devido aos impactos diretos no fluxo de caixa e no capital de giro dos negócios. Modelos com propostas parecidas já operam no exterior.",
+  "explicacao": [
+   "O split payment consiste na separação automática e imediata da fatia dos tributos no momento exato da liquidação financeira da venda, direcionando a quantia para os cofres públicos da União, dos estados e dos municípios. O objetivo principal do poder público é diminuir a sonegação fiscal nas transações comerciais.",
+   "A mudança gera preocupação no meio empresarial porque hoje o recolhimento dos impostos acontece apenas no mês seguinte às operações de venda. Esse intervalo atual permite que as companhias utilizem esses recursos temporariamente como capital de giro no dia a dia operacional.",
+   "Em contrapartida, a administração pública afirma que o novo formato viabilizará a apropriação quase instantânea dos créditos tributários gerados nas etapas anteriores da cadeia. Segundo estudo divulgado pelo portal, sistemas com retenção tributária semelhante já funcionam em locais como Itália, Polônia, República Tcheca, Azerbaijão e Chile, cada um com regras próprias."
+  ],
+  "muda": [
+   "Recolhimento imediato: a parcela correspondente aos impostos deixa de ser paga no mês seguinte e passa a ser retida no instante da liquidação da venda.",
+   "Capital de giro: as empresas perdem o prazo temporário entre a emissão da nota e o vencimento do tributo, recurso frequentemente usado para financiar o caixa diário.",
+   "Aproveitamento de créditos: a compensação dos créditos de tributos pagos nas compras anteriores da cadeia produtiva deve ocorrer de maneira quase imediata."
+  ],
+  "paraQuem": [
+   "Empresas de todos os portes que realizam operações de venda de mercadorias ou prestação de serviços tributadas sobre o consumo",
+   "Comércios e indústrias que dependem do fluxo de caixa e de créditos tributários para manter o capital de giro"
+  ],
+  "quando": "Sem data definida na fonte",
+  "fazer": [
+   "Avaliar com a assessoria contábil como o modelo de recolhimento em tempo real e a apropriação rápida de créditos podem afetar o caixa da empresa.",
+   "Acompanhar as discussões e a regulamentação do sistema para planejar a gestão do capital de giro."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-31"
  },
  "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml": {
-  "falhas": 1
+  "resumo": "De acordo com o g1, o valor da contribuição mensal paga pelos microempreendedores individuais terá aumento a partir de janeiro de 2027. O reajuste decorre do novo salário mínimo de R$ 1.743 e da inclusão de novos tributos federais e subnacionais na guia de arrecadação.",
+  "explicacao": [
+   "A parcela destinada ao Instituto Nacional do Seguro Social (INSS) foi atualizada com base no novo piso salarial nacional. O cálculo utiliza a alíquota padrão de 5% para a maioria dos cadastros e de 12% no caso do transportador autônomo de cargas, elevando os recolhimentos básicos para R$ 87,15 e R$ 209,16, respectivamente.",
+   "Além do ajuste previdenciário e das cobranças habituais de ICMS e ISS conforme o setor de atuação, o Documento de Arrecadação do Simples Nacional (DAS-MEI) passará a incorporar valores relativos à reforma tributária. Em 2027, serão cobrados R$ 0,99 referentes à Contribuição sobre Bens e Serviços (CBS) e R$ 0,01 do Imposto sobre Bens e Serviços (IBS) para todos os inscritos.",
+   "Com essas modificações, o custo total da guia mensal para a categoria convencional passará a oscilar entre R$ 89,15 e R$ 94,15. A regularidade desse pagamento garante a cobertura previdenciária ao titular, permitindo acesso a benefícios como aposentadorias, auxílio por incapacidade temporária e salário-maternidade."
+  ],
+  "muda": [
+   "Comércio e indústria: o valor total mensal do DAS-MEI sobe para R$ 89,15.",
+   "Prestação de serviços: o recolhimento total passa para R$ 93,15 por mês.",
+   "Comércio e serviços integrados: a guia mensal atinge a quantia de R$ 94,15.",
+   "MEI caminhoneiro: as contribuições mensais passam a variar entre R$ 211,16 e R$ 216,16, a depender do tipo de carga e trajeto."
+  ],
+  "paraQuem": [
+   "Microempreendedores individuais (MEI) em geral",
+   "MEIs caminhoneiros e transportadores autônomos"
+  ],
+  "quando": "A nova cobrança passa a valer na competência de janeiro de 2027, com vencimento do primeiro boleto reajustado em 22 de fevereiro de 2027.",
+  "fazer": [
+   "Atualizar o planejamento financeiro da empresa para absorver os novos custos mensais a partir de 2027.",
+   "Emitir os documentos de arrecadação atualizados diretamente no Portal do Simples Nacional ou pelo aplicativo oficial do MEI."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-31"
  },
  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria": {
   "resumo": "A Receita Federal e o Comitê Gestor do IBS prorrogaram a vigência do Programa Nacional de Conformidade Tributária até 28 de fevereiro de 2027. A iniciativa acompanha o adiamento da cobrança do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS) para 1º de março de 2027. Com a medida, os negócios ganham prazo extra para se adequar ao novo sistema tributário sem correr risco de punições imediatas por falhas de adaptação.",
@@ -8689,6 +8756,86 @@
   "fazer": [
    "Alinhar com o contador o cronograma de revisão dos cadastros fiscais e das novas rotinas operacionais da empresa.",
    "Confirmar com o fornecedor do sistema de emissão de notas se o software estará totalmente parametrizado e testado antes de março de 2027."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-31"
+ },
+ "https://www.infomoney.com.br/economia/cmn-define-regras-de-linha-de-credito-de-r-3-bi-para-companhias-aereas/": {
+  "resumo": "Segundo o InfoMoney, o Conselho Monetário Nacional (CMN) aprovou as regras de uma linha de crédito de até R$ 3 bilhões voltada para empresas de aviação em 2027. Os recursos são destinados ao capital de giro de companhias que operam rotas domésticas regulares e têm origem no Fundo Nacional de Aviação Civil (Fnac).",
+  "explicacao": [
+   "A medida regulamenta o suporte financeiro previsto em medidas provisórias assinadas pelo governo federal no início do mês. A gestão operacional dos financiamentos caberá ao Banco do Brasil, com o risco de crédito assumido integralmente pela União.",
+   "Para ter acesso aos recursos, a empresa precisa atuar em voos regulares nacionais. Cada companhia aérea ou grupo econômico com fatia superior a 5% desse mercado poderá contratar até R$ 972 milhões, pagando juros indexados à média do Certificado de Depósito Interbancário (CDI).",
+   "O prazo final para a quitação total dos contratos será 17 de dezembro de 2027. Além disso, as empresas que tiverem tomado o crédito emergencial liberado em 2026 devem quitar essa dívida anterior antes de assinar o novo contrato."
+  ],
+  "muda": [
+   "Crédito para giro: companhias aéreas domésticas podem financiar seu fluxo de caixa com juros equivalentes à média do CDI.",
+   "Teto por participante: grupos ou operadoras com mais de 5% de mercado têm limite individual fixado em R$ 972 milhões.",
+   "Regra de adimplência: negócios que recorreram ao empréstimo emergencial de 2026 precisam liquidar o saldo pendente para obter a nova linha.",
+   "Prazo de demanda: o volume financeiro não solicitado até 29 de março de 2027 poderá ser redistribuído entre as demais companhias."
+  ],
+  "paraQuem": [
+   "Empresas e grupos econômicos que realizam voos domésticos regulares no Brasil"
+  ],
+  "quando": "Empréstimos válidos para 2027, com pedidos até 29 de março de 2027 e vencimento total em 17 de dezembro de 2027",
+  "fazer": [
+   "Checar a elegibilidade da companhia aérea em relação à fatia de mercado e à regularidade das rotas domésticas.",
+   "Levantar eventuais pendências do financiamento emergencial de 2026 para programar a liquidação prévia.",
+   "Buscar o Banco do Brasil para instruir o processo de contratação dentro do prazo limite do primeiro trimestre de 2027."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-31"
+ },
+ "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027": {
+  "resumo": "A Receita Federal informou que o Comitê Gestor do Simples Nacional adiou para 1º de março de 2027 o início da cobrança das novas regras e tributos da Reforma Tributária. A decisão cumpre um acordo homologado pelo Supremo Tribunal Federal para dar previsibilidade às micro e pequenas empresas. Com isso, o cálculo dos impostos em janeiro e fevereiro de 2027 continuará seguindo a sistemática vigente em 2026.",
+  "explicacao": [
+   "A Resolução CGSN nº 200/2026 foi aprovada após entendimento no Supremo Tribunal Federal (STF) para prorrogar o começo da transição tributária sobre o consumo. Durante os meses de janeiro e fevereiro de 2027, os negócios optantes pelo Simples Nacional continuam apurando e pagando seus tributos com base nas tabelas aplicadas em 2026.",
+   "O adiamento abrange o início da cobrança do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS), além das novas regras de apropriação de créditos. Também ficaram para março de 2027 o novo conceito ampliado de receita bruta, as mudanças na apuração dos últimos 12 meses para receita e folha de pagamentos, e as alterações ligadas a PIS/Pasep, Cofins e IPI.",
+   "Por outro lado, algumas determinações entram em vigor logo no início do ano. O fim da opção pelo regime de caixa começa a valer já em janeiro de 2027, exigindo a tributação pelo regime de competência sobre as receitas auferidas. Também seguem valendo para o início de 2027 o sublimite único de R$ 3,6 milhões para ICMS e ISS e as adesões ao regime feitas no ano anterior."
+  ],
+  "muda": [
+   "Cálculo dos impostos: janeiro e fevereiro de 2027 permanecem utilizando as tabelas e regras vigentes em 2026.",
+   "Cobrança de IBS e CBS: o recolhimento dos novos tributos e o aproveitamento de créditos foram transferidos para 1º de março de 2027.",
+   "Fim do regime de caixa: a partir de 1º de janeiro de 2027, a empresa deve tributar as receitas no momento em que são auferidas, mesmo que ainda não tenham sido recebidas.",
+   "Sublimite estadual e municipal: fica estabelecido em R$ 3,6 milhões o teto único para recolhimento de ICMS e ISS dentro do Simples Nacional."
+  ],
+  "paraQuem": [
+   "Microempresas (ME) e Empresas de Pequeno Porte (EPP) optantes pelo Simples Nacional",
+   "Empresas do Simples que recolhem ICMS e ISS",
+   "Contadores e responsáveis pela apuração fiscal de pequenos negócios"
+  ],
+  "quando": "Resolução aprovada em 28 de dezembro de 2026; fim do regime de caixa e sublimite valem em 1º de janeiro de 2027; cobrança de IBS, CBS e novas tabelas adiadas para 1º de março de 2027.",
+  "fazer": [
+   "Alinhar com o profissional de contabilidade a apuração pelo regime de competência a partir de janeiro de 2027.",
+   "Manter o recolhimento dos primeiros dois meses do ano conforme as tabelas habituais de 2026.",
+   "Acompanhar o planejamento tributário para a entrada em vigor do IBS e da CBS em março de 2027."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-31"
+ },
+ "https://www.contabeis.com.br/noticias/81327/xml-da-nota-fiscal-entenda-o-que-e-e-por-que-armazenar/": {
+  "resumo": "De acordo com o Portal Contábeis, empresas emissoras e destinatárias credenciadas devem armazenar obrigatoriamente o arquivo XML da Nota Fiscal Eletrônica (NF-e), pois o DANFE não substitui o documento original. O tempo de retenção varia segundo a legislação de cada tributo, alcançando cinco anos no caso do ICMS em São Paulo.",
+  "explicacao": [
+   "O arquivo XML representa a nota fiscal de fato perante as autoridades fiscais, contendo todas as informações da operação, impostos e assinatura digital validada pela Secretaria da Fazenda (Sefaz). Por outro lado, o DANFE (Documento Auxiliar da Nota Fiscal Eletrônica) atua apenas como uma representação gráfica simplificada em papel ou PDF, não tendo valor legal definitivo para fins de arquivo.",
+   "Mesmo que a Sefaz receba os dados durante a emissão, o contribuinte continua com o dever legal de manter seu próprio arquivo seguro. Os órgãos fazendários não fornecem cópias de segurança caso a empresa perca os registros, tornando indispensável o controle interno de entradas e saídas.",
+   "A guarda adequada dos documentos estruturados também dá suporte direto à escrituração contábil, conferência de créditos e apuração correta dos tributos devidos ao longo dos anos."
+  ],
+  "muda": [
+   "Conservar apenas PDFs ou vias impressas do DANFE não atende à exigência legal de guarda fiscal.",
+   "O arquivo precisa permanecer exatamente em seu formato original, com o protocolo de uso e a assinatura digital preservados.",
+   "Destinatários autorizados a emitir notas fiscais também são obrigados a arquivar o XML das notas de compra que recebem."
+  ],
+  "paraQuem": [
+   "Empresas emissoras de Nota Fiscal Eletrônica em qualquer regime tributário",
+   "Comércios, indústrias e serviços credenciados à emissão de NF-e que recebem mercadorias"
+  ],
+  "quando": "Depende da legislação de cada imposto (em São Paulo, por exemplo, o ICMS fixa a guarda por cinco anos)",
+  "fazer": [
+   "Criar rotinas regulares de cópia de segurança (backup) em locais separados dos sistemas operacionais.",
+   "Estruturar o armazenamento digital dividindo as notas por período, CNPJ e fornecedor.",
+   "Confirmar com o contador os prazos de retenção aplicáveis aos tributos da sua empresa."
   ],
   "autor": "ia",
   "ia": "Gemini",
