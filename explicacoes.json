@@ -8623,12 +8623,43 @@
   "falhas": 1
  },
  "https://www.metropoles.com/brasil/marinho-fim-da-6x1-nao-tem-relacao-com-perda-de-empregos-em-novembro": {
-  "falhas": 1
+  "resumo": "Segundo o portal Metrópoles, o Brasil registrou o fechamento de 12,7 mil postos de trabalho formal em novembro, apresentando o pior desempenho para o mês desde 2020. O ministro do Trabalho e Emprego, Luiz Marinho, declarou que o saldo negativo não tem ligação com o debate em torno do fim da escala 6x1.",
+  "explicacao": [
+   "Os dados apresentados fazem parte do Cadastro Geral de Empregados e Desempregados (Caged). O resultado negativo de novembro resultou da diferença entre 1.909.758 admissões e 1.922.509 desligamentos. Nos dez primeiros meses do ano, o saldo de empregos formais havia sido positivo em todos os períodos.",
+   "O recuo geral foi provocado por perdas em três dos cinco grandes grupos econômicos: a construção fechou 41.933 vagas, a indústria encerrou 36.691 postos e a agropecuária perdeu 19.323 postos de trabalho. Em sentido contrário, o comércio abriu 55.969 vagas e o setor de serviços gerou 29.232 novos postos.",
+   "Ao comentar os números, o ministro defendeu que a perda de postos não tem ligação com a discussão sobre a jornada de trabalho. Para o chefe da pasta, eventuais mudanças na jornada levariam a novas contratações, e não a demissões no mercado de trabalho."
+  ],
+  "muda": [
+   "Construção, indústria e agropecuária apresentaram saldo negativo de vagas com carteira assinada em novembro.",
+   "Comércio e serviços mantiveram abertura líquida de vagas formais no mesmo período.",
+   "O posicionamento oficial do governo afasta a relação entre demissões recentes e a pauta de alteração da escala de trabalho 6x1."
+  ],
+  "paraQuem": [
+   "Empresas dos setores da construção civil, indústria, agropecuária, comércio e serviços",
+   "Empregadores que contratam sob regime de carteira assinada (CLT)"
+  ],
+  "quando": "Dados referentes ao mês de novembro, divulgados pelo governo em 30 de dezembro.",
+  "fazer": [
+   "Acompanhar a evolução das contratações e demissões no seu segmento econômico ao projetar demandas de mão de obra.",
+   "Consultar a assessoria contábil ou trabalhista para monitorar o andamento de propostas legais sobre a jornada de trabalho."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-31"
  },
  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cmn-define-regras-de-linha-de-credito-de-ate-r-3-bilhoes-para-empresas-aereas-em-2027": {
   "falhas": 1
  },
  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/mudancas-na-tributacao-do-simples-nacional-sao-adiadas-para-marco-de-2027": {
+  "falhas": 1
+ },
+ "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial": {
+  "falhas": 1
+ },
+ "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs": {
+  "falhas": 1
+ },
+ "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-anunciam-implementacao-gradual-do-split-payment-a-partir-de-2027": {
   "falhas": 1
  }
 }
