@@ -8654,12 +8654,44 @@
   "falhas": 1
  },
  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs": {
   "falhas": 1
  },
  "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-anunciam-implementacao-gradual-do-split-payment-a-partir-de-2027": {
   "falhas": 1
+ },
+ "https://g1.globo.com/economia/noticia/2026/12/31/split-payment-alvo-de-criticas-no-brasil-sistema-semelhante-ja-funciona-em-outros-paises-veja-exemplos.ghtml": {
+  "falhas": 1
+ },
+ "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml": {
+  "falhas": 1
+ },
+ "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria": {
+  "resumo": "A Receita Federal e o Comitê Gestor do IBS prorrogaram a vigência do Programa Nacional de Conformidade Tributária até 28 de fevereiro de 2027. A iniciativa acompanha o adiamento da cobrança do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS) para 1º de março de 2027. Com a medida, os negócios ganham prazo extra para se adequar ao novo sistema tributário sem correr risco de punições imediatas por falhas de adaptação.",
+  "explicacao": [
+   "A decisão foi publicada por meio do Ato Conjunto RFB/CGIBS nº 28/2026 e está alinhada a um acordo homologado pelo Supremo Tribunal Federal (STF), que transferiu o início da exigência do IBS e da CBS para março de 2027.",
+   "Segundo o órgão oficial, a manutenção do programa de conformidade visa dar apoio e segurança jurídica a empresas, contadores e empresas de tecnologia responsáveis por sistemas de gestão. O intuito é permitir que esses agentes façam os testes e revisões necessárias com orientação do Fisco.",
+   "Na prática, as administrações tributárias asseguram que inconsistências identificadas nessa fase de transição possam ser corrigidas sem a incidência automática de penalidades fiscais."
+  ],
+  "muda": [
+   "Prazo de orientação estendido: o Programa Nacional de Conformidade Tributária permanece em vigor até o dia 28 de fevereiro de 2027.",
+   "Início da cobrança adiado: a vigência prática do IBS e da CBS foi transferida para 1º de março de 2027.",
+   "Margem para ajustes sem multa: erros ou divergências gerados pela adaptação ao modelo tributário contam com oportunidade de correção antes de penalizações."
+  ],
+  "paraQuem": [
+   "Empresas de comércio, serviços, indústria e agronegócio que se preparam para a Reforma Tributária",
+   "Profissionais e escritórios de contabilidade",
+   "Desenvolvedores e fornecedores de softwares fiscais e de faturamento"
+  ],
+  "quando": "Programa de conformidade estendido até 28 de fevereiro de 2027; início da cobrança do IBS e da CBS marcado para 1º de março de 2027.",
+  "fazer": [
+   "Alinhar com o contador o cronograma de revisão dos cadastros fiscais e das novas rotinas operacionais da empresa.",
+   "Confirmar com o fornecedor do sistema de emissão de notas se o software estará totalmente parametrizado e testado antes de março de 2027."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2026-12-31"
  }
 }
