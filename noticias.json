@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T15:03:05.868Z",
+ "atualizado": "2026-12-31T15:58:59.471Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -21,12 +21,12 @@
   "Portal da NF-e": "ok: 21 (reforma) / 7 (linha do tempo) de 59",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 9 (reforma) / 3 (linha do tempo) de 9",
-  "Ministério da Fazenda": "ok: 6 (reforma) / 7 (linha do tempo) de 30",
+  "Ministério da Fazenda": "ok: 9 (reforma) / 10 (linha do tempo) de 30",
   "eSocial": "ok: 0 (reforma) / 2 (linha do tempo) de 30",
   "Ministério do Trabalho": "ok: 0 (reforma) / 1 (linha do tempo) de 30",
   "PGFN": "ok: 2 (reforma) / 6 (linha do tempo) de 29",
   "Ministério da Agricultura": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
-  "Agência Sebrae": "ok: 3 (reforma) / 3 (linha do tempo) de 10",
+  "Agência Sebrae": "ok: 4 (reforma) / 3 (linha do tempo) de 10",
   "Agência Brasil": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "Banco Central": "ok: 0 (reforma) / 3 (linha do tempo) de 10",
   "Banco Central (notas)": "ok: 0 (reforma) / 2 (linha do tempo) de 10",
@@ -36,16 +36,16 @@
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Contábeis": "ok: 6 (reforma) / 10 (linha do tempo) de 30",
+  "Contábeis": "ok: 7 (reforma) / 10 (linha do tempo) de 30",
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 4 (reforma) / 4 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 0 com erro, de 0"
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 2 | Agência Sebrae: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Ministério da Fazenda: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 111,
+ "total": 110,
  "itens": [
   {
    "titulo": "MEI terá contribuição mensal maior em 2027; veja os novos valores",
@@ -58,19 +58,6 @@
     "MEI"
    ],
    "resumo": "De acordo com o g1, o valor da contribuição mensal paga pelos microempreendedores individuais terá aumento a partir de janeiro de 2027. O reajuste decorre do novo salário mínimo de R$ 1.743 e da inclusão de novos tributos federais e subnacionais na guia de arrecadação.",
-   "destaque": false
-  },
-  {
-   "titulo": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
-   "data": "2026-12-31",
-   "fonte": "Conselho Federal de Contabilidade",
-   "tipo": "oficial",
-   "credito": "Fonte: Conselho Federal de Contabilidade",
-   "link": "https://cfc.org.br/noticias/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial/",
-   "assuntos": [
-    "Reforma"
-   ],
-   "resumo": "O Conselho Federal de Contabilidade informou o lançamento de uma ferramenta de perguntas e respostas voltada a esclarecer a Reforma Tributária do Consumo. O projeto foi criado em conjunto com a Receita Federal e utiliza inteligência artificial com revisão de especialistas. A plataforma já se encontra disponível para acesso.",
    "destaque": false
   },
   {
