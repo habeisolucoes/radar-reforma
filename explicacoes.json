@@ -2894,7 +2894,29 @@
   "em": "2026-12-16"
  },
  "https://www.infomoney.com.br/mercados/fim-da-6x1-quais-acoes-da-bolsa-sao-mais-afetadas-por-inicio-do-modelo-5x2/": {
-  "falhas": 1
+  "resumo": "Bancos calcularam o custo da nova jornada para grandes empresas. Comércio, saúde, educação, construção e indústria devem sentir mais. O limite semanal já caiu para 42 horas.",
+  "explicacao": [
+   "A mudança na Constituição reduziu a jornada máxima de 44 para 42 horas por semana, sem corte de salário e com dois dias de descanso. Em dezembro de 2027, o limite cai para 40 horas.",
+   "Bancos e corretoras estimaram o efeito nas empresas da Bolsa. Pesa mais para quem abre seis ou sete dias por semana, como supermercados, farmácias e hospitais. Os números são projeções e variam de um banco para outro."
+  ],
+  "muda": [
+   "Sim, a nova jornada vale para quem tem empregados. Já as contas dos bancos tratam só de grandes empresas.",
+   "Pode ser preciso reorganizar escalas ou contratar. Um banco calcula 4,8% a mais de mão de obra na saúde para cobrir as 42 horas.",
+   "Um consultor ouvido estima que de 35% a 45% do custo extra pode ir para os preços em 2027.",
+   "Ainda há discussão sobre o cálculo do descanso de quem recebe por hora, como professores."
+  ],
+  "paraQuem": [
+   "Empregadores",
+   "Comércio que abre seis ou sete dias",
+   "Clínicas, escolas, construção e indústria"
+  ],
+  "quando": "Limite de 42 horas desde 16/12/2026 e de 40 horas em dezembro de 2027.",
+  "fazer": [
+   "Some as horas semanais de cada empregado e veja se passam de 42.",
+   "Calcule o custo da nova escala antes de mexer nos preços.",
+   "Confirme com o seu contador as regras de hora extra e de quem recebe por hora."
+  ],
+  "em": "2026-12-31"
  },
  "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/escala-5x2-duvidas.ghtml": {
   "resumo": "O g1 respondeu a 12 dúvidas sobre a escala 5x2. O salário não cai, e as duas folgas não precisam ser seguidas nem no fim de semana.",
@@ -4143,7 +4165,27 @@
   "em": "2026-12-17"
  },
  "https://www.infomoney.com.br/mercados/reforma-tributaria-vira-dor-de-cabeca-para-localiza-e-saneamento-mas-favorece-rumo/": {
-  "falhas": 1
+  "resumo": "Um banco calculou quem ganha e quem perde com a Reforma Tributária em 2027. Água e esgoto e aluguel de carros podem ficar mais caros. São estimativas, não regras.",
+  "explicacao": [
+   "O banco Goldman Sachs analisou grandes empresas de infraestrutura e energia. Para ele, o setor de água e esgoto é o mais exposto, porque não terá desconto nos novos impostos. A locadora Localiza também perderia parte dos créditos de imposto que usa hoje.",
+   "Já as distribuidoras de combustíveis e a ferrovia Rumo podem se beneficiar. A troca de PIS e Cofins pela CBS (novo imposto federal) pode somar cerca de R$ 0,03 por litro de gasolina ou diesel, na conta do banco."
+  ],
+  "muda": [
+   "Não, nada muda de imediato. O texto traz previsões de um banco, e não uma regra nova.",
+   "Se as previsões se confirmarem, custos como água, aluguel de veículos e combustível podem subir um pouco.",
+   "O efeito na conta de luz tende a ser pequeno, segundo o banco."
+  ],
+  "paraQuem": [
+   "Empresas que alugam veículos",
+   "Negócios com gasto alto de água ou combustível",
+   "Transportadoras"
+  ],
+  "quando": "A troca de impostos começa em 2027 e termina em 2033. O tamanho dos reajustes ainda não está definido.",
+  "fazer": [
+   "Acompanhe os gastos com água, frete, combustível e aluguel de veículos ao longo de 2027.",
+   "Leia a cláusula de reajuste dos seus contratos e tire dúvidas com o seu contador."
+  ],
+  "em": "2026-12-31"
  },
  "https://www.contabeis.com.br/noticias/81913/reforma-tributaria-exige-analise-de-contratos-publicos/": {
   "resumo": "Técnicos das finanças estaduais prepararam um guia sobre o efeito da Reforma Tributária nos contratos com o governo. Ele ajuda a avaliar quando o preço combinado pode ser revisto.",
@@ -4503,7 +4545,26 @@
   ]
  },
  "https://www.poder360.com.br/poder-midia/com-fim-da-6-x-1-ebc-tira-reporter-brasil-do-ar-aos-sabados/": {
-  "falhas": 1
+  "resumo": "A TV Brasil deixou de exibir o telejornal \"Repórter Brasil\" aos sábados por causa da nova jornada de trabalho. É um exemplo de empresa que mudou o funcionamento para dar dois dias de folga.",
+  "explicacao": [
+   "A EBC, empresa pública dona da TV Brasil, cortou a edição de sábado do seu principal telejornal. Ela alegou que a escala 5x2 (cinco dias de trabalho e dois de descanso) reduziu a capacidade da equipe.",
+   "Sindicatos de jornalistas criticaram a decisão e pediram concurso público. A EBC respondeu que o horário terá outro programa de reportagem e que a cobertura do fim de semana continua."
+  ],
+  "muda": [
+   "Não, essa decisão vale só para a emissora.",
+   "A regra por trás dela, porém, atinge quem tem empregados: a semana agora tem dois dias de descanso.",
+   "Quem abre aos sábados pode precisar de rodízio, de mais gente ou de outro horário."
+  ],
+  "paraQuem": [
+   "Empregadores que funcionam aos sábados",
+   "Comércio e prestadores de serviços"
+  ],
+  "quando": "A escala 5x2 vale desde 16/12/2026. O telejornal saiu da grade de sábado em 19/12/2026.",
+  "fazer": [
+   "Confira se a escala da sua equipe garante os dois dias de descanso por semana.",
+   "Antes de mudar horários ou contratos, confirme com o seu contador."
+  ],
+  "em": "2026-12-31"
  },
  "https://www.metropoles.com/sao-paulo/prefeitura-preve-impacto-de-r-1-bilhao-no-sistema-de-onibus-com-fim-da-6x1": {
   "resumo": "De acordo com o Metrópoles, a Prefeitura de São Paulo estima que a troca da escala 6x1 pela jornada 5x2 pode elevar a tarifa de ônibus de R$ 5,30 para R$ 6,34 na capital. O estudo, conduzido pela Secretaria Municipal de Mobilidade Urbana e Transporte (SMT) e pela SPTrans, aponta um aumento de R$ 1 bilhão por ano nas despesas operacionais do sistema. Se os custos forem repassados de forma integral à população, o reajuste no bilhete chegará a 19,6%.",
@@ -8546,16 +8607,80 @@
   "falhas": 3
  },
  "https://www.infomoney.com.br/minhas-financas/ipva-2027-como-pagar-o-imposto/": {
-  "falhas": 2
+  "resumo": "O IPVA 2027 pode ser pago por Pix em boa parte dos estados. Em Minas Gerais, os vencimentos começam em 15/02/2027. Cuidado com sites e códigos falsos.",
+  "explicacao": [
+   "O calendário do imposto dos veículos muda de estado para estado. São Paulo começa em 11/01, Rio de Janeiro em 19/01 e Minas em 15/02. Os três dão 3% de desconto para quem paga à vista.",
+   "Golpistas copiam as páginas do governo e geram códigos Pix falsos. A página pode ser falsa mesmo quando mostra a placa, o Renavam (número de registro do veículo) e o valor certos."
+  ],
+  "muda": [
+   "Sim, para quem tem carro, moto ou caminhão, inclusive no nome da empresa: é hora de reservar o dinheiro.",
+   "Em Minas, quem se enquadra no programa Bom Pagador tem mais 3% de desconto.",
+   "Pagar com cartão costuma ter taxa extra."
+  ],
+  "paraQuem": [
+   "Empresas com veículos",
+   "MEI e autônomos que usam veículo no trabalho",
+   "Donos de veículos em geral"
+  ],
+  "quando": "Início dos vencimentos: SP em 11/01/2027, RJ em 19/01/2027 e MG em 15/02/2027. Nos outros estados, confira no site da Fazenda estadual.",
+  "fazer": [
+   "Digite você mesmo o endereço do site oficial e veja se ele termina em .gov.br.",
+   "Não pague por link recebido em WhatsApp, SMS ou e-mail.",
+   "Antes de confirmar o Pix, confira o nome e o CNPJ de quem vai receber. Depois, guarde o comprovante."
+  ],
+  "em": "2026-12-31"
  },
  "https://agenciasebrae.com.br/economia-e-politica/atencao-mei-novo-teto-de-faturamento-comeca-sexta-feira/": {
   "falhas": 3
  },
  "https://www.contabeis.com.br/noticias/81460/impostos-atrasados-veja-o-que-pode-acontecer-com-o-cnpj/": {
-  "falhas": 1
+  "resumo": "Imposto atrasado gera multa e juros e pode levar a protesto, cobrança na Justiça e saída do Simples Nacional. Quem é avisado da exclusão tem 90 dias para resolver.",
+  "explicacao": [
+   "A matéria não traz regra nova: ela explica o caminho de uma dívida de imposto. Primeiro vêm multa e juros. Se ninguém resolve, a dívida federal pode ir para a PGFN (que cobra as dívidas com a União).",
+   "A partir daí, o nome da empresa pode ir a cartório e aos cadastros de devedores. A cobrança também pode chegar à Justiça, com bloqueio de bens. Isso não acontece de forma automática só porque um imposto atrasou."
+  ],
+  "muda": [
+   "Não, nenhuma regra mudou agora. O alerta vale para quem tem imposto em aberto.",
+   "A empresa do Simples com dívida pode receber um Termo de Exclusão, que é o aviso de saída do regime.",
+   "Depois de tomar ciência do aviso, são 90 dias para pagar ou parcelar tudo o que ele lista.",
+   "Dívida em aberto também pode dificultar a certidão negativa e o crédito."
+  ],
+  "paraQuem": [
+   "Simples Nacional",
+   "Empresas com impostos atrasados",
+   "Contadores"
+  ],
+  "quando": "As regras já valem. Sem acerto nos 90 dias, a exclusão do Simples pode valer a partir de 1º de janeiro do ano seguinte.",
+  "fazer": [
+   "Consulte as pendências no e-CAC (site de serviços da Receita) e no portal da PGFN.",
+   "Leia os avisos recebidos e anote a data em que a empresa tomou ciência.",
+   "Veja com o seu contador se é melhor pagar ou parcelar."
+  ],
+  "em": "2026-12-31"
  },
  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs": {
-  "falhas": 2
+  "resumo": "Exportadoras e indústrias que compram do campo para exportar podem pedir a suspensão dos novos impostos nessas compras. Algumas exportadoras terão liberação automática até 31/03/2027.",
+  "explicacao": [
+   "A Receita Federal explicou como comprar mercadoria para exportar sem pagar, na compra, a CBS (novo imposto federal) e o IBS (novo imposto de estados e municípios). A empresa precisa de uma autorização, chamada habilitação.",
+   "Há dois grupos. O primeiro é o das comerciais exportadoras, que precisam do selo OEA (certificado da Receita para empresas confiáveis no comércio exterior). O segundo é o das indústrias que compram produto agropecuário in natura para industrializar e exportar."
+  ],
+  "muda": [
+   "Sim, para exportadoras e indústrias que exportam. Para quem só vende no Brasil, nada muda.",
+   "A exportadora com selo OEA até 31/12/2026, patrimônio líquido de pelo menos R$ 1 milhão e demais requisitos entra de forma automática por três meses.",
+   "A indústria não precisa do selo, mas tem de fazer o pedido. Ela precisa de patrimônio de R$ 1 milhão e mais de 30% da receita vinda de exportação, contando os três anos anteriores."
+  ],
+  "paraQuem": [
+   "Empresas comerciais exportadoras",
+   "Indústrias que compram do produtor rural para exportar",
+   "Contadores"
+  ],
+  "quando": "Liberação automática de 1º/01 a 31/03/2027. A partir de 1º/04/2027, só com pedido aprovado. Os pedidos podem ser feitos desde 1º/01/2027.",
+  "fazer": [
+   "Se a sua empresa exporta, veja com o contador em qual grupo ela se encaixa.",
+   "Não deixe o pedido para o fim de março.",
+   "Se você vende para exportadoras, pergunte se elas já têm a habilitação."
+  ],
+  "em": "2026-12-31"
  },
  "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=jSbrC2dPO8M=": {
   "resumo": "Até 28/02/2027, CBS e IBS continuam na nota só como teste. O valor não pode ser cobrado do cliente, e a SEFAZ aceita tanto as alíquotas de 2026 quanto as de 2027.",
@@ -8583,7 +8708,31 @@
   ]
  },
  "https://www.contabeis.com.br/noticias/81562/nota-fiscal-veja-o-que-muda-para-empresas-em-2027/": {
-  "falhas": 1
+  "resumo": "As exigências da nota fiscal ligadas à Reforma Tributária chegam em etapas, em janeiro e em março de 2027. A data depende do que a empresa vende e do regime dela.",
+  "explicacao": [
+   "A Receita Federal e o Comitê Gestor do IBS dividiram o calendário das notas. A CBS (novo imposto federal) e o IBS (novo imposto de estados e municípios) entram nos documentos por tipo de operação. Parte do que valeria em dezembro foi adiada.",
+   "Ter o campo na nota não é o mesmo que pagar o imposto. A cobrança dos dois está prevista para começar só em 1º/03/2027, segundo a Receita."
+  ],
+  "muda": [
+   "Sim, para quem emite nota, mas não para todos no mesmo dia.",
+   "Em janeiro entram, entre outros, aluguéis, taxas de condomínio, bens imateriais, água, gás e parte dos serviços.",
+   "No Simples Nacional, o calendário citado na matéria prevê janeiro para alguns serviços, aluguéis e condomínios. As demais notas ficam para março.",
+   "Micro e pequenas empresas de serviço do Simples já devem usar o Emissor Nacional da nota de serviço desde 1º/11/2026."
+  ],
+  "paraQuem": [
+   "Prestadores de serviços",
+   "Comércio e indústria",
+   "Simples Nacional",
+   "Condomínios e quem aluga bens ou imóveis",
+   "Contadores"
+  ],
+  "quando": "Etapas em 1º/01/2027 e 1º/03/2027. A cobrança da CBS e do IBS está prevista para 1º/03/2027.",
+  "fazer": [
+   "Liste o que a empresa vende, presta ou aluga e pergunte ao contador a data de cada caso.",
+   "Confirme com o fornecedor do sistema se os campos de CBS e IBS estão prontos.",
+   "Revise os cadastros de produtos, serviços e clientes e faça uma emissão de teste."
+  ],
+  "em": "2026-12-31"
  },
  "https://www.camara.leg.br/noticias/1332328-ajuste-fiscal-deve-dominar-o-debate-economico-em-2027": {
   "resumo": "A Agência Câmara informou que o cenário econômico em 2027 será marcado pelo debate sobre o ajuste fiscal e pelo início prático da reforma tributária sobre o consumo. As mudanças incluem a estreia da nova Contribuição sobre Bens e Serviços (CBS), o início dos testes do Imposto sobre Bens e Serviços (IBS) e a tributação sobre itens específicos. O teto de crescimento das despesas públicas ficará travado em 1,8% acima da inflação no período.",
@@ -8614,13 +8763,54 @@
   "em": "2026-12-30"
  },
  "https://www.camara.leg.br/noticias/1333211-lei-que-institui-contrato-de-primeiro-emprego-ja-esta-em-vigor": {
-  "falhas": 2
+  "resumo": "Já vale a lei que barateia a contratação de jovens de 18 a 29 anos sem experiência formal. O benefício não alcança MEI nem empresa do Simples Nacional.",
+  "explicacao": [
+   "A Lei 15.601/26 criou um contrato próprio para o primeiro emprego. O governo tinha vetado o projeto, mas o Congresso derrubou o veto em 17/12/2026.",
+   "A empresa paga menos encargos. O FGTS (depósito mensal na conta do trabalhador) cai de 8% para 2% nas microempresas, 4% nas de pequeno porte e 6% nas demais. A parte do INSS paga pelo patrão cai de 20% para 10%."
+  ],
+  "muda": [
+   "Sim, para empresas fora do Simples Nacional que querem contratar jovens. MEI e optantes do Simples ficam de fora.",
+   "O jovem precisa estar estudando (ensino superior, técnico ou educação de jovens e adultos) ou já ter concluído curso superior ou técnico.",
+   "A vaga tem de ser nova. O limite geral é de 10% do total de empregados, com regras próprias para locais com até 20 empregados.",
+   "O contrato dura no mínimo 6 meses e pode ser renovado até 3 vezes, com teto de 24 meses."
+  ],
+  "paraQuem": [
+   "Empregadores fora do Simples Nacional",
+   "Jovens de 18 a 29 anos sem emprego formal anterior",
+   "Contadores e departamento pessoal"
+  ],
+  "quando": "Em vigor desde 29/12/2026, data da publicação no Diário Oficial.",
+  "fazer": [
+   "Confirme com o seu contador se a sua empresa pode usar esse contrato.",
+   "Antes de contratar, peça o comprovante de matrícula ou de conclusão do curso.",
+   "Não troque um empregado atual por esse contrato: a lei exige vaga nova."
+  ],
+  "em": "2026-12-31"
  },
  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria": {
   "falhas": 1
  },
  "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-firma-transacao-tributaria-historica-com-grupo-pao-de-acucar-e-encerra-litigios-de-mais-de-duas-decadas": {
-  "falhas": 1
+  "resumo": "O Grupo Pão de Açúcar fechou acordo com a União sobre R$ 10,24 bilhões em dívidas de impostos. O caso é só dessa empresa e não cria regra para as outras.",
+  "explicacao": [
+   "O acordo foi assinado em 30/12/2026 com a Receita Federal e a PGFN (que cobra as dívidas com a União). Ele encerra brigas de mais de 20 anos. O nome técnico é \"transação tributária\": uma negociação em que os dois lados cedem.",
+   "A União deu desconto médio de 61%, só sobre multas, juros e encargos. O valor original do imposto não foi reduzido. Restaram pouco mais de R$ 4 bilhões: R$ 2,5 bilhões em dinheiro, em até 85 parcelas, e o resto com créditos de prejuízos fiscais."
+  ],
+  "muda": [
+   "Não, nada muda para a sua empresa. O acordo foi negociado só com esse grupo.",
+   "O caso ajuda a entender como funciona uma negociação: o desconto ficou nos acréscimos, não no imposto.",
+   "Em troca, a empresa desistiu dos processos e se comprometeu a manter os impostos em dia."
+  ],
+  "paraQuem": [
+   "Grupo Pão de Açúcar e Assaí, envolvidos no acordo",
+   "Empresas com dívida federal, apenas como informação"
+  ],
+  "quando": "Acordo assinado em 30/12/2026. Não há prazo para outras empresas.",
+  "fazer": [
+   "Se a sua empresa tem dívida com a União, veja no portal da PGFN se há negociação aberta.",
+   "Não conte com os mesmos descontos: as condições mudam em cada caso. Confirme com o seu contador."
+  ],
+  "em": "2026-12-31"
  },
  "https://www.metropoles.com/brasil/marinho-fim-da-6x1-nao-tem-relacao-com-perda-de-empregos-em-novembro": {
   "resumo": "Segundo o portal Metrópoles, o Brasil registrou o fechamento de 12,7 mil postos de trabalho formal em novembro, apresentando o pior desempenho para o mês desde 2020. O ministro do Trabalho e Emprego, Luiz Marinho, declarou que o saldo negativo não tem ligação com o debate em torno do fim da escala 6x1.",
@@ -8654,7 +8844,26 @@
   "falhas": 1
  },
  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial": {
-  "falhas": 2
+  "resumo": "Contadores ganharam um site gratuito de perguntas e respostas sobre a Reforma Tributária. As respostas usam inteligência artificial e passam por especialistas.",
+  "explicacao": [
+   "A Receita Federal e o CFC (conselho que reúne os contadores do país) abriram uma página de dúvidas sobre os novos impostos. Fenacon e Sebrae são parceiros. Ela fica no portal Conexão RTC.",
+   "Um programa de inteligência artificial monta as respostas a partir de 152 normas e documentos. Depois, técnicos do CFC e da Receita avaliam o conteúdo. O próprio aviso oficial lembra: a resposta orienta, mas não vale como lei."
+  ],
+  "muda": [
+   "Não, nada muda nos impostos nem nas obrigações da sua empresa. É só um canal de informação.",
+   "O contador pode pesquisar por tema, enviar dúvidas novas e dizer se a resposta ajudou.",
+   "As dúvidas mais repetidas vão orientar os próximos esclarecimentos oficiais."
+  ],
+  "paraQuem": [
+   "Contadores",
+   "Empresas de todos os portes, por meio do contador"
+  ],
+  "quando": "O site já pode ser consultado. Não há prazo a cumprir.",
+  "fazer": [
+   "Avise o seu contador sobre a página, caso ele ainda não conheça.",
+   "Não tome decisões só com base na resposta da ferramenta: confirme com o seu contador."
+  ],
+  "em": "2026-12-31"
  },
  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs": {
   "resumo": "A Receita Federal e o Comitê Gestor do IBS anunciaram que a adoção do split payment começará em 2027 de maneira escalonada e facultativa para negócios entre empresas. O mecanismo fará a retenção imediata dos tributos no ato do pagamento, sem alterar o início oficial da cobrança da CBS e do IBS previsto para março de 2027.",
@@ -8682,7 +8891,30 @@
   "em": "2026-12-31"
  },
  "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-anunciam-implementacao-gradual-do-split-payment-a-partir-de-2027": {
-  "falhas": 1
+  "resumo": "O split payment, que separa o imposto na hora do pagamento, começará aos poucos em 2027. No início será opcional e só entre empresas.",
+  "explicacao": [
+   "No split payment (\"pagamento dividido\"), o valor da venda é separado na hora em que o pagamento é concluído. Uma parte vai para o vendedor. A outra, da CBS (novo imposto federal) e do IBS (novo imposto de estados e municípios), vai direto para o governo.",
+   "A Receita Federal e o Comitê Gestor do IBS informaram que a primeira etapa vai de 2027 a 2028. Os testes com empresas de pagamento começaram em 15/10/2026."
+  ],
+  "muda": [
+   "Não, nada muda de imediato. Na primeira etapa, a empresa usa se quiser, e só em vendas para outras empresas.",
+   "Vendas para o consumidor pessoa física ficam de fora dessa etapa.",
+   "Não é imposto novo nem taxa sobre Pix ou transferência. É outra forma de recolher o imposto que já é devido.",
+   "Quem tem direito a crédito de imposto não precisa esperar o sistema: há outras formas de pagamento que também permitem o crédito."
+  ],
+  "paraQuem": [
+   "Empresas que vendem para outras empresas",
+   "Comércio e prestadores de serviços",
+   "Bancos e empresas de pagamento",
+   "Contadores"
+  ],
+  "quando": "Os principais bancos devem oferecer a função no 2º semestre de 2027. A etapa termina em 2028. A cobrança da CBS e do IBS segue prevista para 1º/03/2027.",
+  "fazer": [
+   "Desconfie de mensagens que falam em \"taxa do Pix\" por causa do split payment.",
+   "Converse com o seu contador sobre o efeito no caixa antes de aderir.",
+   "Pergunte ao banco e ao fornecedor do sistema quando a função estará disponível."
+  ],
+  "em": "2026-12-31"
  },
  "https://g1.globo.com/economia/noticia/2026/12/31/split-payment-alvo-de-criticas-no-brasil-sistema-semelhante-ja-funciona-em-outros-paises-veja-exemplos.ghtml": {
   "resumo": "De acordo com o g1, o sistema de split payment está em desenvolvimento no Brasil para recolher tributos sobre o consumo em tempo real nas negociações entre empresas. O mecanismo divide opiniões no setor produtivo devido aos impactos diretos no fluxo de caixa e no capital de giro dos negócios. Modelos com propostas parecidas já operam no exterior.",
