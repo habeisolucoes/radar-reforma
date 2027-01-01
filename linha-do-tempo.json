@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T11:58:38.326Z",
+ "atualizado": "2027-01-01T13:15:48.724Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -128,17 +128,56 @@
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Contábeis": "ok: 7 (reforma) / 11 (linha do tempo) de 30",
-  "Agência Brasil (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Contábeis": "ok: 8 (reforma) / 13 (linha do tempo) de 30",
+  "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 7 (reforma) / 7 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 6 com erro, de 6 | Metrópoles: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | CNN Brasil: The operation was aborted due to timeout | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 7 com erro, de 8 | Portal Contábeis: The operation was aborted due to timeout | Metrópoles: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 352,
+ "total": 353,
  "itens": [
+  {
+   "id": "20270101-rfb-libera-agenda-tributaria-de-janeiro-de-2027-organize-o",
+   "titulo": "RFB libera agenda tributária de janeiro de 2027; organize o começo de ano",
+   "data": "2027-01-01",
+   "hora": "09:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81409/rfb-libera-agenda-tributaria-de-janeiro-de-2027-organize-o-comeco-de-ano/",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "De acordo com o Portal Contábeis, a Receita Federal divulgou a agenda tributária para janeiro de 2027. O calendário reúne os prazos de tributos federais e obrigações acessórias das empresas no começo do ano. O mês também define a data limite para adesão ao Simples Nacional e ao Simei.",
+    "explicacao": [
+     "A divulgação do cronograma fiscal permite que as empresas se programem para entregar demonstrativos e recolher tributos sem gerar pendências cadastrais com a Receita Federal logo no início do exercício.",
+     "O calendário reúne obrigações recorrentes de apuração de meses anteriores, como a EFD-Contribuições, a EFD-Reinf, a Dirbi e a DCTFWeb, além do envio mensal do PGDAS-D para quem recolhe pelo Simples.",
+     "Janeiro também traz marcos estratégicos de enquadramento tributário. Empreendedores que desejam optar pelo Simples Nacional ou pelo regime de recolhimento fixo do Microempreendedor Individual precisam formalizar o pedido dentro do prazo estipulado."
+    ],
+    "muda": [
+     "EFD-Contribuições e EFD-Reinf: envio obrigatório agendado para o dia 15 de janeiro.",
+     "PGDAS-D e Dirbi: prazo limite de transmissão fixado no dia 20 de janeiro.",
+     "DCTFWeb, DME e DOI: entrega das declarações prevista para o dia 30 de janeiro.",
+     "Simples Nacional e Simei: prazo final para solicitar a opção pelos regimes vence em 30 de janeiro."
+    ],
+    "paraQuem": [
+     "Microempreendedores Individuais (MEI)",
+     "Microempresas e empresas de pequeno porte optantes pelo Simples Nacional",
+     "Empresas de médio e grande porte sujeitas a escriturações e declarações federais"
+    ],
+    "quando": "Vencimentos distribuídos nos dias 9, 15, 20 e 30 de janeiro de 2027.",
+    "fazer": [
+     "Conferir com o contador o cronograma de entrega das escriturações para evitar multas por atraso.",
+     "Decidir e formalizar até o dia 30 de janeiro o pedido de opção pelo Simples Nacional ou Simei, caso pretenda mudar de regime.",
+     "Organizar a documentação financeira e contábil do final de 2026 para fechar as apurações exigidas no mês."
+    ]
+   }
+  },
   {
    "id": "20261231-fazenda-lanca-cartilhas-sobre-notas-fiscais-na-reforma",
    "titulo": "Fazenda lança cartilhas sobre notas fiscais na reforma tributária",
@@ -13383,6 +13422,18 @@
   }
  ],
  "pendentes": [
+  {
+   "titulo": "Afastamento pelo INSS: o que a empresa precisa fazer",
+   "data": "2027-01-01",
+   "hora": "10:00",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "link": "https://www.contabeis.com.br/noticias/81329/afastamento-pelo-inss-o-que-a-empresa-precisa-fazer/",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ]
+  },
   {
    "titulo": "Novo salário mínimo, MEI e licença-paternidade maior: o que muda em janeiro",
    "data": "2027-01-01",

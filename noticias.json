@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T11:58:38.353Z",
+ "atualizado": "2027-01-01T13:15:48.748Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -36,17 +36,30 @@
   "ITI (certificado digital)": "ok: 0 (reforma) / 0 (linha do tempo) de 29",
   "Ministério da Justiça": "ok: 0 (reforma) / 0 (linha do tempo) de 30",
   "Agência Brasil (justiça)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Contábeis": "ok: 7 (reforma) / 11 (linha do tempo) de 30",
-  "Agência Brasil (últimas)": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
+  "Contábeis": "ok: 8 (reforma) / 13 (linha do tempo) de 30",
+  "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 7 (reforma) / 7 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 6 com erro, de 6 | Metrópoles: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | CNN Brasil: The operation was aborted due to timeout | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 0 descartadas (não são de empresa), 7 com erro, de 8 | Portal Contábeis: The operation was aborted due to timeout | Metrópoles: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | g1: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
  },
- "total": 113,
+ "total": 114,
  "itens": [
+  {
+   "titulo": "RFB libera agenda tributária de janeiro de 2027; organize o começo de ano",
+   "data": "2027-01-01",
+   "fonte": "Portal Contábeis",
+   "tipo": "portal",
+   "credito": "Fonte: Portal Contábeis",
+   "link": "https://www.contabeis.com.br/noticias/81409/rfb-libera-agenda-tributaria-de-janeiro-de-2027-organize-o-comeco-de-ano/",
+   "assuntos": [
+    "Simples Nacional"
+   ],
+   "resumo": "De acordo com o Portal Contábeis, a Receita Federal divulgou a agenda tributária para janeiro de 2027. O calendário reúne os prazos de tributos federais e obrigações acessórias das empresas no começo do ano. O mês também define a data limite para adesão ao Simples Nacional e ao Simei.",
+   "destaque": false
+  },
   {
    "titulo": "Cerca de 4 milhões de MEI terão as dívidas com a União perdoadas nesta sexta-feira (1º)",
    "data": "2026-12-31",

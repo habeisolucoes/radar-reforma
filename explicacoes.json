@@ -9357,5 +9357,36 @@
  },
  "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/salario-minimo-aposentadoria-mei-e-investimentos-o-que-muda-a-partir-de-1o-de-janeiro-de-2027/": {
   "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81329/afastamento-pelo-inss-o-que-a-empresa-precisa-fazer/": {
+  "falhas": 1
+ },
+ "https://www.contabeis.com.br/noticias/81409/rfb-libera-agenda-tributaria-de-janeiro-de-2027-organize-o-comeco-de-ano/": {
+  "resumo": "De acordo com o Portal Contábeis, a Receita Federal divulgou a agenda tributária para janeiro de 2027. O calendário reúne os prazos de tributos federais e obrigações acessórias das empresas no começo do ano. O mês também define a data limite para adesão ao Simples Nacional e ao Simei.",
+  "explicacao": [
+   "A divulgação do cronograma fiscal permite que as empresas se programem para entregar demonstrativos e recolher tributos sem gerar pendências cadastrais com a Receita Federal logo no início do exercício.",
+   "O calendário reúne obrigações recorrentes de apuração de meses anteriores, como a EFD-Contribuições, a EFD-Reinf, a Dirbi e a DCTFWeb, além do envio mensal do PGDAS-D para quem recolhe pelo Simples.",
+   "Janeiro também traz marcos estratégicos de enquadramento tributário. Empreendedores que desejam optar pelo Simples Nacional ou pelo regime de recolhimento fixo do Microempreendedor Individual precisam formalizar o pedido dentro do prazo estipulado."
+  ],
+  "muda": [
+   "EFD-Contribuições e EFD-Reinf: envio obrigatório agendado para o dia 15 de janeiro.",
+   "PGDAS-D e Dirbi: prazo limite de transmissão fixado no dia 20 de janeiro.",
+   "DCTFWeb, DME e DOI: entrega das declarações prevista para o dia 30 de janeiro.",
+   "Simples Nacional e Simei: prazo final para solicitar a opção pelos regimes vence em 30 de janeiro."
+  ],
+  "paraQuem": [
+   "Microempreendedores Individuais (MEI)",
+   "Microempresas e empresas de pequeno porte optantes pelo Simples Nacional",
+   "Empresas de médio e grande porte sujeitas a escriturações e declarações federais"
+  ],
+  "quando": "Vencimentos distribuídos nos dias 9, 15, 20 e 30 de janeiro de 2027.",
+  "fazer": [
+   "Conferir com o contador o cronograma de entrega das escriturações para evitar multas por atraso.",
+   "Decidir e formalizar até o dia 30 de janeiro o pedido de opção pelo Simples Nacional ou Simei, caso pretenda mudar de regime.",
+   "Organizar a documentação financeira e contábil do final de 2026 para fechar as apurações exigidas no mês."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2027-01-01"
  }
 }
