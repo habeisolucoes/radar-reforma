@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T17:47:00.168Z",
+ "atualizado": "2027-01-01T19:00:37.779Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -17,7 +17,7 @@
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 1 (reforma) / 2 (linha do tempo) de 20",
-  "Comitê Gestor do IBS": "ok: 20 (reforma) / 19 (linha do tempo) de 20",
+  "Comitê Gestor do IBS": "erro: Unexpected token '<', \"<html><hea\"... is not valid JSON",
   "Portal da NF-e": "ok: 21 (reforma) / 7 (linha do tempo) de 59",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 11 (reforma) / 6 (linha do tempo) de 11",
@@ -45,7 +45,7 @@
   "InfoMoney": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
   "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 9 | InfoMoney: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 116,
+ "total": 115,
  "itens": [
   {
    "titulo": "RFB libera agenda tributária de janeiro de 2027; organize o começo de ano",
@@ -190,20 +190,6 @@
     "Simples Nacional"
    ],
    "resumo": "Imposto atrasado gera multa e juros e pode levar a protesto, cobrança na Justiça e saída do Simples Nacional. Quem é avisado da exclusão tem 90 dias para resolver.",
-   "destaque": false
-  },
-  {
-   "titulo": "Receita Federal e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027",
-   "data": "2026-12-30",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "credito": "Fonte: Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-anunciam-implementacao-gradual-do-split-payment-a-partir-de-2027",
-   "assuntos": [
-    "CBS e IBS",
-    "Split payment"
-   ],
-   "resumo": "O split payment, que separa o imposto na hora do pagamento, começará aos poucos em 2027. No início será opcional e só entre empresas.",
    "destaque": false
   },
   {
