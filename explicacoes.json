@@ -9399,5 +9399,33 @@
   "descartar": true,
   "por": "ia",
   "em": "2027-01-01"
+ },
+ "https://www.contabeis.com.br/noticias/81299/carreira-contabil-em-2027-areas-em-alta-e-principais-desafios/": {
+  "resumo": "Segundo o Portal Contábeis, a atuação fiscal e contábil em 2027 passa por uma profunda transformação impulsionada pela Reforma Tributária do consumo e pelo avanço da inteligência artificial. A etapa iniciada em 1º de janeiro de 2027 extingue tributos federais antigos, introduz novas cobranças e exige adequações nos processos internos das empresas. A mudança transfere o foco das tarefas repetitivas para a conferência técnica de dados e o planejamento financeiro.",
+  "explicacao": [
+   "De acordo com a publicação, a virada de 2027 marca a cobrança da Contribuição sobre Bens e Serviços (CBS) em alíquota cheia, o início da produção de efeitos do Imposto Seletivo e a extinção definitiva do PIS e da Cofins. No mesmo momento, as alíquotas do Imposto sobre Produtos Industrializados (IPI) foram zeradas, mantidas apenas as exceções da Zona Franca de Manaus. Paralelamente, ICMS e ISS continuam vigentes até o início da redução gradual prevista para 2029, obrigando o mercado a conviver com dois modelos fiscais simultâneos.",
+   "Esse cenário exige que negócios e escritórios revisem cadastros fiscais, parametrizações de sistemas, cálculos de créditos e regras de emissão de notas. Com a implementação da apuração assistida pelo fisco e o cruzamento direto de pagamentos e documentos fiscais, a prioridade passa a ser identificar divergências e validar números antes do fechamento das apurações.",
+   "A tecnologia também altera o dia a dia operacional. Pesquisa da IOB com o Conselho Federal de Contabilidade (CFC) e a Fenacon indicou que 78% dos contabilistas utilizam inteligência artificial semanalmente. Embora a automação absorva registros manuais, a responsabilidade legal sobre os dados declarados e a interpretação das normas permanecem sob encargo técnico humano."
+  ],
+  "muda": [
+   "Tributos federais: a CBS passa a ser exigida com alíquota integral, PIS e Cofins são extintos e o Imposto Seletivo entra em vigor.",
+   "IPI: alíquotas são reduzidas a zero, permanecendo ativas somente as exceções vinculadas à Zona Franca de Manaus.",
+   "Tributos estaduais e municipais: ICMS e ISS continuam operando integralmente durante o período de transição, com redução gradual agendada para iniciar em 2029.",
+   "Rotina fiscal: a apuração assistida ganha espaço e substitui a conferência exclusivamente manual pela conciliação prévia de dados com o fisco."
+  ],
+  "paraQuem": [
+   "Escritórios de contabilidade e empresas de serviços contábeis",
+   "Micro e pequenas empresas do Simples Nacional que precisam adequar compras e fornecedores",
+   "Empresas do comércio, indústria e serviços sujeitas às novas regras de CBS e apuração assistida"
+  ],
+  "quando": "Início da cobrança da CBS, do Imposto Seletivo e da alíquota zero do IPI em 1º de janeiro de 2027; transição com redução gradual de ICMS e ISS prevista para 2029.",
+  "fazer": [
+   "Alinhar com o profissional de contabilidade a revisão cadastral de produtos, serviços e sistemas emissores de documentos fiscais.",
+   "Avaliar junto à assessoria contábil os reflexos das novas regras tributárias na formação de preços, contratos e margem de lucro.",
+   "Estabelecer rotinas internas de checagem para evitar divergências entre meios de pagamento eletrônicos e notas fiscais."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2027-01-01"
  }
 }
