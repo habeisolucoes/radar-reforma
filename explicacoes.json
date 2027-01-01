@@ -9318,10 +9318,10 @@
   ]
  },
  "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/mei-2027-dividas-teto-pix-contribuicao.ghtml": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais": {
-  "falhas": 1
+  "falhas": 2
  },
  "https://www.cgibs.gov.br/dere-producao-beta-recebe-os-eventos-transacionais-em-1-de-janeiro-e-documentacao-tecnica-chega-a-versao-1-4-1": {
   "resumo": "O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Receita Federal informaram que o ambiente de Produção (Beta) da Declaração de Regimes Específicos (DeRE) começou a receber os eventos periódicos transacionais em 1º de janeiro de 2027. A data coincide com o início da exigência de entrega dessas informações. Os órgãos também liberaram a versão 1.4.1 do manual técnico da declaração.",
@@ -9353,6 +9353,9 @@
   "em": "2027-01-01"
  },
  "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/simples-nacional-regras-2027.ghtml": {
+  "falhas": 1
+ },
+ "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/salario-minimo-aposentadoria-mei-e-investimentos-o-que-muda-a-partir-de-1o-de-janeiro-de-2027/": {
   "falhas": 1
  }
 }
