@@ -9316,5 +9316,40 @@
    "Não é preciso fazer nada agora.",
    "Se tiver dúvida sobre como aplicar uma regra da CBS ou do IBS, confirme com o seu contador."
   ]
+ },
+ "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/mei-2027-dividas-teto-pix-contribuicao.ghtml": {
+  "falhas": 1
+ },
+ "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais": {
+  "falhas": 1
+ },
+ "https://www.cgibs.gov.br/dere-producao-beta-recebe-os-eventos-transacionais-em-1-de-janeiro-e-documentacao-tecnica-chega-a-versao-1-4-1": {
+  "resumo": "O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Receita Federal informaram que o ambiente de Produção (Beta) da Declaração de Regimes Específicos (DeRE) começou a receber os eventos periódicos transacionais em 1º de janeiro de 2027. A data coincide com o início da exigência de entrega dessas informações. Os órgãos também liberaram a versão 1.4.1 do manual técnico da declaração.",
+  "explicacao": [
+   "A DeRE concentra as informações necessárias para calcular o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e, nos casos previstos, o Imposto Seletivo. Essa declaração atende especificamente as atividades financeiras, operadoras de saúde suplementar e promotores de concursos de prognósticos.",
+   "Com essa etapa, as instituições passam a enviar dados de cada transação, detalhando adquirentes, base de cálculo e impostos. A transmissão ocorre em janelas próprias ao longo do mês. Mesmo com o início do envio desses dados no começo do ano, a cobrança efetiva de CBS e IBS está confirmada para ter início em 1º de março de 2027, sem recolhimento previsto até o fim de fevereiro.",
+   "A versão 1.4.1 das orientações técnicas não criou campos nem eventos novos para os contribuintes. As atualizações trouxeram ajustes em regras de conferência do sistema, diretrizes sobre o uso de selo eletrônico na assinatura de eventos e alinhamento com os regulamentos atualizados dos novos tributos."
+  ],
+  "muda": [
+   "Detalhamento por operação: os setores enquadrados precisam informar individualmente quem contratou o serviço, valores da base e tributos em cada negócio realizado.",
+   "Prazos em dias corridos: o encerramento do período de envio não é adiado quando a data cai em sábado, domingo ou feriado.",
+   "Adequação de sistemas: as transmissões devem seguir as versões de esquemas XSD e regras do lote ajustadas no manual de desenvolvedores."
+  ],
+  "paraQuem": [
+   "Instituições financeiras, empresas de crédito, faturização, securitização e arrendamento",
+   "Empresas e credenciadoras de arranjos de pagamento",
+   "Operadoras de planos de assistência à saúde",
+   "Seguradoras e entidades de previdência complementar e capitalização",
+   "Empresas que atuam com concursos de prognósticos e apostas"
+  ],
+  "quando": "Início da obrigatoriedade em 1º de janeiro de 2027; envios de arranjos de pagamento até 10 de janeiro de 2027; maioria dos demais eventos até 14 de janeiro de 2027; seguros com adquirentes contribuintes até 6 de fevereiro de 2027; cobrança de IBS e CBS a partir de 1º de março de 2027.",
+  "fazer": [
+   "Checar com os responsáveis pela área de tecnologia se os sistemas emissores já foram preparados para a versão 1.4.1 da documentação técnica.",
+   "Alinhar com o contador ou consultor tributário quais eventos específicos correspondem às operações da sua empresa.",
+   "Organizar o fluxo interno para enviar os lotes dentro das janelas em dias corridos, evitando atrasos em finais de semana."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2027-01-01"
  }
 }
