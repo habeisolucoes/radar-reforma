@@ -9584,6 +9584,29 @@
   "em": "2027-01-02"
  },
  "https://www.infomoney.com.br/politica/fim-da-escala-6x1-o-que-muda-na-jornada-de-trabalho-em-2027/": {
-  "falhas": 1
+  "resumo": "O limite de 42 horas de trabalho por semana vale até 15 de dezembro de 2027. No dia seguinte, cai para 40 horas. O salário não pode diminuir.",
+  "explicacao": [
+   "Desde 16 de dezembro de 2026, a semana de trabalho tem no máximo 42 horas, e não mais 44. O empregado também tem direito a dois dias de folga pagos. A regra está na Emenda Constitucional 141, uma mudança feita na própria Constituição.",
+   "O STF (Supremo Tribunal Federal) manteve esse calendário, mesmo com pedidos de adiamento da indústria e do comércio. Também deu 90 dias para empresas e sindicatos renegociarem acordos coletivos que precisem de ajuste. Esse prazo não suspende a nova jornada."
+  ],
+  "muda": [
+   "Sim, para quem tem empregados: a escala de seis dias de trabalho por um de folga não é mais permitida como regra.",
+   "As duas folgas não precisam cair no sábado e no domingo. Pelo menos uma deve ser, de preferência, no domingo. Cada folga tem no mínimo 24 horas seguidas.",
+   "A hora de trabalho fica mais cara. Para achar o valor da hora, o salário do mês agora é dividido por 210, e não mais por 220. Com 40 horas, será dividido por 200.",
+   "Algumas atividades, como saúde e serviços navais, podem ter jornadas próprias."
+  ],
+  "paraQuem": [
+   "Empregadores",
+   "Comércio",
+   "Prestadores de serviço",
+   "Trabalhadores com carteira assinada",
+   "Contadores"
+  ],
+  "quando": "42 horas: desde 16 de dezembro de 2026. 40 horas: a partir de 16 de dezembro de 2027. Os 90 dias para renegociar acordos coletivos contam a partir de 16 de dezembro de 2026.",
+  "fazer": [
+   "Confira com o seu contador se a escala, a folha de pagamento e o cálculo da hora extra já seguem as 42 horas.",
+   "Veja com o sindicato ou com o contador se o acordo coletivo da sua categoria precisa de ajuste.",
+   "Planeje desde já a equipe e os horários para a redução a 40 horas no fim de 2027."
+  ]
  }
 }
