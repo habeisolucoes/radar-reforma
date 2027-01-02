@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T23:48:26.341Z",
+ "atualizado": "2027-01-02T01:17:55.202Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -85,17 +85,17 @@
   {
    "tema": "CBS e IBS",
    "q": "IBS",
-   "n": 6
-  },
-  {
-   "tema": "Escala 6x1",
-   "q": "6x1",
-   "n": 3
+   "n": 5
   },
   {
    "tema": "Nota fiscal",
    "q": "nota",
    "n": 3
+  },
+  {
+   "tema": "Escala 6x1",
+   "q": "6x1",
+   "n": 2
   },
   {
    "tema": "Split payment",
@@ -135,9 +135,9 @@
   "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 4 com erro, de 8 | CNN Brasil: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | Metrópoles: The operation was aborted due to timeout"
+  "Redação (IA)": "[Gemini] ok: 1 redigidas, 1 descartadas (não são de empresa), 6 com erro, de 8 | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | g1: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
  },
- "total": 354,
+ "total": 355,
  "itens": [
   {
    "id": "20270101-carreira-contabil-em-2027-areas-em-alta-e-principais",
@@ -214,6 +214,47 @@
      "Conferir com o contador o cronograma de entrega das escriturações para evitar multas por atraso.",
      "Decidir e formalizar até o dia 30 de janeiro o pedido de opção pelo Simples Nacional ou Simei, caso pretenda mudar de regime.",
      "Organizar a documentação financeira e contábil do final de 2026 para fechar as apurações exigidas no mês."
+    ]
+   }
+  },
+  {
+   "id": "20270101-novo-salario-minimo-mei-e-licencapaternidade-maior-o-que",
+   "titulo": "Novo salário mínimo, MEI e licença-paternidade maior: o que muda em janeiro",
+   "data": "2027-01-01",
+   "hora": "04:30",
+   "fonte": "Metrópoles",
+   "tipo": "portal",
+   "credito": "Fonte: Metrópoles",
+   "link": "https://www.metropoles.com/brasil/novo-salario-minimo-mei-e-licenca-paternidade-maior-o-que-muda-em-janeiro",
+   "editoria": "MEI e Simples",
+   "tags": [
+    "MEI e Simples",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "De acordo com o portal Metrópoles, janeiro de 2027 começou com mudanças relevantes para as empresas, incluindo o reajuste do salário mínimo para R$ 1.743, ampliação da licença-paternidade e novas regras para os microempreendedores individuais. As medidas foram oficializadas pelo governo federal e pelo Congresso Nacional e já estão em vigor desde o dia 1º.",
+    "explicacao": [
+     "O novo piso salarial de R$ 1.743 representa uma alta de 7,5% e serve de base para o valor da hora trabalhada de R$ 8,30, calculada sobre o teto de 42 horas semanais. O primeiro pagamento com o reajuste para empregados formais deve ocorrer até o quinto dia útil de fevereiro.",
+     "Para o Microempreendedor Individual (MEI), o limite de faturamento anual subiu para R$ 110 mil e passou a ser permitida a contratação de até dois funcionários. A categoria também recebeu perdão automático de dívidas previdenciárias anteriores a 13 de outubro de 2026, com a exigência de recolher pontualmente as guias de janeiro a junho de 2027 para manter o cancelamento.",
+     "No campo trabalhista, a licença-paternidade passou de cinco para dez dias corridos, trazendo estabilidade provisória no emprego desde o início do afastamento até um mês após o retorno. Além disso, as empresas contempladas pela reoneração gradual da folha nos 17 setores da economia tiveram a alíquota previdenciária elevada de 10% para 15%."
+    ],
+    "muda": [
+     "Salário mínimo e folha: o piso sobe para R$ 1.743, elevando custos com salários e encargos, além do valor da hora que passa a R$ 8,30.",
+     "Microempreendedor Individual (MEI): teto anual sobe para R$ 110 mil, permissão de ter dois empregados e contribuição mensal previdenciária passa para R$ 87,15 (R$ 209,16 para caminhoneiros).",
+     "Licença-paternidade: afastamento obrigatório ampliado de 5 para 10 dias, com proibição de dispensa imotivada até um mês após o término da licença.",
+     "Desoneração da folha: a alíquota patronal sobre os salários nos 17 setores econômicos atendidos sobe de 10% para 15%."
+    ],
+    "paraQuem": [
+     "Microempreendedores individuais (MEI)",
+     "Empresas de todos os setores que remuneram pelo salário mínimo",
+     "Empregadores com funcionários que se tornarem pais",
+     "Empresas dos 17 setores enquadrados no regime de transição da folha"
+    ],
+    "quando": "Novas regras e limites em vigor desde 1º de janeiro de 2027; pagamento do novo mínimo até o 5º dia útil de fevereiro de 2027; quitação regular do MEI exigida de janeiro a junho de 2027.",
+    "fazer": [
+     "Atualizar os sistemas de folha de pagamento com o novo piso de R$ 1.743 e a alíquota previdenciária correspondente ao setor.",
+     "Ajustar as rotinas do departamento de recursos humanos para a concessão da licença-paternidade de 10 dias e o controle da estabilidade.",
+     "Caso seja MEI, manter as guias mensais pagas em dia entre janeiro e junho de 2027 para garantir o cancelamento de dívidas antigas da Previdência."
     ]
    }
   },
@@ -13462,18 +13503,6 @@
  ],
  "pendentes": [
   {
-   "titulo": "Alckmin será fundamental para segurança no ES, diz novo governador do estado",
-   "data": "2027-01-01",
-   "hora": "17:10",
-   "fonte": "CNN Brasil",
-   "tipo": "portal",
-   "link": "https://www.cnnbrasil.com.br/politica/alckmin-sera-fundamental-para-seguranca-no-es-diz-novo-governador-do-estado/",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
-  },
-  {
    "titulo": "Afastamento pelo INSS: o que a empresa precisa fazer",
    "data": "2027-01-01",
    "hora": "10:00",
@@ -13482,19 +13511,6 @@
    "link": "https://www.contabeis.com.br/noticias/81329/afastamento-pelo-inss-o-que-a-empresa-precisa-fazer/",
    "editoria": "Trabalho e eSocial",
    "tags": [
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Novo salário mínimo, MEI e licença-paternidade maior: o que muda em janeiro",
-   "data": "2027-01-01",
-   "hora": "04:30",
-   "fonte": "Metrópoles",
-   "tipo": "portal",
-   "link": "https://www.metropoles.com/brasil/novo-salario-minimo-mei-e-licenca-paternidade-maior-o-que-muda-em-janeiro",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples",
     "Trabalho e eSocial"
    ]
   },
@@ -13578,7 +13594,8 @@
   "https://www.infomoney.com.br/brasil/sp-tera-onibus-sem-cobradores-aos-sabados-e-domingos-por-causa-da-escala-5x2/",
   "https://www.cnnbrasil.com.br/economia/money/negocios/iptu-2027-como-consultar-valor-emitir-a-guia-e-pagar-com-desconto/",
   "https://www.infomoney.com.br/economia/china-prorroga-subsidios-a-emprestimos-ate-2027-para-estimular-economia/",
-  "https://www.infomoney.com.br/minhas-financas/7-situacoes-sacar-o-fgts-sem-ter-sido-demitido/"
+  "https://www.infomoney.com.br/minhas-financas/7-situacoes-sacar-o-fgts-sem-ter-sido-demitido/",
+  "https://www.cnnbrasil.com.br/politica/alckmin-sera-fundamental-para-seguranca-no-es-diz-novo-governador-do-estado/"
  ],
  "apelidos": {
   "20261204-cooperativas-ganham-prazo-ate": "20261206-cooperativas-ganham-prazo-ate",

@@ -9390,7 +9390,33 @@
   "em": "2027-01-01"
  },
  "https://www.metropoles.com/brasil/novo-salario-minimo-mei-e-licenca-paternidade-maior-o-que-muda-em-janeiro": {
-  "falhas": 2
+  "resumo": "De acordo com o portal Metrópoles, janeiro de 2027 começou com mudanças relevantes para as empresas, incluindo o reajuste do salário mínimo para R$ 1.743, ampliação da licença-paternidade e novas regras para os microempreendedores individuais. As medidas foram oficializadas pelo governo federal e pelo Congresso Nacional e já estão em vigor desde o dia 1º.",
+  "explicacao": [
+   "O novo piso salarial de R$ 1.743 representa uma alta de 7,5% e serve de base para o valor da hora trabalhada de R$ 8,30, calculada sobre o teto de 42 horas semanais. O primeiro pagamento com o reajuste para empregados formais deve ocorrer até o quinto dia útil de fevereiro.",
+   "Para o Microempreendedor Individual (MEI), o limite de faturamento anual subiu para R$ 110 mil e passou a ser permitida a contratação de até dois funcionários. A categoria também recebeu perdão automático de dívidas previdenciárias anteriores a 13 de outubro de 2026, com a exigência de recolher pontualmente as guias de janeiro a junho de 2027 para manter o cancelamento.",
+   "No campo trabalhista, a licença-paternidade passou de cinco para dez dias corridos, trazendo estabilidade provisória no emprego desde o início do afastamento até um mês após o retorno. Além disso, as empresas contempladas pela reoneração gradual da folha nos 17 setores da economia tiveram a alíquota previdenciária elevada de 10% para 15%."
+  ],
+  "muda": [
+   "Salário mínimo e folha: o piso sobe para R$ 1.743, elevando custos com salários e encargos, além do valor da hora que passa a R$ 8,30.",
+   "Microempreendedor Individual (MEI): teto anual sobe para R$ 110 mil, permissão de ter dois empregados e contribuição mensal previdenciária passa para R$ 87,15 (R$ 209,16 para caminhoneiros).",
+   "Licença-paternidade: afastamento obrigatório ampliado de 5 para 10 dias, com proibição de dispensa imotivada até um mês após o término da licença.",
+   "Desoneração da folha: a alíquota patronal sobre os salários nos 17 setores econômicos atendidos sobe de 10% para 15%."
+  ],
+  "paraQuem": [
+   "Microempreendedores individuais (MEI)",
+   "Empresas de todos os setores que remuneram pelo salário mínimo",
+   "Empregadores com funcionários que se tornarem pais",
+   "Empresas dos 17 setores enquadrados no regime de transição da folha"
+  ],
+  "quando": "Novas regras e limites em vigor desde 1º de janeiro de 2027; pagamento do novo mínimo até o 5º dia útil de fevereiro de 2027; quitação regular do MEI exigida de janeiro a junho de 2027.",
+  "fazer": [
+   "Atualizar os sistemas de folha de pagamento com o novo piso de R$ 1.743 e a alíquota previdenciária correspondente ao setor.",
+   "Ajustar as rotinas do departamento de recursos humanos para a concessão da licença-paternidade de 10 dias e o controle da estabilidade.",
+   "Caso seja MEI, manter as guias mensais pagas em dia entre janeiro e junho de 2027 para garantir o cancelamento de dívidas antigas da Previdência."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2027-01-02"
  },
  "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml": {
   "falhas": 2
@@ -9427,5 +9453,10 @@
   "autor": "ia",
   "ia": "Gemini",
   "em": "2027-01-01"
+ },
+ "https://www.cnnbrasil.com.br/politica/alckmin-sera-fundamental-para-seguranca-no-es-diz-novo-governador-do-estado/": {
+  "descartar": true,
+  "por": "ia",
+  "em": "2027-01-02"
  }
 }
