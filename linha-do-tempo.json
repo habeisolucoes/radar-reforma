@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-02T02:09:23.848Z",
+ "atualizado": "2027-01-02T09:59:40.512Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -98,6 +98,11 @@
    "n": 2
   },
   {
+   "tema": "Simples Nacional",
+   "q": "Simples",
+   "n": 2
+  },
+  {
    "tema": "Split payment",
    "q": "split",
    "n": 2
@@ -109,7 +114,7 @@
   "Agência Senado": "ok: 0 (reforma) / 0 (linha do tempo) de 15",
   "Agência Câmara": "ok: 1 (reforma) / 1 (linha do tempo) de 10",
   "Agência Câmara (últimas)": "ok: 1 (reforma) / 2 (linha do tempo) de 20",
-  "Comitê Gestor do IBS": "ok: 20 (reforma) / 19 (linha do tempo) de 20",
+  "Comitê Gestor do IBS": "erro: Unexpected token '<', \"<html><hea\"... is not valid JSON",
   "Portal da NF-e": "ok: 21 (reforma) / 7 (linha do tempo) de 59",
   "Portal da NFS-e": "ok: 0 (reforma) / 0 (linha do tempo) de 0",
   "Receita no GitHub": "ok: 11 (reforma) / 6 (linha do tempo) de 11",
@@ -132,13 +137,51 @@
   "Agência Brasil (últimas)": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
   "g1 Economia": "ok: 7 (reforma) / 7 (linha do tempo) de 100",
   "Poder360": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "CNN Brasil": "ok: 1 (reforma) / 1 (linha do tempo) de 60",
+  "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 0 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 2 com erro, de 6 | Portal Contábeis: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan  | CNN Brasil: Gemini HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan "
+  "Redação (IA)": "[Gemini] ok: 3 redigidas, 0 descartadas (não são de empresa), 4 com erro, de 7 | Portal Contábeis: The operation was aborted due to timeout | CNN Brasil: The operation was aborted due to timeout | g1: The operation was aborted due to timeout"
  },
- "total": 355,
+ "total": 358,
  "itens": [
+  {
+   "id": "20270102-burnout-quando-o-trabalho-adoece-o-que-muda-nos-direitos-do",
+   "titulo": "Burnout: quando o trabalho adoece, o que muda nos direitos do trabalhador?",
+   "data": "2027-01-02",
+   "hora": "05:00",
+   "fonte": "CNN Brasil",
+   "tipo": "portal",
+   "credito": "Fonte: CNN Brasil",
+   "link": "https://www.cnnbrasil.com.br/saude/burnout-quando-o-trabalho-adoece-o-que-muda-nos-direitos-do-trabalhador/",
+   "editoria": "Trabalho e eSocial",
+   "tags": [
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "De acordo com a CNN Brasil, a confirmação da síndrome de burnout como doença ligada ao trabalho gera obrigações trabalhistas específicas para os empregadores, como o recolhimento do FGTS durante o afastamento e a estabilidade provisória por 12 meses após o retorno. A concessão desses direitos depende da comprovação do nexo entre as condições do trabalho e o adoecimento do funcionário.",
+    "explicacao": [
+     "O esgotamento profissional está presente na Lista de Doenças Relacionadas ao Trabalho do Ministério da Saúde, atualizada pela Portaria GM/MS nº 5.674 de 2024. O texto oficial associa o problema a fatores psicossociais dentro das empresas, o que engloba sobrecarga de funções, jornadas exaustivas, pressão por resultados, assédio e conflitos internos.",
+     "A legislação previdenciária equipara a enfermidade do trabalho ao acidente típico quando há nexo causal ou concausal, conforme a Lei nº 8.213/1991. Contudo, o laudo clínico com o diagnóstico isolado não basta: peritos analisam se a rotina profissional de fato gerou ou agravou o quadro clínico.",
+     "Ao constatar indícios de relação entre o problema de saúde e a atividade prestada, o empregador precisa formalizar a Comunicação de Acidente de Trabalho (CAT). Caso a companhia não providencie o documento, o registro pode ser feito pelo próprio colaborador, pelo sindicato, pelo médico ou por órgãos públicos."
+    ],
+    "muda": [
+     "Depósitos do FGTS: a empresa precisa manter os recolhimentos do Fundo de Garantia por Tempo de Serviço durante todo o período de licença pelo auxílio acidentário.",
+     "Estabilidade provisória: o empregado tem direito a no mínimo 12 meses de manutenção do contrato de trabalho após o término do benefício do INSS.",
+     "Custeio inicial do afastamento: o empregador arca com o pagamento da remuneração nos primeiros 15 dias de licença antes do repasse ao INSS.",
+     "Obrigação da CAT: a empresa deve preencher a Comunicação de Acidente de Trabalho se houver suspeita de ligação entre a doença e as funções exercidas."
+    ],
+    "paraQuem": [
+     "Empresas de todos os portes com trabalhadores registrados sob a CLT",
+     "Gestores e empregadores dos setores de comércio, serviços, indústria e agronegócio"
+    ],
+    "quando": "Regras vigentes fundamentadas na Lei nº 8.213/1991 e na Portaria GM/MS nº 5.674, editada em 1º de novembro de 2024",
+    "fazer": [
+     "Acompanhar o clima organizacional e a distribuição de tarefas para evitar sobrecarga excessiva e riscos psicossociais na equipe.",
+     "Alinhar com a contabilidade ou departamento pessoal os fluxos de afastamentos médicos e a necessidade de emissão da CAT.",
+     "Conferir com a assessoria jurídica ou contábil a correta aplicação da estabilidade de 12 meses no retorno de funcionários afastados por via acidentária."
+    ]
+   }
+  },
   {
    "id": "20270101-carreira-contabil-em-2027-areas-em-alta-e-principais",
    "titulo": "Carreira contábil em 2027: áreas em alta e principais desafios",
@@ -255,6 +298,84 @@
      "Atualizar os sistemas de folha de pagamento com o novo piso de R$ 1.743 e a alíquota previdenciária correspondente ao setor.",
      "Ajustar as rotinas do departamento de recursos humanos para a concessão da licença-paternidade de 10 dias e o controle da estabilidade.",
      "Caso seja MEI, manter as guias mensais pagas em dia entre janeiro e junho de 2027 para garantir o cancelamento de dívidas antigas da Previdência."
+    ]
+   }
+  },
+  {
+   "id": "20270101-ano-novo-regras-novas-o-que-muda-para-meis-pequenas",
+   "titulo": "Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar",
+   "data": "2027-01-01",
+   "hora": "03:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "MEI e Simples",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "De acordo com o g1, o ano de 2027 começou com novidades de grande impacto para pequenos negócios, impulsionadas pelo novo piso salarial nacional de R$ 1.743, pela modernização do MEI e pela implementação da reforma tributária. As alterações afetam a contribuição mensal, o teto de receita bruta permitida e a forma de recolher os novos tributos sobre consumo.",
+    "explicacao": [
+     "A guia de recolhimento mensal dos microempreendedores individuais teve os valores reajustados devido à atualização do salário mínimo e à inclusão de R$ 1 referente ao IBS (Imposto sobre Bens e Serviços) e à CBS (Contribuição sobre Bens e Serviços). O valor total passa a variar entre R$ 89,15 e R$ 94,15 para as atividades gerais, alcançando até R$ 216,16 no caso do MEI caminhoneiro.",
+     "O enquadramento da categoria também ganhou mais fôlego financeiro. O limite anual de faturamento subiu para R$ 110 mil em 2027, com previsão de chegar a R$ 140 mil no ano seguinte. Além disso, negócios rurais enquadrados no modelo agora contam com permissão para registrar até dois empregados, enquanto pendências previdenciárias antigas foram perdoadas com a condição de que as guias do primeiro semestre sejam pagas rigorosamente no prazo.",
+     "Para as micro e pequenas empresas do Simples Nacional, abre-se a possibilidade de recolher a CBS e o IBS pelo método tradicional unificado ou separadamente pelo regime regular, escolha relevante para quem negocia com pessoas jurídicas. Paralelamente, profissionais liberais e trabalhadores autônomos que atendem a certos critérios devem realizar a emissão do chamado CNPJ técnico para viabilizar a cobrança tributária."
+    ],
+    "muda": [
+     "DAS do MEI: valores sobem para R$ 89,15 (comércio/indústria), R$ 93,15 (serviços) e R$ 94,15 (atividades mistas), com vencimento da primeira competência em 22 de fevereiro.",
+     "Teto do MEI: receita bruta anual permitida avança de R$ 80 mil para R$ 110 mil.",
+     "Contratação no campo: empreendedores MEI com atuação rural podem admitir até dois colaboradores formais.",
+     "Perdão previdenciário: dívidas federais do MEI vencidas até 13 de outubro de 2026 são canceladas se o empreendedor pagar em dia de janeiro a junho de 2027.",
+     "Simples Nacional: unificação do recolhimento de IBS/CBS torna-se opcional, o sublimite fica fixado em R$ 3,6 milhões e a entrega separada da Defis deixa de ser exigida.",
+     "CNPJ técnico: autônomos e profissionais liberais contribuintes de IBS e CBS passam a precisar do registro gratuito no portal fazendário para emissão de notas."
+    ],
+    "paraQuem": [
+     "Microempreendedores individuais (MEI) em geral e caminhoneiros",
+     "Micro e pequenas empresas optantes pelo Simples Nacional",
+     "Profissionais liberais e prestadores de serviços autônomos"
+    ],
+    "quando": "Em vigor desde 1º de janeiro de 2027. O primeiro DAS reajustado vence em 22 de fevereiro de 2027; o período de definição da forma de apuração do Simples para o segundo semestre vai de 1º a 31 de março.",
+    "fazer": [
+     "Emitir e quitar a guia DAS de janeiro até o dia 22 de fevereiro pelo aplicativo oficial ou portal governamental para manter benefícios e assegurar o perdão de débitos federais anteriores.",
+     "Consultar a contabilidade para avaliar se vale a pena recolher IBS e CBS dentro da guia única ou no regime regular do Simples Nacional.",
+     "Verificar se a sua atividade profissional exige a inscrição no CNPJ técnico junto ao portal da Receita Federal."
+    ]
+   }
+  },
+  {
+   "id": "20270101-simples-nacional-muda-em-2027-veja-as-novas-regras-para",
+   "titulo": "Simples Nacional muda em 2027: veja as novas regras para empresas",
+   "data": "2027-01-01",
+   "hora": "00:00",
+   "fonte": "g1",
+   "tipo": "portal",
+   "credito": "Fonte: g1",
+   "link": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/simples-nacional-regras-2027.ghtml",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária",
+    "MEI e Simples"
+   ],
+   "exp": {
+    "resumo": "De acordo com o g1, novas normas tributárias para micro e pequenas empresas do Simples Nacional passaram a valer nesta sexta-feira, 1º de janeiro de 2027. As diretrizes foram aprovadas pelo Comitê Gestor do Simples Nacional (CGSN) e definem a forma de pagamento de dois novos tributos decorrentes da reforma tributária.",
+    "explicacao": [
+     "A regulamentação tem o objetivo de adequar os pequenos negócios ao novo sistema fiscal brasileiro. A mudança afeta diretamente o recolhimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS).",
+     "As empresas puderam definir previamente, entre setembro e outubro de 2026, a forma de apuração válida para o primeiro semestre de 2027. Uma nova etapa para realizar essa escolha estará disponível para os empreendedores no mês de março."
+    ],
+    "muda": [
+     "Recolhimento na guia única: a empresa pode optar por quitar o IBS e a CBS embutidos no documento de arrecadação tradicional do Simples.",
+     "Opção pelo regime regular: o negócio pode preferir calcular e pagar os novos tributos de forma separada da guia unificada.",
+     "Prazo de revisão: quem precisar definir ou revisar o modelo adotado terá uma nova janela de escolha aberta em março."
+    ],
+    "paraQuem": [
+     "Micro e pequenas empresas enquadradas no Simples Nacional."
+    ],
+    "quando": "Regras em vigor desde 1º de janeiro de 2027, com novo período de opção aberto em março de 2027.",
+    "fazer": [
+     "Analisar com o contador se a empresa deve recolher os tributos na guia única ou pelo regime regular.",
+     "Acompanhar o calendário fiscal para utilizar a nova janela de opção prevista para março."
     ]
    }
   },
@@ -641,6 +762,40 @@
    }
   },
   {
+   "id": "20261231-nova-versao-101-de-calculadorartcgeradordanfse-receita",
+   "titulo": "Nova versão 1.0.1 de calculadora-rtc-gerador-danfse (Receita Federal)",
+   "data": "2026-12-31",
+   "hora": "",
+   "fonte": "Receita Federal no GitHub",
+   "tipo": "oficial",
+   "credito": "Fonte: Receita Federal no GitHub",
+   "link": "https://github.com/ReceitaFederal/calculadora-rtc-gerador-danfse/releases/tag/1.0.1",
+   "editoria": "Nota fiscal",
+   "tags": [
+    "Nota fiscal"
+   ],
+   "exp": {
+    "resumo": "A Receita publicou a versão 1.0.1 do programa que gera o DANFSe, a versão impressa da nota de serviço. É uma atualização técnica para quem faz sistemas.",
+    "explicacao": [
+     "O programa é gratuito e transforma o arquivo da nota de serviço em um documento para imprimir ou enviar. Ele já segue o modelo da Reforma Tributária.",
+     "A versão nova está marcada como pré-lançamento, ou seja, ainda não é a definitiva. A Receita não publicou a lista do que mudou."
+    ],
+    "muda": [
+     "Não, nada muda para quem só emite notas. A novidade é para quem desenvolve sistemas.",
+     "Equipes que usam esse programa podem testar a versão nova."
+    ],
+    "paraQuem": [
+     "Desenvolvedores de sistemas",
+     "Empresas de software"
+    ],
+    "quando": "Publicada em 31 de dezembro de 2026. A data da versão definitiva ainda não foi definida.",
+    "fazer": [
+     "Se você só emite notas, não precisa fazer nada.",
+     "Se desenvolve sistemas, teste a versão nova antes de usar com clientes."
+    ]
+   }
+  },
+  {
    "id": "20261231-producao-beta-recebe-os-eventos-transacionais-em-0101-e",
    "titulo": "Produção (beta) recebe os eventos transacionais em 01/01, e documentação técnica chega à versão 1.4.1",
    "data": "2026-12-31",
@@ -677,40 +832,6 @@
      "Checar com os responsáveis pela área de tecnologia se os sistemas emissores já foram preparados para a versão 1.4.1 da documentação técnica.",
      "Alinhar com o contador ou consultor tributário quais eventos específicos correspondem às operações da sua empresa.",
      "Organizar o fluxo interno para enviar os lotes dentro das janelas em dias corridos, evitando atrasos em finais de semana."
-    ]
-   }
-  },
-  {
-   "id": "20261231-nova-versao-101-de-calculadorartcgeradordanfse-receita",
-   "titulo": "Nova versão 1.0.1 de calculadora-rtc-gerador-danfse (Receita Federal)",
-   "data": "2026-12-31",
-   "hora": "",
-   "fonte": "Receita Federal no GitHub",
-   "tipo": "oficial",
-   "credito": "Fonte: Receita Federal no GitHub",
-   "link": "https://github.com/ReceitaFederal/calculadora-rtc-gerador-danfse/releases/tag/1.0.1",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
-   ],
-   "exp": {
-    "resumo": "A Receita publicou a versão 1.0.1 do programa que gera o DANFSe, a versão impressa da nota de serviço. É uma atualização técnica para quem faz sistemas.",
-    "explicacao": [
-     "O programa é gratuito e transforma o arquivo da nota de serviço em um documento para imprimir ou enviar. Ele já segue o modelo da Reforma Tributária.",
-     "A versão nova está marcada como pré-lançamento, ou seja, ainda não é a definitiva. A Receita não publicou a lista do que mudou."
-    ],
-    "muda": [
-     "Não, nada muda para quem só emite notas. A novidade é para quem desenvolve sistemas.",
-     "Equipes que usam esse programa podem testar a versão nova."
-    ],
-    "paraQuem": [
-     "Desenvolvedores de sistemas",
-     "Empresas de software"
-    ],
-    "quando": "Publicada em 31 de dezembro de 2026. A data da versão definitiva ainda não foi definida.",
-    "fazer": [
-     "Se você só emite notas, não precisa fazer nada.",
-     "Se desenvolve sistemas, teste a versão nova antes de usar com clientes."
     ]
    }
   },
@@ -1091,6 +1212,41 @@
    }
   },
   {
+   "id": "20261230-pgfn-firma-transacao-tributaria-historica-com-grupo-pao-de",
+   "titulo": "PGFN firma transação tributária histórica com Grupo Pão de Açúcar e encerra litígios de mais de duas décadas",
+   "data": "2026-12-30",
+   "hora": "",
+   "fonte": "PGFN",
+   "tipo": "oficial",
+   "credito": "Fonte: PGFN",
+   "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-firma-transacao-tributaria-historica-com-grupo-pao-de-acucar-e-encerra-litigios-de-mais-de-duas-decadas",
+   "editoria": "Crédito e dívidas",
+   "tags": [
+    "Crédito e dívidas"
+   ],
+   "exp": {
+    "resumo": "O Grupo Pão de Açúcar fechou acordo com a União sobre R$ 10,24 bilhões em dívidas de impostos. O caso é só dessa empresa e não cria regra para as outras.",
+    "explicacao": [
+     "O acordo foi assinado em 30/12/2026 com a Receita Federal e a PGFN (que cobra as dívidas com a União). Ele encerra brigas de mais de 20 anos. O nome técnico é \"transação tributária\": uma negociação em que os dois lados cedem.",
+     "A União deu desconto médio de 61%, só sobre multas, juros e encargos. O valor original do imposto não foi reduzido. Restaram pouco mais de R$ 4 bilhões: R$ 2,5 bilhões em dinheiro, em até 85 parcelas, e o resto com créditos de prejuízos fiscais."
+    ],
+    "muda": [
+     "Não, nada muda para a sua empresa. O acordo foi negociado só com esse grupo.",
+     "O caso ajuda a entender como funciona uma negociação: o desconto ficou nos acréscimos, não no imposto.",
+     "Em troca, a empresa desistiu dos processos e se comprometeu a manter os impostos em dia."
+    ],
+    "paraQuem": [
+     "Grupo Pão de Açúcar e Assaí, envolvidos no acordo",
+     "Empresas com dívida federal, apenas como informação"
+    ],
+    "quando": "Acordo assinado em 30/12/2026. Não há prazo para outras empresas.",
+    "fazer": [
+     "Se a sua empresa tem dívida com a União, veja no portal da PGFN se há negociação aberta.",
+     "Não conte com os mesmos descontos: as condições mudam em cada caso. Confirme com o seu contador."
+    ]
+   }
+  },
+  {
    "id": "20261230-receita-federal-e-comite-gestor-do-ibs-anunciam",
    "titulo": "Receita Federal e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027",
    "data": "2026-12-30",
@@ -1126,41 +1282,6 @@
      "Desconfie de mensagens que falam em \"taxa do Pix\" por causa do split payment.",
      "Converse com o seu contador sobre o efeito no caixa antes de aderir.",
      "Pergunte ao banco e ao fornecedor do sistema quando a função estará disponível."
-    ]
-   }
-  },
-  {
-   "id": "20261230-pgfn-firma-transacao-tributaria-historica-com-grupo-pao-de",
-   "titulo": "PGFN firma transação tributária histórica com Grupo Pão de Açúcar e encerra litígios de mais de duas décadas",
-   "data": "2026-12-30",
-   "hora": "",
-   "fonte": "PGFN",
-   "tipo": "oficial",
-   "credito": "Fonte: PGFN",
-   "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-firma-transacao-tributaria-historica-com-grupo-pao-de-acucar-e-encerra-litigios-de-mais-de-duas-decadas",
-   "editoria": "Crédito e dívidas",
-   "tags": [
-    "Crédito e dívidas"
-   ],
-   "exp": {
-    "resumo": "O Grupo Pão de Açúcar fechou acordo com a União sobre R$ 10,24 bilhões em dívidas de impostos. O caso é só dessa empresa e não cria regra para as outras.",
-    "explicacao": [
-     "O acordo foi assinado em 30/12/2026 com a Receita Federal e a PGFN (que cobra as dívidas com a União). Ele encerra brigas de mais de 20 anos. O nome técnico é \"transação tributária\": uma negociação em que os dois lados cedem.",
-     "A União deu desconto médio de 61%, só sobre multas, juros e encargos. O valor original do imposto não foi reduzido. Restaram pouco mais de R$ 4 bilhões: R$ 2,5 bilhões em dinheiro, em até 85 parcelas, e o resto com créditos de prejuízos fiscais."
-    ],
-    "muda": [
-     "Não, nada muda para a sua empresa. O acordo foi negociado só com esse grupo.",
-     "O caso ajuda a entender como funciona uma negociação: o desconto ficou nos acréscimos, não no imposto.",
-     "Em troca, a empresa desistiu dos processos e se comprometeu a manter os impostos em dia."
-    ],
-    "paraQuem": [
-     "Grupo Pão de Açúcar e Assaí, envolvidos no acordo",
-     "Empresas com dívida federal, apenas como informação"
-    ],
-    "quando": "Acordo assinado em 30/12/2026. Não há prazo para outras empresas.",
-    "fazer": [
-     "Se a sua empresa tem dívida com a União, veja no portal da PGFN se há negociação aberta.",
-     "Não conte com os mesmos descontos: as condições mudam em cada caso. Confirme com o seu contador."
     ]
    }
   },
@@ -3812,40 +3933,6 @@
    }
   },
   {
-   "id": "20261222-comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de",
-   "titulo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
-   "data": "2026-12-22",
-   "hora": "",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "credito": "Fonte: Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "exp": {
-    "resumo": "O órgão que vai administrar o IBS (novo imposto de estados e municípios) criou sua Comissão de Ética. É um assunto interno e nada muda de imediato para as empresas.",
-    "explicacao": [
-     "O Comitê Gestor do IBS instalou a comissão em 22 de dezembro. Ela reúne representantes de estados, do Distrito Federal e de municípios. O presidente é Carlos Frederico Pinto e Netto, de Contagem (MG).",
-     "A comissão vai orientar os integrantes do próprio órgão sobre conduta. Ela também deve propor um código de ética. Não trata de imposto, nota fiscal ou cobrança."
-    ],
-    "muda": [
-     "Não, nada muda de imediato para empresas, MEI ou consumidores.",
-     "A medida vale para quem trabalha no Comitê Gestor do IBS."
-    ],
-    "paraQuem": [
-     "Integrantes do Comitê Gestor do IBS",
-     "Contadores que acompanham a reforma"
-    ],
-    "quando": "Comissão instalada em 22 de dezembro de 2026, com mandato até 31 de março de 2027. A proposta do código de ética deve sair em até 90 dias.",
-    "fazer": [
-     "Não é preciso fazer nada por causa desta notícia.",
-     "Siga a preparação para a reforma com o seu contador."
-    ]
-   }
-  },
-  {
    "id": "20261222-perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem",
    "titulo": "Perdão de dívidas do MEI pela PGFN será automático, sem solicitação e sem pagar qualquer taxa",
    "data": "2026-12-22",
@@ -3880,6 +3967,40 @@
      "Veja o extrato no site oficial www.regularize.pgfn.gov.br. O código 1573 indica a dívida de INSS.",
      "Pague em dia as guias de janeiro a junho de 2027, se o seu MEI estiver ativo.",
      "Desconfie de quem cobrar taxa ou pedir dados para liberar o perdão. Em caso de dúvida, confirme com o seu contador."
+    ]
+   }
+  },
+  {
+   "id": "20261222-comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de",
+   "titulo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
+   "data": "2026-12-22",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
+   "credito": "Fonte: Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "O órgão que vai administrar o IBS (novo imposto de estados e municípios) criou sua Comissão de Ética. É um assunto interno e nada muda de imediato para as empresas.",
+    "explicacao": [
+     "O Comitê Gestor do IBS instalou a comissão em 22 de dezembro. Ela reúne representantes de estados, do Distrito Federal e de municípios. O presidente é Carlos Frederico Pinto e Netto, de Contagem (MG).",
+     "A comissão vai orientar os integrantes do próprio órgão sobre conduta. Ela também deve propor um código de ética. Não trata de imposto, nota fiscal ou cobrança."
+    ],
+    "muda": [
+     "Não, nada muda de imediato para empresas, MEI ou consumidores.",
+     "A medida vale para quem trabalha no Comitê Gestor do IBS."
+    ],
+    "paraQuem": [
+     "Integrantes do Comitê Gestor do IBS",
+     "Contadores que acompanham a reforma"
+    ],
+    "quando": "Comissão instalada em 22 de dezembro de 2026, com mandato até 31 de março de 2027. A proposta do código de ética deve sair em até 90 dias.",
+    "fazer": [
+     "Não é preciso fazer nada por causa desta notícia.",
+     "Siga a preparação para a reforma com o seu contador."
     ]
    }
   },
@@ -11965,6 +12086,47 @@
    }
   },
   {
+   "id": "20261206-cooperativas-ganham-prazo-ate",
+   "titulo": "Cooperativas ganham prazo até 15/12",
+   "data": "2026-12-06",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
+   "credito": "Fonte: Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "habeis": true,
+   "texto": "Receita e Comitê Gestor prorrogaram até 15 de dezembro o prazo para as cooperativas optarem pelo regime específico do IBS e da CBS em 2027.",
+   "paraQuem": [
+    "Cooperativas"
+   ],
+   "edicao": 1,
+   "exp": {
+    "resumo": "Cooperativas têm até 15/12/2026 para escolher o regime específico de IBS e CBS para 2027. O prazo foi estendido por decisão judicial.",
+    "explicacao": [
+     "A Reforma criou um regime específico de IBS e CBS para as cooperativas. Para usá-lo em 2027, a cooperativa precisa fazer a opção e enviar a lista de associados com a data de entrada de cada um.",
+     "O prazo, que era 30 de novembro, passou para 15 de dezembro. Mesmo que o sistema da Receita ainda mostre a data antiga, vale a nova. Mais de 5 mil cooperativas já fizeram a opção."
+    ],
+    "muda": [
+     "Cooperativas que não fizerem a opção até 15/12 ficam fora do regime específico em 2027.",
+     "A opção é feita no Portal de Serviços da Receita Federal."
+    ],
+    "paraQuem": [
+     "Cooperativas",
+     "Produtores rurais cooperados",
+     "Contadores de cooperativas"
+    ],
+    "quando": "Até 15/12/2026, com efeito em todo o ano de 2027.",
+    "fazer": [
+     "Se você participa de uma cooperativa, confirme com ela se a opção já foi feita.",
+     "Dúvidas sobre o regime: fale com o contador da cooperativa."
+    ]
+   }
+  },
+  {
    "id": "20261204-aliquota-da-cbs-de-2027-vai-a-votacao-na-cae-nesta-terca",
    "titulo": "Alíquota da CBS de 2027 vai à votação na CAE nesta terça (08/12)",
    "data": "2026-12-04",
@@ -12141,47 +12303,6 @@
      "Acompanhe a decisão do Senado até 15/12; o número final ainda não está definido.",
      "Confirme com o seu contador como a CBS de 2027 vai afetar os seus preços.",
      "Pergunte ao fornecedor do seu sistema quando a nova alíquota será configurada."
-    ]
-   }
-  },
-  {
-   "id": "20261204-cooperativas-ganham-prazo-ate",
-   "titulo": "Cooperativas ganham prazo até 15/12",
-   "data": "2026-12-04",
-   "hora": "",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "credito": "Fonte: Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "habeis": true,
-   "texto": "Receita e Comitê Gestor prorrogaram até 15 de dezembro o prazo para as cooperativas optarem pelo regime específico do IBS e da CBS em 2027.",
-   "paraQuem": [
-    "Cooperativas"
-   ],
-   "edicao": 1,
-   "exp": {
-    "resumo": "Cooperativas têm até 15/12/2026 para escolher o regime específico de IBS e CBS para 2027. O prazo foi estendido por decisão judicial.",
-    "explicacao": [
-     "A Reforma criou um regime específico de IBS e CBS para as cooperativas. Para usá-lo em 2027, a cooperativa precisa fazer a opção e enviar a lista de associados com a data de entrada de cada um.",
-     "O prazo, que era 30 de novembro, passou para 15 de dezembro. Mesmo que o sistema da Receita ainda mostre a data antiga, vale a nova. Mais de 5 mil cooperativas já fizeram a opção."
-    ],
-    "muda": [
-     "Cooperativas que não fizerem a opção até 15/12 ficam fora do regime específico em 2027.",
-     "A opção é feita no Portal de Serviços da Receita Federal."
-    ],
-    "paraQuem": [
-     "Cooperativas",
-     "Produtores rurais cooperados",
-     "Contadores de cooperativas"
-    ],
-    "quando": "Até 15/12/2026, com efeito em todo o ano de 2027.",
-    "fazer": [
-     "Se você participa de uma cooperativa, confirme com ela se a opção já foi feita.",
-     "Dúvidas sobre o regime: fale com o contador da cooperativa."
     ]
    }
   },
@@ -12809,39 +12930,6 @@
    }
   },
   {
-   "id": "20261119-rfb-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais",
-   "titulo": "RFB, CGIBS e CFC vão orientar mais de 25 mil profissionais da contabilidade sobre destaques da CBS/IBS nos DF-e",
-   "data": "2026-11-19",
-   "hora": "",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "credito": "Fonte: Comitê Gestor do IBS",
-   "link": "https://www.cgibs.gov.br/rfb-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais-da-contabilidade-sobre-destaques-da-cbs-ibs",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ],
-   "exp": {
-    "resumo": "Receita, Comitê Gestor do IBS e Conselho Federal de Contabilidade vão orientar mais de 25 mil contadores sobre como destacar CBS e IBS nas notas fiscais.",
-    "explicacao": [
-     "A partir de 2027, as notas fiscais eletrônicas passam a trazer os valores de CBS e IBS. Para preparar quem orienta as empresas, os órgãos organizaram uma ação de capacitação com os profissionais da contabilidade.",
-     "A orientação trata do preenchimento desses campos nos documentos fiscais eletrônicos (NF-e, NFC-e, NFS-e e outros)."
-    ],
-    "muda": [
-     "Contadores terão orientação oficial sobre o preenchimento de IBS e CBS.",
-     "Para o empresário, é um bom momento para tirar dúvidas com o contador."
-    ],
-    "paraQuem": [
-     "Contadores",
-     "Empresas que emitem nota fiscal"
-    ],
-    "quando": "Ação anunciada em novembro de 2026, antes do início da cobrança em 2027.",
-    "fazer": [
-     "Pergunte ao seu contador como as suas notas devem sair com IBS e CBS em 2027."
-    ]
-   }
-  },
-  {
    "id": "20261119-nova-versao-102-de-calculadorartcsimplesnacional-receita",
    "titulo": "Nova versão 1.0.2 de calculadora-rtc-simples-nacional (Receita Federal)",
    "data": "2026-11-19",
@@ -12872,6 +12960,39 @@
     "quando": "Publicada em 19/11/2026.",
     "fazer": [
      "Nada a fazer, a não ser manter o sistema atualizado."
+    ]
+   }
+  },
+  {
+   "id": "20261119-rfb-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais",
+   "titulo": "RFB, CGIBS e CFC vão orientar mais de 25 mil profissionais da contabilidade sobre destaques da CBS/IBS nos DF-e",
+   "data": "2026-11-19",
+   "hora": "",
+   "fonte": "Comitê Gestor do IBS",
+   "tipo": "oficial",
+   "credito": "Fonte: Comitê Gestor do IBS",
+   "link": "https://www.cgibs.gov.br/rfb-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais-da-contabilidade-sobre-destaques-da-cbs-ibs",
+   "editoria": "Reforma Tributária",
+   "tags": [
+    "Reforma Tributária"
+   ],
+   "exp": {
+    "resumo": "Receita, Comitê Gestor do IBS e Conselho Federal de Contabilidade vão orientar mais de 25 mil contadores sobre como destacar CBS e IBS nas notas fiscais.",
+    "explicacao": [
+     "A partir de 2027, as notas fiscais eletrônicas passam a trazer os valores de CBS e IBS. Para preparar quem orienta as empresas, os órgãos organizaram uma ação de capacitação com os profissionais da contabilidade.",
+     "A orientação trata do preenchimento desses campos nos documentos fiscais eletrônicos (NF-e, NFC-e, NFS-e e outros)."
+    ],
+    "muda": [
+     "Contadores terão orientação oficial sobre o preenchimento de IBS e CBS.",
+     "Para o empresário, é um bom momento para tirar dúvidas com o contador."
+    ],
+    "paraQuem": [
+     "Contadores",
+     "Empresas que emitem nota fiscal"
+    ],
+    "quando": "Ação anunciada em novembro de 2026, antes do início da cobrança em 2027.",
+    "fazer": [
+     "Pergunte ao seu contador como as suas notas devem sair com IBS e CBS em 2027."
     ]
    }
   },
@@ -13526,57 +13647,6 @@
     "MEI e Simples",
     "Trabalho e eSocial"
    ]
-  },
-  {
-   "titulo": "Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar",
-   "data": "2027-01-01",
-   "hora": "03:00",
-   "fonte": "g1",
-   "tipo": "portal",
-   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária",
-    "MEI e Simples",
-    "Trabalho e eSocial"
-   ]
-  },
-  {
-   "titulo": "Simples Nacional muda em 2027: veja as novas regras para empresas",
-   "data": "2027-01-01",
-   "hora": "00:00",
-   "fonte": "g1",
-   "tipo": "portal",
-   "link": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/simples-nacional-regras-2027.ghtml",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária",
-    "MEI e Simples"
-   ]
-  },
-  {
-   "titulo": "MEI 2027: entenda perdão de dívidas, aumento do teto, concessão de R$ 5 mil, tributos e contribuição maior",
-   "data": "2027-01-01",
-   "hora": "00:00",
-   "fonte": "g1",
-   "tipo": "portal",
-   "link": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/mei-2027-dividas-teto-pix-contribuicao.ghtml",
-   "editoria": "MEI e Simples",
-   "tags": [
-    "MEI e Simples"
-   ]
-  },
-  {
-   "titulo": "Reforma Tributária: Brasil instala comitê que vai unificar a interpretação dos novos tributos em todo o país",
-   "data": "2026-12-31",
-   "hora": "09:07",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais",
-   "editoria": "Reforma Tributária",
-   "tags": [
-    "Reforma Tributária"
-   ]
   }
  ],
  "descartados": [
@@ -13598,7 +13668,8 @@
   "https://www.cnnbrasil.com.br/politica/alckmin-sera-fundamental-para-seguranca-no-es-diz-novo-governador-do-estado/"
  ],
  "apelidos": {
-  "20261206-cooperativas-ganham-prazo-ate": "20261204-cooperativas-ganham-prazo-ate",
+  "20261204-cooperativas-ganham-prazo-ate": "20261206-cooperativas-ganham-prazo-ate",
+  "20261230-nota-fiscal-veja-o-que-muda-para-empresas-em": "20270101-simples-nacional-muda-em-2027-veja-as-novas-regras-para",
   "20261230-receita-federal-e-cfc-disponibilizam-perguntas-e-respostas": "20261231-receita-federal-e-cfc-disponibilizam-perguntas-e-respostas",
   "20261219-governo-propoe-acordo-para-adiar-novos-impostos-da-reforma": "20261219-reforma-tributaria-governo-e-estados-propoem-adiar-novo",
   "20261223-comite-gestor-do-ibs-e-receita-federal-emitem-comunicado": "20261224-comunicado-conjunto-receita-federal-do-brasil-rfb-e-comite",
@@ -13626,14 +13697,6 @@
   "20261209-audio-reforma-tributaria-vai-ao-plenario-cbs-de-105-a": "20261209-reforma-tributaria-senado-aprova-cbs-de-105-para"
  },
  "arquivo": {
-  "20261230-nota-fiscal-veja-o-que-muda-para-empresas-em": {
-   "titulo": "Nota fiscal: veja o que muda para empresas em 2027",
-   "data": "2026-12-30",
-   "hora": "11:00",
-   "fonte": "Portal Contábeis",
-   "link": "https://www.contabeis.com.br/noticias/81562/nota-fiscal-veja-o-que-muda-para-empresas-em-2027/",
-   "editoria": "Reforma Tributária"
-  },
   "20261231-reforma-tributaria-instala-comite-para-unificar-a": {
    "titulo": "Reforma Tributária instala comitê para unificar a interpretação dos novos tributos",
    "data": "2026-12-31",
