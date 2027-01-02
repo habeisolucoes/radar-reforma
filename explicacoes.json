@@ -9376,10 +9376,60 @@
   "em": "2027-01-02"
  },
  "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/salario-minimo-aposentadoria-mei-e-investimentos-o-que-muda-a-partir-de-1o-de-janeiro-de-2027/": {
-  "falhas": 2
+  "resumo": "De acordo com a CNN Brasil, o início de 2027 traz um pacote de alterações que atinge diretamente as empresas brasileiras. As novidades incluem o reajuste do salário mínimo nacional para R$ 1.743, ampliação da licença-paternidade e novos limites operacionais para o microempreendedor individual.",
+  "explicacao": [
+   "O novo piso salarial nacional foi fixado em R$ 1.743 por meio de decreto federal, representando uma alta de 7,5% em comparação ao ano anterior. Esse reajuste eleva a base de cálculo da folha de pagamento de funcionários que recebem o piso, além de reajustar a guia mensal de contribuição previdenciária dos optantes pelo MEI para R$ 87,15.",
+   "Para os microempreendedores individuais, as regras de atuação foram flexibilizadas. O teto de faturamento anual subiu para R$ 110 mil em 2027, e a categoria passa a ter autorização para contratar até dois colaboradores, em vez de apenas um. Há ainda previsão de perdão de débitos previdenciários antigos do DAS para quem mantiver os pagamentos regulares por seis meses consecutivos.",
+   "Na área trabalhista, a Lei 15.371/2026 aumentou a licença-paternidade de cinco para dez dias corridos a partir de janeiro, criando também o salário-paternidade previdenciário e garantindo estabilidade no emprego de um mês após o retorno do trabalhador."
+  ],
+  "muda": [
+   "Piso salarial: a remuneração mínima passa para R$ 1.743, com valor diário de R$ 58,10 e hora a R$ 8,30, impactando contratações vinculadas ao mínimo.",
+   "MEI: o faturamento máximo anual sobe para R$ 110 mil, a cota de contratação aumenta para até dois empregados e a contribuição previdenciária sobe para R$ 87,15.",
+   "Licença-paternidade: o período de afastamento sobe para dez dias (ou 25 dias no Empresa Cidadã), com estabilidade provisória de um mês após a volta do funcionário.",
+   "Aplicações financeiras: novos títulos de LCI, LCA, CRI, CRA e LIG passam a sofrer retenção de 5% de Imposto de Renda na fonte sobre os rendimentos."
+  ],
+  "paraQuem": [
+   "Microempreendedores individuais (MEI)",
+   "Micro e pequenas empresas com funcionários que recebem o salário mínimo",
+   "Empresas com empregados que se tornarem pais",
+   "Empresas e pessoas jurídicas que aplicam em títulos de renda fixa isentos até 2026"
+  ],
+  "quando": "Em vigor a partir de 1º de janeiro de 2027; pagamentos do INSS iniciam entre 25 de janeiro e 5 de fevereiro de 2027.",
+  "fazer": [
+   "Atualizar as folhas de pagamento de janeiro para refletir o salário mínimo de R$ 1.743.",
+   "Ajustar o controle de ponto e as rotinas de RH para a nova licença-paternidade de dez dias e sua estabilidade.",
+   "Consultar a contabilidade para checar a situação cadastral do MEI, o novo teto de receita e as regras para contratação do segundo empregado."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2027-01-02"
  },
  "https://www.contabeis.com.br/noticias/81329/afastamento-pelo-inss-o-que-a-empresa-precisa-fazer/": {
-  "falhas": 2
+  "resumo": "Segundo o Portal Contábeis, empresas com funcionários afastados por doença ou acidente devem cumprir prazos específicos de envio ao eSocial e arcar com os primeiros 15 dias de remuneração. A partir do 16º dia, a cobertura financeira passa ao Instituto Nacional do Seguro Social (INSS), mas as exigências burocráticas continuam sob responsabilidade do empregador.",
+  "explicacao": [
+   "A comunicação da ausência temporária deve ser realizada por meio do evento S-2230 no eSocial. Quando a incapacidade ultrapassa 15 dias, a transmissão precisa ocorrer até o 16º dia do afastamento, viabilizando a análise automática do INSS a respeito da data do último dia trabalhado.",
+   "Caso o afastamento envolva acidente de trabalho, acidente de trajeto ou doença profissional, a empresa deve emitir a Comunicação de Acidente de Trabalho (CAT) pelo evento S-2210 até o primeiro dia útil seguinte, mesmo que não haja tempo de repouso recomendado.",
+   "A legislação impõe deveres distintos conforme o tipo de ocorrência: ausências comuns dispensam o depósito do Fundo de Garantia do Tempo de Serviço (FGTS) durante o pagamento do benefício pelo INSS, enquanto licenças acidentárias exigem o recolhimento contínuo do FGTS e asseguram 12 meses de estabilidade no emprego após a alta."
+  ],
+  "muda": [
+   "Comunicação no eSocial: envio do evento S-2230 até o 16º dia de afastamento longo e registro do término até o dia 15 do mês seguinte ao fim da licença.",
+   "Emissão de CAT: prazo fixado até o primeiro dia útil após a ocorrência ou imediato em caso de falecimento, mesmo sem paralisação das atividades.",
+   "Encargos sobre o afastamento: manutenção do depósito de FGTS e garantia de 12 meses de estabilidade apenas nos casos de natureza acidentária.",
+   "Exame de retorno: obrigatoriedade de avaliação clínica antes da volta ao trabalho para afastamentos iguais ou superiores a 30 dias."
+  ],
+  "paraQuem": [
+   "Empresas de todos os portes com trabalhadores registrados via CLT",
+   "Gestores de departamento pessoal e recursos humanos"
+  ],
+  "quando": "Prazos em vigor; emissão de CAT até o primeiro dia útil após o evento e transmissão de afastamentos longos no eSocial até o 16º dia.",
+  "fazer": [
+   "Registrar corretamente a data do último dia trabalhado no sistema do eSocial para não prejudicar o pedido do benefício pelo empregado.",
+   "Agendar o exame clínico de retorno com a equipe de saúde ocupacional antes da volta do empregado ausente por 30 dias ou mais.",
+   "Consultar o profissional contábil para definir o recolhimento do FGTS de acordo com a classificação do benefício concedido pela Previdência."
+  ],
+  "autor": "ia",
+  "ia": "Gemini",
+  "em": "2027-01-02"
  },
  "https://www.contabeis.com.br/noticias/81409/rfb-libera-agenda-tributaria-de-janeiro-de-2027-organize-o-comeco-de-ano/": {
   "resumo": "De acordo com o Portal Contábeis, a Receita Federal divulgou a agenda tributária para janeiro de 2027. O calendário reúne os prazos de tributos federais e obrigações acessórias das empresas no começo do ano. O mês também define a data limite para adesão ao Simples Nacional e ao Simei.",
@@ -9532,5 +9582,8 @@
   "autor": "ia",
   "ia": "Gemini",
   "em": "2027-01-02"
+ },
+ "https://www.infomoney.com.br/politica/fim-da-escala-6x1-o-que-muda-na-jornada-de-trabalho-em-2027/": {
+  "falhas": 1
  }
 }
