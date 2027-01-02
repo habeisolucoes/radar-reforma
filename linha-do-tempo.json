@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-02T11:46:07.457Z",
+ "atualizado": "2027-01-02T13:06:46.435Z",
  "aviso": "Linha do tempo de notícias que afetam empresários, de fontes oficiais e de portais de notícias (campo \"tipo\"). Títulos e links das fontes, sempre com o crédito (campo \"credito\"); o conteúdo pertence a cada veículo. Textos \"habeis\" e \"exp\" são matérias próprias da Hábeis Soluções, escritas com auxílio de IA a partir da leitura da fonte, sempre com o crédito. Informativo: confirme com seu contador.",
  "editorias": [
   {
@@ -88,14 +88,14 @@
    "n": 5
   },
   {
-   "tema": "Nota fiscal",
-   "q": "nota",
+   "tema": "Escala 6x1",
+   "q": "6x1",
    "n": 3
   },
   {
-   "tema": "Escala 6x1",
-   "q": "6x1",
-   "n": 2
+   "tema": "Nota fiscal",
+   "q": "nota",
+   "n": 3
   },
   {
    "tema": "Simples Nacional",
@@ -140,10 +140,51 @@
   "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 1 com erro, de 1 | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 1 com erro, de 1 | Receita Federal no GitHub: The operation was aborted due to timeout"
  },
  "total": 360,
  "itens": [
+  {
+   "id": "20270102-fim-da-escala-61-o-que-muda-na-jornada-de-trabalho-em",
+   "titulo": "Fim da escala 6×1: o que muda na jornada de trabalho em 2027",
+   "data": "2027-01-02",
+   "hora": "07:00",
+   "fonte": "InfoMoney",
+   "tipo": "portal",
+   "credito": "Fonte: InfoMoney",
+   "link": "https://www.infomoney.com.br/politica/fim-da-escala-6x1-o-que-muda-na-jornada-de-trabalho-em-2027/",
+   "editoria": "Escala 6x1",
+   "tags": [
+    "Escala 6x1",
+    "Trabalho e eSocial"
+   ],
+   "exp": {
+    "resumo": "O limite de 42 horas de trabalho por semana vale até 15 de dezembro de 2027. No dia seguinte, cai para 40 horas. O salário não pode diminuir.",
+    "explicacao": [
+     "Desde 16 de dezembro de 2026, a semana de trabalho tem no máximo 42 horas, e não mais 44. O empregado também tem direito a dois dias de folga pagos. A regra está na Emenda Constitucional 141, uma mudança feita na própria Constituição.",
+     "O STF (Supremo Tribunal Federal) manteve esse calendário, mesmo com pedidos de adiamento da indústria e do comércio. Também deu 90 dias para empresas e sindicatos renegociarem acordos coletivos que precisem de ajuste. Esse prazo não suspende a nova jornada."
+    ],
+    "muda": [
+     "Sim, para quem tem empregados: a escala de seis dias de trabalho por um de folga não é mais permitida como regra.",
+     "As duas folgas não precisam cair no sábado e no domingo. Pelo menos uma deve ser, de preferência, no domingo. Cada folga tem no mínimo 24 horas seguidas.",
+     "A hora de trabalho fica mais cara. Para achar o valor da hora, o salário do mês agora é dividido por 210, e não mais por 220. Com 40 horas, será dividido por 200.",
+     "Algumas atividades, como saúde e serviços navais, podem ter jornadas próprias."
+    ],
+    "paraQuem": [
+     "Empregadores",
+     "Comércio",
+     "Prestadores de serviço",
+     "Trabalhadores com carteira assinada",
+     "Contadores"
+    ],
+    "quando": "42 horas: desde 16 de dezembro de 2026. 40 horas: a partir de 16 de dezembro de 2027. Os 90 dias para renegociar acordos coletivos contam a partir de 16 de dezembro de 2026.",
+    "fazer": [
+     "Confira com o seu contador se a escala, a folha de pagamento e o cálculo da hora extra já seguem as 42 horas.",
+     "Veja com o sindicato ou com o contador se o acordo coletivo da sua categoria precisa de ajuste.",
+     "Planeje desde já a equipe e os horários para a redução a 40 horas no fim de 2027."
+    ]
+   }
+  },
   {
    "id": "20270102-burnout-quando-o-trabalho-adoece-o-que-muda-nos-direitos-do",
    "titulo": "Burnout: quando o trabalho adoece, o que muda nos direitos do trabalhador?",
@@ -837,40 +878,6 @@
     "fazer": [
      "Atualizar o planejamento financeiro da empresa para absorver os novos custos mensais a partir de 2027.",
      "Emitir os documentos de arrecadação atualizados diretamente no Portal do Simples Nacional ou pelo aplicativo oficial do MEI."
-    ]
-   }
-  },
-  {
-   "id": "20261231-nova-versao-101-de-calculadorartcgeradordanfse-receita",
-   "titulo": "Nova versão 1.0.1 de calculadora-rtc-gerador-danfse (Receita Federal)",
-   "data": "2026-12-31",
-   "hora": "",
-   "fonte": "Receita Federal no GitHub",
-   "tipo": "oficial",
-   "credito": "Fonte: Receita Federal no GitHub",
-   "link": "https://github.com/ReceitaFederal/calculadora-rtc-gerador-danfse/releases/tag/1.0.1",
-   "editoria": "Nota fiscal",
-   "tags": [
-    "Nota fiscal"
-   ],
-   "exp": {
-    "resumo": "A Receita publicou a versão 1.0.1 do programa que gera o DANFSe, a versão impressa da nota de serviço. É uma atualização técnica para quem faz sistemas.",
-    "explicacao": [
-     "O programa é gratuito e transforma o arquivo da nota de serviço em um documento para imprimir ou enviar. Ele já segue o modelo da Reforma Tributária.",
-     "A versão nova está marcada como pré-lançamento, ou seja, ainda não é a definitiva. A Receita não publicou a lista do que mudou."
-    ],
-    "muda": [
-     "Não, nada muda para quem só emite notas. A novidade é para quem desenvolve sistemas.",
-     "Equipes que usam esse programa podem testar a versão nova."
-    ],
-    "paraQuem": [
-     "Desenvolvedores de sistemas",
-     "Empresas de software"
-    ],
-    "quando": "Publicada em 31 de dezembro de 2026. A data da versão definitiva ainda não foi definida.",
-    "fazer": [
-     "Se você só emite notas, não precisa fazer nada.",
-     "Se desenvolve sistemas, teste a versão nova antes de usar com clientes."
     ]
    }
   },
@@ -13703,16 +13710,15 @@
  ],
  "pendentes": [
   {
-   "titulo": "Fim da escala 6×1: o que muda na jornada de trabalho em 2027",
+   "titulo": "Nova versão 1.0.3 de calculadora-rtc-simples-nacional (Receita Federal)",
    "data": "2027-01-02",
-   "hora": "07:00",
-   "fonte": "InfoMoney",
-   "tipo": "portal",
-   "link": "https://www.infomoney.com.br/politica/fim-da-escala-6x1-o-que-muda-na-jornada-de-trabalho-em-2027/",
-   "editoria": "Escala 6x1",
+   "hora": "",
+   "fonte": "Receita Federal no GitHub",
+   "tipo": "oficial",
+   "link": "https://github.com/ReceitaFederal/calculadora-rtc-simples-nacional/releases/tag/1.0.3",
+   "editoria": "Nota fiscal",
    "tags": [
-    "Escala 6x1",
-    "Trabalho e eSocial"
+    "Nota fiscal"
    ]
   }
  ],
@@ -13764,6 +13770,14 @@
   "20261209-audio-reforma-tributaria-vai-ao-plenario-cbs-de-105-a": "20261209-reforma-tributaria-senado-aprova-cbs-de-105-para"
  },
  "arquivo": {
+  "20261231-nova-versao-101-de-calculadorartcgeradordanfse-receita": {
+   "titulo": "Nova versão 1.0.1 de calculadora-rtc-gerador-danfse (Receita Federal)",
+   "data": "2026-12-31",
+   "hora": "",
+   "fonte": "Receita Federal no GitHub",
+   "link": "https://github.com/ReceitaFederal/calculadora-rtc-gerador-danfse/releases/tag/1.0.1",
+   "editoria": "Nota fiscal"
+  },
   "20261231-reforma-tributaria-instala-comite-para-unificar-a": {
    "titulo": "Reforma Tributária instala comitê para unificar a interpretação dos novos tributos",
    "data": "2026-12-31",

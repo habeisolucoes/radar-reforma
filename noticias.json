@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-02T11:46:07.475Z",
+ "atualizado": "2027-01-02T13:06:46.458Z",
  "aviso": "Lista automática de notícias de fontes oficiais e de portais de notícias (campo \"tipo\"), sempre com o crédito da fonte (campo \"credito\"). O resumo é texto próprio da Hábeis Soluções, escrito com auxílio de IA a partir da fonte; o conteúdo original pertence a cada veículo.",
  "assuntos": [
   "CBS e IBS",
@@ -43,9 +43,9 @@
   "CNN Brasil": "ok: 0 (reforma) / 1 (linha do tempo) de 60",
   "Metrópoles": "ok: 0 (reforma) / 0 (linha do tempo) de 20",
   "InfoMoney": "ok: 0 (reforma) / 1 (linha do tempo) de 10",
-  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 1 com erro, de 1 | InfoMoney: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes"
+  "Redação (IA)": "ok: 0 redigidas, 0 descartadas (não são de empresa), 1 com erro, de 1 | Receita Federal no GitHub: The operation was aborted due to timeout"
  },
- "total": 118,
+ "total": 117,
  "itens": [
   {
    "titulo": "Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar",
@@ -152,20 +152,6 @@
     "MEI"
    ],
    "resumo": "De acordo com o g1, o valor da contribuição mensal paga pelos microempreendedores individuais terá aumento a partir de janeiro de 2027. O reajuste decorre do novo salário mínimo de R$ 1.743 e da inclusão de novos tributos federais e subnacionais na guia de arrecadação.",
-   "destaque": false
-  },
-  {
-   "titulo": "Nova versão 1.0.1 de calculadora-rtc-gerador-danfse (Receita Federal)",
-   "data": "2026-12-31",
-   "fonte": "Receita Federal no GitHub",
-   "tipo": "oficial",
-   "credito": "Fonte: Receita Federal no GitHub",
-   "link": "https://github.com/ReceitaFederal/calculadora-rtc-gerador-danfse/releases/tag/1.0.1",
-   "assuntos": [
-    "Nota fiscal",
-    "CBS e IBS"
-   ],
-   "resumo": "A Receita publicou a versão 1.0.1 do programa que gera o DANFSe, a versão impressa da nota de serviço. É uma atualização técnica para quem faz sistemas.",
    "destaque": false
   },
   {
